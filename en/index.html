@@ -68,10 +68,10 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/#webpage", "url": "https://colorbox.dev/en/", "name": "Colorbox - the free AI agent app you install on your own machine", "description": "Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
-  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
-  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
   
 </head>
 <body class="landing">
@@ -84,18 +84,18 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/colorbox-pages/en/">
-      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/en/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Main">
-      <a href="/colorbox-pages/en/#features">Features</a>
-      <a href="/colorbox-pages/en/#apps">Applications</a>
-      <a href="/colorbox-pages/en/#providers">Your AI</a>
-      <a href="/colorbox-pages/en/#how">How it works</a>
-      <a href="/colorbox-pages/en/#faq">FAQ</a>
-      <a href="/colorbox-pages/en/guides/">Guides</a>
-      <a href="/colorbox-pages/en/blog/">Blog</a>
+      <a href="/en/#features">Features</a>
+      <a href="/en/#apps">Applications</a>
+      <a href="/en/#providers">Your AI</a>
+      <a href="/en/#how">How it works</a>
+      <a href="/en/#faq">FAQ</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
@@ -119,22 +119,22 @@
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/colorbox-pages/en/" hreflang="en">English</a></li>
+            <li><a href="/en/" hreflang="en">English</a></li>
             
-            <li><a href="/colorbox-pages/fr/" hreflang="fr">Français</a></li>
+            <li><a href="/fr/" hreflang="fr">Français</a></li>
             
-            <li><a href="/colorbox-pages/id/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/id/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/colorbox-pages/vi/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/vi/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/colorbox-pages/zh-hans/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/zh-hans/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/colorbox-pages/ja/" hreflang="ja">日本語</a></li>
+            <li><a href="/ja/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+      <a class="btn btn-primary" href="/en/#download">Download</a>
     </div>
   </header>
 
@@ -160,8 +160,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="#download">
-            Download it, it is free
+          <a class="btn btn-primary btn-lg" data-download-button href="#download">
+            <span data-download-label>Download it, it is free</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">See what it does</a>
@@ -530,7 +530,7 @@
       </ol>
 
       <figure class="figure">
-        <img src="/colorbox-pages/static/hero-colorbox.svg"
+        <img src="/static/hero-colorbox.svg"
              alt="A Colorbox desktop with the agent at work"
              width="560" height="380" loading="lazy" decoding="async">
         <figcaption>This is what it looks like: a real desktop, and the agent working inside it.</figcaption>
@@ -553,7 +553,7 @@
       <ul class="guide-list" role="list">
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/gui-mode/">
+          <a href="/en/guides/gui-mode/">
             <span class="guide-icon" aria-hidden="true">🖥</span>
             <span class="guide-title">The window of the agent: the desktop mode</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -561,7 +561,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/web-mode/">
+          <a href="/en/guides/web-mode/">
             <span class="guide-icon" aria-hidden="true">🌐</span>
             <span class="guide-title">The agent in a browser: the web mode</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -569,7 +569,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/ai-provider/">
+          <a href="/en/guides/ai-provider/">
             <span class="guide-icon" aria-hidden="true">⚙</span>
             <span class="guide-title">Choose the model: the settings of the agents</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -577,7 +577,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/telegram/">
+          <a href="/en/guides/telegram/">
             <span class="guide-icon" aria-hidden="true">✈</span>
             <span class="guide-title">Talk to your agent from Telegram</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -585,7 +585,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/calendar/">
+          <a href="/en/guides/calendar/">
             <span class="guide-icon" aria-hidden="true">📅</span>
             <span class="guide-title">Schedule the agent: the calendar</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -593,7 +593,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/web-desktop-cloudflare/">
+          <a href="/en/guides/web-desktop-cloudflare/">
             <span class="guide-icon" aria-hidden="true">🌍</span>
             <span class="guide-title">Publish the web desktop with a tunnel of Cloudflare</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -601,7 +601,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/custom-domain-cloudflare-tunnel/">
+          <a href="/en/guides/custom-domain-cloudflare-tunnel/">
             <span class="guide-icon" aria-hidden="true">🔗</span>
             <span class="guide-title">Publish the desktop of Live Mode on your own domain</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -609,7 +609,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/extra-menus-and-tools/">
+          <a href="/en/guides/extra-menus-and-tools/">
             <span class="guide-icon" aria-hidden="true">🧩</span>
             <span class="guide-title">Add your own menus and your own tools</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -617,7 +617,7 @@
         </li>
         
         <li class="guide-item">
-          <a href="/colorbox-pages/en/guides/join-friend-network/">
+          <a href="/en/guides/join-friend-network/">
             <span class="guide-icon" aria-hidden="true">🛰</span>
             <span class="guide-title">Join a desktop agent to the console of your network</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
@@ -627,7 +627,7 @@
       </ul>
 
       <p class="muted">
-        <a href="/colorbox-pages/en/guides/">All the guides</a>
+        <a href="/en/guides/">All the guides</a>
       </p>
       </div>
     </section>
@@ -635,29 +635,25 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The download: the installer of the agent.                         -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt">
+    <section id="download" class="section alt" data-download-targets>
       <div class="section-inner">
+      <script id="download-targets" type="application/json">{"detected": "Your platform", "targets": [{"key": "macos-arm64", "label": "Download for macOS on Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Download for Linux on x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Download for Linux on ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Download for Windows on x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Download for Windows on ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
         <h2>Download</h2>
         <p>A binary for your platform, or one wheel that runs on all of them. It installs the agent into the folder of your choice.</p>
       </header>
 
-      <div class="cards cards-single">
-        
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">&#11015;</div>
-          <h3>The installer</h3>
-          <p>It brings the agent with it and installs it into a folder of your choice. A binary for macOS on Apple silicon, for Linux on x86_64 and on ARM64, and for Windows on x86_64 and on ARM64, and one wheel that runs on every platform, Windows included.</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener">
-            Download
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-        
+      <div class="download-actions">
+        <a class="btn btn-primary btn-lg" data-download-button href="#download">
+          <span data-download-label>Download it, it is free</span>
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="/en/download/">Choose your platform</a>
       </div>
 
       <p class="muted download-note">
         Every version comes with its notes on the releases page of the project.
+        <a href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener">The releases of the project</a>
       </p>
       </div>
     </section>
@@ -737,8 +733,8 @@
     <section class="cta">
       <h2>Your agent is one download away</h2>
       <p>Install it, bring the AI you like, and give it a real task. The first one is free, and so is the rest.</p>
-      <a class="btn btn-primary btn-lg" href="#download">
-        Download it, it is free
+      <a class="btn btn-primary btn-lg" data-download-button href="#download">
+        <span data-download-label>Download it, it is free</span>
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -752,48 +748,33 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/colorbox-pages/en/">
-          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/en/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
-        <ul class="footer-contact" role="list">
-          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
-          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
-          <li>Phone: +84 28 7300 1234</li>
-          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
-        </ul>
       </div>
 
       <nav class="footer-col" aria-label="Product">
         <h3>Product</h3>
         <ul role="list">
-          <li><a href="/colorbox-pages/en/#features">Features</a></li>
-          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
-          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
-          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
-          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
-          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
-          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
-          <li><a href="/colorbox-pages/en/#download">Download</a></li>
-        </ul>
-      </nav>
-
-      <nav class="footer-col" aria-label="Company">
-        <h3>Company</h3>
-        <ul role="list">
-          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
-          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
-          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+          <li><a href="/en/#features">Features</a></li>
+          <li><a href="/en/#apps">Applications</a></li>
+          <li><a href="/en/#providers">Your AI</a></li>
+          <li><a href="/en/#how">How it works</a></li>
+          <li><a href="/en/#faq">FAQ</a></li>
+          <li><a href="/en/guides/">Guides</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/#download">Download</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Legal">
         <h3>Legal</h3>
         <ul role="list">
-          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
-          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
-          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
-          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+          <li><a href="/en/privacy/">Privacy policy</a></li>
+          <li><a href="/en/terms/">Terms of service</a></li>
+          <li><a href="/en/privacy/#security">Security</a></li>
+          <li><a href="/en/privacy/#cookies">Cookies</a></li>
         </ul>
       </nav>
     </div>
@@ -805,7 +786,8 @@
     </div>
   </footer>
 
-  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
 
 </body>
 </html>

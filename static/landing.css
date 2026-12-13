@@ -605,6 +605,38 @@ body.landing {
   font-size: 0.9rem;
 }
 
+/* The buttons of the download section: the one that takes the file of
+   the machine of the reader, and the one that lets the reader pick the
+   file when the machine cannot be named. */
+.download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+  align-items: center;
+}
+
+/* The badge that says the card is the file of the machine of the
+   reader. It stays hidden until the browser knows the machine. */
+.platform-badge {
+  display: inline-block;
+  margin-bottom: var(--s3);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.platform-badge[hidden] { display: none; }
+
+/* The card of the file of the machine of the reader. */
+.card.is-detected {
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.55);
+}
+
 /* The steps. */
 
 .steps {
@@ -760,7 +792,7 @@ body.landing {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.6fr repeat(3, 1fr);
+  grid-template-columns: 1.6fr repeat(2, 1fr);
   gap: var(--s6);
 }
 
@@ -768,15 +800,6 @@ body.landing {
   margin: var(--s3) 0 var(--s4);
   max-width: 34ch;
 }
-
-.footer-contact {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: 0.87rem;
-}
-
-.footer-contact li { margin-bottom: var(--s2); }
 
 .footer-col h3 {
   margin: 0 0 var(--s3);
