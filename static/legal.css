@@ -1,0 +1,138 @@
+/* The legal pages: the privacy policy and the terms of service.
+   They stand on the same ground as the landing page - same colors,
+   same type - but they are a document, not a poster: one column of
+   text, a table of contents, and enough air around the lines. */
+
+.legal {
+  position: relative;
+  z-index: 1;
+}
+
+.legal-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--s7) var(--s5) var(--s6);
+}
+
+.legal-head {
+  padding-bottom: var(--s6);
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-kicker {
+  margin: 0 0 var(--s2);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.legal-head h1 {
+  margin: 0 0 var(--s3);
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 780;
+  letter-spacing: -0.02em;
+}
+
+.legal-intro {
+  margin: 0 0 var(--s3);
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.legal-updated {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.legal-toc {
+  margin-top: var(--s6);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, rgba(22, 35, 60, 0.85), rgba(10, 16, 30, 0.85));
+}
+
+.legal-toc h2 {
+  margin: 0 0 var(--s3);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.legal-toc ol {
+  margin: 0;
+  padding-left: 1.2em;
+  columns: 2;
+  column-gap: var(--s6);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.legal-toc li { margin-bottom: var(--s2); break-inside: avoid; }
+
+.legal-toc a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.legal-toc a:hover { text-decoration: underline; }
+
+.legal-body { padding-top: var(--s6); }
+
+.legal-section {
+  margin-bottom: var(--s6);
+  scroll-margin-top: var(--s5);
+}
+
+.legal-section h2 {
+  margin: 0 0 var(--s3);
+  font-size: 1.25rem;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+}
+
+.legal-section p {
+  margin: 0 0 var(--s3);
+  max-width: 70ch;
+  color: var(--muted);
+}
+
+.legal-section ul {
+  margin: 0 0 var(--s3);
+  padding-left: 1.2em;
+  max-width: 70ch;
+  color: var(--muted);
+}
+
+.legal-section li { margin-bottom: var(--s2); }
+
+.legal-foot {
+  margin-top: var(--s6);
+  padding-top: var(--s5);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.legal-foot p { margin: 0 0 var(--s2); }
+
+.legal-foot a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.legal-foot a:hover { text-decoration: underline; }
+
+/* A narrow screen holds one column, so the list of the sections does
+   the same. */
+@media (max-width: 640px) {
+  .legal-toc ol { columns: 1; }
+  .legal-inner { padding: var(--s6) var(--s4); }
+}

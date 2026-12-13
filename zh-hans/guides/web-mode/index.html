@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>浏览器里的智能体：Web 模式 - Colorbox 指南</title>
+  <meta name="description" content="Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。">
+  <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/web-mode/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="浏览器里的智能体：Web 模式 - Colorbox 指南">
+  <meta property="og:description" content="Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/web-mode/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="浏览器里的智能体：Web 模式 - Colorbox 指南">
+  <meta name="twitter:description" content="Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/web-mode/#webpage", "url": "https://colorbox.dev/zh-hans/guides/web-mode/", "name": "浏览器里的智能体：Web 模式 - Colorbox 指南", "description": "Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/#features">功能</a>
+      <a href="/colorbox-pages/zh-hans/#apps">应用</a>
+      <a href="/colorbox-pages/zh-hans/#providers">你的 AI</a>
+      <a href="/colorbox-pages/zh-hans/#how">工作方式</a>
+      <a href="/colorbox-pages/zh-hans/#faq">常见问题</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/web-mode/">English</option>
+          
+            <option value="/fr/guides/web-mode/">Français</option>
+          
+            <option value="/id/guides/web-mode/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/web-mode/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/web-mode/" selected>简体中文</option>
+          
+            <option value="/ja/guides/web-mode/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/web-mode/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/web-mode/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/web-mode/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/web-mode/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/web-mode/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/web-mode/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      </p>
+      <h1>浏览器里的智能体：Web 模式</h1>
+      <p class="blog-intro">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">开始使用</span>
+        <span class="blog-reading">
+          阅读需 6 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-web-mode-is">Web 模式是什么</a></li>
+          
+            <li><a href="#start-the-server">启动服务器</a></li>
+          
+            <li><a href="#the-client">浏览器的客户端</a></li>
+          
+            <li><a href="#the-token">打开桌面的 token</a></li>
+          
+            <li><a href="#beside-the-window">窗口旁边的桌面</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-web-mode-is" class="blog-section">
+        <h2>Web 模式是什么</h2>
+        
+        <p>Web 模式就是给智能体装上一张 HTML 做成的脸。服务器在一个端口上应答：桌面的页面和其中流动的对话走的是同一个端口，所以一个地址就够了。</p>
+        
+        <p>服务器不需要屏幕。它可以跑在笔记本上、角落里的小机器上，或者您自己的服务器上，而用户从任何地方访问它。每个连上来的浏览器都有属于自己的聊天框，所以两个人可以同时使用同一个服务器而不会看到对方的消息。</p>
+        
+        
+        <ul role="list">
+          
+          <li>一个端口，两件事：桌面的页面和对话的 WebSocket。</li>
+          
+          <li>页面的地址和对话的地址是同一个。</li>
+          
+          <li>服务器启动时会写一个小文件：它应答的地址，以及打开它所需的 token。</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/web-desktop-menu.png" alt="窗口里的 menu Web desktop：服务器、隧道和连接信息。" loading="lazy">
+          
+          <figcaption>窗口里的 menu Web desktop：服务器、隧道和连接信息。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="start-the-server" class="blog-section">
+        <h2>启动服务器</h2>
+        
+        <p>服务器从智能体的窗口启动；如果智能体跑在没有屏幕的机器上，就从终端启动。</p>
+        
+        
+        <ul role="list">
+          
+          <li>从窗口启动：menu Web desktop，然后 Start server。服务器没在运行时，需要它的那些条目会变灰。</li>
+          
+          <li>从终端启动：就是上面那条命令。端口通常用 8765；要用别的端口就加选项 --port。</li>
+          
+          <li>服务器启动时，会把自己的地址和 token 写进会话信息文件。</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+        
+        
+      </section>
+      
+      <section id="the-client" class="blog-section">
+        <h2>浏览器的客户端</h2>
+        
+        <p>浏览器的页面就是服务器的客户端。它承载对话和智能体的各个面板：模型设置、社交账号、任务日历，以及启动 Telegram 设置的按钮。</p>
+        
+        <p>浏览器的面板和窗口的面板写的是智能体机器上的同一批文件。在浏览器里改的角色 endpoint，窗口能看到，反过来也一样。</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-token" class="blog-section">
+        <h2>打开桌面的 token</h2>
+        
+        <p>桌面不会对任何找到地址的人开放：需要 token 才能打开。token 由服务器启动时写入，窗口在 menu Web desktop 的 Connection information 里显示它。</p>
+        
+        <p>token 和公开地址可以从同一个菜单复制。把两者一起发给需要访问桌面的人：只有地址没有 token 是打不开的。</p>
+        
+        
+        <ul role="list">
+          
+          <li>Web desktop，然后 Connection information：token 和地址。</li>
+          
+          <li>Web desktop，然后 Copy token：只把 token 复制到剪贴板。</li>
+          
+          <li>Web desktop，然后 Copy public URL：只复制公开地址。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="beside-the-window" class="blog-section">
+        <h2>窗口旁边的桌面</h2>
+        
+        <p>menu Web desktop，然后 Open the desktop，会在智能体窗口旁边开一个浏览器页面窗口。桌面在旁边立着的时候，人的会话仍然在智能体窗口里运行：两边显示的是同一场对话。</p>
+        
+        <p>这是发布一台机器上的智能体而不用离开这台机器的最短路径：服务器就跑在它上面，浏览器就是那扇门。</p>
+        
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/web-desktop-cloudflare/">用 Cloudflare 隧道发布 Web 桌面</a>
+          <span class="guide-related-summary">Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
+          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
+          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        <ul class="footer-contact" role="list">
+          <li>地址: 27 Nguyen Van Trang, 第1郡, 胡志明市, 越南</li>
+          <li>电子邮箱: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>电话: +84 28 7300 1234</li>
+          <li>工作时间: 星期一 - 星期五, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">应用</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#how">工作方式</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="公司">
+        <h3>公司</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">联系我们</a></li>
+          <li><a href="mailto:partners@colorbox.dev">成为合作伙伴</a></li>
+          <li><a href="mailto:press@colorbox.dev">媒体</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

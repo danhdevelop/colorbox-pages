@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox</title>
+  <meta name="description" content="Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox">
+  <meta property="og:description" content="Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/web-desktop-cloudflare/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox">
+  <meta name="twitter:description" content="Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/fr/guides/web-desktop-cloudflare/", "name": "Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox", "description": "Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l'adresse et le token - et les deux types de tunnel que vous pouvez utiliser.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/colorbox-pages/fr/#features">Fonctions</a>
+      <a href="/colorbox-pages/fr/#apps">Applications</a>
+      <a href="/colorbox-pages/fr/#providers">Votre IA</a>
+      <a href="/colorbox-pages/fr/#how">Comment ça marche</a>
+      <a href="/colorbox-pages/fr/#faq">Questions fréquentes</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/web-desktop-cloudflare/">English</option>
+          
+            <option value="/fr/guides/web-desktop-cloudflare/" selected>Français</option>
+          
+            <option value="/id/guides/web-desktop-cloudflare/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/web-desktop-cloudflare/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/web-desktop-cloudflare/">简体中文</option>
+          
+            <option value="/ja/guides/web-desktop-cloudflare/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/web-desktop-cloudflare/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/web-desktop-cloudflare/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/web-desktop-cloudflare/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/web-desktop-cloudflare/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/web-desktop-cloudflare/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/web-desktop-cloudflare/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/fr/guides/">Guides</a>
+      </p>
+      <h1>Publiez le bureau web avec un tunnel Cloudflare</h1>
+      <p class="blog-intro">Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Live Mode</span>
+        <span class="blog-reading">
+          6 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#the-chain">La chaîne des pièces</a></li>
+          
+            <li><a href="#the-quick-tunnel">Le tunnel rapide</a></li>
+          
+            <li><a href="#the-named-tunnel">Le tunnel nommé</a></li>
+          
+            <li><a href="#the-port">Le port du service</a></li>
+          
+            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-chain" class="blog-section">
+        <h2>La chaîne des pièces</h2>
+        
+        <p>Quatre pièces rendent le bureau de Live Mode accessible depuis n&#x27;importe où : le serveur qui sert la page et la conversation, le tunnel qui le publie, l&#x27;adresse sur laquelle le tunnel répond, et le token qui ouvre le bureau.</p>
+        
+        <p>Le serveur est sur votre machine et écoute sur un port. Le tunnel est la route entre votre machine et internet : il sort du tunnel avec une adresse Cloudflare et entre dans votre machine au port du service. Le token est la clé de la porte : sans lui, l&#x27;adresse ne montre rien.</p>
+        
+        <p>Rien de tout cela n&#x27;exige un domaine à vous. Un tunnel rapide donne gratuitement une adresse Cloudflare, et c&#x27;est suffisant pour montrer le bureau à quelqu&#x27;un.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Le serveur : le port sur lequel votre machine écoute.</li>
+          
+          <li>Le tunnel : la route d&#x27;internet vers ce port.</li>
+          
+          <li>L&#x27;adresse : le nom sur lequel le tunnel répond.</li>
+          
+          <li>Le token : la clé qui ouvre le bureau.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-quick-tunnel" class="blog-section">
+        <h2>Le tunnel rapide</h2>
+        
+        <p>Le tunnel rapide est le moyen le plus court de publier le bureau. Le menu Web desktop, puis Tunnel, puis Publish the desktop le lance, et la fenêtre écrit l&#x27;adresse obtenue dans les informations de connexion.</p>
+        
+        <p>L&#x27;adresse ressemble à quelquechose.trycloudflare.com. C&#x27;est Cloudflare qui la donne, elle ne demande ni compte ni domaine. Sa seule faiblesse : c&#x27;est un nouveau tunnel à chaque fois, donc l&#x27;adresse change à chaque publication du bureau.</p>
+        
+        <p>Le gestionnaire de tunnels fait partie de l&#x27;application : il embarque l&#x27;outil de Cloudflare, il n&#x27;y a donc rien à installer. Il lit le port du service dans l&#x27;environnement : le tunnel pointe ainsi toujours sur le port où le bureau écoute réellement.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/tunnel-settings.png" alt="La boîte de dialogue Tunnel Settings : le type de tunnel, l&#x27;adresse du bureau et le secret du tunnel." loading="lazy">
+          
+          <figcaption>La boîte de dialogue Tunnel Settings : le type de tunnel, l&#x27;adresse du bureau et le secret du tunnel.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-named-tunnel" class="blog-section">
+        <h2>Le tunnel nommé</h2>
+        
+        <p>Un tunnel nommé appartient à votre compte Cloudflare. Il est lancé avec un secret - un token, ou le fichier des identifiants du tunnel - et il peut porter un domaine qui vous appartient.</p>
+        
+        <p>La configuration d&#x27;un tunnel nommé sur un domaine qui vous appartient fait l&#x27;objet d&#x27;un guide à part entière, avec les étapes du tableau de bord de Cloudflare et celles de la ligne de commande.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Le tunnel rapide : une adresse Cloudflare, gratuite, et une nouvelle adresse à chaque fois.</li>
+          
+          <li>Le tunnel nommé : votre adresse, toujours la même, et un domaine qui vous appartient.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-port" class="blog-section">
+        <h2>Le port du service</h2>
+        
+        <p>L&#x27;application publiée par le tunnel doit pointer vers l&#x27;adresse locale du bureau, et cette adresse porte un port. C&#x27;est le port que montre le panneau de Live Mode, et c&#x27;est généralement 8765.</p>
+        
+        <p>Un port erroné est la raison la plus fréquente d&#x27;une page qui répond avec une erreur du service : le tunnel est debout, la route est ouverte, et la porte qu&#x27;elle mène n&#x27;est pas celle du bureau.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Quand ça ne marche pas</h2>
+        
+        
+        <ul role="list">
+          
+          <li>L&#x27;adresse ne répond pas du tout : le tunnel ne tourne pas, ou la route du domaine manque sur le tableau de bord de Cloudflare.</li>
+          
+          <li>Le tunnel ne démarre pas : le token est mauvais ou a expiré. Recopiez-le, ou choisissez plutôt le fichier des identifiants.</li>
+          
+          <li>L&#x27;adresse répond avec une erreur du service : le port de l&#x27;application publiée n&#x27;est pas le port du bureau.</li>
+          
+          <li>Le bureau s&#x27;ouvre mais demande un token : le token qui l&#x27;a ouvert n&#x27;était pas le token de cette instance.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/custom-domain-cloudflare-tunnel/">Publier le bureau de Live Mode sur votre propre domaine</a>
+          <span class="guide-related-summary">Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/web-mode/">L&#x27;agent dans un navigateur : le mode web</a>
+          <span class="guide-related-summary">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        <ul class="footer-contact" role="list">
+          <li>Adresse: 27 Nguyen Van Trang, Quartier 1, Hô Chí Minh, Viêt Nam</li>
+          <li>E-mail: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Téléphone: +84 28 7300 1234</li>
+          <li>Heures d'ouverture: Lundi - Vendredi, 09h00 - 18h00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#how">Comment ça marche</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Entreprise">
+        <h3>Entreprise</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contactez-nous</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Devenir partenaire</a></li>
+          <li><a href="mailto:press@colorbox.dev">Presse</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

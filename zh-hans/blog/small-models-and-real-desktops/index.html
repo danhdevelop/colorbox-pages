@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>小模型与真实的桌面 - Colorbox 博客</title>
+  <meta name="description" content="跑在你自己机器上的七十亿参数模型，比云端的巨型模型更慢——而对智能体真正做的工作来说，这个差距远没有想象中重要。">
+  <meta name="keywords" content="AI 智能体,博客,AI 知识,智能体成本,学习 AI,本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/blog/small-models-and-real-desktops/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/small-models-and-real-desktops/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/small-models-and-real-desktops/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/small-models-and-real-desktops/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/small-models-and-real-desktops/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/small-models-and-real-desktops/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/small-models-and-real-desktops/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/small-models-and-real-desktops/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="小模型与真实的桌面 - Colorbox 博客">
+  <meta property="og:description" content="跑在你自己机器上的七十亿参数模型，比云端的巨型模型更慢——而对智能体真正做的工作来说，这个差距远没有想象中重要。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/blog/small-models-and-real-desktops/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 博客 —— 关于 AI 智能体的笔记">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="小模型与真实的桌面 - Colorbox 博客">
+  <meta name="twitter:description" content="跑在你自己机器上的七十亿参数模型，比云端的巨型模型更慢——而对智能体真正做的工作来说，这个差距远没有想象中重要。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 博客 —— 关于 AI 智能体的笔记">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/blog/small-models-and-real-desktops/#webpage", "url": "https://colorbox.dev/zh-hans/blog/small-models-and-real-desktops/", "name": "小模型与真实的桌面 - Colorbox 博客", "description": "跑在你自己机器上的七十亿参数模型，比云端的巨型模型更慢——而对智能体真正做的工作来说，这个差距远没有想象中重要。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/#features">功能</a>
+      <a href="/colorbox-pages/zh-hans/#apps">应用</a>
+      <a href="/colorbox-pages/zh-hans/#providers">你的 AI</a>
+      <a href="/colorbox-pages/zh-hans/#how">工作方式</a>
+      <a href="/colorbox-pages/zh-hans/#faq">常见问题</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/small-models-and-real-desktops/">English</option>
+          
+            <option value="/fr/blog/small-models-and-real-desktops/">Français</option>
+          
+            <option value="/id/blog/small-models-and-real-desktops/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/small-models-and-real-desktops/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/small-models-and-real-desktops/" selected>简体中文</option>
+          
+            <option value="/ja/blog/small-models-and-real-desktops/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/small-models-and-real-desktops/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/small-models-and-real-desktops/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/small-models-and-real-desktops/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/small-models-and-real-desktops/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/small-models-and-real-desktops/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/small-models-and-real-desktops/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+      </p>
+      <h1>小模型与真实的桌面</h1>
+      <p class="blog-intro">跑在你自己机器上的七十亿参数模型，比云端的巨型模型更慢——而对智能体真正做的工作来说，这个差距远没有想象中重要。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">AI 知识</span>
+        <time datetime="2026-10-14">十月 14, 2026</time>
+        <span class="blog-reading">
+          阅读需 5 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#the-shape-of-the-work">智能体真正做的工作是什么样子</a></li>
+          
+            <li><a href="#what-local-changes">在本地运行究竟改变了什么</a></li>
+          
+            <li><a href="#where-the-big-model-still-wins">大模型仍然占优的地方</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-shape-of-the-work" class="blog-section">
+        <h2>智能体真正做的工作是什么样子</h2>
+        
+        <p>智能体发出的调用大多很小：给这个文件起个名、匹配这段字符串、读这条报错、按这个形状写这一行。它们不是那些上头条的调用。</p>
+        
+        <p>一个装得进笔记本内存的模型能把这些全都做了，而且不用离开这栋楼。这改变的可不只是价钱。</p>
+        
+        
+      </section>
+      
+      <section id="what-local-changes" class="blog-section">
+        <h2>在本地运行究竟改变了什么</h2>
+        
+        <p>速度是最明显的那一条：没有往返、没有排队、没有速率限制，也没有哪个模型会因为服务商在周五推了个更新而突然变了样。</p>
+        
+        <p>隐私这一条更安静，却往往更值钱。从不离开这台机器的代码不会泄露，不会被别人记下日志，日后也不会被人拿来追究你。</p>
+        
+        
+        <ul role="list">
+          
+          <li>每次都是同一个答案，因为是同一套权重。</li>
+          
+          <li>凌晨三点也不会有账单。</li>
+          
+          <li>你的代码还是你的。</li>
+          
+          <li>拔了网线也能用。</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="where-the-big-model-still-wins" class="blog-section">
+        <h2>大模型仍然占优的地方</h2>
+        
+        <p>在需要广度的活上它仍然占优：一个不寻常的问题、一份古怪的文档、一个谁都没预备过的请求。这些恰恰是稀有的活，而稀有就便宜。</p>
+        
+        <p>所以合理的形态是：小模型负责大量平常的调用，大模型只在平常调用不够时才被叫来。大多数会话根本不会碰到第二个。</p>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>其他文章</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/blog/what-an-agent-actually-knows/">AI 智能体究竟知道什么</a>
+          <span class="muted">AI 知识</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/blog/the-real-cost-of-an-agent/">AI 智能体的真实成本</a>
+          <span class="muted">成本</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/blog/learning-ai-by-building-agents/">用搭建智能体来学习 AI</a>
+          <span class="muted">学习</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/blog/">&larr; 返回博客</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        <ul class="footer-contact" role="list">
+          <li>地址: 27 Nguyen Van Trang, 第1郡, 胡志明市, 越南</li>
+          <li>电子邮箱: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>电话: +84 28 7300 1234</li>
+          <li>工作时间: 星期一 - 星期五, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">应用</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#how">工作方式</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="公司">
+        <h3>公司</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">联系我们</a></li>
+          <li><a href="mailto:partners@colorbox.dev">成为合作伙伴</a></li>
+          <li><a href="mailto:press@colorbox.dev">媒体</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

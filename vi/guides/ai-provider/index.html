@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Chọn mô hình: cài đặt của các agent - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.">
+  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/guides/ai-provider/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/ai-provider/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Chọn mô hình: cài đặt của các agent - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.">
+  <meta property="og:url" content="https://colorbox.dev/vi/guides/ai-provider/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chọn mô hình: cài đặt của các agent - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/ai-provider/#webpage", "url": "https://colorbox.dev/vi/guides/ai-provider/", "name": "Chọn mô hình: cài đặt của các agent - Hướng dẫn Colorbox", "description": "Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/colorbox-pages/vi/#features">Tính năng</a>
+      <a href="/colorbox-pages/vi/#apps">Ứng dụng</a>
+      <a href="/colorbox-pages/vi/#providers">AI của bạn</a>
+      <a href="/colorbox-pages/vi/#how">Cách hoạt động</a>
+      <a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/ai-provider/">English</option>
+          
+            <option value="/fr/guides/ai-provider/">Français</option>
+          
+            <option value="/id/guides/ai-provider/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/ai-provider/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/ai-provider/">简体中文</option>
+          
+            <option value="/ja/guides/ai-provider/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/ai-provider/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/ai-provider/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/ai-provider/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/ai-provider/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/ai-provider/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/ai-provider/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      </p>
+      <h1>Chọn mô hình: cài đặt của các agent</h1>
+      <p class="blog-intro">Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Cài đặt</span>
+        <span class="blog-reading">
+          Đọc 8 phút
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        <h2>Trên trang này</h2>
+        <ol role="list">
+          
+            <li><a href="#where-the-choice-lives">Lựa chọn nằm ở đâu</a></li>
+          
+            <li><a href="#in-the-window">Trong cửa sổ của agent</a></li>
+          
+            <li><a href="#in-the-browser">Trong trình duyệt</a></li>
+          
+            <li><a href="#the-key">Khóa của dịch vụ</a></li>
+          
+            <li><a href="#what-it-costs">Những gì dịch vụ cho miễn phí</a></li>
+          
+            <li><a href="#the-roles">Các vai trò và điểm cuối của chúng</a></li>
+          
+            <li><a href="#when-it-does-not-work">Khi không hoạt động</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="where-the-choice-lives" class="blog-section">
+        <h2>Lựa chọn nằm ở đâu</h2>
+        
+        <p>Điểm cuối và khóa của một vai trò được tìm trong bốn lớp. Môi trường giữ những gì một bản triển khai đã cố định. Tài liệu cấu hình giữ những gì dự án khai báo. Hằng số trong mã giữ những gì không ai chọn. Và trên đó là lựa chọn của người ngồi trước màn hình.</p>
+        
+        <p>Lựa chọn của bạn là lớp trên cùng: đó là nơi cài đặt trong cửa sổ và khung của trình duyệt ghi vào. Nó nằm trong tệp ghi đè, trên máy của bạn, ngoài dự án. Không mảnh nào của nó đi cùng mã nguồn.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Môi trường: điểm cuối và thông tin xác thực mà một bản triển khai cố định cho tất cả mọi người.</li>
+          
+          <li>Tài liệu cấu hình: những gì dự án khai báo cho các vai trò của nó.</li>
+          
+          <li>Lựa chọn của bạn: tệp ghi đè trên máy, do phần cài đặt viết ra.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="in-the-window" class="blog-section">
+        <h2>Trong cửa sổ của agent</h2>
+        
+        <p>Cài đặt của cửa sổ nằm trong menu File, rồi Settings. Tab của các agent chứa các vai trò của agent, và nhà cung cấp của một vai trò cũng nằm ở đó: các vai trò đã được cài đặt sẵn ở đó.</p>
+        
+        <p>Khung cố tình gọn gàng. Dịch vụ là một dòng - danh sách mang theo cả địa chỉ và giao thức. Địa chỉ của bạn hiện ra khi dịch vụ không có trong danh mục. Các mô hình là những thẻ nhỏ để bạn bấm. Khóa có một ô riêng.</p>
+        
+        <p>Khung hỏi điểm cuối xem nó phục vụ những mô hình nào, nên bạn thấy được lựa chọn trước khi chọn. Lời gọi đó đi ra mạng, nên nó chạy ở một luồng riêng và cửa sổ không bao giờ bị treo.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/provider-settings.png" alt="Tab Agents and AI Provider trong cài đặt của cửa sổ: vai trò, dịch vụ, mô hình và khóa." loading="lazy">
+          
+          <figcaption>Tab Agents and AI Provider trong cài đặt của cửa sổ: vai trò, dịch vụ, mô hình và khóa.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="in-the-browser" class="blog-section">
+        <h2>Trong trình duyệt</h2>
+        
+        <p>Phía trình duyệt có cùng khung đó, trong tab của các agent. Nó ghi vào cùng một lớp, qua cùng một mô đun, nên hai cửa không bao giờ lệch nhau: cùng một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</p>
+        
+        <p>Cách diễn đạt thuộc về trình duyệt: khung trả lời bằng dữ liệu và bằng các khóa của văn bản, nên trang hiển thị chúng theo ngôn ngữ của người đọc.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-key" class="blog-section">
+        <h2>Khóa của dịch vụ</h2>
+        
+        <p>Người chưa từng dùng dịch vụ AI không biết khóa lấy từ đâu. Khung trong hướng dẫn về khóa nói từng bước, cho dịch vụ đang hiện trước mắt, và đưa trang nơi khóa được tạo ra.</p>
+        
+        <p>Khóa của mô hình không phải bí mật trong kho khóa: nó là một giá trị bạn tự gõ, và nó nằm lại trong tệp ghi đè trên máy bạn. Kho khóa của ứng dụng là một thứ khác: nó giữ token của Telegram và các token của những dịch vụ mà agent dùng, và agent không bao giờ đọc giá trị của chúng.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Khóa của mô hình: gõ trong khung của các agent, giữ trong tệp ghi đè.</li>
+          
+          <li>Khóa của ứng dụng: gõ trong menu Tools, rồi Secret keys, giữ trong kho lưu trữ đã mã hóa.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="what-it-costs" class="blog-section">
+        <h2>Những gì dịch vụ cho miễn phí</h2>
+        
+        <p>Dịch vụ bạn chọn quyết định khóa tốn bao nhiêu. Có dịch vụ cho gói miễn phí vẫn dùng được. Có dịch vụ tặng số dư một lần, khi tạo tài khoản. Có dịch vụ đòi phương thức thanh toán trước khi đưa khóa.</p>
+        
+        <p>Số tiền cụ thể không được ghi ở đây là có chủ đích: chúng thay đổi, và phần lớn các dịch vụ không công bố. Hướng dẫn lấy khóa trong bảng bên cạnh nói đúng điều đó cho dịch vụ đang chọn, nên bạn có thể đọc trước khi đăng ký.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Gemini (Google), Groq và Mistral có gói miễn phí: khóa không tốn tiền. Hạn mức miễn phí rất nhỏ - vài yêu cầu mỗi phút - và đủ để thử agent.</li>
+          
+          <li>Claude, MiniMax, Qwen và StepFun tặng số dư miễn phí khi tạo tài khoản. Số dư dùng một lần, hết thì phải nạp thêm. Số dư miễn phí thường đòi xác minh bằng số điện thoại hoặc email, và gắn với khu vực của tài khoản.</li>
+          
+          <li>DeepSeek tặng một kho token cho tài khoản mới, nhưng không hứa khoản bao nhiêu: hãy xem trang của dịch vụ trước khi tính vào điều đó.</li>
+          
+          <li>ChatGPT (OpenAI) và Kimi (Moonshot) không có gói miễn phí: khóa cần phương thức thanh toán.</li>
+          
+          <li>Ollama chạy trên máy của bạn: miễn phí, thuộc về bạn, và không cần khóa.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-roles" class="blog-section">
+        <h2>Các vai trò và điểm cuối của chúng</h2>
+        
+        <p>Agent làm việc theo vai trò: nhà phát triển, người kiểm thử, người lập kế hoạch, trợ lý và người làm việc toàn diện. Mỗi vai trò có thể trỏ tới dịch vụ và mô hình riêng của nó, nên mô hình rẻ viết câu trả lời còn mô hình mạnh viết code.</p>
+        
+        <p>Một vai trò không có lựa chọn riêng sẽ đi theo các lớp: môi trường trước, rồi tài liệu cấu hình, rồi hằng số trong mã. Tên của lớp đã đưa ra giá trị được ghi lại, nên bạn luôn biết điểm cuối của một vai trò đến từ đâu.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Khi không hoạt động</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Danh sách mô hình vẫn trống: điểm cuối không trả lời lời gọi, hoặc khóa bị sai. Hãy kiểm tra địa chỉ và khóa.</li>
+          
+          <li>Vai trò trả lời bằng lỗi của dịch vụ: điểm cuối đó không phục vụ mô hình này. Hãy chọn một mô hình khác trong các thẻ nhỏ.</li>
+          
+          <li>Cửa bên kia chưa thấy thay đổi: cửa sổ và trình duyệt đọc lại tệp, nên hãy đóng khung lại rồi mở ra.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Những hướng dẫn khác cùng chủ đề</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/vi/guides/gui-mode/">Cửa sổ của agent: chế độ bàn làm việc</a>
+          <span class="guide-related-summary">Cửa sổ chính là agent: hộp thoại ở bên trái, các khung ở bên phải, menu ở trên. Nó chạy trên máy bạn, làm việc trên tệp của bạn, và mọi công cụ nó gọi đều hiện ra trước mắt bạn ngay lúc chạy.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/guides/web-mode/">Agent trong trình duyệt: chế độ web</a>
+          <span class="guide-related-summary">Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        <ul class="footer-contact" role="list">
+          <li>Địa chỉ: 27 Nguyễn Văn Tráng, Quận 1, Thành phố Hồ Chí Minh, Việt Nam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Điện thoại: +84 28 7300 1234</li>
+          <li>Giờ làm việc: Thứ Hai - Thứ Sáu, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Công ty">
+        <h3>Công ty</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Liên hệ với chúng tôi</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Trở thành đối tác</a></li>
+          <li><a href="mailto:press@colorbox.dev">Báo chí</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

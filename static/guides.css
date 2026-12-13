@@ -1,0 +1,163 @@
+/* The guides of the landing page.
+ *
+ * The layout of a guide is the layout of a post of the blog: the same
+ * sheet (blog.css) carries the columns, the titles and the table of
+ * contents. This sheet only adds what a guide has and a post does
+ * not: the lines that are typed in a terminal.
+ */
+
+.guide-commands {
+  margin: var(--s4) 0;
+  padding: var(--s4);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  overflow-x: auto;
+}
+
+.guide-commands code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text);
+  white-space: pre;
+}
+
+/* ------------------------------------------------------------------ */
+/* The menu of the subjects of the guides.                             */
+/* ------------------------------------------------------------------ */
+
+.blog-categories-menu {
+  margin-top: var(--s5);
+}
+
+.blog-categories-menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-categories-menu li {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: var(--s1) var(--s3);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.blog-categories-menu a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.blog-categories-menu a:hover {
+  color: var(--accent);
+}
+
+.blog-category-count {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The groups of the index of the guides.                              */
+/* ------------------------------------------------------------------ */
+
+.blog-group {
+  scroll-margin-top: var(--s5);
+}
+
+.blog-group-title {
+  margin: var(--s6) 0 0;
+  padding-bottom: var(--s2);
+  border-bottom: 1px solid var(--line);
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.blog-group .blog-list {
+  padding-top: 0;
+}
+
+.blog-card-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ------------------------------------------------------------------ */
+/* The pictures of a guide.                                            */
+/* ------------------------------------------------------------------ */
+
+.guide-figure {
+  margin: var(--s5) 0;
+}
+
+.guide-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.guide-figure figcaption {
+  margin-top: var(--s2);
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The other guides of the same subject.                               */
+/* ------------------------------------------------------------------ */
+
+.guide-related {
+  margin-top: var(--s6);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.guide-related h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.guide-related ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-related li {
+  padding: var(--s2) 0;
+  border-top: 1px solid var(--line);
+}
+
+.guide-related li:first-child {
+  border-top: none;
+}
+
+.guide-related a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.guide-related a:hover {
+  color: var(--accent);
+}
+
+.guide-related-summary {
+  display: block;
+  margin-top: var(--s1);
+  color: var(--muted);
+  font-size: 0.9rem;
+}

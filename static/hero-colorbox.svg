@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" role="img" aria-label="A Colorbox desktop with the agent at work">
+  <defs>
+    <linearGradient id="heroScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111c33"/>
+      <stop offset="1" stop-color="#0a1020"/>
+    </linearGradient>
+    <linearGradient id="heroAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="heroPaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16233c"/>
+      <stop offset="1" stop-color="#101a2e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- The window of the desktop. -->
+  <rect x="8" y="8" width="544" height="364" rx="16" fill="url(#heroScreen)" stroke="rgba(148,163,184,0.25)"/>
+  <path d="M8 44 H552" stroke="rgba(148,163,184,0.22)"/>
+  <circle cx="30" cy="26" r="5" fill="rgba(148,163,184,0.35)"/>
+  <circle cx="46" cy="26" r="5" fill="rgba(148,163,184,0.25)"/>
+  <circle cx="62" cy="26" r="5" fill="rgba(148,163,184,0.18)"/>
+  <rect x="86" y="19" width="88" height="8" rx="4" fill="rgba(148,163,184,0.28)"/>
+
+  <!-- The rail of applications on the left. -->
+  <rect x="8" y="44" width="72" height="328" fill="rgba(7,11,22,0.6)"/>
+  <path d="M80 44 V372" stroke="rgba(148,163,184,0.18)"/>
+  <rect x="24" y="62" width="40" height="40" rx="12" fill="rgba(56,189,248,0.14)" stroke="#38bdf8"/>
+  <path d="M36 76 h16 M36 84 h11 M36 92 h14" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="24" y="114" width="40" height="40" rx="12" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.28)"/>
+  <rect x="34" y="126" width="20" height="16" rx="4" fill="rgba(148,163,184,0.35)"/>
+  <rect x="24" y="166" width="40" height="40" rx="12" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.28)"/>
+  <path d="M34 190 l8-10 6 7 6-9" stroke="rgba(148,163,184,0.45)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="24" y="218" width="40" height="40" rx="12" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.28)"/>
+  <circle cx="44" cy="238" r="10" fill="rgba(148,163,184,0.3)"/>
+
+  <!-- The document the agent is writing. -->
+  <rect x="104" y="66" width="288" height="212" rx="12" fill="url(#heroPaper)" stroke="rgba(148,163,184,0.22)"/>
+  <rect x="126" y="88" width="120" height="12" rx="6" fill="rgba(230,237,247,0.85)"/>
+  <rect x="126" y="114" width="232" height="8" rx="4" fill="rgba(148,163,184,0.35)"/>
+  <rect x="126" y="132" width="198" height="8" rx="4" fill="rgba(148,163,184,0.28)"/>
+  <rect x="126" y="150" width="222" height="8" rx="4" fill="rgba(148,163,184,0.28)"/>
+  <rect x="126" y="176" width="112" height="82" rx="8" fill="rgba(56,189,248,0.1)" stroke="rgba(56,189,248,0.35)"/>
+  <rect x="144" y="234" width="16" height="12" rx="3" fill="#38bdf8"/>
+  <rect x="170" y="222" width="16" height="24" rx="3" fill="#a78bfa"/>
+  <rect x="196" y="206" width="16" height="40" rx="3" fill="#fbbf24"/>
+  <rect x="222" y="192" width="16" height="54" rx="3" fill="rgba(74,222,128,0.75)"/>
+  <rect x="254" y="176" width="80" height="82" rx="8" fill="rgba(148,163,184,0.07)" stroke="rgba(148,163,184,0.2)"/>
+  <path d="M268 240 l14-22 12 12 12-18 14 28" stroke="rgba(148,163,184,0.5)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- The agent working, on the right. -->
+  <rect x="404" y="44" width="148" height="328" fill="rgba(7,11,22,0.55)"/>
+  <path d="M404 44 V372" stroke="rgba(148,163,184,0.18)"/>
+  <rect x="420" y="62" width="60" height="8" rx="4" fill="rgba(148,163,184,0.35)"/>
+  <rect x="420" y="88" width="116" height="42" rx="10" fill="rgba(167,139,250,0.14)" stroke="rgba(167,139,250,0.4)"/>
+  <rect x="432" y="100" width="88" height="7" rx="3.5" fill="rgba(230,237,247,0.55)"/>
+  <rect x="432" y="114" width="58" height="7" rx="3.5" fill="rgba(230,237,247,0.3)"/>
+  <rect x="420" y="140" width="104" height="30" rx="10" fill="rgba(148,163,184,0.12)"/>
+  <rect x="432" y="152" width="72" height="7" rx="3.5" fill="rgba(230,237,247,0.45)"/>
+  <rect x="420" y="180" width="116" height="42" rx="10" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.4)"/>
+  <rect x="432" y="192" width="76" height="7" rx="3.5" fill="rgba(230,237,247,0.55)"/>
+  <rect x="432" y="206" width="46" height="7" rx="3.5" fill="rgba(230,237,247,0.3)"/>
+  <rect x="420" y="238" width="116" height="26" rx="13" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.25)"/>
+  <rect x="434" y="248" width="66" height="6" rx="3" fill="rgba(148,163,184,0.3)"/>
+  <circle cx="524" cy="251" r="8" fill="url(#heroAccent)"/>
+
+  <!-- The work at the bottom of the desktop. -->
+  <rect x="104" y="296" width="288" height="10" rx="5" fill="rgba(148,163,184,0.16)"/>
+  <rect x="104" y="296" width="186" height="10" rx="5" fill="url(#heroAccent)"/>
+  <rect x="104" y="322" width="120" height="8" rx="4" fill="rgba(148,163,184,0.25)"/>
+  <rect x="236" y="322" width="64" height="8" rx="4" fill="rgba(74,222,128,0.45)"/>
+
+  <!-- The pointer of the agent, on the document. -->
+  <path d="M356 196 l0 26 7-7 5 11 6-3 -5-11 9-1 z" fill="#e6edf7" stroke="#0a1020" stroke-width="2" stroke-linejoin="round"/>
+</svg>

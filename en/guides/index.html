@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Guides - Colorbox</title>
+  <meta name="description" content="Step by step guides: the desktop mode, the web mode, the model of the agents, Telegram, the calendar, the tunnel of Cloudflare, the custom domain, the extra menus and the extra tools.">
+  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/guides/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Guides - Colorbox">
+  <meta property="og:description" content="Step by step guides: the desktop mode, the web mode, the model of the agents, Telegram, the calendar, the tunnel of Cloudflare, the custom domain, the extra menus and the extra tools.">
+  <meta property="og:url" content="https://colorbox.dev/en/guides/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox guides - how to set the agent up">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guides - Colorbox">
+  <meta name="twitter:description" content="Step by step guides: the desktop mode, the web mode, the model of the agents, Telegram, the calendar, the tunnel of Cloudflare, the custom domain, the extra menus and the extra tools.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/#webpage", "url": "https://colorbox.dev/en/guides/", "name": "Guides - Colorbox", "description": "Step by step guides: the desktop mode, the web mode, the model of the agents, Telegram, the calendar, the tunnel of Cloudflare, the custom domain, the extra menus and the extra tools.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/colorbox-pages/en/#features">Features</a>
+      <a href="/colorbox-pages/en/#apps">Applications</a>
+      <a href="/colorbox-pages/en/#providers">Your AI</a>
+      <a href="/colorbox-pages/en/#how">How it works</a>
+      <a href="/colorbox-pages/en/#faq">FAQ</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/" selected>English</option>
+          
+            <option value="/fr/guides/">Français</option>
+          
+            <option value="/id/guides/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/">简体中文</option>
+          
+            <option value="/ja/guides/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog">
+  <div class="blog-inner">
+
+    <header class="blog-head">
+      <p class="blog-kicker">Guides</p>
+      <h1>The Colorbox Guides</h1>
+      <p class="blog-intro">Every answer about the product, step by step: the two ways of using the agent, the setups that ask for more than a click, and the ways of extending the application with your own menus and your own tools.</p>
+
+      
+      <nav class="blog-categories-menu" aria-label="The subjects of the guides">
+        <ul role="list">
+          
+            <li>
+              <a href="#guides-category-1">Getting started</a>
+              <span class="blog-category-count">2</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-2">Setup</a>
+              <span class="blog-category-count">3</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-3">Live Mode</a>
+              <span class="blog-category-count">2</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-4">Extending</a>
+              <span class="blog-category-count">1</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-5">Networks</a>
+              <span class="blog-category-count">1</span>
+            </li>
+          
+        </ul>
+      </nav>
+      
+    </header>
+
+    
+    <section class="blog-group" id="guides-category-1">
+      <h2 class="blog-group-title">Getting started</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🖥</span>
+            
+            <span class="blog-category">Getting started</span>
+            <span class="blog-reading">
+              7 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/gui-mode/">The window of the agent: the desktop mode</a>
+          </h3>
+
+          <p class="blog-excerpt">The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/gui-mode/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🌐</span>
+            
+            <span class="blog-category">Getting started</span>
+            <span class="blog-reading">
+              6 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/web-mode/">The agent in a browser: the web mode</a>
+          </h3>
+
+          <p class="blog-excerpt">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/web-mode/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-2">
+      <h2 class="blog-group-title">Setup</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">⚙</span>
+            
+            <span class="blog-category">Setup</span>
+            <span class="blog-reading">
+              8 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/ai-provider/">Choose the model: the settings of the agents</a>
+          </h3>
+
+          <p class="blog-excerpt">Every role of the agent - the developer, the tester, the planner - points at the service of your choice. The settings of the window and the panel of the browser write the same place, so a role ends up at the same endpoint whichever door you used.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/ai-provider/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">✈</span>
+            
+            <span class="blog-category">Setup</span>
+            <span class="blog-reading">
+              6 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/telegram/">Talk to your agent from Telegram</a>
+          </h3>
+
+          <p class="blog-excerpt">A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/telegram/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">📅</span>
+            
+            <span class="blog-category">Setup</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/calendar/">Schedule the agent: the calendar</a>
+          </h3>
+
+          <p class="blog-excerpt">The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/calendar/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-3">
+      <h2 class="blog-group-title">Live Mode</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🌍</span>
+            
+            <span class="blog-category">Live Mode</span>
+            <span class="blog-reading">
+              6 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/web-desktop-cloudflare/">Publish the web desktop with a tunnel of Cloudflare</a>
+          </h3>
+
+          <p class="blog-excerpt">The desktop of Live Mode is served on your machine and published by a tunnel of Cloudflare. This guide explains the chain of the pieces - the server, the tunnel, the address and the token - and the two kinds of tunnel you can use.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/web-desktop-cloudflare/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔗</span>
+            
+            <span class="blog-category">Live Mode</span>
+            <span class="blog-reading">
+              8 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/custom-domain-cloudflare-tunnel/">Publish the desktop of Live Mode on your own domain</a>
+          </h3>
+
+          <p class="blog-excerpt">The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/custom-domain-cloudflare-tunnel/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-4">
+      <h2 class="blog-group-title">Extending</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🧩</span>
+            
+            <span class="blog-category">Extending</span>
+            <span class="blog-reading">
+              8 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/extra-menus-and-tools/">Add your own menus and your own tools</a>
+          </h3>
+
+          <p class="blog-excerpt">Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/extra-menus-and-tools/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-5">
+      <h2 class="blog-group-title">Networks</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🛰</span>
+            
+            <span class="blog-category">Networks</span>
+            <span class="blog-reading">
+              4 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/colorbox-pages/en/guides/join-friend-network/">Join a desktop agent to the console of your network</a>
+          </h3>
+
+          <p class="blog-excerpt">A console is a place where the agents of a person meet. A desktop agent joins it with a code that the console hands out once. This guide shows the way, step by step.</p>
+
+          <a class="blog-more" href="/colorbox-pages/en/guides/join-friend-network/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        <ul class="footer-contact" role="list">
+          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Phone: +84 28 7300 1234</li>
+          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
+          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

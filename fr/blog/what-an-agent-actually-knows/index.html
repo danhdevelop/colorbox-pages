@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Ce qu&#x27;un agent IA sait vraiment - Blog Colorbox</title>
+  <meta name="description" content="Un modèle connaît des mots, pas vos fichiers. Un agent sait ce qu&#x27;il a lu, ce qu&#x27;il a exécuté et ce qu&#x27;il a noté - c&#x27;est une tout autre connaissance.">
+  <meta name="keywords" content="Agent IA, blog, connaissances IA, coût des agents, apprendre l&#x27;IA, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/blog/what-an-agent-actually-knows/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/what-an-agent-actually-knows/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Ce qu&#x27;un agent IA sait vraiment - Blog Colorbox">
+  <meta property="og:description" content="Un modèle connaît des mots, pas vos fichiers. Un agent sait ce qu&#x27;il a lu, ce qu&#x27;il a exécuté et ce qu&#x27;il a noté - c&#x27;est une tout autre connaissance.">
+  <meta property="og:url" content="https://colorbox.dev/fr/blog/what-an-agent-actually-knows/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Le blog Colorbox - des notes sur les agents IA">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ce qu&#x27;un agent IA sait vraiment - Blog Colorbox">
+  <meta name="twitter:description" content="Un modèle connaît des mots, pas vos fichiers. Un agent sait ce qu&#x27;il a lu, ce qu&#x27;il a exécuté et ce qu&#x27;il a noté - c&#x27;est une tout autre connaissance.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Le blog Colorbox - des notes sur les agents IA">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/blog/what-an-agent-actually-knows/#webpage", "url": "https://colorbox.dev/fr/blog/what-an-agent-actually-knows/", "name": "Ce qu'un agent IA sait vraiment - Blog Colorbox", "description": "Un modèle connaît des mots, pas vos fichiers. Un agent sait ce qu'il a lu, ce qu'il a exécuté et ce qu'il a noté - c'est une tout autre connaissance.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/colorbox-pages/fr/#features">Fonctions</a>
+      <a href="/colorbox-pages/fr/#apps">Applications</a>
+      <a href="/colorbox-pages/fr/#providers">Votre IA</a>
+      <a href="/colorbox-pages/fr/#how">Comment ça marche</a>
+      <a href="/colorbox-pages/fr/#faq">Questions fréquentes</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/what-an-agent-actually-knows/">English</option>
+          
+            <option value="/fr/blog/what-an-agent-actually-knows/" selected>Français</option>
+          
+            <option value="/id/blog/what-an-agent-actually-knows/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/what-an-agent-actually-knows/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/what-an-agent-actually-knows/">简体中文</option>
+          
+            <option value="/ja/blog/what-an-agent-actually-knows/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/what-an-agent-actually-knows/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/what-an-agent-actually-knows/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/what-an-agent-actually-knows/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/what-an-agent-actually-knows/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/what-an-agent-actually-knows/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/what-an-agent-actually-knows/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/fr/blog/">Blog</a>
+      </p>
+      <h1>Ce qu&#x27;un agent IA sait vraiment</h1>
+      <p class="blog-intro">Un modèle connaît des mots, pas vos fichiers. Un agent sait ce qu&#x27;il a lu, ce qu&#x27;il a exécuté et ce qu&#x27;il a noté - c&#x27;est une tout autre connaissance.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Connaissances IA</span>
+        <time datetime="2026-11-04">novembre 4, 2026</time>
+        <span class="blog-reading">
+          6 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#the-model-and-the-agent">Le modèle et l&#x27;agent sont deux choses différentes</a></li>
+          
+            <li><a href="#the-three-layers">Trois couches de savoir, de la plus faible à la plus forte</a></li>
+          
+            <li><a href="#why-the-tools-matter">Les outils sont d&#x27;où vient le savoir</a></li>
+          
+            <li><a href="#writing-things-down">Le savoir qui survit à la session</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-model-and-the-agent" class="blog-section">
+        <h2>Le modèle et l&#x27;agent sont deux choses différentes</h2>
+        
+        <p>La plupart des gens rencontrent le modèle d&#x27;abord et l&#x27;agent ensuite, et ils sont surpris par la différence. Un modèle est une très grande fonction qui transforme du texte en texte. Il a lu plus d&#x27;anglais que personne n&#x27;en lira jamais, et il peut écrire un paragraphe qui donne l&#x27;impression d&#x27;avoir été écrit par quelqu&#x27;un qui n&#x27;a jamais été fatigué.</p>
+        
+        <p>Mais un modèle n&#x27;a jamais vu votre dépôt, votre tableur ou le dossier de photos de la dernière livraison. Il n&#x27;a jamais rien exécuté. Il n&#x27;a jamais eu tort d&#x27;une façon qu&#x27;il aurait pu remarquer. Tout ce qu&#x27;il dit sur votre travail est une supposition qui sonne exactement comme les suppositions qu&#x27;il fait sur tout le reste.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Un modèle complète une phrase. Il ne vérifie pas que la phrase soit vraie.</li>
+          
+          <li>Un modèle n&#x27;a aucune mémoire de votre dernière session, sauf si quelqu&#x27;un l&#x27;écrit quelque part.</li>
+          
+          <li>Un modèle ne peut pas savoir qu&#x27;un fichier qu&#x27;il décrit n&#x27;existe pas, parce qu&#x27;il ne regarde jamais.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="the-three-layers" class="blog-section">
+        <h2>Trois couches de savoir, de la plus faible à la plus forte</h2>
+        
+        <p>Il est utile de ranger ce qu&#x27;un système d&#x27;IA sait en trois couches, parce que chacune se vérifie d&#x27;une autre manière et échoue d&#x27;une autre manière.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Le savoir statistique : ce que le modèle croit du monde en général, appris dans le texte. C&#x27;est large, rapide et parfois franchement faux.</li>
+          
+          <li>Le savoir contextuel : ce que le modèle sait de la tâche qu&#x27;il a devant lui, parce que quelqu&#x27;un a lu les fichiers, lancé les tests et collé les résultats dans la conversation.</li>
+          
+          <li>Le savoir vérifié : ce que la machine a vu elle-même - la sortie d&#x27;un test qu&#x27;elle a lancé, les pixels d&#x27;un écran qu&#x27;elle a regardé, une ligne d&#x27;une base qu&#x27;elle a interrogée. C&#x27;est la seule couche que l&#x27;on peut prouver fausse, puis corriger.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="why-the-tools-matter" class="blog-section">
+        <h2>Les outils sont d&#x27;où vient le savoir</h2>
+        
+        <p>Un agent devient utile au moment où il peut agir sur le monde et regarder le résultat. C&#x27;est pourquoi les outils comptent plus que le choix du modèle : un terminal, un éditeur de fichiers, un navigateur et un client de base de données transforment un rédacteur très sûr de lui en un travailleur très soigneux.</p>
+        
+        <p>La boucle est courte, et c&#x27;est tout l&#x27;intérêt : lire la chose, faire la chose, regarder ce qui s&#x27;est passé, décider si cela a marché. Un agent qui ne regarde ne fait que deviner, et il devine avec la voix assurée d&#x27;un système qui sait.</p>
+        
+        
+      </section>
+      
+      <section id="writing-things-down" class="blog-section">
+        <h2>Le savoir qui survit à la session</h2>
+        
+        <p>Une session se termine et la fenêtre de contexte se ferme. Tout ce que l&#x27;agent y a appris part avec lui, sauf si quelqu&#x27;un l&#x27;écrit à l&#x27;extérieur : la correction, la raison, le piège évité.</p>
+        
+        <p>C&#x27;est exactement à cela que sert une mémoire. Ce n&#x27;est pas un cerveau, c&#x27;est un carnet - et la différence entre une session qui repart d&#x27;où la précédente s&#x27;est arrêtée et une session qui repart de zéro est toute la différence entre un outil et un collègue.</p>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>Autres articles</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/fr/blog/the-real-cost-of-an-agent/">Le vrai coût d&#x27;un agent IA</a>
+          <span class="muted">Coût</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/blog/learning-ai-by-building-agents/">Apprendre l&#x27;IA en construisant des agents</a>
+          <span class="muted">Apprentissage</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/blog/small-models-and-real-desktops/">Petits modèles et vrais bureaux</a>
+          <span class="muted">Connaissances IA</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/fr/blog/">&larr; Retour au blog</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        <ul class="footer-contact" role="list">
+          <li>Adresse: 27 Nguyen Van Trang, Quartier 1, Hô Chí Minh, Viêt Nam</li>
+          <li>E-mail: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Téléphone: +84 28 7300 1234</li>
+          <li>Heures d'ouverture: Lundi - Vendredi, 09h00 - 18h00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#how">Comment ça marche</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Entreprise">
+        <h3>Entreprise</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contactez-nous</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Devenir partenaire</a></li>
+          <li><a href="mailto:press@colorbox.dev">Presse</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

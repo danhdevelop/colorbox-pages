@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Colorbox">
+  <title>Colorbox</title>
+  <!-- The one-colour mark, for places that cannot use the colour:
+       a print, a monochrome header, an e-mail signature. -->
+  <path d="M21.66 10.34 A8 8 0 1 0 21.66 21.66"
+        fill="none" stroke="currentColor" stroke-width="4"
+        stroke-linecap="round"/>
+</svg>

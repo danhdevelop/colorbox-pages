@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>エージェントのウィンドウ：デスクトップモード - Colorbox ガイド</title>
+  <meta name="description" content="ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。">
+  <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/ja/guides/gui-mode/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/gui-mode/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="エージェントのウィンドウ：デスクトップモード - Colorbox ガイド">
+  <meta property="og:description" content="ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。">
+  <meta property="og:url" content="https://colorbox.dev/ja/guides/gui-mode/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox ガイド - エージェントの設定方法">
+  <meta property="og:locale" content="ja_JP">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="エージェントのウィンドウ：デスクトップモード - Colorbox ガイド">
+  <meta name="twitter:description" content="ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/gui-mode/#webpage", "url": "https://colorbox.dev/ja/guides/gui-mode/", "name": "エージェントのウィンドウ：デスクトップモード - Colorbox ガイド", "description": "ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/ja/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="メイン">
+      <a href="/colorbox-pages/ja/#features">機能</a>
+      <a href="/colorbox-pages/ja/#apps">アプリケーション</a>
+      <a href="/colorbox-pages/ja/#providers">あなたのAI</a>
+      <a href="/colorbox-pages/ja/#how">使い方</a>
+      <a href="/colorbox-pages/ja/#faq">FAQ</a>
+      <a href="/colorbox-pages/ja/guides/">ガイド</a>
+      <a href="/colorbox-pages/ja/blog/">ブログ</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">言語</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/gui-mode/">English</option>
+          
+            <option value="/fr/guides/gui-mode/">Français</option>
+          
+            <option value="/id/guides/gui-mode/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/gui-mode/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/gui-mode/">简体中文</option>
+          
+            <option value="/ja/guides/gui-mode/" selected>日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/gui-mode/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/gui-mode/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/gui-mode/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/gui-mode/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/gui-mode/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/gui-mode/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/ja/#download">ダウンロード</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/ja/guides/">ガイド</a>
+      </p>
+      <h1>エージェントのウィンドウ：デスクトップモード</h1>
+      <p class="blog-intro">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">はじめに</span>
+        <span class="blog-reading">
+          7分で読めます
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="このページの内容">
+        <h2>このページの内容</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-window-is">ウィンドウとは</a></li>
+          
+            <li><a href="#the-menus">ウィンドウのメニュー</a></li>
+          
+            <li><a href="#the-panels">チャットの横のパネル</a></li>
+          
+            <li><a href="#the-sessions">エージェントのセッション</a></li>
+          
+            <li><a href="#start-the-window">ウィンドウを起動する</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-window-is" class="blog-section">
+        <h2>ウィンドウとは</h2>
+        
+        <p>エージェントのウィンドウは、あなた自身のマシン上のエージェントのすべてです。チャットは左、パネルは右、メニューは上にあります。アカウントを作る必要も、払う必要もありません。ウィンドウは目の前の电脑上開きます。</p>
+        
+        <p>エージェントは自分のマシンで動いているため、あなたの権限であなたのファイルを扱います。今いるプロジェクトを読み、頼まれたファイルを書き、頼まれたコマンドを実行します。呼ぶツールはそのままチャットに書かれるので、答えを受け入れる前に何をしたかを見られます。</p>
+        
+        <p>ウィンドウは「menu View」で選ぶ言語で話します。別の言語を選ぶと、エージェントの答えだけでなくウィンドウ自体も翻訳されます。</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-menus" class="blog-section">
+        <h2>ウィンドウのメニュー</h2>
+        
+        <p>区切り線の左のメニューはアプリケーションに属します。右のメニューはプロジェクトに属します。Setup、Deployments、Tests のメニューはエージェントプロジェクトのもので、あなたのプロジェクトは自分のものを持ってきます。</p>
+        
+        
+        <ul role="list">
+          
+          <li>File：新しいセッション、セッションの一覧、新しいウィンドウ、アプリケーションの再起動、エージェントの Settings、そして終了。</li>
+          
+          <li>Tools：会話を圧縮する、エージェントの knowledge を開く、ソーシャルアカウントを管理する、共有ストアのキーを管理する。</li>
+          
+          <li>View：どの種類のメッセージを表示するか - 回答、ツールの呼び出し、その結果、推論 - を選び、ウィンドウの言語を選びます。</li>
+          
+          <li>Web desktop：ブラウザでエージェントのデスクトップを開く、それを提供するサーバーを起動・停止する、トンネルで公開する、到達方法を示す情報を表示する。</li>
+          
+          <li>Network：ウィンドウから外へ出る 2 つの入口。ネットワークのコンソールと Network Center。</li>
+          
+          <li>Help：エージェントとロール、アプリケーションのバージョン、トークンの使い方。</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/menu-bar.png" alt="ウィンドウのメニューバー：区切り線の左がアプリケーションのメニュー、右がプロジェクトのメニュー。" loading="lazy">
+          
+          <figcaption>ウィンドウのメニューバー：区切り線の左がアプリケーションのメニュー、右がプロジェクトのメニュー。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-panels" class="blog-section">
+        <h2>チャットの横のパネル</h2>
+        
+        <p>ウィンドウの右のパネルは、エージェントの作業を進行中に見せます。メニューとウィンドウのボタンから開きます。</p>
+        
+        
+        <ul role="list">
+          
+          <li>knowledge：エージェントがこのプロジェクトと以前のセッションについて覚えていること、そしてあなたが与えた文書。</li>
+          
+          <li>カレンダー：エージェントが予約したタスクの月、そして選択した日のタスク。</li>
+          
+          <li>コードのグラフ：プロジェクトのファイルと、それらの呼び出しの仕方。2 次元でも 3 次元でも。</li>
+          
+          <li>トークンの使い方：モデルごとの回答のコスト。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-sessions" class="blog-section">
+        <h2>エージェントのセッション</h2>
+        
+        <p>セッションは 1 つの作業文脈を持つ 1 つの会話です。読まれたファイル、得られた判断、呼ばれたツール。セッションは保持されるので、あとから戻れます。</p>
+        
+        <p>新しいセッションは白紙から始めます。新しいウィンドウは 2 つ目のウィンドウに 2 つ目のエージェントを始め、それぞれのセッションを持ちます。2 つの作業を、それぞれ自分のウィンドウで同時に走らせられます。</p>
+        
+        
+        <ul role="list">
+          
+          <li>File → New session：新しい会話を始めます。</li>
+          
+          <li>File → List sessions：以前の会話に戻ります。</li>
+          
+          <li>File → New window：もう 1 つのエージェントをこの横に開きます。</li>
+          
+          <li>File → Restart：アプリケーションを再起動し、セッションはそのまま残します。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="start-the-window" class="blog-section">
+        <h2>ウィンドウを起動する</h2>
+        
+        <p>インストールしたアプリケーションはウィンドウを自分で開きます。ソースからエージェントを実行するマシンでは、下のコマンドでウィンドウを起動します。</p>
+        
+        
+        <ul role="list">
+          
+          <li>そのコマンドはウィンドウを開くだけです。ウィンドウが開けばチャットはすぐ使えます。</li>
+          
+          <li>ウィンドウはマシンの言語で開きます。「menu View」で変更でき、その選択は次回以降も保持されます。</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>python main.py
+</code></pre>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同じテーマの他のガイド</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/ja/guides/web-mode/">ブラウザの中のエージェント：Web モード</a>
+          <span class="guide-related-summary">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
+          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/ja/guides/extra-menus-and-tools/">独自のメニューと独自のツールを追加する</a>
+          <span class="guide-related-summary">プロジェクトの 2 つのフォルダがアプリケーションを変えます。メニューバーの右のグループのメニューは JSON ファイルで宣言され、組み込みツールが提供しないツールは python で書かれます。どちらもエージェントではなくプロジェクトに属します。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/ja/guides/">&larr; ガイド一覧に戻る</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/ja/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">AIエージェントに本物のPCを渡して作業させる、無料のデスクトップアプリ。</p>
+        <ul class="footer-contact" role="list">
+          <li>住所: ベトナム ホーチミン市 第1区 Nguyen Van Trang 27</li>
+          <li>メール: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>電話: +84 28 7300 1234</li>
+          <li>営業時間: 月曜日 - 金曜日 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="プロダクト">
+        <h3>プロダクト</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/ja/#features">機能</a></li>
+          <li><a href="/colorbox-pages/ja/#apps">アプリケーション</a></li>
+          <li><a href="/colorbox-pages/ja/#providers">あなたのAI</a></li>
+          <li><a href="/colorbox-pages/ja/#how">使い方</a></li>
+          <li><a href="/colorbox-pages/ja/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/ja/guides/">ガイド</a></li>
+          <li><a href="/colorbox-pages/ja/blog/">ブログ</a></li>
+          <li><a href="/colorbox-pages/ja/#download">ダウンロード</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="会社">
+        <h3>会社</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">お問い合わせ</a></li>
+          <li><a href="mailto:partners@colorbox.dev">パートナーになる</a></li>
+          <li><a href="mailto:press@colorbox.dev">プレス</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法的情報">
+        <h3>法的情報</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/ja/privacy/">プライバシーポリシー</a></li>
+          <li><a href="/colorbox-pages/ja/terms/">利用規約</a></li>
+          <li><a href="/colorbox-pages/ja/privacy/#security">セキュリティ</a></li>
+          <li><a href="/colorbox-pages/ja/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 無断転載を禁じます。</span>
+      <span class="muted">法人登録番号: 0316 458 221</span>
+      <span class="muted">税番号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

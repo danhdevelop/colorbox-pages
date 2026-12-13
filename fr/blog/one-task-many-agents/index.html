@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Une tâche, plusieurs agents - Blog Colorbox</title>
+  <meta name="description" content="Un agent à qui l&#x27;on demande tout fait tout mal. Trois agents qui ont chacun leur métier font trois choses bien - et la qualité vient du passage de relais entre eux.">
+  <meta name="keywords" content="Agent IA, blog, connaissances IA, coût des agents, apprendre l&#x27;IA, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/blog/one-task-many-agents/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/one-task-many-agents/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/one-task-many-agents/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/one-task-many-agents/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/one-task-many-agents/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/one-task-many-agents/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/one-task-many-agents/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/one-task-many-agents/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Une tâche, plusieurs agents - Blog Colorbox">
+  <meta property="og:description" content="Un agent à qui l&#x27;on demande tout fait tout mal. Trois agents qui ont chacun leur métier font trois choses bien - et la qualité vient du passage de relais entre eux.">
+  <meta property="og:url" content="https://colorbox.dev/fr/blog/one-task-many-agents/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Le blog Colorbox - des notes sur les agents IA">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Une tâche, plusieurs agents - Blog Colorbox">
+  <meta name="twitter:description" content="Un agent à qui l&#x27;on demande tout fait tout mal. Trois agents qui ont chacun leur métier font trois choses bien - et la qualité vient du passage de relais entre eux.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Le blog Colorbox - des notes sur les agents IA">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/blog/one-task-many-agents/#webpage", "url": "https://colorbox.dev/fr/blog/one-task-many-agents/", "name": "Une tâche, plusieurs agents - Blog Colorbox", "description": "Un agent à qui l'on demande tout fait tout mal. Trois agents qui ont chacun leur métier font trois choses bien - et la qualité vient du passage de relais entre eux.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/colorbox-pages/fr/#features">Fonctions</a>
+      <a href="/colorbox-pages/fr/#apps">Applications</a>
+      <a href="/colorbox-pages/fr/#providers">Votre IA</a>
+      <a href="/colorbox-pages/fr/#how">Comment ça marche</a>
+      <a href="/colorbox-pages/fr/#faq">Questions fréquentes</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/one-task-many-agents/">English</option>
+          
+            <option value="/fr/blog/one-task-many-agents/" selected>Français</option>
+          
+            <option value="/id/blog/one-task-many-agents/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/one-task-many-agents/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/one-task-many-agents/">简体中文</option>
+          
+            <option value="/ja/blog/one-task-many-agents/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/one-task-many-agents/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/one-task-many-agents/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/one-task-many-agents/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/one-task-many-agents/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/one-task-many-agents/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/one-task-many-agents/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/fr/blog/">Blog</a>
+      </p>
+      <h1>Une tâche, plusieurs agents</h1>
+      <p class="blog-intro">Un agent à qui l&#x27;on demande tout fait tout mal. Trois agents qui ont chacun leur métier font trois choses bien - et la qualité vient du passage de relais entre eux.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Apprentissage</span>
+        <time datetime="2026-10-07">octobre 7, 2026</time>
+        <span class="blog-reading">
+          6 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#one-agent-is-a-bottleneck">Un agent est un goulot d&#x27;étranglement</a></li>
+          
+            <li><a href="#the-handover">La passation est la vraie conception</a></li>
+          
+            <li><a href="#the-review">La revue qui vaut la peine</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="one-agent-is-a-bottleneck" class="blog-section">
+        <h2>Un agent est un goulot d&#x27;étranglement</h2>
+        
+        <p>Demandez à un agent de planifier, d&#x27;écrire, de tester, de relire et de rendre compte : il fera les cinq au niveau d&#x27;un généraliste fatigué. Les plans s&#x27;amincissent, les tests s&#x27;adoucissent, et rien n&#x27;est assez faux pour être attrapé.</p>
+        
+        <p>Partagez le travail et chaque partie reçoit l&#x27;attention dont elle a besoin. Le planificateur planifie. Le testeur essaie de prouver que le travail est faux, ce qui est un métier qui récompense le doute plutôt que la méticulosité.</p>
+        
+        
+      </section>
+      
+      <section id="the-handover" class="blog-section">
+        <h2>La passation est la vraie conception</h2>
+        
+        <p>Partager le travail est facile. La partie intéressante est ce que chaque agent reçoit, car ce contexte est la seule chose que l&#x27;agent qui reçoit sache du travail jusqu&#x27;ici.</p>
+        
+        <p>Une bonne passation porte l&#x27;objectif, la contrainte et la preuve. Une mauvaise porte toute la conversation et espère que l&#x27;autre agent y trouvera ce qu&#x27;il lui faut.</p>
+        
+        
+        <ul role="list">
+          
+          <li>L&#x27;objectif, en deux phrases.</li>
+          
+          <li>Les contraintes qui s&#x27;appliquent encore.</li>
+          
+          <li>La preuve : l&#x27;erreur, le diff, la sortie du test.</li>
+          
+          <li>Ce qui a déjà été essayé et a échoué.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="the-review" class="blog-section">
+        <h2>La revue qui vaut la peine</h2>
+        
+        <p>Le testeur n&#x27;est pas là pour approuver. Son travail est de trouver le cas auquel le développeur n&#x27;a pas pensé, et d&#x27;exécuter la chose plutôt que de la lire.</p>
+        
+        <p>Quand le testeur trouve quelque chose, le travail repart avec la découverte - pas l&#x27;opinion, la découverte. Une équipe qui discute des intentions est lente, une équipe qui discute des preuves est rapide.</p>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>Autres articles</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/fr/blog/what-an-agent-actually-knows/">Ce qu&#x27;un agent IA sait vraiment</a>
+          <span class="muted">Connaissances IA</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/blog/the-real-cost-of-an-agent/">Le vrai coût d&#x27;un agent IA</a>
+          <span class="muted">Coût</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/blog/learning-ai-by-building-agents/">Apprendre l&#x27;IA en construisant des agents</a>
+          <span class="muted">Apprentissage</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/fr/blog/">&larr; Retour au blog</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        <ul class="footer-contact" role="list">
+          <li>Adresse: 27 Nguyen Van Trang, Quartier 1, Hô Chí Minh, Viêt Nam</li>
+          <li>E-mail: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Téléphone: +84 28 7300 1234</li>
+          <li>Heures d'ouverture: Lundi - Vendredi, 09h00 - 18h00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#how">Comment ça marche</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Entreprise">
+        <h3>Entreprise</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contactez-nous</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Devenir partenaire</a></li>
+          <li><a href="mailto:press@colorbox.dev">Presse</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

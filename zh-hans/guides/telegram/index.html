@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>在 Telegram 上和您的智能体对话 - Colorbox 指南</title>
+  <meta name="description" content="Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。">
+  <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/telegram/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/telegram/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/telegram/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/telegram/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/telegram/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/telegram/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/telegram/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/telegram/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="在 Telegram 上和您的智能体对话 - Colorbox 指南">
+  <meta property="og:description" content="Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/telegram/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="在 Telegram 上和您的智能体对话 - Colorbox 指南">
+  <meta name="twitter:description" content="Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/telegram/#webpage", "url": "https://colorbox.dev/zh-hans/guides/telegram/", "name": "在 Telegram 上和您的智能体对话 - Colorbox 指南", "description": "Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/#features">功能</a>
+      <a href="/colorbox-pages/zh-hans/#apps">应用</a>
+      <a href="/colorbox-pages/zh-hans/#providers">你的 AI</a>
+      <a href="/colorbox-pages/zh-hans/#how">工作方式</a>
+      <a href="/colorbox-pages/zh-hans/#faq">常见问题</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/telegram/">English</option>
+          
+            <option value="/fr/guides/telegram/">Français</option>
+          
+            <option value="/id/guides/telegram/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/telegram/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/telegram/" selected>简体中文</option>
+          
+            <option value="/ja/guides/telegram/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/telegram/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/telegram/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/telegram/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/telegram/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/telegram/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/telegram/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      </p>
+      <h1>在 Telegram 上和您的智能体对话</h1>
+      <p class="blog-intro">Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">设置</span>
+        <span class="blog-reading">
+          阅读需 6 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-channel-is">这个通道是什么</a></li>
+          
+            <li><a href="#the-three-steps">设置的三步</a></li>
+          
+            <li><a href="#why-the-code">为什么用代码而不是聊天编号</a></li>
+          
+            <li><a href="#the-token">bot 的 token</a></li>
+          
+            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-channel-is" class="blog-section">
+        <h2>这个通道是什么</h2>
+        
+        <p>Live Mode 服务器是一个长时间运行的进程。智能体的窗口一关闭，它就没有办法联系您。Telegram 通道就是那条路：智能体在那里向您汇报，您用手机回复它。</p>
+        
+        <p>桌面是第一个通道。桌面连接着的时候，智能体在那里汇报。桌面不在了，智能体就切换到 Telegram。而且从 Telegram 收到的消息永远在 Telegram 上回复，哪怕桌面正连着：您用手机问，就在手机上收到答复。</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-three-steps" class="blog-section">
+        <h2>设置的三步</h2>
+        
+        <p>设置从聊天面板上的那个按钮开始——按钮上带着驱动当前会话的 Telegram 聊天名称。智能体的窗口和浏览器的面板用同样的文字显示同样的步骤。</p>
+        
+        
+        <ul role="list">
+          
+          <li>第一步：创建您的 bot 并粘贴它的 token。打开 @BotFather，给它发送 /newbot，给它起一个显示名称和一个以 bot 结尾的用户名，然后粘贴它回复给你的 token。</li>
+          
+          <li>第二步：打开聊天并点 Start。窗口会显示一段用 Telegram 扫的二维码，或者一个直接打开聊天的按钮。</li>
+          
+          <li>第三步：连接成功。您的助手就是您 Telegram 里的某个聊天，窗口会告诉您是哪一个。</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/telegram-setup.png" alt="向导第一步：把 bot 的 token 粘贴到设置面板里。" loading="lazy">
+          
+          <figcaption>向导第一步：把 bot 的 token 粘贴到设置面板里。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="why-the-code" class="blog-section">
+        <h2>为什么用代码而不是聊天编号</h2>
+        
+        <p>这段代码里是一个指向该 bot 的深度链接，里面带有一个随机数。扫它会打开与 bot 的聊天并发送这个随机数，服务器因此知道哪个聊天是您的。您永远不需要输入聊天编号，也永远不需要输入可能被他人看到的验证码。</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/telegram-qr.png" alt="向导第二步：用一段代码把您的聊天绑定到这个助手。" loading="lazy">
+          
+          <figcaption>向导第二步：用一段代码把您的聊天绑定到这个助手。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-token" class="blog-section">
+        <h2>bot 的 token</h2>
+        
+        <p>bot 的 token 是机密：它不会被记录，也不会回传给客户端。它留在本机，只用来让应用与您自己的 bot 对话。</p>
+        
+        <p>Telegram 只允许一个读者读取某个 bot 的消息。同一个 token 的第二个读者会引发冲突，双方都会坏掉。应用会记下谁持有这个 token，并通过心跳告知持有者是否已经不在。</p>
+        
+        
+        <ul role="list">
+          
+          <li>token 留在这台机器上：不会有任何东西发给我们。</li>
+          
+          <li>每个 token 只能有一个读者：不要用同一个 bot 跑两个实例。</li>
+          
+          <li>消息在 4096 个字符处截断，文件最多读取 20 MB。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>不工作的时候</h2>
+        
+        
+        <ul role="list">
+          
+          <li>token 被拒绝：复制时带上了空格，或者它属于另一个 bot。请把整行重新复制一次。</li>
+          
+          <li>这台机器连不上 Telegram 的 API：这台电脑的网络到不了那里。token 多半是对的。</li>
+          
+          <li>聊天连上了但智能体不回答：Live Mode 服务器没有在运行。这个通道属于服务器，而不只属于窗口。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
+          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
+          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        <ul class="footer-contact" role="list">
+          <li>地址: 27 Nguyen Van Trang, 第1郡, 胡志明市, 越南</li>
+          <li>电子邮箱: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>电话: +84 28 7300 1234</li>
+          <li>工作时间: 星期一 - 星期五, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">应用</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#how">工作方式</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="公司">
+        <h3>公司</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">联系我们</a></li>
+          <li><a href="mailto:partners@colorbox.dev">成为合作伙伴</a></li>
+          <li><a href="mailto:press@colorbox.dev">媒体</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

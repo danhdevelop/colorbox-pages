@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.5 4 18 24" width="18" height="24" role="img" aria-label="Colorbox">
+  <title>Colorbox</title>
+  <defs>
+    <!-- Many stops, evenly spread: the colour then changes so gently
+         that the picture shows no band and no step. -->
+    <linearGradient id="letterRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.25" stop-color="#6fc9f5"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="0.75" stop-color="#d5b3fb"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+
+    <!-- The light of the mark is drawn inside the drawing, so the whole
+         thing stays a picture of vectors: no filter on the page, no
+         layer, nothing that breaks up when the page is zoomed. -->
+    <filter id="letterGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="0.9"/>
+    </filter>
+  </defs>
+
+  <!-- The C: the palette, opening to the right. -->
+  <path d="M20 9.07 A8 8 0 1 0 20 22.93"
+        fill="none" stroke="url(#letterRing)" stroke-width="4.6"
+        stroke-linecap="round" opacity="0.55" filter="url(#letterGlow)"/>
+  <path d="M20 9.07 A8 8 0 1 0 20 22.93"
+        fill="none" stroke="url(#letterRing)" stroke-width="4.6"
+        stroke-linecap="round"/>
+
+  <!-- The shine along the upper left of the palette: the detail that
+       makes the mark look drawn rather than printed. -->
+  <path d="M9.87 10.86 A8 8 0 0 0 13.26 23.52"
+        fill="none" stroke="#ffffff" stroke-width="1"
+        stroke-linecap="round" opacity="0.3"/>
+</svg>

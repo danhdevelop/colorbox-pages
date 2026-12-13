@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Parlez à votre agent depuis Telegram - Guides Colorbox</title>
+  <meta name="description" content="Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/telegram/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/telegram/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/telegram/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/telegram/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/telegram/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/telegram/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/telegram/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/telegram/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Parlez à votre agent depuis Telegram - Guides Colorbox">
+  <meta property="og:description" content="Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/telegram/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Parlez à votre agent depuis Telegram - Guides Colorbox">
+  <meta name="twitter:description" content="Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/telegram/#webpage", "url": "https://colorbox.dev/fr/guides/telegram/", "name": "Parlez à votre agent depuis Telegram - Guides Colorbox", "description": "Un bot sur Telegram devient l'assistant de votre machine. L'agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/colorbox-pages/fr/#features">Fonctions</a>
+      <a href="/colorbox-pages/fr/#apps">Applications</a>
+      <a href="/colorbox-pages/fr/#providers">Votre IA</a>
+      <a href="/colorbox-pages/fr/#how">Comment ça marche</a>
+      <a href="/colorbox-pages/fr/#faq">Questions fréquentes</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/telegram/">English</option>
+          
+            <option value="/fr/guides/telegram/" selected>Français</option>
+          
+            <option value="/id/guides/telegram/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/telegram/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/telegram/">简体中文</option>
+          
+            <option value="/ja/guides/telegram/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/telegram/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/telegram/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/telegram/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/telegram/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/telegram/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/telegram/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/fr/guides/">Guides</a>
+      </p>
+      <h1>Parlez à votre agent depuis Telegram</h1>
+      <p class="blog-intro">Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Configuration</span>
+        <span class="blog-reading">
+          6 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-channel-is">Ce qu&#x27;est le canal</a></li>
+          
+            <li><a href="#the-three-steps">Les trois étapes de la configuration</a></li>
+          
+            <li><a href="#why-the-code">Pourquoi le code et pas le numéro de chat</a></li>
+          
+            <li><a href="#the-token">Le token du bot</a></li>
+          
+            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-channel-is" class="blog-section">
+        <h2>Ce qu&#x27;est le canal</h2>
+        
+        <p>Le serveur de Live Mode est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait ses rapports, et vous lui répondez depuis votre téléphone.</p>
+        
+        <p>Le bureau est le premier canal. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait ses rapports. Quand le bureau a disparu, l&#x27;agent bascule sur Telegram. Et un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, on vous répond sur votre téléphone.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-three-steps" class="blog-section">
+        <h2>Les trois étapes de la configuration</h2>
+        
+        <p>La configuration se lance depuis le bouton du panneau de chat - celui qui porte le nom du chat Telegram qui pilote la session. La fenêtre de l&#x27;agent et le panneau du navigateur montrent les mêmes étapes avec les mêmes mots.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Étape une : créez votre bot et collez son token. Ouvrez @BotFather, envoyez-lui /newbot, donnez-lui un nom d&#x27;affichage et un nom d&#x27;utilisateur qui se termine par bot, et collez le token qu&#x27;il vous rend.</li>
+          
+          <li>Étape deux : ouvrez le chat et appuyez sur Start. La fenêtre affiche un code à scanner avec Telegram, ou un bouton qui ouvre directement le chat.</li>
+          
+          <li>Étape trois : vous êtes connecté. Votre assistant est l&#x27;un de vos chats Telegram, et la fenêtre dit lequel.</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/telegram-setup.png" alt="La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration." loading="lazy">
+          
+          <figcaption>La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="why-the-code" class="blog-section">
+        <h2>Pourquoi le code et pas le numéro de chat</h2>
+        
+        <p>Le code contient un lien profond vers le bot avec une valeur unique. Le scanner ouvre le chat avec le bot et envoie cette valeur : le serveur apprend ainsi quel chat est le vôtre. Vous ne tapez jamais de numéro de chat, et vous ne tapez jamais un code que quelqu&#x27;un d&#x27;autre pourrait lire.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/telegram-qr.png" alt="La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant." loading="lazy">
+          
+          <figcaption>La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-token" class="blog-section">
+        <h2>Le token du bot</h2>
+        
+        <p>Le token du bot est un secret : il n&#x27;est jamais journalisé et jamais renvoyé au client. Il reste sur la machine, et il sert uniquement à laisser l&#x27;application parler à votre propre bot.</p>
+        
+        <p>Telegram n&#x27;autorise qu&#x27;un seul lecteur des messages d&#x27;un bot. Un second lecteur du même token mène à un conflit et casse les deux côtés. L&#x27;application note qui détient le token, et un signal de présence indique quand le détenteur a disparu.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Le token reste sur cette machine : rien ne nous est envoyé.</li>
+          
+          <li>Un seul lecteur par token : ne lancez pas deux instances avec le même bot.</li>
+          
+          <li>Un message est coupé à 4096 caractères, et un fichier est lu jusqu&#x27;à 20 mégaoctets.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Quand ça ne marche pas</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Le token est refusé : il a été copié avec une espace dedans, ou il appartient à un autre bot. Recopiez la ligne entière.</li>
+          
+          <li>La machine ne parvient pas à joindre l&#x27;API de Telegram : le réseau de cet ordinateur n&#x27;y arrive pas. Le token est très probablement correct.</li>
+          
+          <li>Le chat est connecté mais l&#x27;agent ne répond pas : le serveur de Live Mode n&#x27;est pas démarré. Le canal appartient au serveur, pas à la seule fenêtre.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/web-mode/">L&#x27;agent dans un navigateur : le mode web</a>
+          <span class="guide-related-summary">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/ai-provider/">Choisir le modèle : les réglages des agents</a>
+          <span class="guide-related-summary">Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        <ul class="footer-contact" role="list">
+          <li>Adresse: 27 Nguyen Van Trang, Quartier 1, Hô Chí Minh, Viêt Nam</li>
+          <li>E-mail: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Téléphone: +84 28 7300 1234</li>
+          <li>Heures d'ouverture: Lundi - Vendredi, 09h00 - 18h00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#how">Comment ça marche</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Entreprise">
+        <h3>Entreprise</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contactez-nous</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Devenir partenaire</a></li>
+          <li><a href="mailto:press@colorbox.dev">Presse</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

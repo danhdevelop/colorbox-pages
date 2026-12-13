@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox</title>
+  <meta name="description" content="Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.">
+  <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/id/guides/extra-menus-and-tools/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/extra-menus-and-tools/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox">
+  <meta property="og:description" content="Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.">
+  <meta property="og:url" content="https://colorbox.dev/id/guides/extra-menus-and-tools/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+  <meta property="og:locale" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox">
+  <meta name="twitter:description" content="Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/id/guides/extra-menus-and-tools/", "name": "Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox", "description": "Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/id/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Utama">
+      <a href="/colorbox-pages/id/#features">Fitur</a>
+      <a href="/colorbox-pages/id/#apps">Aplikasi</a>
+      <a href="/colorbox-pages/id/#providers">AI Anda</a>
+      <a href="/colorbox-pages/id/#how">Cara kerjanya</a>
+      <a href="/colorbox-pages/id/#faq">Tanya jawab</a>
+      <a href="/colorbox-pages/id/guides/">Panduan</a>
+      <a href="/colorbox-pages/id/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Bahasa</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/extra-menus-and-tools/">English</option>
+          
+            <option value="/fr/guides/extra-menus-and-tools/">Français</option>
+          
+            <option value="/id/guides/extra-menus-and-tools/" selected>Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/extra-menus-and-tools/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/extra-menus-and-tools/">简体中文</option>
+          
+            <option value="/ja/guides/extra-menus-and-tools/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/extra-menus-and-tools/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/extra-menus-and-tools/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/extra-menus-and-tools/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/extra-menus-and-tools/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/extra-menus-and-tools/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/extra-menus-and-tools/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/id/#download">Unduh</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/id/guides/">Panduan</a>
+      </p>
+      <h1>Tambahkan menu dan tool milik Anda sendiri</h1>
+      <p class="blog-intro">Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Memperluas</span>
+        <span class="blog-reading">
+          Baca 8 menit
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Di halaman ini">
+        <h2>Di halaman ini</h2>
+        <ol role="list">
+          
+            <li><a href="#the-two-places">Dua tempat itu</a></li>
+          
+            <li><a href="#a-menu">Menulis sebuah menu</a></li>
+          
+            <li><a href="#a-tool">Menulis sebuah tool</a></li>
+          
+            <li><a href="#the-order-of-the-work">Urutan pengerjaan</a></li>
+          
+            <li><a href="#a-menu-is-never-half-done">Sebuah menu tidak pernah setengah jadi</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-two-places" class="blog-section">
+        <h2>Dua tempat itu</h2>
+        
+        <p>Menu di kanan garis pembagi menu bar adalah data, bukan kode: sebuah berkas JSON mendeklarasikannya dan kode entri-nya berdiri di sebelahnya. Sebuah tool yang tidak disediakan tool bawaan agen adalah berkas python milik proyek, dan agen menemukannya kembali lewat tool extra tools.</p>
+        
+        <p>Kedua tempat itu milik proyek yang menjalankan agen. Roda (wheel) agen tidak membawa satupun dari keduanya: tidak ada yang disalin saat agen dipasang di tempat lain, dan rilis aplikasi tidak membawa menu milik Anda sendiri.</p>
+        
+        
+        <ul role="list">
+          
+          <li>extra_menus/*.json: deklarasi sebuah menu, satu berkas per menu.</li>
+          
+          <li>extra_menus/*_handlers.py: kode entri-entri menu, di sebelah berkas menunya.</li>
+          
+          <li>extra_tools/*.py: kode extra tool, satu berkas per tool.</li>
+          
+          <li>extra_tools/.extra_tools.db: indeks pencarian tool.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="a-menu" class="blog-section">
+        <h2>Menulis sebuah menu</h2>
+        
+        <p>Berkas JSON memuat nama menunya, tempatnya berdiri di dalam kelompok, dan entri-entri yang dimuatnya. Sebuah entri punya judul dan satu handler atau satu script, tidak keduanya: berkas yang menyebut keduanya akan ditolak.</p>
+        
+        <p>Kode entri-entri tinggal di modul di sebelah berkas menunya. Modul itu memuat satu kelas yang menerima window, dan satu metode per entri. Kelas itu tidak dicampur ke dalam window: pembangun menu membuatnya bersama window lalu memanggilnya.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Window membaca ulang berkasnya setiap kali berubah: sebuah menu muncul tanpa perlu restart.</li>
+          
+          <li>Berkas dengan id menu yang sudah ada menggantikan menu itu, dan mempertahankan tempatnya kecuali meminta tempat sendiri.</li>
+          
+          <li>Script yang ditunjuk JSON harus ada. Entri yang menyebut script yang tidak ada akan ditolak.</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>{
+  &quot;id&quot;: &quot;my_tools&quot;,
+  &quot;title&quot;: &quot;My Tools&quot;,
+  &quot;position&quot;: 3,
+  &quot;actions&quot;: [
+    {&quot;title&quot;: &quot;Run the report&quot;, &quot;script&quot;: &quot;scripts/report.py&quot;},
+    {&quot;separator&quot;: true},
+    {&quot;title&quot;: &quot;Show the commands&quot;, &quot;handler&quot;: &quot;on_show_commands&quot;}
+  ]
+}
+</code></pre>
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/menu-bar.png" alt="Menu bar: menu-menu di kanan garis pembagi adalah menu yang dideklarasikan proyek Anda." loading="lazy">
+          
+          <figcaption>Menu bar: menu-menu di kanan garis pembagi adalah menu yang dideklarasikan proyek Anda.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="a-tool" class="blog-section">
+        <h2>Menulis sebuah tool</h2>
+        
+        <p>Sebuah tool adalah satu berkas: ia menyebut dirinya sendiri, menyatakan dalam satu kalimat apa yang dikerjakannya, dan mendeklarasikan operasinya. Setiap operasi punya deskripsi, parameter yang dibutuhkannya, dan properti yang diambil parameter itu.</p>
+        
+        <p>Basis extra tool mengubah operasi-operasi menjadi bentuk yang dibaca agen, memeriksa parameter yang masuk, dan menangkap kegagalan bodinya alih-alih menjatuhkan seluruh putaran.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Nama tool itu, dan kalimat yang menyatakan apa yang dikerjakannya.</li>
+          
+          <li>Operasi-operasinya, beserta parameter yang dibutuhkannya.</li>
+          
+          <li>Badan setiap operasi: pekerjaannya itu sendiri.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-order-of-the-work" class="blog-section">
+        <h2>Urutan pengerjaan</h2>
+        
+        <p>Tool yang tidak ada di indeks tidak akan ditemukan. Indeks ditulis oleh operasi index(), jadi ia dipanggil tepat setelah kode tool itu ditulis.</p>
+        
+        <p>Tool bawaan agen tidak ada di indeks itu: instruksinya sudah ada di system prompt agen, dan pencarian hanya melihat ke dalam folder proyek.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Tulis tool itu di extra_tools/, lalu panggil index(): tool itu masuk ke indeks pencarian.</li>
+          
+          <li>Cari tool itu: tool itu kembali, yang paling cocok lebih dulu.</li>
+          
+          <li>Minta deskripsinya: operasi dan parameter-parameternya sudah diketahui.</li>
+          
+          <li>Jalankan: tool itu mengerjakan pekerjaannya.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="a-menu-is-never-half-done" class="blog-section">
+        <h2>Sebuah menu tidak pernah setengah jadi</h2>
+        
+        <p>Berkas JSON adalah deklarasinya: tanpanya entri itu tidak ada, dan orang tidak melihat menu maupun entri. Berkas python hanyalah badan dari sebuah entri yang dideklarasikan JSON.</p>
+        
+        <p>Menulis berkasnya lalu melupakan deklarasinya membuat orang tidak punya apa pun. Dua berkas ditulis bersama, dalam satu perubahan.</p>
+        
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Panduan lain dengan topik yang sama</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/gui-mode/">Jendela agen: mode desktop</a>
+          <span class="guide-related-summary">Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/web-mode/">Agen di browser: mode web</a>
+          <span class="guide-related-summary">Mode web menyajikan agen di browser: satu port membawa halaman dan percakapan, setiap browser yang terhubung mendapat obrolannya sendiri, dan server tidak butuh layar sama sekali.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/id/guides/">&larr; Kembali ke daftar panduan</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/id/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
+        <ul class="footer-contact" role="list">
+          <li>Alamat: 27 Nguyen Van Trang, Distrik 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Telepon: +84 28 7300 1234</li>
+          <li>Jam kerja: Senin - Jumat, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produk">
+        <h3>Produk</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/#features">Fitur</a></li>
+          <li><a href="/colorbox-pages/id/#apps">Aplikasi</a></li>
+          <li><a href="/colorbox-pages/id/#providers">AI Anda</a></li>
+          <li><a href="/colorbox-pages/id/#how">Cara kerjanya</a></li>
+          <li><a href="/colorbox-pages/id/#faq">Tanya jawab</a></li>
+          <li><a href="/colorbox-pages/id/guides/">Panduan</a></li>
+          <li><a href="/colorbox-pages/id/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/id/#download">Unduh</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Perusahaan">
+        <h3>Perusahaan</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Hubungi kami</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Menjadi mitra</a></li>
+          <li><a href="mailto:press@colorbox.dev">Pers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/colorbox-pages/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Hak cipta dilindungi.</span>
+      <span class="muted">Nomor registrasi perusahaan: 0316 458 221</span>
+      <span class="muted">Kode pajak: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

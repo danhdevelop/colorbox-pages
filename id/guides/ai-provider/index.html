@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Memilih model: pengaturan agen - Panduan Colorbox</title>
+  <meta name="description" content="Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.">
+  <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/id/guides/ai-provider/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/ai-provider/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Memilih model: pengaturan agen - Panduan Colorbox">
+  <meta property="og:description" content="Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.">
+  <meta property="og:url" content="https://colorbox.dev/id/guides/ai-provider/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+  <meta property="og:locale" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Memilih model: pengaturan agen - Panduan Colorbox">
+  <meta name="twitter:description" content="Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/ai-provider/#webpage", "url": "https://colorbox.dev/id/guides/ai-provider/", "name": "Memilih model: pengaturan agen - Panduan Colorbox", "description": "Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/id/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Utama">
+      <a href="/colorbox-pages/id/#features">Fitur</a>
+      <a href="/colorbox-pages/id/#apps">Aplikasi</a>
+      <a href="/colorbox-pages/id/#providers">AI Anda</a>
+      <a href="/colorbox-pages/id/#how">Cara kerjanya</a>
+      <a href="/colorbox-pages/id/#faq">Tanya jawab</a>
+      <a href="/colorbox-pages/id/guides/">Panduan</a>
+      <a href="/colorbox-pages/id/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Bahasa</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/ai-provider/">English</option>
+          
+            <option value="/fr/guides/ai-provider/">Français</option>
+          
+            <option value="/id/guides/ai-provider/" selected>Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/ai-provider/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/ai-provider/">简体中文</option>
+          
+            <option value="/ja/guides/ai-provider/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/ai-provider/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/ai-provider/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/ai-provider/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/ai-provider/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/ai-provider/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/ai-provider/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/id/#download">Unduh</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/id/guides/">Panduan</a>
+      </p>
+      <h1>Memilih model: pengaturan agen</h1>
+      <p class="blog-intro">Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Setup</span>
+        <span class="blog-reading">
+          Baca 8 menit
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Di halaman ini">
+        <h2>Di halaman ini</h2>
+        <ol role="list">
+          
+            <li><a href="#where-the-choice-lives">Tempat pilihan itu disimpan</a></li>
+          
+            <li><a href="#in-the-window">Di jendela agen</a></li>
+          
+            <li><a href="#in-the-browser">Di browser</a></li>
+          
+            <li><a href="#the-key">Kunci layanan</a></li>
+          
+            <li><a href="#what-it-costs">Yang diberikan layanan secara gratis</a></li>
+          
+            <li><a href="#the-roles">Peran dan endpoint-nya</a></li>
+          
+            <li><a href="#when-it-does-not-work">Ketika tidak berhasil</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="where-the-choice-lives" class="blog-section">
+        <h2>Tempat pilihan itu disimpan</h2>
+        
+        <p>Endpoint sebuah peran dan kunci sebuah peran dicari di empat lapisan. Environment memuat apa yang ditetapkan sebuah deployment. Dokumen konfigurasi memuat apa yang dideklarasikan proyek. Konstanta kode memuat apa yang tidak dipilih siapa pun. Dan di atas semuanya ada pilihan orang yang duduk di depan layar.</p>
+        
+        <p>Pilihan Anda adalah lapisan paling atas: itulah yang ditulis pengaturan jendela dan panel browser. Ia tinggal di berkas override, di mesin Anda, di luar proyek. Tidak ada bagiannya yang ikut terbawa bersama kode.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Environment: endpoint dan kredensial yang ditetapkan sebuah deployment untuk semua orang.</li>
+          
+          <li>Dokumen konfigurasi: apa yang dideklarasikan proyek untuk peran-perannya.</li>
+          
+          <li>Pilihan Anda: berkas override pada mesin, yang ditulis oleh pengaturan.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="in-the-window" class="blog-section">
+        <h2>Di jendela agen</h2>
+        
+        <p>Pengaturan jendela diakses dari menu File, lalu Settings. Tab agen memuat peran-peran agen, dan penyedia sebuah peran juga ada di sana: peran-peran sudah dikonfigurasi di situ.</p>
+        
+        <p>Panel itu sengaja dibuat ringkas. Layanan cukup satu baris - daftar membawa alamat dan protokolnya. Alamat orang ditampilkan bila layanannya bukan salah satu dari katalog. Model-model adalah chip yang diklik orang. Kunci punya kolomnya sendiri.</p>
+        
+        <p>Panel menanyakan ke endpoint model apa saja yang dilayani, sehingga Anda melihat apa yang bisa dipilih sebelum memilih. Panggilan itu keluar ke jaringan, jadi ia berjalan di dalam sebuah thread dan jendela tidak pernah membeku.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/provider-settings.png" alt="Tab Agents dan AI Provider pada pengaturan jendela: peran, layanan, model, dan kunci." loading="lazy">
+          
+          <figcaption>Tab Agents dan AI Provider pada pengaturan jendela: peran, layanan, model, dan kunci.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="in-the-browser" class="blog-section">
+        <h2>Di browser</h2>
+        
+        <p>Klien browser punya panel yang sama, di tab agen. Ia menulis lapisan yang sama melalui modul yang sama, sehingga kedua pintu tidak mungkin berbeda: peran yang sama selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</p>
+        
+        <p>Kata-katanya milik browser: panel menjawab dengan data dan dengan kunci-kunci teks, sehingga halaman bisa menampilkannya dalam bahasa pembaca.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-key" class="blog-section">
+        <h2>Kunci layanan</h2>
+        
+        <p>Orang yang belum pernah memakai layanan AI tidak tahu dari mana kuncinya berasal. Panel panduan kunci itu menjelaskannya langkah demi langkah, untuk layanan yang sedang terlihat, dan memberi halaman tempat kuncinya dibuat.</p>
+        
+        <p>Kunci model bukan rahasia di dalam vault: itu nilai yang Anda ketik, dan tetap ada di berkas override mesin Anda. Vault kunci aplikasi adalah hal yang lain: isinya token Telegram dan token layanan yang dipakai agen, dan agen tidak pernah membaca nilainya.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Kunci model: diketik di panel agen, disimpan di berkas override.</li>
+          
+          <li>Kunci aplikasi: diketik di menu Tools, lalu Secret keys, disimpan di penyimpanan terenkripsi.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="what-it-costs" class="blog-section">
+        <h2>Yang diberikan layanan secara gratis</h2>
+        
+        <p>Layanan yang Anda pilih menentukan berapa harga kuncinya. Beberapa memberi paket gratis yang tetap bekerja. Beberapa memberi kredit sekali, saat akun dibuat. Beberapa meminta metode pembayaran sebelum memberi kunci.</p>
+        
+        <p>Jumlahnya sengaja tidak ditulis di sini: jumlahnya berubah, dan sebagian besar layanan tidak mempublikasikannya. Panduan kunci di panel mengatakan hal yang sama untuk layanan yang sedang dilihat, jadi Anda bisa membacanya sebelum mendaftar.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Gemini (Google), Groq, dan Mistral punya paket gratis: kuncinya tidak perlu biaya. Batas gratisannya kecil - beberapa permintaan per menit - dan cukup untuk mencoba agen.</li>
+          
+          <li>Claude, MiniMax, Qwen, dan StepFun memberi kredit gratis saat akun dibuat. Kreditnya terpakai sekali, dan setelah itu akun harus diisi ulang. Kredit gratis biasanya meminta verifikasi nomor telepon atau email, dan terikat pada wilayah akun.</li>
+          
+          <li>DeepSeek memberi jatah token ke akun baru, tetapi besarnya tidak dijanjikan: periksa halaman layanan tersebut sebelum Anda menghitungnya.</li>
+          
+          <li>ChatGPT (OpenAI) dan Kimi (Moonshot) tidak punya paket gratis: kuncinya memerlukan metode pembayaran.</li>
+          
+          <li>Ollama berjalan di mesin Anda sendiri: gratis, milik Anda, dan tidak perlu kunci.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-roles" class="blog-section">
+        <h2>Peran dan endpoint-nya</h2>
+        
+        <p>Agen bekerja dengan peran: developer, tester, planner, assistant, dan yang full-stack. Setiap peran bisa diarahkan ke layanan dan modelnya sendiri, sehingga model yang murah menulis jawabannya dan model yang kuat menulis kodenya.</p>
+        
+        <p>Peran tanpa pilihan sendiri mengikuti lapisan-lapisan itu: environment lebih dulu, lalu dokumen konfigurasi, lalu konstanta kode. Nama lapisan yang memberikan nilainya dicatat, sehingga Anda selalu tahu dari mana endpoint sebuah peran berasal.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Ketika tidak berhasil</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Daftar model tetap kosong: endpoint tidak menjawab panggilan, atau kuncinya salah. Periksa alamat dan kuncinya.</li>
+          
+          <li>Peran itu menjawab dengan error dari layanan: model tersebut tidak dilayani endpoint itu. Pilih model lain dari chip.</li>
+          
+          <li>Perubahan tidak terlihat dari pintu yang lain: jendela dan browser membaca ulang berkasnya, jadi tutup panelnya lalu buka lagi.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Panduan lain dengan topik yang sama</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/gui-mode/">Jendela agen: mode desktop</a>
+          <span class="guide-related-summary">Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/web-mode/">Agen di browser: mode web</a>
+          <span class="guide-related-summary">Mode web menyajikan agen di browser: satu port membawa halaman dan percakapan, setiap browser yang terhubung mendapat obrolannya sendiri, dan server tidak butuh layar sama sekali.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/id/guides/">&larr; Kembali ke daftar panduan</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/id/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
+        <ul class="footer-contact" role="list">
+          <li>Alamat: 27 Nguyen Van Trang, Distrik 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Telepon: +84 28 7300 1234</li>
+          <li>Jam kerja: Senin - Jumat, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produk">
+        <h3>Produk</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/#features">Fitur</a></li>
+          <li><a href="/colorbox-pages/id/#apps">Aplikasi</a></li>
+          <li><a href="/colorbox-pages/id/#providers">AI Anda</a></li>
+          <li><a href="/colorbox-pages/id/#how">Cara kerjanya</a></li>
+          <li><a href="/colorbox-pages/id/#faq">Tanya jawab</a></li>
+          <li><a href="/colorbox-pages/id/guides/">Panduan</a></li>
+          <li><a href="/colorbox-pages/id/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/id/#download">Unduh</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Perusahaan">
+        <h3>Perusahaan</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Hubungi kami</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Menjadi mitra</a></li>
+          <li><a href="mailto:press@colorbox.dev">Pers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/colorbox-pages/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Hak cipta dilindungi.</span>
+      <span class="muted">Nomor registrasi perusahaan: 0316 458 221</span>
+      <span class="muted">Kode pajak: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

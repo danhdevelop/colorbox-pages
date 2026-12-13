@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>The window of the agent: the desktop mode - Colorbox Guides</title>
+  <meta name="description" content="The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.">
+  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/guides/gui-mode/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/gui-mode/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="The window of the agent: the desktop mode - Colorbox Guides">
+  <meta property="og:description" content="The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.">
+  <meta property="og:url" content="https://colorbox.dev/en/guides/gui-mode/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox guides - how to set the agent up">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The window of the agent: the desktop mode - Colorbox Guides">
+  <meta name="twitter:description" content="The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/gui-mode/#webpage", "url": "https://colorbox.dev/en/guides/gui-mode/", "name": "The window of the agent: the desktop mode - Colorbox Guides", "description": "The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/colorbox-pages/en/#features">Features</a>
+      <a href="/colorbox-pages/en/#apps">Applications</a>
+      <a href="/colorbox-pages/en/#providers">Your AI</a>
+      <a href="/colorbox-pages/en/#how">How it works</a>
+      <a href="/colorbox-pages/en/#faq">FAQ</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/gui-mode/" selected>English</option>
+          
+            <option value="/fr/guides/gui-mode/">Français</option>
+          
+            <option value="/id/guides/gui-mode/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/gui-mode/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/gui-mode/">简体中文</option>
+          
+            <option value="/ja/guides/gui-mode/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/gui-mode/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/gui-mode/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/gui-mode/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/gui-mode/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/gui-mode/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/gui-mode/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/en/guides/">Guides</a>
+      </p>
+      <h1>The window of the agent: the desktop mode</h1>
+      <p class="blog-intro">The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Getting started</span>
+        <span class="blog-reading">
+          7 min read
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-window-is">What the window is</a></li>
+          
+            <li><a href="#the-menus">The menus of the window</a></li>
+          
+            <li><a href="#the-panels">The panels beside the chat</a></li>
+          
+            <li><a href="#the-sessions">The sessions of the agent</a></li>
+          
+            <li><a href="#start-the-window">Start the window</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-window-is" class="blog-section">
+        <h2>What the window is</h2>
+        
+        <p>The window of the agent is the whole agent on your own machine. The chat is on the left, the panels are on the right, and the menus are on top. There is no account to make and nothing to pay for: the window opens on the computer in front of you.</p>
+        
+        <p>Because the agent runs on your machine, it works on your files with your rights: it reads the project you are in, it writes the files you ask it to write, and it runs the commands you ask it to run. Every tool it calls is written in the chat as it happens, so you see what it did before you accept the answer.</p>
+        
+        <p>The window speaks the language you pick in the menu View. Picking another language retranslates the window itself, not only the answers of the agent.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-menus" class="blog-section">
+        <h2>The menus of the window</h2>
+        
+        <p>The menus on the left of the divider belong to the application. The menus on the right of the divider belong to your project: the Setup, Deployments and Tests menus are the ones of the agent project, and your own project brings its own.</p>
+        
+        
+        <ul role="list">
+          
+          <li>File: a new session, the list of the sessions, a new window, a restart of the application, the Settings of the agents, and the way out.</li>
+          
+          <li>Tools: compact the conversation, open the knowledge of the agent, manage the social accounts, and manage the keys of the shared store.</li>
+          
+          <li>View: choose which kinds of messages are shown - the answers, the calls of the tools, their results, the reasoning - and choose the language of the window.</li>
+          
+          <li>Web desktop: open the desktop of the agent in a browser, start and stop the server that serves it, publish it with a tunnel, and see the information that tells how to reach it.</li>
+          
+          <li>Network: the two doors that lead out of the window - the console of your network and the Network Center.</li>
+          
+          <li>Help: the agents and the roles, the version of the application, and the use of the tokens.</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/menu-bar.png" alt="The menu bar of the window: the menus of the application on the left of the divider, the menus of your project on the right." loading="lazy">
+          
+          <figcaption>The menu bar of the window: the menus of the application on the left of the divider, the menus of your project on the right.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-panels" class="blog-section">
+        <h2>The panels beside the chat</h2>
+        
+        <p>The panels on the right of the window show the work of the agent while it happens. They are opened from the menus and from the buttons of the window.</p>
+        
+        
+        <ul role="list">
+          
+          <li>The knowledge: what the agent remembers of this project and of the previous sessions, and the documents you gave it.</li>
+          
+          <li>The calendar: the month of the tasks the agent scheduled, and the task of the day that is picked.</li>
+          
+          <li>The graph of the code: the files of the project and the way they call each other, in two dimensions or in three.</li>
+          
+          <li>The use of the tokens: what the answers cost, model by model.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-sessions" class="blog-section">
+        <h2>The sessions of the agent</h2>
+        
+        <p>A session is one conversation with one working context: the files that were read, the decisions that were taken, the tools that were called. The session is kept, so you can go back to it later.</p>
+        
+        <p>A new session starts a fresh one. A new window starts a second agent in a second window, with its own session: two tasks can then run at the same time, each in its own window.</p>
+        
+        
+        <ul role="list">
+          
+          <li>File, then New session: start a fresh conversation.</li>
+          
+          <li>File, then List sessions: go back to an old one.</li>
+          
+          <li>File, then New window: open a second agent beside this one.</li>
+          
+          <li>File, then Restart: restart the application, and keep the session.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="start-the-window" class="blog-section">
+        <h2>Start the window</h2>
+        
+        <p>The installed application opens the window itself. On a machine where the agent is run from the sources, the window is started with the command below.</p>
+        
+        
+        <ul role="list">
+          
+          <li>The command opens the window and nothing else: the chat is ready as soon as the window is open.</li>
+          
+          <li>The window opens with the language of the machine. The menu View changes it, and the choice is kept for the next time.</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>python main.py
+</code></pre>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>The other guides of the same subject</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/web-mode/">The agent in a browser: the web mode</a>
+          <span class="guide-related-summary">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/ai-provider/">Choose the model: the settings of the agents</a>
+          <span class="guide-related-summary">Every role of the agent - the developer, the tester, the planner - points at the service of your choice. The settings of the window and the panel of the browser write the same place, so a role ends up at the same endpoint whichever door you used.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/extra-menus-and-tools/">Add your own menus and your own tools</a>
+          <span class="guide-related-summary">Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/en/guides/">&larr; Back to the guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        <ul class="footer-contact" role="list">
+          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Phone: +84 28 7300 1234</li>
+          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
+          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

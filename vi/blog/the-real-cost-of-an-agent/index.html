@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Chi phí thật của một agent AI - Blog Colorbox</title>
+  <meta name="description" content="Giá của token chỉ là một nửa hóa đơn. Nửa còn lại là công việc agent lặp đi lặp lại, ngữ cảnh nó luôn kéo theo và những sai lầm khi không ai kiểm tra.">
+  <meta name="keywords" content="Agent AI, blog, kiến thức AI, chi phí agent, học AI, AI chạy cục bộ">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/blog/the-real-cost-of-an-agent/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/the-real-cost-of-an-agent/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Chi phí thật của một agent AI - Blog Colorbox">
+  <meta property="og:description" content="Giá của token chỉ là một nửa hóa đơn. Nửa còn lại là công việc agent lặp đi lặp lại, ngữ cảnh nó luôn kéo theo và những sai lầm khi không ai kiểm tra.">
+  <meta property="og:url" content="https://colorbox.dev/vi/blog/the-real-cost-of-an-agent/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blog Colorbox - những ghi chú về agent AI">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chi phí thật của một agent AI - Blog Colorbox">
+  <meta name="twitter:description" content="Giá của token chỉ là một nửa hóa đơn. Nửa còn lại là công việc agent lặp đi lặp lại, ngữ cảnh nó luôn kéo theo và những sai lầm khi không ai kiểm tra.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Blog Colorbox - những ghi chú về agent AI">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/blog/the-real-cost-of-an-agent/#webpage", "url": "https://colorbox.dev/vi/blog/the-real-cost-of-an-agent/", "name": "Chi phí thật của một agent AI - Blog Colorbox", "description": "Giá của token chỉ là một nửa hóa đơn. Nửa còn lại là công việc agent lặp đi lặp lại, ngữ cảnh nó luôn kéo theo và những sai lầm khi không ai kiểm tra.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/colorbox-pages/vi/#features">Tính năng</a>
+      <a href="/colorbox-pages/vi/#apps">Ứng dụng</a>
+      <a href="/colorbox-pages/vi/#providers">AI của bạn</a>
+      <a href="/colorbox-pages/vi/#how">Cách hoạt động</a>
+      <a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/the-real-cost-of-an-agent/">English</option>
+          
+            <option value="/fr/blog/the-real-cost-of-an-agent/">Français</option>
+          
+            <option value="/id/blog/the-real-cost-of-an-agent/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/the-real-cost-of-an-agent/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/the-real-cost-of-an-agent/">简体中文</option>
+          
+            <option value="/ja/blog/the-real-cost-of-an-agent/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/the-real-cost-of-an-agent/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/the-real-cost-of-an-agent/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/the-real-cost-of-an-agent/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/the-real-cost-of-an-agent/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/the-real-cost-of-an-agent/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/the-real-cost-of-an-agent/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/vi/blog/">Blog</a>
+      </p>
+      <h1>Chi phí thật của một agent AI</h1>
+      <p class="blog-intro">Giá của token chỉ là một nửa hóa đơn. Nửa còn lại là công việc agent lặp đi lặp lại, ngữ cảnh nó luôn kéo theo và những sai lầm khi không ai kiểm tra.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Chi phí</span>
+        <time datetime="2026-10-28">Tháng 10 28, 2026</time>
+        <span class="blog-reading">
+          Đọc 7 phút
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        <h2>Trên trang này</h2>
+        <ol role="list">
+          
+            <li><a href="#the-price-you-see">Cái giá bạn thấy chỉ là một nửa</a></li>
+          
+            <li><a href="#the-real-costs">Bốn khoản chi phí không ai ghi vào hoá đơn</a></li>
+          
+            <li><a href="#small-models">Mô hình nhỏ, và những việc nó làm tốt</a></li>
+          
+            <li><a href="#making-it-cheaper">Bốn cách làm cho agent rẻ hơn</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-price-you-see" class="blog-section">
+        <h2>Cái giá bạn thấy chỉ là một nửa</h2>
+        
+        <p>Mọi bảng giá của một mô hình đều nói về token, và những con số nhỏ đến mức dễ quên: vài xu một nghìn từ, vài xu cho một câu trả lời dài. Thật dễ kết luận rằng agent gần như miễn phí.</p>
+        
+        <p>Sự dễ dãi ấy là sai, vì hoá đơn không được đo bằng từ ngữ. Nó được đo bằng công việc: agent phải được gọi bao nhiêu lần, phải đọc bao nhiêu trước khi hành động được, và bao nhiêu phần việc đã làm phải bị bỏ đi làm lại.</p>
+        
+        
+      </section>
+      
+      <section id="the-real-costs" class="blog-section">
+        <h2>Bốn khoản chi phí không ai ghi vào hoá đơn</h2>
+        
+        <p>Trong công việc chúng tôi làm với agent, hoá đơn gồm bốn phần, và chỉ phần đầu là giá mỗi token.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Ngữ cảnh: mọi thứ agent mang vào cuộc gọi. Lịch sử dài, tệp lớn và mô tả công cụ dài đều được trả tiền lại ở mỗi lượt, kể cả khi trong đó chẳng còn gì hữu ích.</li>
+          
+          <li>Lần thử lại: lần thứ hai, thứ ba, thứ tư của cùng một nhiệm vụ. Một nhiệm vụ cần bốn lượt gọi để xong tốn gấp bốn một nhiệm vụ chỉ cần một lượt gọi.</li>
+          
+          <li>Tác dụng phụ: câu lệnh đã chạy, trang đã tải, bộ test tốn bốn phút. Mô hình rẻ so với máy mà nó điều khiển.</li>
+          
+          <li>Review: thời gian của con người bỏ ra để đọc kết quả và quyết định có tin nó hay không. Đây thường là khoản chi phí lớn nhất, và lại không xuất hiện trên bất kỳ hoá đơn nào.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="small-models" class="blog-section">
+        <h2>Mô hình nhỏ, và những việc nó làm tốt</h2>
+        
+        <p>Phần lớn việc bên trong vòng lặp của agent không phải viết bài luận. Nó là đọc một stack trace, đối chiếu một cái tên với một danh sách, điền vào một biểu mẫu, quyết định giữa bốn tệp thì tệp nào đúng. Đó là những việc nhỏ, và mô hình nhỏ làm chúng tốt và nhanh.</p>
+        
+        <p>Một mô hình chạy trên máy của bạn không tốn đồng nào cho mỗi token, không bao giờ gửi mã của bạn cho ai, và trả lời trong chưa đầy một giây - điều này quan trọng hơn nghe có vẻ, khi agent gọi hai mươi lần mỗi phút.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Chạy mô hình nhỏ cho những bước nhỏ.</li>
+          
+          <li>Chạy mô hình lớn ở nơi một câu trả lời sai là đắt.</li>
+          
+          <li>Không bao giờ trả tiền hai lần cho cùng một ngữ cảnh.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="making-it-cheaper" class="blog-section">
+        <h2>Bốn cách làm cho agent rẻ hơn</h2>
+        
+        <p>Không có thủ thuật nào ở đây. Đây là vệ sinh thường lệ của việc chạy một cỗ máy suốt ngày nói chuyện với máy tính.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Cho agent một cách để nhớ: một tệp để nó ghi lại điều nó học, thay vì một ngữ cảnh lớn dần cho tới khi bị cắt.</li>
+          
+          <li>Nén ngữ cảnh: gửi phần tóm tắt của phần lịch sử cũ nhất thay vì chính phần lịch sử cũ nhất đó.</li>
+          
+          <li>Cho agent thấy lỗi thay vì mô tả lỗi. Hai mươi dòng stack trace thật tốt hơn một đoạn giải thích.</li>
+          
+          <li>Hãy để agent tự kiểm tra công việc của nó. Một bài test chạy trong một giây đáng giá hơn cả trang tự đánh giá.</li>
+          
+        </ul>
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>Bài viết khác</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/what-an-agent-actually-knows/">Điều agent AI thực sự biết</a>
+          <span class="muted">Kiến thức AI</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/learning-ai-by-building-agents/">Học AI bằng cách xây agent</a>
+          <span class="muted">Học tập</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/small-models-and-real-desktops/">Mô hình nhỏ và máy tính thật</a>
+          <span class="muted">Kiến thức AI</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/vi/blog/">&larr; Quay lại blog</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        <ul class="footer-contact" role="list">
+          <li>Địa chỉ: 27 Nguyễn Văn Tráng, Quận 1, Thành phố Hồ Chí Minh, Việt Nam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Điện thoại: +84 28 7300 1234</li>
+          <li>Giờ làm việc: Thứ Hai - Thứ Sáu, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Công ty">
+        <h3>Công ty</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Liên hệ với chúng tôi</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Trở thành đối tác</a></li>
+          <li><a href="mailto:press@colorbox.dev">Báo chí</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

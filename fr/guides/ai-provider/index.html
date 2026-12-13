@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Choisir le modèle : les réglages des agents - Guides Colorbox</title>
+  <meta name="description" content="Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/ai-provider/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/ai-provider/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Choisir le modèle : les réglages des agents - Guides Colorbox">
+  <meta property="og:description" content="Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/ai-provider/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Choisir le modèle : les réglages des agents - Guides Colorbox">
+  <meta name="twitter:description" content="Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/ai-provider/#webpage", "url": "https://colorbox.dev/fr/guides/ai-provider/", "name": "Choisir le modèle : les réglages des agents - Guides Colorbox", "description": "Chaque rôle de l'agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d'accès, quelle que soit la porte que vous ayez prise.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/colorbox-pages/fr/#features">Fonctions</a>
+      <a href="/colorbox-pages/fr/#apps">Applications</a>
+      <a href="/colorbox-pages/fr/#providers">Votre IA</a>
+      <a href="/colorbox-pages/fr/#how">Comment ça marche</a>
+      <a href="/colorbox-pages/fr/#faq">Questions fréquentes</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/ai-provider/">English</option>
+          
+            <option value="/fr/guides/ai-provider/" selected>Français</option>
+          
+            <option value="/id/guides/ai-provider/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/ai-provider/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/ai-provider/">简体中文</option>
+          
+            <option value="/ja/guides/ai-provider/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/ai-provider/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/ai-provider/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/ai-provider/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/ai-provider/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/ai-provider/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/ai-provider/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/fr/guides/">Guides</a>
+      </p>
+      <h1>Choisir le modèle : les réglages des agents</h1>
+      <p class="blog-intro">Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Configuration</span>
+        <span class="blog-reading">
+          8 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#where-the-choice-lives">Où vit le choix</a></li>
+          
+            <li><a href="#in-the-window">Dans la fenêtre de l&#x27;agent</a></li>
+          
+            <li><a href="#in-the-browser">Dans le navigateur</a></li>
+          
+            <li><a href="#the-key">La clé du service</a></li>
+          
+            <li><a href="#what-it-costs">Ce que le service donne gratuitement</a></li>
+          
+            <li><a href="#the-roles">Les rôles et leur point d&#x27;accès</a></li>
+          
+            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="where-the-choice-lives" class="blog-section">
+        <h2>Où vit le choix</h2>
+        
+        <p>Le point d&#x27;accès d&#x27;un rôle et la clé d&#x27;un rôle sont cherchés dans quatre couches. L&#x27;environnement contient ce qu&#x27;un déploiement fixe. Le document de la configuration contient ce que le projet déclare. Les constantes du code contiennent ce que personne n&#x27;a choisi. Et par-dessus tout cela se trouve le choix de la personne devant l&#x27;écran.</p>
+        
+        <p>Votre choix est la couche du dessus : c&#x27;est ce qu&#x27;écrivent les réglages de la fenêtre et le panneau du navigateur. Il vit dans le fichier des surcharges, sur la machine de la personne, en dehors du projet. Rien de tout cela ne voyage avec le code.</p>
+        
+        
+        <ul role="list">
+          
+          <li>L&#x27;environnement : le point d&#x27;accès et l&#x27;identifiant qu&#x27;un déploiement fixe pour tout le monde.</li>
+          
+          <li>Le document de la configuration : ce que le projet déclare pour ses rôles.</li>
+          
+          <li>Votre choix : le fichier des surcharges de la machine, écrit par les réglages.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="in-the-window" class="blog-section">
+        <h2>Dans la fenêtre de l&#x27;agent</h2>
+        
+        <p>On atteint les réglages de la fenêtre par le menu File, puis Settings. L&#x27;onglet des agents contient les rôles de l&#x27;agent, et le fournisseur d&#x27;un rôle y figure aussi : les rôles y sont déjà configurés.</p>
+        
+        <p>Le panneau est compact à dessein. Le service tient sur une ligne - la liste apporte avec elle l&#x27;adresse et le protocole. L&#x27;adresse de la personne s&#x27;affiche quand le service ne figure pas au catalogue. Les modèles sont des puces que la personne clique. La clé a son propre champ.</p>
+        
+        <p>Le panneau demande au point d&#x27;accès quels modèles il sert : vous voyez donc ce que vous pouvez choisir avant de le choisir. Cet appel sort vers le réseau, il s&#x27;exécute donc dans un thread et la fenêtre ne se fige jamais.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/provider-settings.png" alt="L&#x27;onglet Agents and AI Provider des réglages de la fenêtre : le rôle, le service, le modèle et la clé." loading="lazy">
+          
+          <figcaption>L&#x27;onglet Agents and AI Provider des réglages de la fenêtre : le rôle, le service, le modèle et la clé.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="in-the-browser" class="blog-section">
+        <h2>Dans le navigateur</h2>
+        
+        <p>Le client du navigateur a le même panneau, dans l&#x27;onglet des agents. Il écrit la même couche, à travers le même module : les deux portes ne peuvent donc jamais diverger, un rôle aboutit toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</p>
+        
+        <p>Les libellés appartiennent au navigateur : le panneau répond avec des données et avec les clés des textes, pour que la page puisse les afficher dans la langue du lecteur.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-key" class="blog-section">
+        <h2>La clé du service</h2>
+        
+        <p>Une personne qui n&#x27;a jamais utilisé un service d&#x27;IA ne sait pas d&#x27;où vient la clé. Le panneau du guide de la clé l&#x27;explique étape par étape, pour le service affiché, et donne la page où la clé est créée.</p>
+        
+        <p>La clé du modèle n&#x27;est pas un secret du coffre-fort : c&#x27;est une valeur que vous saisissez, et elle reste dans le fichier des surcharges de votre machine. Le coffre des clés de l&#x27;application est autre chose : il contient le token de Telegram et les tokens des services avec lesquels l&#x27;agent agit, et l&#x27;agent ne lit jamais leur valeur.</p>
+        
+        
+        <ul role="list">
+          
+          <li>La clé du modèle : saisie dans le panneau des agents, conservée dans le fichier des surcharges.</li>
+          
+          <li>Les clés de l&#x27;application : saisies par le menu Tools, puis Secret keys, conservées dans le magasin chiffré.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="what-it-costs" class="blog-section">
+        <h2>Ce que le service donne gratuitement</h2>
+        
+        <p>Le service que vous choisissez décide de ce que coûte la clé. Certains donnent un palier gratuit qui continue de fonctionner. Certains donnent des crédits une fois, à la création du compte. Certains veulent un moyen de paiement avant de donner une clé.</p>
+        
+        <p>Les montants ne sont pas écrits ici exprès : ils changent, et la plupart des services ne les publient pas. Le guide de la clé dans le panneau dit la même chose pour le service affiché, vous pouvez donc la lire avant de vous inscrire.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Gemini (Google), Groq et Mistral ont un palier gratuit : la clé ne coûte rien. Les limites gratuites sont petites - quelques requêtes par minute - et suffisent pour essayer l&#x27;agent.</li>
+          
+          <li>Claude, MiniMax, Qwen et StepFun donnent des crédits gratuits à la création du compte. Le crédit est consommé une fois, et le compte doit être rechargé ensuite. Les crédits demandent souvent une vérification par téléphone ou par e-mail, et ils dépendent de la région du compte.</li>
+          
+          <li>DeepSeek accorde une allocation de jetons à un nouveau compte, mais la taille de cette allocation n&#x27;est pas promise : vérifiez la page du service avant de compter dessus.</li>
+          
+          <li>ChatGPT (OpenAI) et Kimi (Moonshot) n&#x27;ont pas d&#x27;offre gratuite : la clé demande un moyen de paiement.</li>
+          
+          <li>Ollama tourne sur votre propre machine : c&#x27;est gratuit, cela reste à vous, et cela ne demande aucune clé.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-roles" class="blog-section">
+        <h2>Les rôles et leur point d&#x27;accès</h2>
+        
+        <p>L&#x27;agent travaille avec des rôles : le développeur, le testeur, le planificateur, l&#x27;assistant et celui du full-stack. Chaque rôle peut pointer vers son propre service et son propre modèle : le modèle bon marché rédige les réponses, le modèle puissant écrit le code.</p>
+        
+        <p>Un rôle qui n&#x27;a pas de choix propre suit les couches : d&#x27;abord l&#x27;environnement, puis le document de la configuration, puis les constantes du code. Le nom de la couche qui a fourni la valeur est consigné : vous savez donc toujours d&#x27;où vient le point d&#x27;accès d&#x27;un rôle.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Quand ça ne marche pas</h2>
+        
+        
+        <ul role="list">
+          
+          <li>La liste des modèles reste vide : le point d&#x27;accès ne répond pas à l&#x27;appel, ou la clé est mauvaise. Vérifiez l&#x27;adresse et la clé.</li>
+          
+          <li>Le rôle répond avec une erreur du service : le modèle n&#x27;est pas servi par ce point d&#x27;accès. Choisissez un autre modèle parmi les puces.</li>
+          
+          <li>Le changement n&#x27;est pas vu par l&#x27;autre porte : la fenêtre et le navigateur relisent le fichier, fermez donc le panneau et rouvrez-le.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/gui-mode/">La fenêtre de l&#x27;agent : le mode bureau</a>
+          <span class="guide-related-summary">La fenêtre est l&#x27;agent lui-même : le chat à gauche, les panneaux à droite, les menus en haut. Il tourne sur votre machine, il travaille sur vos fichiers, et chaque outil qu&#x27;il appelle vous est montré au moment où il l&#x27;appelle.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/web-mode/">L&#x27;agent dans un navigateur : le mode web</a>
+          <span class="guide-related-summary">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        <ul class="footer-contact" role="list">
+          <li>Adresse: 27 Nguyen Van Trang, Quartier 1, Hô Chí Minh, Viêt Nam</li>
+          <li>E-mail: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Téléphone: +84 28 7300 1234</li>
+          <li>Heures d'ouverture: Lundi - Vendredi, 09h00 - 18h00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#how">Comment ça marche</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Entreprise">
+        <h3>Entreprise</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contactez-nous</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Devenir partenaire</a></li>
+          <li><a href="mailto:press@colorbox.dev">Presse</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

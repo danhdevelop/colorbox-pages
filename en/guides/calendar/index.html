@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Schedule the agent: the calendar - Colorbox Guides</title>
+  <meta name="description" content="The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.">
+  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/guides/calendar/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/calendar/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/calendar/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/calendar/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/calendar/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/calendar/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/calendar/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/calendar/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Schedule the agent: the calendar - Colorbox Guides">
+  <meta property="og:description" content="The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.">
+  <meta property="og:url" content="https://colorbox.dev/en/guides/calendar/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox guides - how to set the agent up">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Schedule the agent: the calendar - Colorbox Guides">
+  <meta name="twitter:description" content="The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/calendar/#webpage", "url": "https://colorbox.dev/en/guides/calendar/", "name": "Schedule the agent: the calendar - Colorbox Guides", "description": "The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/colorbox-pages/en/#features">Features</a>
+      <a href="/colorbox-pages/en/#apps">Applications</a>
+      <a href="/colorbox-pages/en/#providers">Your AI</a>
+      <a href="/colorbox-pages/en/#how">How it works</a>
+      <a href="/colorbox-pages/en/#faq">FAQ</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/calendar/" selected>English</option>
+          
+            <option value="/fr/guides/calendar/">Français</option>
+          
+            <option value="/id/guides/calendar/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/calendar/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/calendar/">简体中文</option>
+          
+            <option value="/ja/guides/calendar/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/calendar/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/calendar/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/calendar/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/calendar/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/calendar/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/calendar/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/en/guides/">Guides</a>
+      </p>
+      <h1>Schedule the agent: the calendar</h1>
+      <p class="blog-intro">The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Setup</span>
+        <span class="blog-reading">
+          5 min read
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-calendar-is">What the calendar is</a></li>
+          
+            <li><a href="#how-a-task-is-made">How a task is made</a></li>
+          
+            <li><a href="#the-states">The states of a task</a></li>
+          
+            <li><a href="#where-to-see-it">Where to see it</a></li>
+          
+            <li><a href="#the-report-of-the-morning">The report of the morning</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-calendar-is" class="blog-section">
+        <h2>What the calendar is</h2>
+        
+        <p>The calendar is a month view of the work the agent scheduled. It is a view, not a place where the work is kept: the tasks live in the store of the scheduler, and the calendar reads them and expands them into the days of the month that is shown.</p>
+        
+        <p>The window of the agent and the panel of the browser show the same month, because both use the same model of the agent. A task that repeats is written once, and every day it lands on is computed by the same code.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/calendar.png" alt="The calendar of the scheduled tasks: the month, the tasks of the day that is picked, and every task the agent is waiting for." loading="lazy">
+          
+          <figcaption>The calendar of the scheduled tasks: the month, the tasks of the day that is picked, and every task the agent is waiting for.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="how-a-task-is-made" class="blog-section">
+        <h2>How a task is made</h2>
+        
+        <p>You do not fill a form to make a task: you ask the agent for it. The agent calls the scheduler, which writes the task in the store with the moment it runs, the instruction it carries, and the way it repeats.</p>
+        
+        <p>A task that repeats follows one of five rules: it runs once, it repeats every hour, every day, every week, or every few minutes. A task that is done for ever keeps its last run, and a task that fails keeps the failure, so the calendar shows the truth of what happened.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Once: the task runs at its moment, and that is all.</li>
+          
+          <li>Hourly: the task runs again every hour.</li>
+          
+          <li>Daily: the task runs again every day.</li>
+          
+          <li>Weekly: the task runs again every week.</li>
+          
+          <li>Interval: the task runs again every few minutes.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-states" class="blog-section">
+        <h2>The states of a task</h2>
+        
+        <p>A task is always in one of five states, and the calendar writes the state next to the task, so you see at once what is still to come and what is already done.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Pending: the task waits for its moment.</li>
+          
+          <li>Running: the task was given to the agent and waits for its answer.</li>
+          
+          <li>Completed: the task is done, or its last run is done.</li>
+          
+          <li>Failed: the last delivery of the task did not work.</li>
+          
+          <li>Cancelled: the task was called off, by you or by the agent.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="where-to-see-it" class="blog-section">
+        <h2>Where to see it</h2>
+        
+        
+        <ul role="list">
+          
+          <li>In the window of the agent: the calendar button beside the chat opens the month of the tasks.</li>
+          
+          <li>In the browser: the calendar is one of the applications of the desktop of Live Mode, and it shows the same month.</li>
+          
+          <li>A task of the day that is picked can be called off from the list of the day, without asking the agent.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-report-of-the-morning" class="blog-section">
+        <h2>The report of the morning</h2>
+        
+        <p>When the machine was off, some tasks were waiting. The agent does not run them in a burst the moment it starts: it writes a summary of the tasks it missed, and you decide what to do with it.</p>
+        
+        <p>That summary is a task of its own, in the store, and it appears in the calendar like any other.</p>
+        
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>The other guides of the same subject</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/gui-mode/">The window of the agent: the desktop mode</a>
+          <span class="guide-related-summary">The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/web-mode/">The agent in a browser: the web mode</a>
+          <span class="guide-related-summary">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/telegram/">Talk to your agent from Telegram</a>
+          <span class="guide-related-summary">A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/en/guides/">&larr; Back to the guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        <ul class="footer-contact" role="list">
+          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Phone: +84 28 7300 1234</li>
+          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
+          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

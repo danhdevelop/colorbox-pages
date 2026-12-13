@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Điều agent AI thực sự biết - Blog Colorbox</title>
+  <meta name="description" content="Mô hình biết chữ, không biết tệp của bạn. Agent biết nó đã đọc gì, đã chạy gì và đã ghi lại điều gì - đó là một kiểu tri thức rất khác.">
+  <meta name="keywords" content="Agent AI, blog, kiến thức AI, chi phí agent, học AI, AI chạy cục bộ">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/blog/what-an-agent-actually-knows/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/what-an-agent-actually-knows/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/what-an-agent-actually-knows/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Điều agent AI thực sự biết - Blog Colorbox">
+  <meta property="og:description" content="Mô hình biết chữ, không biết tệp của bạn. Agent biết nó đã đọc gì, đã chạy gì và đã ghi lại điều gì - đó là một kiểu tri thức rất khác.">
+  <meta property="og:url" content="https://colorbox.dev/vi/blog/what-an-agent-actually-knows/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blog Colorbox - những ghi chú về agent AI">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Điều agent AI thực sự biết - Blog Colorbox">
+  <meta name="twitter:description" content="Mô hình biết chữ, không biết tệp của bạn. Agent biết nó đã đọc gì, đã chạy gì và đã ghi lại điều gì - đó là một kiểu tri thức rất khác.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Blog Colorbox - những ghi chú về agent AI">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/blog/what-an-agent-actually-knows/#webpage", "url": "https://colorbox.dev/vi/blog/what-an-agent-actually-knows/", "name": "Điều agent AI thực sự biết - Blog Colorbox", "description": "Mô hình biết chữ, không biết tệp của bạn. Agent biết nó đã đọc gì, đã chạy gì và đã ghi lại điều gì - đó là một kiểu tri thức rất khác.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/colorbox-pages/vi/#features">Tính năng</a>
+      <a href="/colorbox-pages/vi/#apps">Ứng dụng</a>
+      <a href="/colorbox-pages/vi/#providers">AI của bạn</a>
+      <a href="/colorbox-pages/vi/#how">Cách hoạt động</a>
+      <a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/what-an-agent-actually-knows/">English</option>
+          
+            <option value="/fr/blog/what-an-agent-actually-knows/">Français</option>
+          
+            <option value="/id/blog/what-an-agent-actually-knows/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/what-an-agent-actually-knows/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/what-an-agent-actually-knows/">简体中文</option>
+          
+            <option value="/ja/blog/what-an-agent-actually-knows/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/what-an-agent-actually-knows/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/what-an-agent-actually-knows/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/what-an-agent-actually-knows/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/what-an-agent-actually-knows/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/what-an-agent-actually-knows/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/what-an-agent-actually-knows/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/vi/blog/">Blog</a>
+      </p>
+      <h1>Điều agent AI thực sự biết</h1>
+      <p class="blog-intro">Mô hình biết chữ, không biết tệp của bạn. Agent biết nó đã đọc gì, đã chạy gì và đã ghi lại điều gì - đó là một kiểu tri thức rất khác.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Kiến thức AI</span>
+        <time datetime="2026-11-04">Tháng 11 4, 2026</time>
+        <span class="blog-reading">
+          Đọc 6 phút
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        <h2>Trên trang này</h2>
+        <ol role="list">
+          
+            <li><a href="#the-model-and-the-agent">Mô hình và agent là hai thứ khác nhau</a></li>
+          
+            <li><a href="#the-three-layers">Ba lớp tri thức, từ yếu đến mạnh</a></li>
+          
+            <li><a href="#why-the-tools-matter">Công cụ chính là nơi tri thức đến từ</a></li>
+          
+            <li><a href="#writing-things-down">Kiến thức sống sót sau phiên làm việc</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-model-and-the-agent" class="blog-section">
+        <h2>Mô hình và agent là hai thứ khác nhau</h2>
+        
+        <p>Phần lớn người gặp mô hình trước rồi gặp agent sau, và họ bất ngờ về sự khác biệt. Mô hình là một hàm rất lớn biến văn bản thành văn bản. Nó đã đọc nhiều tiếng Anh hơn bất kỳ ai, và nó có thể viết một đoạn văn nghe như do một người chưa từng mệt mỏi viết ra.</p>
+        
+        <p>Nhưng một mô hình chưa từng thấy kho mã của bạn, bảng tính của bạn hay thư mục ảnh của lần giao hàng gần nhất. Nó chưa từng chạy thứ gì. Nó chưa từng sai theo cách mà nó có thể nhận ra. Mọi thứ nó nói về công việc của bạn chỉ là phỏng đoán, nghe y hệt những phỏng đoán nó làm về mọi thứ khác.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Mô hình hoàn thành một câu. Nó không kiểm tra câu đó có đúng không.</li>
+          
+          <li>Mô hình không nhớ phiên trước của bạn trừ khi có ai đó ghi lại.</li>
+          
+          <li>Mô hình không thể biết tệp mà nó mô tả không tồn tại, vì nó chưa từng nhìn.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="the-three-layers" class="blog-section">
+        <h2>Ba lớp tri thức, từ yếu đến mạnh</h2>
+        
+        <p>Việc chia những gì một hệ thống AI biết thành ba lớp rất hữu ích, vì mỗi lớp được kiểm tra theo một cách khác nhau và hỏng theo một cách khác nhau.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Tri thức thống kê: điều mô hình tin về thế giới nói chung, học được từ văn bản. Nó rộng, nhanh và đôi khi sai thẳng mặt.</li>
+          
+          <li>Tri thức theo ngữ cảnh: điều mô hình biết về nhiệm vụ trước mặt, vì có ai đó đã đọc các tệp, chạy thử nghiệm và dán kết quả vào cuộc trò chuyện.</li>
+          
+          <li>Tri thức đã kiểm chứng: những gì chính máy đã thấy - kết quả của một bài test nó chạy, các điểm ảnh của một màn hình nó nhìn, một dòng dữ liệu nó truy vấn. Đây là lớp duy nhất có thể bị chứng minh là sai và sau đó được sửa.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="why-the-tools-matter" class="blog-section">
+        <h2>Công cụ chính là nơi tri thức đến từ</h2>
+        
+        <p>Một agent trở nên hữu ích ngay khi nó có thể hành động lên thế giới và nhìn kết quả. Đó là lý do công cụ quan trọng hơn lựa chọn mô hình: một shell, một trình soạn tệp, một trình duyệt và một công cụ cơ sở dữ liệu biến một người viết rất tự tin thành một người làm việc rất cẩn thận.</p>
+        
+        <p>Vòng lặp ngắn và đó chính là toàn bộ ý nghĩa: đọc thứ, làm thứ, nhìn xem chuyện gì đã xảy ra, rồi quyết định nó có chạy không. Một agent không nhìn thì chỉ đơn thuần là đoán, và nó đoán bằng giọng tự tin của một hệ thống tưởng là biết.</p>
+        
+        
+      </section>
+      
+      <section id="writing-things-down" class="blog-section">
+        <h2>Kiến thức sống sót sau phiên làm việc</h2>
+        
+        <p>Phiên làm việc kết thúc và cửa sổ ngữ cảnh khép lại. Mọi thứ agent học được trong đó đi theo nó, trừ khi có ai đó ghi ra bên ngoài: cách sửa, lý do, cái bẫy đã tránh được.</p>
+        
+        <p>Trí nhớ sinh ra để làm điều đó. Nó không phải một bộ não, nó là một quyển sổ - và khác biệt giữa một phiên bắt đầu từ chỗ phiên trước dừng lại và một phiên bắt đầu từ không có gì, chính là toàn bộ khác biệt giữa một công cụ và một đồng nghiệp.</p>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>Bài viết khác</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/the-real-cost-of-an-agent/">Chi phí thật của một agent AI</a>
+          <span class="muted">Chi phí</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/learning-ai-by-building-agents/">Học AI bằng cách xây agent</a>
+          <span class="muted">Học tập</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/small-models-and-real-desktops/">Mô hình nhỏ và máy tính thật</a>
+          <span class="muted">Kiến thức AI</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/vi/blog/">&larr; Quay lại blog</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        <ul class="footer-contact" role="list">
+          <li>Địa chỉ: 27 Nguyễn Văn Tráng, Quận 1, Thành phố Hồ Chí Minh, Việt Nam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Điện thoại: +84 28 7300 1234</li>
+          <li>Giờ làm việc: Thứ Hai - Thứ Sáu, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Công ty">
+        <h3>Công ty</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Liên hệ với chúng tôi</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Trở thành đối tác</a></li>
+          <li><a href="mailto:press@colorbox.dev">Báo chí</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

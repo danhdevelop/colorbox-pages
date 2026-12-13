@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Learning AI by building agents - Colorbox Blog</title>
+  <meta name="description" content="You do not learn what an agent can do by reading about it. You learn it by giving it a task that embarrasses you, and by watching exactly where it breaks.">
+  <meta name="keywords" content="AI agent, blog, AI knowledge, agent cost, learning AI, local AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/blog/learning-ai-by-building-agents/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/learning-ai-by-building-agents/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Learning AI by building agents - Colorbox Blog">
+  <meta property="og:description" content="You do not learn what an agent can do by reading about it. You learn it by giving it a task that embarrasses you, and by watching exactly where it breaks.">
+  <meta property="og:url" content="https://colorbox.dev/en/blog/learning-ai-by-building-agents/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox blog - notes about AI agents">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Learning AI by building agents - Colorbox Blog">
+  <meta name="twitter:description" content="You do not learn what an agent can do by reading about it. You learn it by giving it a task that embarrasses you, and by watching exactly where it breaks.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox blog - notes about AI agents">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/blog/learning-ai-by-building-agents/#webpage", "url": "https://colorbox.dev/en/blog/learning-ai-by-building-agents/", "name": "Learning AI by building agents - Colorbox Blog", "description": "You do not learn what an agent can do by reading about it. You learn it by giving it a task that embarrasses you, and by watching exactly where it breaks.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/colorbox-pages/en/#features">Features</a>
+      <a href="/colorbox-pages/en/#apps">Applications</a>
+      <a href="/colorbox-pages/en/#providers">Your AI</a>
+      <a href="/colorbox-pages/en/#how">How it works</a>
+      <a href="/colorbox-pages/en/#faq">FAQ</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/learning-ai-by-building-agents/" selected>English</option>
+          
+            <option value="/fr/blog/learning-ai-by-building-agents/">Français</option>
+          
+            <option value="/id/blog/learning-ai-by-building-agents/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/learning-ai-by-building-agents/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/learning-ai-by-building-agents/">简体中文</option>
+          
+            <option value="/ja/blog/learning-ai-by-building-agents/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/learning-ai-by-building-agents/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/learning-ai-by-building-agents/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/learning-ai-by-building-agents/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/learning-ai-by-building-agents/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/learning-ai-by-building-agents/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/learning-ai-by-building-agents/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/en/blog/">Blog</a>
+      </p>
+      <h1>Learning AI by building agents</h1>
+      <p class="blog-intro">You do not learn what an agent can do by reading about it. You learn it by giving it a task that embarrasses you, and by watching exactly where it breaks.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Learning</span>
+        <time datetime="2026-10-21">October 21, 2026</time>
+        <span class="blog-reading">
+          6 min read
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol role="list">
+          
+            <li><a href="#the-problem-with-reading">The problem with reading about AI</a></li>
+          
+            <li><a href="#start-small">Start with a task that is too small to matter</a></li>
+          
+            <li><a href="#the-four-lessons">The four lessons almost everybody learns</a></li>
+          
+            <li><a href="#teams">Then let the agents work on each other</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-problem-with-reading" class="blog-section">
+        <h2>The problem with reading about AI</h2>
+        
+        <p>Most explanations of what a model can do are written by people who read the paper and by people who sell the product. Both have a reason to make it sound smoother than it is.</p>
+        
+        <p>The fastest way to an honest picture is not a better book. It is a small task, an agent, and the patience to watch it fail in a way you did not expect.</p>
+        
+        
+      </section>
+      
+      <section id="start-small" class="blog-section">
+        <h2>Start with a task that is too small to matter</h2>
+        
+        <p>The first agent you build should be boring: rename these forty files, pull the totals out of this spreadsheet, find every place in this repository that calls an API we retired. Small tasks teach the same lessons as large ones, and they teach them before you have to pay for the lesson.</p>
+        
+        <p>Watch what the agent does between the steps. Where does it read more than it needs? Where does it write a file instead of asking a question? Where does it assume something that the folder in front of it would have told it?</p>
+        
+        
+        <ul role="list">
+          
+          <li>Ask it to do the task. Then ask it to do it again.</li>
+          
+          <li>Keep the failures. They are the curriculum.</li>
+          
+          <li>Write down the rule you had to say out loud.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="the-four-lessons" class="blog-section">
+        <h2>The four lessons almost everybody learns</h2>
+        
+        <p>After a dozen tasks, the same four lessons keep arriving. They are worth knowing in advance, because they change the way you write the task.</p>
+        
+        
+        <ul role="list">
+          
+          <li>The agent is only as good as the context it is given. Give it the real error, the real file, the real name - not a description of them.</li>
+          
+          <li>Verification beats instruction. An agent that can run the test will fix more than an agent that has been told the test exists.</li>
+          
+          <li>Ambiguity is expensive. Two sentences of clear scope save more tokens than any clever prompt.</li>
+          
+          <li>The agent gets better at the parts of the work that repeat. The second time you do a task, the agent should not need you at all.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="teams" class="blog-section">
+        <h2>Then let the agents work on each other</h2>
+        
+        <p>Once one agent is reliable, the next step is a team: a planner that breaks the work down, a developer that does it, a tester that tries to prove it wrong.</p>
+        
+        <p>This is where learning gets real, because the criticism is written by someone who does not want to be polite. Handing a result to another agent is the cheapest review you will ever get.</p>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>Other posts</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/en/blog/what-an-agent-actually-knows/">What an AI agent actually knows</a>
+          <span class="muted">AI knowledge</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/en/blog/the-real-cost-of-an-agent/">The real cost of an AI agent</a>
+          <span class="muted">Cost</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/en/blog/small-models-and-real-desktops/">Small models and real desktops</a>
+          <span class="muted">AI knowledge</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/en/blog/">&larr; Back to the blog</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        <ul class="footer-contact" role="list">
+          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Phone: +84 28 7300 1234</li>
+          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
+          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

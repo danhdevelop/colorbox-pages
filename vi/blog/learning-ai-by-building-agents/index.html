@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Học AI bằng cách xây agent - Blog Colorbox</title>
+  <meta name="description" content="Bạn không thể hiểu agent làm được gì chỉ bằng cách đọc về nó. Bạn hiểu nó khi giao cho nó một nhiệm vụ khiến bạn xấu hổ, và nhìn kỹ xem nó hỏng ở đâu.">
+  <meta name="keywords" content="Agent AI, blog, kiến thức AI, chi phí agent, học AI, AI chạy cục bộ">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/blog/learning-ai-by-building-agents/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/learning-ai-by-building-agents/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/learning-ai-by-building-agents/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Học AI bằng cách xây agent - Blog Colorbox">
+  <meta property="og:description" content="Bạn không thể hiểu agent làm được gì chỉ bằng cách đọc về nó. Bạn hiểu nó khi giao cho nó một nhiệm vụ khiến bạn xấu hổ, và nhìn kỹ xem nó hỏng ở đâu.">
+  <meta property="og:url" content="https://colorbox.dev/vi/blog/learning-ai-by-building-agents/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blog Colorbox - những ghi chú về agent AI">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Học AI bằng cách xây agent - Blog Colorbox">
+  <meta name="twitter:description" content="Bạn không thể hiểu agent làm được gì chỉ bằng cách đọc về nó. Bạn hiểu nó khi giao cho nó một nhiệm vụ khiến bạn xấu hổ, và nhìn kỹ xem nó hỏng ở đâu.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Blog Colorbox - những ghi chú về agent AI">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/blog/learning-ai-by-building-agents/#webpage", "url": "https://colorbox.dev/vi/blog/learning-ai-by-building-agents/", "name": "Học AI bằng cách xây agent - Blog Colorbox", "description": "Bạn không thể hiểu agent làm được gì chỉ bằng cách đọc về nó. Bạn hiểu nó khi giao cho nó một nhiệm vụ khiến bạn xấu hổ, và nhìn kỹ xem nó hỏng ở đâu.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/colorbox-pages/vi/#features">Tính năng</a>
+      <a href="/colorbox-pages/vi/#apps">Ứng dụng</a>
+      <a href="/colorbox-pages/vi/#providers">AI của bạn</a>
+      <a href="/colorbox-pages/vi/#how">Cách hoạt động</a>
+      <a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/learning-ai-by-building-agents/">English</option>
+          
+            <option value="/fr/blog/learning-ai-by-building-agents/">Français</option>
+          
+            <option value="/id/blog/learning-ai-by-building-agents/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/learning-ai-by-building-agents/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/learning-ai-by-building-agents/">简体中文</option>
+          
+            <option value="/ja/blog/learning-ai-by-building-agents/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/learning-ai-by-building-agents/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/learning-ai-by-building-agents/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/learning-ai-by-building-agents/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/learning-ai-by-building-agents/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/learning-ai-by-building-agents/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/learning-ai-by-building-agents/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/vi/blog/">Blog</a>
+      </p>
+      <h1>Học AI bằng cách xây agent</h1>
+      <p class="blog-intro">Bạn không thể hiểu agent làm được gì chỉ bằng cách đọc về nó. Bạn hiểu nó khi giao cho nó một nhiệm vụ khiến bạn xấu hổ, và nhìn kỹ xem nó hỏng ở đâu.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Học tập</span>
+        <time datetime="2026-10-21">Tháng 10 21, 2026</time>
+        <span class="blog-reading">
+          Đọc 6 phút
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        <h2>Trên trang này</h2>
+        <ol role="list">
+          
+            <li><a href="#the-problem-with-reading">Vấn đề của việc đọc về AI</a></li>
+          
+            <li><a href="#start-small">Bắt đầu với một việc nhỏ đến mức vô nghĩa</a></li>
+          
+            <li><a href="#the-four-lessons">Bốn bài học gần như ai cũng gặp</a></li>
+          
+            <li><a href="#teams">Rồi hãy để các agent làm việc cho nhau</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-problem-with-reading" class="blog-section">
+        <h2>Vấn đề của việc đọc về AI</h2>
+        
+        <p>Phần lớn những lời giải thích về khả năng của một mô hình được viết bởi người đọc bài báo, hoặc bởi người bán sản phẩm. Cả hai đều có lý do để làm nó nghe mượt hơn thực tế.</p>
+        
+        <p>Cách nhanh nhất để có một hình dung trung thực không phải là một cuốn sách hay hơn. Đó là một nhiệm vụ nhỏ, một agent, và sự kiên nhẫn để xem nó hỏng theo cách bạn không ngờ tới.</p>
+        
+        
+      </section>
+      
+      <section id="start-small" class="blog-section">
+        <h2>Bắt đầu với một việc nhỏ đến mức vô nghĩa</h2>
+        
+        <p>Agent đầu tiên bạn dựng nên nhàm chán: đổi tên bốn mươi tệp này, lấy tổng số từ bảng tính này, tìm mọi chỗ trong kho mã này gọi một API đã bị loại bỏ. Những nhiệm vụ nhỏ dạy cùng bài học với những nhiệm vụ lớn, và chúng dạy trước khi bạn phải trả tiền cho bài học.</p>
+        
+        <p>Hãy nhìn xem agent làm gì giữa các bước. Nó đọc nhiều hơn cần thiết ở đâu? Nó ghi một tệp thay vì đặt câu hỏi ở đâu? Nó giả định điều gì mà thư mục trước mặt đã có thể nói cho nó?</p>
+        
+        
+        <ul role="list">
+          
+          <li>Bảo nó làm nhiệm vụ. Rồi bảo nó làm lại nhiệm vụ đó.</li>
+          
+          <li>Giữ lại những lần thất bại. Chúng là chương trình học.</li>
+          
+          <li>Ghi lại quy tắc mà bạn đã phải nói thành lời.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="the-four-lessons" class="blog-section">
+        <h2>Bốn bài học gần như ai cũng gặp</h2>
+        
+        <p>Sau mười mấy nhiệm vụ, cùng bốn bài học ấy cứ xuất hiện. Biết trước chúng là đáng giá, vì chúng thay đổi cách bạn viết nhiệm vụ.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Agent chỉ tốt bằng ngữ cảnh mà nó được đưa. Hãy đưa cho nó lỗi thật, tệp thật, tên thật - chứ không phải mô tả của chúng.</li>
+          
+          <li>Kiểm chứng thắng chỉ dẫn. Một agent có thể chạy test sẽ sửa được nhiều hơn một agent được bảo rằng test tồn tại.</li>
+          
+          <li>Mơ hồ là điều đắt giá. Hai câu nói rõ phạm vi tiết kiệm được nhiều token hơn bất kỳ câu lệnh nào hayo.</li>
+          
+          <li>Agent giỏi hơn ở những phần công việc lặp lại. Lần thứ hai bạn làm một nhiệm vụ, agent không nên cần bạn nữa.</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="teams" class="blog-section">
+        <h2>Rồi hãy để các agent làm việc cho nhau</h2>
+        
+        <p>Khi một agent đã đáng tin, bước tiếp theo là một đội: một người lập kế hoạch chia nhỏ công việc, một người thực hiện, một người kiểm thử cố chứng minh nó sai.</p>
+        
+        <p>Đây là chỗ học trở nên thật, bởi lời phê bình được viết bởi một người không muốn nói lịch sự. Giao kết quả cho một agent khác là cách review rẻ nhất mà bạn sẽ có.</p>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>Bài viết khác</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/what-an-agent-actually-knows/">Điều agent AI thực sự biết</a>
+          <span class="muted">Kiến thức AI</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/the-real-cost-of-an-agent/">Chi phí thật của một agent AI</a>
+          <span class="muted">Chi phí</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/blog/small-models-and-real-desktops/">Mô hình nhỏ và máy tính thật</a>
+          <span class="muted">Kiến thức AI</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/vi/blog/">&larr; Quay lại blog</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        <ul class="footer-contact" role="list">
+          <li>Địa chỉ: 27 Nguyễn Văn Tráng, Quận 1, Thành phố Hồ Chí Minh, Việt Nam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Điện thoại: +84 28 7300 1234</li>
+          <li>Giờ làm việc: Thứ Hai - Thứ Sáu, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Công ty">
+        <h3>Công ty</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Liên hệ với chúng tôi</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Trở thành đối tác</a></li>
+          <li><a href="mailto:press@colorbox.dev">Báo chí</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

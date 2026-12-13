@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Publish the desktop of Live Mode on your own domain - Colorbox Guides</title>
+  <meta name="description" content="The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.">
+  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Publish the desktop of Live Mode on your own domain - Colorbox Guides">
+  <meta property="og:description" content="The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.">
+  <meta property="og:url" content="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox guides - how to set the agent up">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Publish the desktop of Live Mode on your own domain - Colorbox Guides">
+  <meta name="twitter:description" content="The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/", "name": "Publish the desktop of Live Mode on your own domain - Colorbox Guides", "description": "The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/colorbox-pages/en/#features">Features</a>
+      <a href="/colorbox-pages/en/#apps">Applications</a>
+      <a href="/colorbox-pages/en/#providers">Your AI</a>
+      <a href="/colorbox-pages/en/#how">How it works</a>
+      <a href="/colorbox-pages/en/#faq">FAQ</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/custom-domain-cloudflare-tunnel/" selected>English</option>
+          
+            <option value="/fr/guides/custom-domain-cloudflare-tunnel/">Français</option>
+          
+            <option value="/id/guides/custom-domain-cloudflare-tunnel/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/custom-domain-cloudflare-tunnel/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/custom-domain-cloudflare-tunnel/">简体中文</option>
+          
+            <option value="/ja/guides/custom-domain-cloudflare-tunnel/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/custom-domain-cloudflare-tunnel/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/custom-domain-cloudflare-tunnel/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/custom-domain-cloudflare-tunnel/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/custom-domain-cloudflare-tunnel/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/custom-domain-cloudflare-tunnel/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/custom-domain-cloudflare-tunnel/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/en/guides/">Guides</a>
+      </p>
+      <h1>Publish the desktop of Live Mode on your own domain</h1>
+      <p class="blog-intro">The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Live Mode</span>
+        <span class="blog-reading">
+          8 min read
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol role="list">
+          
+            <li><a href="#what-a-custom-domain-gives-you">What a custom domain gives you</a></li>
+          
+            <li><a href="#before-you-start">Before you start</a></li>
+          
+            <li><a href="#the-two-ways">Two ways to make the tunnel</a></li>
+          
+            <li><a href="#with-the-dashboard">With the dashboard of Cloudflare</a></li>
+          
+            <li><a href="#with-the-command-line">With the command line</a></li>
+          
+            <li><a href="#fill-the-dialog">Fill the Tunnel Settings dialog</a></li>
+          
+            <li><a href="#publish-and-check">Publish the desktop and check it</a></li>
+          
+            <li><a href="#when-it-does-not-work">When it does not work</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-a-custom-domain-gives-you" class="blog-section">
+        <h2>What a custom domain gives you</h2>
+        
+        <p>The desktop of Live Mode is published on the internet by a tunnel of Cloudflare. The quickest way to do it is a quick tunnel: it gives the desktop an address like something.trycloudflare.com, and it asks for nothing at all.</p>
+        
+        <p>That address is good enough to show the desktop to somebody for an afternoon. It has two limits. It changes every time the tunnel starts, because it is a new tunnel every time. And it says nothing about who you are: the address belongs to Cloudflare, not to you.</p>
+        
+        <p>A named tunnel with a domain of your own gives the desktop an address like ws.example.com. That address is yours, it stays the same when the machine is restarted, and it is the one you can put in a bookmark or in a message to somebody.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="before-you-start" class="blog-section">
+        <h2>Before you start</h2>
+        
+        <p>A custom domain needs three things. A domain you own, whose nameservers are the ones of Cloudflare - otherwise Cloudflare cannot route the address for you. The desktop of Live Mode, running on the machine that will carry the tunnel. And the Tunnel Settings dialog of the application, which is where the address and the secret of the tunnel are written down.</p>
+        
+        
+        <ul role="list">
+          
+          <li>A domain whose nameservers are the ones of Cloudflare. The zone is shown in the dashboard of Cloudflare, under the domain it holds.</li>
+          
+          <li>The desktop of Live Mode, running on the machine that will publish it.</li>
+          
+          <li>The Tunnel Settings dialog of the application, found in the Live Mode panel.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-two-ways" class="blog-section">
+        <h2>Two ways to make the tunnel</h2>
+        
+        <p>A named tunnel is run with a secret: a token that the dashboard of Cloudflare hands out, or the file of the credentials that comes with the tunnel. Both ways end at the same place - the same dialog, the same address - and they differ only in where the tunnel is made.</p>
+        
+        <p>The dashboard way is the shorter one, and it is the way to take if you have never made a tunnel before. The command line way is the one to take if you already run cloudflared on your machines, because it keeps every tunnel of your account in one place.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="with-the-dashboard" class="blog-section">
+        <h2>With the dashboard of Cloudflare</h2>
+        
+        
+        <ul role="list">
+          
+          <li>On the dashboard of Cloudflare, open Networks &gt; Tunnels and make a tunnel. Give it the name you want to see in the dialog - the name is only a label, but it is easier to recognise later.</li>
+          
+          <li>Cloudflare then asks for the system of this machine and shows one long command. The long text at the end of that command is the token of the tunnel. Copy it: it is the secret that runs the tunnel, and the dialog asks for it.</li>
+          
+          <li>On the page of the tunnel, add a published application. The hostname is the address of the desktop you have chosen - example.com or ws.example.com - and the service is the local address of the desktop, for example http://localhost:8765. The port is the one that the Live Mode panel shows.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="with-the-command-line" class="blog-section">
+        <h2>With the command line</h2>
+        
+        <p>On a machine that has cloudflared, the login is asked once. It gives the certificate cert.pem, which lets the command line manage the tunnels of the account.</p>
+        
+        
+        <ul role="list">
+          
+          <li>The file of the credentials is written in the folder .cloudflared of your home. It is the file the dialog asks for when you choose the way of the credentials.</li>
+          
+          <li>The route dns command is what points the domain of your account at the tunnel. The address it takes is the same hostname that you give to the dialog.</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>cloudflared tunnel login
+cloudflared tunnel create ai-agent
+cloudflared tunnel route dns ai-agent ws.example.com
+</code></pre>
+        
+        
+      </section>
+      
+      <section id="fill-the-dialog" class="blog-section">
+        <h2>Fill the Tunnel Settings dialog</h2>
+        
+        <p>In the Tunnel Settings dialog, choose the custom domain and write the address of the desktop in the field of the address: example.com for the root of your domain, or ws.example.com for a name in front of it. The name of the tunnel is the one you gave it on the dashboard or in the command line.</p>
+        
+        <p>Then give the secret to the dialog: the token you copied, or the file of the credentials. A token that is typed is saved in a file that only you can read, and the dialog never shows it again.</p>
+        
+        
+        <ul role="list">
+          
+          <li>The address of the desktop: example.com for the root of your domain, or ws.example.com for a name in front of it.</li>
+          
+          <li>The name of the tunnel: ai-agent, for example.</li>
+          
+          <li>The token, or the file of the credentials of the tunnel.</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/tunnel-settings.png" alt="The Tunnel Settings dialog of the window, with the custom domain chosen." loading="lazy">
+          
+          <figcaption>The Tunnel Settings dialog of the window, with the custom domain chosen.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="publish-and-check" class="blog-section">
+        <h2>Publish the desktop and check it</h2>
+        
+        <p>Save the dialog and publish the desktop again. The address that was running does not change: a tunnel that is up keeps the address it was given. The new address is used the next time the desktop is published.</p>
+        
+        <p>Then open the address of your domain in a browser. If the desktop answers there, the tunnel is right. If the address says that nothing is listening, the route is missing: the published application of the dashboard, or the route dns command.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>When it does not work</h2>
+        
+        <p>Most of the time, the address does not answer because one of three things is missing. The route is not on the dashboard, so nothing points at the tunnel. The secret is wrong, so the tunnel never starts. Or the port of the service is not the port the desktop listens on.</p>
+        
+        
+        <ul role="list">
+          
+          <li>The address stays empty: the route is missing. Add the published application on the dashboard, or run the route dns command again.</li>
+          
+          <li>The tunnel does not start: the token is wrong or expired. Copy it again from the dashboard, or choose the file of the credentials instead.</li>
+          
+          <li>The page answers with an error of the service: the port is not the one of the desktop. Take the port from the Live Mode panel.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>The other guides of the same subject</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/en/guides/web-desktop-cloudflare/">Publish the web desktop with a tunnel of Cloudflare</a>
+          <span class="guide-related-summary">The desktop of Live Mode is served on your machine and published by a tunnel of Cloudflare. This guide explains the chain of the pieces - the server, the tunnel, the address and the token - and the two kinds of tunnel you can use.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/en/guides/">&larr; Back to the guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        <ul class="footer-contact" role="list">
+          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Phone: +84 28 7300 1234</li>
+          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
+          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

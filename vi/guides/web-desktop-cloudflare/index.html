@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Công khai bàn làm việc web bằng một tunnel của Cloudflare - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.">
+  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Công khai bàn làm việc web bằng một tunnel của Cloudflare - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.">
+  <meta property="og:url" content="https://colorbox.dev/vi/guides/web-desktop-cloudflare/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Công khai bàn làm việc web bằng một tunnel của Cloudflare - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/vi/guides/web-desktop-cloudflare/", "name": "Công khai bàn làm việc web bằng một tunnel của Cloudflare - Hướng dẫn Colorbox", "description": "Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/colorbox-pages/vi/#features">Tính năng</a>
+      <a href="/colorbox-pages/vi/#apps">Ứng dụng</a>
+      <a href="/colorbox-pages/vi/#providers">AI của bạn</a>
+      <a href="/colorbox-pages/vi/#how">Cách hoạt động</a>
+      <a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/web-desktop-cloudflare/">English</option>
+          
+            <option value="/fr/guides/web-desktop-cloudflare/">Français</option>
+          
+            <option value="/id/guides/web-desktop-cloudflare/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/web-desktop-cloudflare/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/web-desktop-cloudflare/">简体中文</option>
+          
+            <option value="/ja/guides/web-desktop-cloudflare/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/web-desktop-cloudflare/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/web-desktop-cloudflare/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/web-desktop-cloudflare/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/web-desktop-cloudflare/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/web-desktop-cloudflare/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/web-desktop-cloudflare/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      </p>
+      <h1>Công khai bàn làm việc web bằng một tunnel của Cloudflare</h1>
+      <p class="blog-intro">Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Live Mode</span>
+        <span class="blog-reading">
+          Đọc 6 phút
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        <h2>Trên trang này</h2>
+        <ol role="list">
+          
+            <li><a href="#the-chain">Chuỗi của các mảnh</a></li>
+          
+            <li><a href="#the-quick-tunnel">Tunnel nhanh</a></li>
+          
+            <li><a href="#the-named-tunnel">Tunnel có tên</a></li>
+          
+            <li><a href="#the-port">Cổng của dịch vụ</a></li>
+          
+            <li><a href="#when-it-does-not-work">Khi không hoạt động</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-chain" class="blog-section">
+        <h2>Chuỗi của các mảnh</h2>
+        
+        <p>Bốn mảnh làm cho bàn làm việc Live Mode tới được từ mọi nơi: máy chủ phục vụ trang và cuộc trò chuyện, tunnel công khai nó, địa chỉ mà tunnel trả lời, và token mở bàn làm việc.</p>
+        
+        <p>Máy chủ nằm trên máy bạn và lắng nghe ở một cổng. Tunnel là con đường giữa máy bạn và internet: nó đi ra khỏi tunnel với một địa chỉ của Cloudflare rồi đi vào máy bạn ở cổng của dịch vụ. Token là chìa khóa của cánh cửa: không có nó, địa chỉ chẳng hiện gì.</p>
+        
+        <p>Không mảnh nào trong đó cần tới tên miền riêng của bạn. Tunnel nhanh cho một địa chỉ của Cloudflare miễn phí, và thế là đủ để đưa bàn làm việc cho một người khác.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Máy chủ: cổng mà máy bạn lắng nghe.</li>
+          
+          <li>Tunnel: con đường từ internet về cổng đó.</li>
+          
+          <li>Địa chỉ: cái tên mà tunnel trả lời.</li>
+          
+          <li>Token: chìa khóa mở bàn làm việc.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-quick-tunnel" class="blog-section">
+        <h2>Tunnel nhanh</h2>
+        
+        <p>Tunnel nhanh là con đường ngắn nhất để công khai bàn làm việc. Menu Bàn làm việc web, rồi Tunnel, rồi Công khai bàn làm việc, sẽ khởi động nó, và cửa sổ ghi địa chỉ nhận được vào thông tin kết nối.</p>
+        
+        <p>Địa chỉ có dạng giống something.trycloudflare.com. Cloudflare đưa ra nó, nó không cần tài khoản cũng không cần tên miền. Nó có một điểm yếu duy nhất: mỗi lần là một tunnel mới, nên địa chỉ đổi mỗi lần bàn làm việc được công khai.</p>
+        
+        <p>Trình quản lý tunnel là một phần của ứng dụng: nó mang theo công cụ của Cloudflare, nên không có gì phải cài. Nó đọc cổng của dịch vụ từ môi trường, nên tunnel luôn trỏ tới đúng cổng mà bàn làm việc thật sự lắng nghe.</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/tunnel-settings.png" alt="Hộp thoại Tunnel Settings: loại tunnel, địa chỉ của bàn làm việc và bí mật của tunnel." loading="lazy">
+          
+          <figcaption>Hộp thoại Tunnel Settings: loại tunnel, địa chỉ của bàn làm việc và bí mật của tunnel.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-named-tunnel" class="blog-section">
+        <h2>Tunnel có tên</h2>
+        
+        <p>Tunnel có tên thuộc về tài khoản Cloudflare của bạn. Nó được chạy bằng một bí mật - một token, hoặc tệp thông tin xác thực của tunnel - và nó có thể mang theo tên miền riêng của bạn.</p>
+        
+        <p>Việc cài đặt tunnel có tên trên tên miền riêng của bạn là một hướng dẫn riêng, với các bước trên bảng điều khiển của Cloudflare và các bước trên dòng lệnh.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Tunnel nhanh: một địa chỉ của Cloudflare, miễn phí, và một địa chỉ mới mỗi lần.</li>
+          
+          <li>Tunnel có tên: địa chỉ riêng của bạn, luôn giống nhau, và tên miền riêng của bạn.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-port" class="blog-section">
+        <h2>Cổng của dịch vụ</h2>
+        
+        <p>Ứng dụng đã công khai của tunnel phải trỏ tới địa chỉ cục bộ của bàn làm việc, và địa chỉ đó mang theo một cổng. Cổng đó là cổng mà khung Live Mode hiện ra, và thường là 8765.</p>
+        
+        <p>Cổng sai là lý do phổ biến nhất của một trang trả lời bằng lỗi của dịch vụ: tunnel đã lên, đường đã mở, nhưng cánh cửa nó dẫn tới không phải cánh cửa của bàn làm việc.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Khi không hoạt động</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Địa chỉ không trả lời gì cả: tunnel chưa chạy, hoặc route của tên miền còn thiếu trên bảng điều khiển của Cloudflare.</li>
+          
+          <li>Tunnel không khởi động: token sai hoặc đã hết hạn. Hãy sao chép lại, hoặc chọn tệp thông tin xác thực thay thế.</li>
+          
+          <li>Địa chỉ trả lời bằng lỗi của dịch vụ: cổng của ứng dụng đã công khai không phải cổng của bàn làm việc.</li>
+          
+          <li>Bàn làm việc mở ra nhưng lại đòi token: token đã mở nó không phải token của bản chạy này.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Những hướng dẫn khác cùng chủ đề</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/vi/guides/custom-domain-cloudflare-tunnel/">Xuất bản bàn làm việc của Live Mode trên tên miền của bạn</a>
+          <span class="guide-related-summary">Bàn làm việc của Live Mode được xuất bản bằng một tunnel của Cloudflare. Một tunnel nhanh cho bạn một địa chỉ ngẫu nhiên, và địa chỉ đó chết cùng tunnel. Hướng dẫn này cho bạn biết cách đưa cho bàn làm việc một địa chỉ của riêng mình - một địa chỉ sống sót qua việc khởi động lại máy.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/vi/guides/web-mode/">Agent trong trình duyệt: chế độ web</a>
+          <span class="guide-related-summary">Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        <ul class="footer-contact" role="list">
+          <li>Địa chỉ: 27 Nguyễn Văn Tráng, Quận 1, Thành phố Hồ Chí Minh, Việt Nam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Điện thoại: +84 28 7300 1234</li>
+          <li>Giờ làm việc: Thứ Hai - Thứ Sáu, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Công ty">
+        <h3>Công ty</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Liên hệ với chúng tôi</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Trở thành đối tác</a></li>
+          <li><a href="mailto:press@colorbox.dev">Báo chí</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

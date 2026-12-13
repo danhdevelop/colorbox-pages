@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>AI 智能体的真实成本 - Colorbox 博客</title>
+  <meta name="description" content="token 的价格只是账单的一半。另一半是智能体反复做的工作、它一路带上的上下文，以及没人复核时它犯下的错误。">
+  <meta name="keywords" content="AI 智能体,博客,AI 知识,智能体成本,学习 AI,本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/blog/the-real-cost-of-an-agent/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/blog/the-real-cost-of-an-agent/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/blog/the-real-cost-of-an-agent/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="AI 智能体的真实成本 - Colorbox 博客">
+  <meta property="og:description" content="token 的价格只是账单的一半。另一半是智能体反复做的工作、它一路带上的上下文，以及没人复核时它犯下的错误。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/blog/the-real-cost-of-an-agent/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 博客 —— 关于 AI 智能体的笔记">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 智能体的真实成本 - Colorbox 博客">
+  <meta name="twitter:description" content="token 的价格只是账单的一半。另一半是智能体反复做的工作、它一路带上的上下文，以及没人复核时它犯下的错误。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 博客 —— 关于 AI 智能体的笔记">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/blog/the-real-cost-of-an-agent/#webpage", "url": "https://colorbox.dev/zh-hans/blog/the-real-cost-of-an-agent/", "name": "AI 智能体的真实成本 - Colorbox 博客", "description": "token 的价格只是账单的一半。另一半是智能体反复做的工作、它一路带上的上下文，以及没人复核时它犯下的错误。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/#features">功能</a>
+      <a href="/colorbox-pages/zh-hans/#apps">应用</a>
+      <a href="/colorbox-pages/zh-hans/#providers">你的 AI</a>
+      <a href="/colorbox-pages/zh-hans/#how">工作方式</a>
+      <a href="/colorbox-pages/zh-hans/#faq">常见问题</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/blog/the-real-cost-of-an-agent/">English</option>
+          
+            <option value="/fr/blog/the-real-cost-of-an-agent/">Français</option>
+          
+            <option value="/id/blog/the-real-cost-of-an-agent/">Bahasa Indonesia</option>
+          
+            <option value="/vi/blog/the-real-cost-of-an-agent/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/blog/the-real-cost-of-an-agent/" selected>简体中文</option>
+          
+            <option value="/ja/blog/the-real-cost-of-an-agent/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/blog/the-real-cost-of-an-agent/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/blog/the-real-cost-of-an-agent/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/blog/the-real-cost-of-an-agent/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/blog/the-real-cost-of-an-agent/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/blog/the-real-cost-of-an-agent/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/blog/the-real-cost-of-an-agent/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+      </p>
+      <h1>AI 智能体的真实成本</h1>
+      <p class="blog-intro">token 的价格只是账单的一半。另一半是智能体反复做的工作、它一路带上的上下文，以及没人复核时它犯下的错误。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">成本</span>
+        <time datetime="2026-10-28">十月 28, 2026</time>
+        <span class="blog-reading">
+          阅读需 7 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#the-price-you-see">你看到的价钱只是小头</a></li>
+          
+            <li><a href="#the-real-costs">没人写进账单的四笔成本</a></li>
+          
+            <li><a href="#small-models">小模型，以及它们擅长的活</a></li>
+          
+            <li><a href="#making-it-cheaper">让智能体更便宜的四个办法</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-price-you-see" class="blog-section">
+        <h2>你看到的价钱只是小头</h2>
+        
+        <p>每一份模型价目表都在谈 token，而那些数字小到很容易被忘掉：每一千词几分之一美分，一个长回答几美分。人们很容易由此断定智能体几乎是免费的。</p>
+        
+        <p>这个念头是错的，因为账单不是用词量来量的，而是用工来量：智能体被调用了多少次，它在能动手之前必须读多少东西，以及它做过的事情里有多少必须扔掉重做。</p>
+        
+        
+      </section>
+      
+      <section id="the-real-costs" class="blog-section">
+        <h2>没人写进账单的四笔成本</h2>
+        
+        <p>在我们与智能体一起做的工作里，账单由四部分组成，其中只有第一部分是每个 token 的价钱。</p>
+        
+        
+        <ul role="list">
+          
+          <li>上下文：智能体带进这次调用的所有东西。漫长的历史、大文件、冗长的工具说明，每一轮都要重新付一遍钱，哪怕里面早已没有有用的东西。</li>
+          
+          <li>重试：同一件活的第二、第三、第四次尝试。一件要四次调用才做完的活，代价是一次调用就能做完的四倍。</li>
+          
+          <li>副作用：跑过的命令、加载过的页面、花了四分钟的测试套件。跟它所驱动的机器相比，模型很便宜。</li>
+          
+          <li>复核：人用来读结果、并决定是否相信它的时间。这通常是所有成本里最大的一笔，也是唯一不出现在任何账单上的一笔。</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="small-models" class="blog-section">
+        <h2>小模型，以及它们擅长的活</h2>
+        
+        <p>智能体循环里的活计大多不是写文章，而是读一段调用栈、拿一个名字去比对一张清单、填写一张表单、或者在四个文件里挑出对的那一个。这些都是小活，小模型干得又快又好。</p>
+        
+        <p>跑在你自己机器上的本地模型，每个 token 不花你一分钱，它从不把你的代码发给任何人，而且能在几分之一秒内回答——当智能体每分钟调用二十次时，这比听上去更重要。</p>
+        
+        
+        <ul role="list">
+          
+          <li>小步子用小模型。</li>
+          
+          <li>答案错不起的地方用大模型。</li>
+          
+          <li>同一份上下文，绝不付两次钱。</li>
+          
+        </ul>
+        
+      </section>
+      
+      <section id="making-it-cheaper" class="blog-section">
+        <h2>让智能体更便宜的四个办法</h2>
+        
+        <p>这些都不是花招，而是一台整天对着电脑说话的机器该有的日常卫生。</p>
+        
+        
+        <ul role="list">
+          
+          <li>给智能体一个记住的办法：一个让它写下所学之物的文件，而不是一份不断膨胀直到被截断的上下文。</li>
+          
+          <li>压缩上下文：把历史最老那部分的摘要发过去，而不是那部分本身。</li>
+          
+          <li>把错误给智能体看，而不是描述错误。二十行真实的调用栈，胜过一段解释。</li>
+          
+          <li>让智能体自己验证它的工作。一秒钟就跑完的测试，比一页自我评价更有价值。</li>
+          
+        </ul>
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="blog-related">
+      <h2>其他文章</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/blog/what-an-agent-actually-knows/">AI 智能体究竟知道什么</a>
+          <span class="muted">AI 知识</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/blog/learning-ai-by-building-agents/">用搭建智能体来学习 AI</a>
+          <span class="muted">学习</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/blog/small-models-and-real-desktops/">小模型与真实的桌面</a>
+          <span class="muted">AI 知识</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/blog/">&larr; 返回博客</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        <ul class="footer-contact" role="list">
+          <li>地址: 27 Nguyen Van Trang, 第1郡, 胡志明市, 越南</li>
+          <li>电子邮箱: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>电话: +84 28 7300 1234</li>
+          <li>工作时间: 星期一 - 星期五, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">应用</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#how">工作方式</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="公司">
+        <h3>公司</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">联系我们</a></li>
+          <li><a href="mailto:partners@colorbox.dev">成为合作伙伴</a></li>
+          <li><a href="mailto:press@colorbox.dev">媒体</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

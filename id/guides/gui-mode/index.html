@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Jendela agen: mode desktop - Panduan Colorbox</title>
+  <meta name="description" content="Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.">
+  <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/id/guides/gui-mode/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/gui-mode/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/gui-mode/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Jendela agen: mode desktop - Panduan Colorbox">
+  <meta property="og:description" content="Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.">
+  <meta property="og:url" content="https://colorbox.dev/id/guides/gui-mode/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+  <meta property="og:locale" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jendela agen: mode desktop - Panduan Colorbox">
+  <meta name="twitter:description" content="Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/gui-mode/#webpage", "url": "https://colorbox.dev/id/guides/gui-mode/", "name": "Jendela agen: mode desktop - Panduan Colorbox", "description": "Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/id/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Utama">
+      <a href="/colorbox-pages/id/#features">Fitur</a>
+      <a href="/colorbox-pages/id/#apps">Aplikasi</a>
+      <a href="/colorbox-pages/id/#providers">AI Anda</a>
+      <a href="/colorbox-pages/id/#how">Cara kerjanya</a>
+      <a href="/colorbox-pages/id/#faq">Tanya jawab</a>
+      <a href="/colorbox-pages/id/guides/">Panduan</a>
+      <a href="/colorbox-pages/id/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Bahasa</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/gui-mode/">English</option>
+          
+            <option value="/fr/guides/gui-mode/">Français</option>
+          
+            <option value="/id/guides/gui-mode/" selected>Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/gui-mode/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/gui-mode/">简体中文</option>
+          
+            <option value="/ja/guides/gui-mode/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/gui-mode/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/gui-mode/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/gui-mode/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/gui-mode/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/gui-mode/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/gui-mode/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/id/#download">Unduh</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/id/guides/">Panduan</a>
+      </p>
+      <h1>Jendela agen: mode desktop</h1>
+      <p class="blog-intro">Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Mulai</span>
+        <span class="blog-reading">
+          Baca 7 menit
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Di halaman ini">
+        <h2>Di halaman ini</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-window-is">Apa itu jendela</a></li>
+          
+            <li><a href="#the-menus">Menu-menu jendela</a></li>
+          
+            <li><a href="#the-panels">Panel-panel di samping obrolan</a></li>
+          
+            <li><a href="#the-sessions">Sesi-sesi agen</a></li>
+          
+            <li><a href="#start-the-window">Menjalankan jendela</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-window-is" class="blog-section">
+        <h2>Apa itu jendela</h2>
+        
+        <p>Jendela agen adalah seluruh agen di mesin Anda sendiri. Obrolan ada di kiri, panel di kanan, dan menu di atas. Tidak ada akun yang perlu dibuat dan tidak ada yang perlu dibayar: jendela terbuka di komputer yang ada di depan Anda.</p>
+        
+        <p>Karena agen berjalan di mesin Anda, ia bekerja pada berkas-berkas Anda dengan hak akses Anda: ia membaca proyek yang sedang Anda buka, ia menulis berkas yang Anda minta untuk ditulis, dan ia menjalankan perintah yang Anda minta untuk dijalankan. Setiap tool yang ia panggil ditulis di obrolan selagi berlangsung, sehingga Anda melihat apa yang ia lakukan sebelum menerima jawabannya.</p>
+        
+        <p>Jendela berbicara dalam bahasa yang Anda pilih di menu View. Memilih bahasa lain akan menerjemahkan jendela itu sendiri, bukan hanya jawaban-jawaban agen.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-menus" class="blog-section">
+        <h2>Menu-menu jendela</h2>
+        
+        <p>Menu di kiri garis pembagi milik aplikasi. Menu di kanan garis pembagi milik proyek Anda: menu Setup, Deployments, dan Tests adalah menu dari proyek agen, dan proyek Anda membawa menunya sendiri.</p>
+        
+        
+        <ul role="list">
+          
+          <li>File: sesi baru, daftar sesi, jendela baru, restart aplikasi, Settings agen, dan cara keluar.</li>
+          
+          <li>Tools: meringkas percakapan, membuka knowledge agen, mengelola akun sosial, dan mengelola kunci penyimpanan bersama.</li>
+          
+          <li>View: pilih jenis pesan mana yang ditampilkan - jawaban, pemanggilan tool, hasilnya, penalaran - dan pilih bahasa jendela.</li>
+          
+          <li>Web desktop: buka desktop agen di browser, jalankan dan hentikan server yang menyajikannya, terbitkannya lewat sebuah tunnel, dan lihat informasi cara menginstagrkannya.</li>
+          
+          <li>Network: dua pintu yang keluar dari jendela - konsol jaringan Anda dan Network Center.</li>
+          
+          <li>Help: agen dan perannya, versi aplikasi, dan penggunaan token.</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/menu-bar.png" alt="Menu bar jendela: menu aplikasi di kiri garis pembagi, menu proyek Anda di kanan." loading="lazy">
+          
+          <figcaption>Menu bar jendela: menu aplikasi di kiri garis pembagi, menu proyek Anda di kanan.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="the-panels" class="blog-section">
+        <h2>Panel-panel di samping obrolan</h2>
+        
+        <p>Panel-panel di kanan jendela menampilkan kerja agen selagi berlangsung. Panel-panel itu dibuka dari menu-menu dan dari tombol-tombol jendela.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Knowledge: apa yang diingat agen tentang proyek ini dan sesi-sesi sebelumnya, serta dokumen yang Anda berikan.</li>
+          
+          <li>Kalender: bulan berisi tugas-tugas yang dijadwalkan agen, dan tugas pada hari yang dipilih.</li>
+          
+          <li>Grafik kode: berkas-berkas proyek dan cara mereka memanggil satu sama lain, dalam dua dimensi atau tiga.</li>
+          
+          <li>Penggunaan token: berapa biaya jawabannya, model demi model.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-sessions" class="blog-section">
+        <h2>Sesi-sesi agen</h2>
+        
+        <p>Sebuah sesi adalah satu percakapan dengan satu konteks kerja: berkas-berkas yang dibaca, keputusan-keputusan yang diambil, tool-tool yang dipanggil. Sesi itu disimpan, sehingga Anda bisa kembali ke sana nanti.</p>
+        
+        <p>Sesi baru memulai percakapan yang bersih. Jendela baru memulai agen kedua di jendela kedua, dengan sesinya sendiri: dua tugas lalu bisa berjalan bersamaan, masing-masing di jendela masing-masing.</p>
+        
+        
+        <ul role="list">
+          
+          <li>File, lalu New session: mulailah percakapan yang bersih.</li>
+          
+          <li>File, lalu List sessions: kembali ke percakapan lama.</li>
+          
+          <li>File, lalu New window: buka agen kedua di samping yang ini.</li>
+          
+          <li>File, lalu Restart: restart aplikasi, dan pertahankan sesinya.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="start-the-window" class="blog-section">
+        <h2>Menjalankan jendela</h2>
+        
+        <p>Aplikasi yang sudah terpasang membuka jendela itu sendiri. Di mesin tempat agen dijalankan dari sumber kodenya, jendela dijalankan dengan perintah di bawah.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Perintah itu membuka jendela dan tidak lebih: obrolannya siap begitu jendela terbuka.</li>
+          
+          <li>Jendela terbuka dengan bahasa mesin. Menu View mengubahnya, dan pilihan itu disimpan untuk kali berikutnya.</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>python main.py
+</code></pre>
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Panduan lain dengan topik yang sama</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/web-mode/">Agen di browser: mode web</a>
+          <span class="guide-related-summary">Mode web menyajikan agen di browser: satu port membawa halaman dan percakapan, setiap browser yang terhubung mendapat obrolannya sendiri, dan server tidak butuh layar sama sekali.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/ai-provider/">Memilih model: pengaturan agen</a>
+          <span class="guide-related-summary">Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/id/guides/extra-menus-and-tools/">Tambahkan menu dan tool milik Anda sendiri</a>
+          <span class="guide-related-summary">Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/id/guides/">&larr; Kembali ke daftar panduan</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/id/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
+        <ul class="footer-contact" role="list">
+          <li>Alamat: 27 Nguyen Van Trang, Distrik 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Telepon: +84 28 7300 1234</li>
+          <li>Jam kerja: Senin - Jumat, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produk">
+        <h3>Produk</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/#features">Fitur</a></li>
+          <li><a href="/colorbox-pages/id/#apps">Aplikasi</a></li>
+          <li><a href="/colorbox-pages/id/#providers">AI Anda</a></li>
+          <li><a href="/colorbox-pages/id/#how">Cara kerjanya</a></li>
+          <li><a href="/colorbox-pages/id/#faq">Tanya jawab</a></li>
+          <li><a href="/colorbox-pages/id/guides/">Panduan</a></li>
+          <li><a href="/colorbox-pages/id/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/id/#download">Unduh</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Perusahaan">
+        <h3>Perusahaan</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Hubungi kami</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Menjadi mitra</a></li>
+          <li><a href="mailto:press@colorbox.dev">Pers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/colorbox-pages/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Hak cipta dilindungi.</span>
+      <span class="muted">Nomor registrasi perusahaan: 0316 458 221</span>
+      <span class="muted">Kode pajak: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

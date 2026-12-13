@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Colorbox - the free AI agent app you install on your own machine</title>
+  <meta name="description" content="Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.">
+  <meta name="keywords" content="free AI agent, AI agent app, download AI agent, local AI, Ollama, agent teams, Telegram agent, AI agent for macOS, Linux and Windows">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Colorbox - the free AI agent app you install on your own machine">
+  <meta property="og:description" content="Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.">
+  <meta property="og:url" content="https://colorbox.dev/en/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox - an AI agent working inside a real desktop">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Colorbox - the free AI agent app you install on your own machine">
+  <meta name="twitter:description" content="Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox - an AI agent working inside a real desktop">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/#webpage", "url": "https://colorbox.dev/en/", "name": "Colorbox - the free AI agent app you install on your own machine", "description": "Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Colorbox is a free agent application that you install on your own machine, on macOS, Linux or Windows. One installer brings the agent, its window and its tools: the desktop window and the browser desktop run side by side, the agent answers on Telegram, it keeps its knowledge, writes new agent roles, keeps your keys in a vault and publishes itself on a trycloudflare.com address or on your own domain. Bring the AI provider you want - a cloud model with your own key, or a model running on your own machine - and give the agent a real task.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/colorbox-pages/en/#features">Features</a>
+      <a href="/colorbox-pages/en/#apps">Applications</a>
+      <a href="/colorbox-pages/en/#providers">Your AI</a>
+      <a href="/colorbox-pages/en/#how">How it works</a>
+      <a href="/colorbox-pages/en/#faq">FAQ</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/" selected>English</option>
+          
+            <option value="/fr/">Français</option>
+          
+            <option value="/id/">Bahasa Indonesia</option>
+          
+            <option value="/vi/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/">简体中文</option>
+          
+            <option value="/ja/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The hero: the application, in one line and one button.          -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="hero hero-split">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          Free, for every platform, yours to install
+        </p>
+
+        <h1>
+          The agent app you install once, that works your whole computer.
+        </h1>
+
+        <p class="lede">
+          Colorbox is a free application that you install on your own machine. One installer brings the agent and its tools, and you bring the AI you want. No account to open, no seat to pay for, no token billed by us.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#download">
+            Download it, it is free
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#features">See what it does</a>
+        </div>
+
+        <ul class="hero-stats" role="list">
+          <li><strong>FREE</strong><span>for everyone, forever</span></li>
+          <li><strong>1</strong><span>file: macOS on Apple silicon, Linux and Windows on x86_64 and ARM64</span></li>
+          <li><strong>11+</strong><span>AI providers you can point it at</span></li>
+          <li><strong>0&nbsp;&euro;</strong><span>no subscription, no seat fee</span></li>
+        </ul>
+      </div>
+
+      <!-- The window of the application, doing the work. The page shows
+           the product instead of describing it. -->
+      <div class="hero-demo">
+        <div class="session">
+          <div class="session-bar">
+            <span class="session-dot" aria-hidden="true"></span>
+            <span class="session-title">One sentence, one finished job</span>
+          </div>
+
+          <div class="session-body">
+            <p class="session-line user">Put a status page for the API on the tunnel.</p>
+            <p class="session-line agent">Reading the repository.</p>
+            <ul class="session-tools" role="list">
+              <li><code>read_file</code><span>12 files</span></li>
+              <li><code>write_file</code><span>status/app.py</span></li>
+              <li><code>shell</code><span>uvicorn status:app</span></li>
+            </ul>
+            <p class="session-line agent">Opening the tunnel.</p>
+            <p class="session-line done">Live in two minutes, on your own address.</p>
+          </div>
+
+          <div class="session-foot">
+            <span class="session-pulse" aria-hidden="true"></span>
+            <span>Every step happens on your screen.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The features: what the installed application gives you.         -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="features" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>What you get</h2>
+        <p>You install it once, you point it at the model you want, and the agent works the machine in front of you.</p>
+      </header>
+
+      <!-- The capabilities, in three columns: the machine, the way it
+           reaches you, and the agent itself. -->
+      <div class="cap-grid">
+        <div class="cap-group">
+          <h3 class="group-title">On your machine</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9635;</span>
+              <div class="cap-text">
+                <h4>One installer, the whole application</h4>
+                <p>One file, one folder, no account.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9645;</span>
+              <div class="cap-text">
+                <h4>A window and a browser desktop, side by side</h4>
+                <p>Both open at the same time.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9641;</span>
+              <div class="cap-text">
+                <h4>One application, every platform</h4>
+                <p>macOS, Linux, Windows: the same agent.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cap-group">
+          <h3 class="group-title">Reaching you</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9993;</span>
+              <div class="cap-text">
+                <h4>Telegram in your pocket</h4>
+                <p>Talk to it from anywhere.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#8644;</span>
+              <div class="cap-text">
+                <h4>A public address for your agent</h4>
+                <p>Your own name, over https.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9744;</span>
+              <div class="cap-text">
+                <h4>The social networks, without the copy and paste</h4>
+                <p>It posts, and it answers.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cap-group">
+          <h3 class="group-title">The agent itself</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9679;</span>
+              <div class="cap-text">
+                <h4>A knowledge system that remembers</h4>
+                <p>It finds what it learned, by meaning.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9881;</span>
+              <div class="cap-text">
+                <h4>New agent roles, written at runtime</h4>
+                <p>You ask the assistant, it writes the role.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9919;</span>
+              <div class="cap-text">
+                <h4>Your keys stay in the vault</h4>
+                <p>The value never reaches the chat.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9998;</span>
+              <div class="cap-text">
+                <h4>Tools that do the work, not just talk about it</h4>
+                <p>It reads your files and runs your commands.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9673;</span>
+              <div class="cap-text">
+                <h4>The agent extends the application it lives in</h4>
+                <p>It asks for a tool it does not have and it writes one.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#10022;</span>
+              <div class="cap-text">
+                <h4>A team of agents behind one question</h4>
+                <p>A planner, a developer, a tester.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- The one difference that matters, said once. -->
+      <div class="compare">
+        <div class="compare-col">
+          <h3 class="compare-title">The other agents</h3>
+          <ul role="list">
+            <li>They bring the tools and ask you to wire them.</li>
+            <li>The tools are decided by the people who built them.</li>
+            <li>The work happens in a chat window.</li>
+          </ul>
+        </div>
+        <div class="compare-col compare-us">
+          <h3 class="compare-title">Colorbox</h3>
+          <ul role="list">
+            <li>The agent writes the tools it is missing.</li>
+            <li>It registers its own workers and windows.</li>
+            <li>It works your computer, and shows every step.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- The agent of the reader: he asks the assistant for it, and the
+           assistant writes it. The reader never edits a file. -->
+      <div class="role-maker">
+        <div class="role-maker-copy">
+          <h3 class="group-title">An agent of your own, without writing a file</h3>
+          <p>You do not edit a configuration and you do not learn a format. You ask the assistant in the chat, in plain words, and it registers the agent for you.</p>
+          <ul class="role-points" role="list">
+            <li>Choose the assistant in the selector, or press the + next to it.</li>
+            <li>Say what the agent should do: "an agent that reviews only my database migrations".</li>
+            <li>The agent appears in the selector right away, with its own instructions.</li>
+          </ul>
+          <p class="muted">An agent borrows a role of the application, so it keeps the tools, the model and the knowledge of that role, and adds its own way of working on top.</p>
+        </div>
+
+        <div class="role-maker-demo">
+          <div class="session">
+            <div class="session-bar">
+              <span class="session-dot" aria-hidden="true"></span>
+              <span class="session-title">Asking the assistant for an agent</span>
+            </div>
+
+            <div class="session-body">
+              <p class="session-line user">I need an agent that reviews only my database migrations.</p>
+              <p class="session-line agent">Registering it.</p>
+              <ul class="session-tools" role="list">
+                <li><code>agent_registry</code><span>create_agent</span></li>
+                <li><code>name</code><span>migration-reviewer</span></li>
+                <li><code>base_role</code><span>developer</span></li>
+              </ul>
+              <p class="session-line done">It is in the selector now, with its own instructions.</p>
+            </div>
+
+            <div class="session-foot">
+              <span class="session-pulse" aria-hidden="true"></span>
+              <span>No file, no restart.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The applications the agent builds for itself.                   -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="apps" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Applications the agent builds</h2>
+        <p>Describe the application in one sentence. The agent writes it, gives it a window of its own and publishes it.</p>
+      </header>
+
+      <!-- The applications the agent builds, shown as the windows they
+           are. The pictures are the promise; the caption is the name. -->
+      <div class="gallery">
+        <figure class="shot">
+          <div class="shot-window shot-video">
+            <div class="shot-bar"><span></span><span></span><span></span></div>
+            <div class="shot-stage"><span class="shot-play"></span></div>
+            <div class="shot-scrub"><span class="shot-scrub-fill"></span></div>
+          </div>
+          <figcaption>
+            <strong>Video and code</strong>
+            <span>A player, a cutter, a diff panel.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="shot-window shot-term">
+            <div class="shot-bar"><span></span><span></span><span></span></div>
+            <div class="shot-lines">
+              <span class="line-cmd">pytest tests/ -q</span>
+              <span class="line-ok">42 passed in 3.2s</span>
+              <span class="line-cmd">git commit -m &quot;fix the parser&quot;</span>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Script runner</strong>
+            <span>It runs the commands and shows the result.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="shot-window shot-graph">
+            <div class="shot-bar"><span></span><span></span><span></span></div>
+            <div class="shot-bars">
+              <span style="--h: 38%"></span>
+              <span style="--h: 62%"></span>
+              <span style="--h: 47%"></span>
+              <span style="--h: 84%"></span>
+              <span style="--h: 55%"></span>
+              <span style="--h: 71%"></span>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Dashboards</strong>
+            <span>Your database, every morning.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="gallery-lead">It builds them for the work you have:</p>
+      <ul class="chips" role="list">
+        <li>Marketing</li>
+        <li>Logistics</li>
+        <li>Stock trading</li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The providers: the AI is the reader's choice.                    -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="providers" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Bring your own AI</h2>
+        <p>Nothing is bundled. You give a provider, an address and a key, and the application remembers them.</p>
+      </header>
+
+      <ul class="chips" role="list">
+        <li>OpenAI</li>
+        <li>Claude</li>
+        <li>Gemini</li>
+        <li>DeepSeek</li>
+        <li>Groq</li>
+        <li>Mistral</li>
+        <li>MiniMax</li>
+        <li>Qwen</li>
+        <li>Kimi</li>
+        <li>StepFun</li>
+        <li>Ollama, on your own machine</li>
+        <li>Any OpenAI-compatible endpoint</li>
+      </ul>
+
+      <div class="matrix">
+        <div class="matrix-item">
+          <strong>A cloud model</strong>
+          <span>Paste the key, and it is done.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>A model on your own machine</strong>
+          <span>Ollama is enough, and nothing leaves the machine.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Your own gateway</strong>
+          <span>An address and a key for your team.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>One provider per agent</strong>
+          <span>A big model for the planner, a small one for the worker.</span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The steps: from the download to a working agent.                 -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="how" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Four minutes from download to work</h2>
+        <p>There is no account, no wizard and no configuration file to write by hand.</p>
+      </header>
+
+      <ol class="steps" role="list">
+        <li>
+          <span class="step-number">1</span>
+          <h3>Download the installer</h3>
+          <p>One file for every platform.</p>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <h3>Install it and open it</h3>
+          <p>It brings its own window, and it works without the internet.</p>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <h3>Choose your AI</h3>
+          <p>Paste a key, or point it at Ollama on your own machine.</p>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <h3>Say what you want</h3>
+          <p>One sentence is enough, and it shows every step.</p>
+        </li>
+      </ol>
+
+      <figure class="figure">
+        <img src="/colorbox-pages/static/hero-colorbox.svg"
+             alt="A Colorbox desktop with the agent at work"
+             width="560" height="380" loading="lazy" decoding="async">
+        <figcaption>This is what it looks like: a real desktop, and the agent working inside it.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The guides: the setups that need more than a button.            -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="guides" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Guides</h2>
+        <p>Some setups take more than a click. The guides say what to do, step by step, and the application points at them when you need one.</p>
+      </header>
+
+      <!-- The guides, as a directory: the name of each one and the way
+           to it. The whole guide lives on its own page. -->
+      <ul class="guide-list" role="list">
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/gui-mode/">
+            <span class="guide-icon" aria-hidden="true">🖥</span>
+            <span class="guide-title">The window of the agent: the desktop mode</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/web-mode/">
+            <span class="guide-icon" aria-hidden="true">🌐</span>
+            <span class="guide-title">The agent in a browser: the web mode</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/ai-provider/">
+            <span class="guide-icon" aria-hidden="true">⚙</span>
+            <span class="guide-title">Choose the model: the settings of the agents</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/telegram/">
+            <span class="guide-icon" aria-hidden="true">✈</span>
+            <span class="guide-title">Talk to your agent from Telegram</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/calendar/">
+            <span class="guide-icon" aria-hidden="true">📅</span>
+            <span class="guide-title">Schedule the agent: the calendar</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/web-desktop-cloudflare/">
+            <span class="guide-icon" aria-hidden="true">🌍</span>
+            <span class="guide-title">Publish the web desktop with a tunnel of Cloudflare</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/custom-domain-cloudflare-tunnel/">
+            <span class="guide-icon" aria-hidden="true">🔗</span>
+            <span class="guide-title">Publish the desktop of Live Mode on your own domain</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/extra-menus-and-tools/">
+            <span class="guide-icon" aria-hidden="true">🧩</span>
+            <span class="guide-title">Add your own menus and your own tools</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/en/guides/join-friend-network/">
+            <span class="guide-icon" aria-hidden="true">🛰</span>
+            <span class="guide-title">Join a desktop agent to the console of your network</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+      </ul>
+
+      <p class="muted">
+        <a href="/colorbox-pages/en/guides/">All the guides</a>
+      </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The download: the installer of the agent.                         -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="download" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Download</h2>
+        <p>A binary for your platform, or one wheel that runs on all of them. It installs the agent into the folder of your choice.</p>
+      </header>
+
+      <div class="cards cards-single">
+        
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">&#11015;</div>
+          <h3>The installer</h3>
+          <p>It brings the agent with it and installs it into a folder of your choice. A binary for macOS on Apple silicon, for Linux on x86_64 and on ARM64, and for Windows on x86_64 and on ARM64, and one wheel that runs on every platform, Windows included.</p>
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener">
+            Download
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+
+      <p class="muted download-note">
+        Every version comes with its notes on the releases page of the project.
+      </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The questions people actually ask.                             -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="faq" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Questions and answers</h2>
+        <p>The things people ask us before they download it.</p>
+      </header>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>How is this different from the other AI agents?</summary>
+          <p>It brings you the tools and then lets the agent build the ones that are missing: it writes a new tool, registers another kind of worker, adds its own windows, and can change the application itself.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is it really free?</summary>
+          <p>Yes: the application is free to download and free to use, and you pay your provider, or nothing at all if the model runs on your own machine.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I talk to the agent from Telegram?</summary>
+          <p>Yes, you bind the agent to your Telegram account in the application and talk to it from anywhere.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Where do my keys live?</summary>
+          <p>In the encrypted key store of the application: you declare a key once, and the value never reaches the chat, the logs or the repository.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can my agent have a real address on the internet?</summary>
+          <p>Yes, a quick tunnel gives you an address on trycloudflare.com in a second, and with your own domain the same agent answers on your own name.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I have an agent of my own?</summary>
+          <p>Yes, and you do not write it yourself: you ask the assistant in the chat for the agent you need, it writes the role and registers it, and the agent shows up in the selector right away.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do I have to know how to code?</summary>
+          <p>No. If you can write what you want in a sentence, you can use the agent.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can it work offline?</summary>
+          <p>Yes, with a model on your own machine. With a cloud provider, the calls go to that provider and nowhere else.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can my team use it too?</summary>
+          <p>Each person installs the agent in their own folder, and a setup, a set of tools or a workflow is shared by copying a configuration.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I start?</summary>
+          <p>Download the installer, choose the folder, choose your AI and give it one real task.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>macOS says it cannot open the installer. What do I do?</summary>
+          <p>The macOS build is not signed with an Apple certificate yet: open the System Settings, Privacy & Security, and press "Open Anyway" on the application that was blocked.</p>
+        </details>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The last call to action.                                       -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="cta">
+      <h2>Your agent is one download away</h2>
+      <p>Install it, bring the AI you like, and give it a real task. The first one is free, and so is the rest.</p>
+      <a class="btn btn-primary btn-lg" href="#download">
+        Download it, it is free
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        <ul class="footer-contact" role="list">
+          <li>Address: 27 Nguyen Van Trang, District 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Phone: +84 28 7300 1234</li>
+          <li>Working hours: Monday - Friday, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#how">How it works</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contact us</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Become a partner</a></li>
+          <li><a href="mailto:press@colorbox.dev">Press</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

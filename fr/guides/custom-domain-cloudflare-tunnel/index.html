@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Publier le bureau de Live Mode sur votre propre domaine - Guides Colorbox</title>
+  <meta name="description" content="Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Publier le bureau de Live Mode sur votre propre domaine - Guides Colorbox">
+  <meta property="og:description" content="Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Publier le bureau de Live Mode sur votre propre domaine - Guides Colorbox">
+  <meta name="twitter:description" content="Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/", "name": "Publier le bureau de Live Mode sur votre propre domaine - Guides Colorbox", "description": "Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/colorbox-pages/fr/#features">Fonctions</a>
+      <a href="/colorbox-pages/fr/#apps">Applications</a>
+      <a href="/colorbox-pages/fr/#providers">Votre IA</a>
+      <a href="/colorbox-pages/fr/#how">Comment ça marche</a>
+      <a href="/colorbox-pages/fr/#faq">Questions fréquentes</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/custom-domain-cloudflare-tunnel/">English</option>
+          
+            <option value="/fr/guides/custom-domain-cloudflare-tunnel/" selected>Français</option>
+          
+            <option value="/id/guides/custom-domain-cloudflare-tunnel/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/custom-domain-cloudflare-tunnel/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/custom-domain-cloudflare-tunnel/">简体中文</option>
+          
+            <option value="/ja/guides/custom-domain-cloudflare-tunnel/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/custom-domain-cloudflare-tunnel/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/custom-domain-cloudflare-tunnel/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/custom-domain-cloudflare-tunnel/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/custom-domain-cloudflare-tunnel/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/custom-domain-cloudflare-tunnel/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/custom-domain-cloudflare-tunnel/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/fr/guides/">Guides</a>
+      </p>
+      <h1>Publier le bureau de Live Mode sur votre propre domaine</h1>
+      <p class="blog-intro">Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Live Mode</span>
+        <span class="blog-reading">
+          8 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#what-a-custom-domain-gives-you">Ce qu&#x27;un domaine personnalisé vous apporte</a></li>
+          
+            <li><a href="#before-you-start">Avant de commencer</a></li>
+          
+            <li><a href="#the-two-ways">Deux façons de faire le tunnel</a></li>
+          
+            <li><a href="#with-the-dashboard">Avec le tableau de bord de Cloudflare</a></li>
+          
+            <li><a href="#with-the-command-line">Avec la ligne de commande</a></li>
+          
+            <li><a href="#fill-the-dialog">Remplir la boîte de dialogue Tunnel Settings</a></li>
+          
+            <li><a href="#publish-and-check">Publier le bureau et vérifier</a></li>
+          
+            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-a-custom-domain-gives-you" class="blog-section">
+        <h2>Ce qu&#x27;un domaine personnalisé vous apporte</h2>
+        
+        <p>Le bureau de Live Mode est publié sur internet par un tunnel de Cloudflare. Le moyen le plus rapide est un tunnel rapide : il donne au bureau une adresse comme quelquechose.trycloudflare.com, et il ne demande rien.</p>
+        
+        <p>Cette adresse suffit pour montrer le bureau à quelqu&#x27;un pendant un après-midi. Elle a deux limites. Elle change à chaque démarrage du tunnel, puisque c&#x27;est un nouveau tunnel à chaque fois. Et elle ne dit rien de qui vous êtes : l&#x27;adresse appartient à Cloudflare, pas à vous.</p>
+        
+        <p>Un tunnel nommé avec un domaine qui vous est propre donne au bureau une adresse comme ws.example.com. Cette adresse est la vôtre, elle reste la même quand la machine redémarre, et c&#x27;est celle que vous pouvez mettre dans un marque-page ou dans un message.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="before-you-start" class="blog-section">
+        <h2>Avant de commencer</h2>
+        
+        <p>Un domaine personnalisé demande trois choses. Un domaine qui vous appartient, dont les serveurs de noms sont ceux de Cloudflare - sinon Cloudflare ne peut pas router l&#x27;adresse pour vous. Le bureau de Live Mode, qui tourne sur la machine qui portera le tunnel. Et la boîte de dialogue Tunnel Settings de l&#x27;application, où l&#x27;adresse et le secret du tunnel sont écrits.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Un domaine dont les serveurs de noms sont ceux de Cloudflare. La zone est affichée dans le tableau de bord de Cloudflare, sous le domaine qu&#x27;il contient.</li>
+          
+          <li>Le bureau de Live Mode, qui tourne sur la machine qui le publiera.</li>
+          
+          <li>La boîte de dialogue Tunnel Settings de l&#x27;application, dans le panneau Live Mode.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-two-ways" class="blog-section">
+        <h2>Deux façons de faire le tunnel</h2>
+        
+        <p>Un tunnel nommé se lance avec un secret : un jeton que le tableau de bord de Cloudflare donne, ou le fichier d&#x27;identifiants qui accompagne le tunnel. Les deux méthodes mènent au même endroit - la même boîte de dialogue, la même adresse - et elles ne diffèrent que par l&#x27;endroit où le tunnel est créé.</p>
+        
+        <p>La méthode du tableau de bord est la plus courte, et c&#x27;est celle à prendre si vous n&#x27;avez jamais fait de tunnel. La méthode en ligne de commande est celle à prendre si vous utilisez déjà cloudflared sur vos machines, parce qu&#x27;elle garde tous les tunnels de votre compte au même endroit.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="with-the-dashboard" class="blog-section">
+        <h2>Avec le tableau de bord de Cloudflare</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Sur le tableau de bord de Cloudflare, ouvrez Networks &gt; Tunnels et créez un tunnel. Donnez-lui le nom que vous voulez voir dans la boîte de dialogue - le nom n&#x27;est qu&#x27;une étiquette, mais il est plus facile à reconnaître plus tard.</li>
+          
+          <li>Cloudflare demande alors le système de cette machine et montre une longue commande. Le long texte à la fin de cette commande est le jeton du tunnel. Copiez-le : c&#x27;est le secret qui fait tourner le tunnel, et la boîte de dialogue le demande.</li>
+          
+          <li>Sur la page du tunnel, ajoutez une application publiée. Le nom d&#x27;hôte est l&#x27;adresse du bureau que vous avez choisie - example.com ou ws.example.com - et le service est l&#x27;adresse locale du bureau, par exemple http://localhost:8765. Le port est celui que montre le panneau Live Mode.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="with-the-command-line" class="blog-section">
+        <h2>Avec la ligne de commande</h2>
+        
+        <p>Sur une machine qui a cloudflared, la connexion est demandée une fois. Elle donne le certificat cert.pem, qui permet à la ligne de commande de gérer les tunnels du compte.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Le fichier des identifiants est écrit dans le dossier .cloudflared de votre dossier personnel. C&#x27;est le fichier que la boîte de dialogue demande quand vous choisissez la méthode des identifiants.</li>
+          
+          <li>La commande route dns est ce qui fait pointer le domaine de votre compte vers le tunnel. L&#x27;adresse qu&#x27;elle prend est le même nom d&#x27;hôte que vous donnez à la boîte de dialogue.</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>cloudflared tunnel login
+cloudflared tunnel create ai-agent
+cloudflared tunnel route dns ai-agent ws.example.com
+</code></pre>
+        
+        
+      </section>
+      
+      <section id="fill-the-dialog" class="blog-section">
+        <h2>Remplir la boîte de dialogue Tunnel Settings</h2>
+        
+        <p>Dans la boîte de dialogue Tunnel Settings, choisissez le domaine personnalisé et écrivez l&#x27;adresse du bureau dans le champ de l&#x27;adresse : example.com pour la racine de votre domaine, ou ws.example.com pour un nom devant. Le nom du tunnel est celui que vous lui avez donné sur le tableau de bord ou en ligne de commande.</p>
+        
+        <p>Donnez ensuite le secret à la boîte de dialogue : le jeton que vous avez copié, ou le fichier des identifiants. Un jeton tapé est enregistré dans un fichier que vous seul pouvez lire, et la boîte de dialogue ne le montre plus jamais.</p>
+        
+        
+        <ul role="list">
+          
+          <li>L&#x27;adresse du bureau : example.com pour la racine de votre domaine, ou ws.example.com pour un nom devant.</li>
+          
+          <li>Le nom du tunnel : ai-agent, par exemple.</li>
+          
+          <li>Le jeton, ou le fichier des identifiants du tunnel.</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/tunnel-settings.png" alt="La boîte de dialogue Tunnel Settings de la fenêtre, avec le domaine personnalisé choisi." loading="lazy">
+          
+          <figcaption>La boîte de dialogue Tunnel Settings de la fenêtre, avec le domaine personnalisé choisi.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="publish-and-check" class="blog-section">
+        <h2>Publier le bureau et vérifier</h2>
+        
+        <p>Enregistrez la boîte de dialogue et publiez de nouveau le bureau. L&#x27;adresse qui tournait ne change pas : un tunnel qui est debout garde l&#x27;adresse qu&#x27;il a reçue. La nouvelle adresse sert la prochaine fois que le bureau est publié.</p>
+        
+        <p>Ouvrez ensuite l&#x27;adresse de votre domaine dans un navigateur. Si le bureau y répond, le tunnel est bon. Si l&#x27;adresse dit que rien n&#x27;écoute, la route manque : l&#x27;application publiée du tableau de bord, ou la commande route dns.</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Quand ça ne marche pas</h2>
+        
+        <p>La plupart du temps, l&#x27;adresse ne répond pas parce qu&#x27;une chose sur trois manque. La route n&#x27;est pas sur le tableau de bord, donc rien ne pointe vers le tunnel. Le secret est faux, donc le tunnel ne démarre jamais. Ou le port du service n&#x27;est pas le port sur lequel le bureau écoute.</p>
+        
+        
+        <ul role="list">
+          
+          <li>L&#x27;adresse reste vide : la route manque. Ajoutez l&#x27;application publiée sur le tableau de bord, ou relancez la commande route dns.</li>
+          
+          <li>Le tunnel ne démarre pas : le jeton est faux ou périmé. Copiez-le à nouveau depuis le tableau de bord, ou choisissez plutôt le fichier des identifiants.</li>
+          
+          <li>La page répond avec une erreur du service : le port n&#x27;est pas celui du bureau. Prenez le port dans le panneau Live Mode.</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/fr/guides/web-desktop-cloudflare/">Publiez le bureau web avec un tunnel Cloudflare</a>
+          <span class="guide-related-summary">Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        <ul class="footer-contact" role="list">
+          <li>Adresse: 27 Nguyen Van Trang, Quartier 1, Hô Chí Minh, Viêt Nam</li>
+          <li>E-mail: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Téléphone: +84 28 7300 1234</li>
+          <li>Heures d'ouverture: Lundi - Vendredi, 09h00 - 18h00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#how">Comment ça marche</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Entreprise">
+        <h3>Entreprise</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Contactez-nous</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Devenir partenaire</a></li>
+          <li><a href="mailto:press@colorbox.dev">Presse</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

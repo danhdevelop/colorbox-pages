@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>ブラウザの中のエージェント：Web モード - Colorbox ガイド</title>
+  <meta name="description" content="Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。">
+  <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/ja/guides/web-mode/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="ブラウザの中のエージェント：Web モード - Colorbox ガイド">
+  <meta property="og:description" content="Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。">
+  <meta property="og:url" content="https://colorbox.dev/ja/guides/web-mode/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox ガイド - エージェントの設定方法">
+  <meta property="og:locale" content="ja_JP">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ブラウザの中のエージェント：Web モード - Colorbox ガイド">
+  <meta name="twitter:description" content="Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/web-mode/#webpage", "url": "https://colorbox.dev/ja/guides/web-mode/", "name": "ブラウザの中のエージェント：Web モード - Colorbox ガイド", "description": "Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/ja/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="メイン">
+      <a href="/colorbox-pages/ja/#features">機能</a>
+      <a href="/colorbox-pages/ja/#apps">アプリケーション</a>
+      <a href="/colorbox-pages/ja/#providers">あなたのAI</a>
+      <a href="/colorbox-pages/ja/#how">使い方</a>
+      <a href="/colorbox-pages/ja/#faq">FAQ</a>
+      <a href="/colorbox-pages/ja/guides/">ガイド</a>
+      <a href="/colorbox-pages/ja/blog/">ブログ</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">言語</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/web-mode/">English</option>
+          
+            <option value="/fr/guides/web-mode/">Français</option>
+          
+            <option value="/id/guides/web-mode/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/web-mode/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/web-mode/">简体中文</option>
+          
+            <option value="/ja/guides/web-mode/" selected>日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/web-mode/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/web-mode/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/web-mode/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/web-mode/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/web-mode/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/web-mode/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/ja/#download">ダウンロード</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/ja/guides/">ガイド</a>
+      </p>
+      <h1>ブラウザの中のエージェント：Web モード</h1>
+      <p class="blog-intro">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">はじめに</span>
+        <span class="blog-reading">
+          6分で読めます
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="このページの内容">
+        <h2>このページの内容</h2>
+        <ol role="list">
+          
+            <li><a href="#what-the-web-mode-is">Web モードとは</a></li>
+          
+            <li><a href="#start-the-server">サーバーを起動する</a></li>
+          
+            <li><a href="#the-client">ブラウザのクライアント</a></li>
+          
+            <li><a href="#the-token">デスクトップを開くトークン</a></li>
+          
+            <li><a href="#beside-the-window">ウィンドウの横のデスクトップ</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="what-the-web-mode-is" class="blog-section">
+        <h2>Web モードとは</h2>
+        
+        <p>Web モードは HTML で作った顔を持つエージェントです。サーバーは 1 つのポートで応答します。デスクトップのページとそこに流れる会話は同じポートを通るので、1 つのアドレスで全部に届きます。</p>
+        
+        <p>サーバーは画面を必要としません。ノートパソコンでも、隅の小さなマシンでも、自分だけのサーバーでも動き、人はどこからでも届きます。接続したどのブラウザにも専用のチャットボックスがあるので、2 人が同じサーバーを同時に使っても互いのメッセージを読みません。</p>
+        
+        
+        <ul role="list">
+          
+          <li>1 つのポート、2 つのもの：デスクトップのページと会話の WebSocket。</li>
+          
+          <li>サーバーのアドレスはページでも会話でも同じです。</li>
+          
+          <li>サーバーは起動時に小さなファイルを書き出します。応答するアドレスと、それを開くトークン。</li>
+          
+        </ul>
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/web-desktop-menu.png" alt="ウィンドウの「menu Web desktop」：サーバー、トンネル、接続情報。" loading="lazy">
+          
+          <figcaption>ウィンドウの「menu Web desktop」：サーバー、トンネル、接続情報。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="start-the-server" class="blog-section">
+        <h2>サーバーを起動する</h2>
+        
+        <p>サーバーはエージェントのウィンドウから、または画面のないマシンでエージェントを動かす場合はターミナルから起動します。</p>
+        
+        
+        <ul role="list">
+          
+          <li>ウィンドウから：「menu Web desktop」から「Start server」。サーバーが必要な項目は、サーバーがないとグレーアウトされます。</li>
+          
+          <li>ターミナルから：上のコマンド。ポート 8765 が通常で、別のポートはオプション --port で選びます。</li>
+          
+          <li>サーバーは起動時に、セッション情報のファイルにアドレスとトークンを書きます。</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+        
+        
+      </section>
+      
+      <section id="the-client" class="blog-section">
+        <h2>ブラウザのクライアント</h2>
+        
+        <p>ブラウザのページはサーバーのクライアントです。会話とエージェントのパネルを持ちます。モデルの設定、ソーシャルアカウント、タスクのカレンダー、そして Telegram のセットアップを始めるボタン。</p>
+        
+        <p>ブラウザのパネルとウィンドウのパネルは、エージェントのマシンの同じファイルに書き込みます。ブラウザでロールのエンドポイントを変えるとウィンドウにも見え、逆も同様です。</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-token" class="blog-section">
+        <h2>デスクトップを開くトークン</h2>
+        
+        <p>アドレスを知った全員にデスクトップが開くわけではありません。トークンが開きます。トークンはサーバーが起動時に書き、ウィンドウは「menu Web desktop」から「Connection information」で表示します。</p>
+        
+        <p>トークンと公開アドレスは同じメニューからコピーできます。デスクトップに到達해야人に 2 つを一緒に送ってください。アドレスだけでは何も開きません。</p>
+        
+        
+        <ul role="list">
+          
+          <li>「Web desktop」→「Connection information」：トークンとアドレス。</li>
+          
+          <li>「Web desktop」→「Copy token」：トークンだけ、クリップボードに。</li>
+          
+          <li>「Web desktop」→「Copy public URL」：公開アドレスだけ。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="beside-the-window" class="blog-section">
+        <h2>ウィンドウの横のデスクトップ</h2>
+        
+        <p>「menu Web desktop」から「Open the desktop」で、ブラウザのページがエージェントのウィンドウの横に立つウィンドウで開きます。人のセッションはデスクトップが横に立つ間もエージェントのウィンドウで動き続け、両方は同じ会話を表示します。</p>
+        
+        <p>マシンを離れずにそのマシンのエージェントを公開する一番短い道です。サーバーはそこで動き、ブラウザがドアになります。</p>
+        
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同じテーマの他のガイド</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/ja/guides/web-desktop-cloudflare/">Cloudflare のトンネルで Web デスクトップを公開する</a>
+          <span class="guide-related-summary">Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/ja/guides/gui-mode/">エージェントのウィンドウ：デスクトップモード</a>
+          <span class="guide-related-summary">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
+          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/ja/guides/">&larr; ガイド一覧に戻る</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/ja/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">AIエージェントに本物のPCを渡して作業させる、無料のデスクトップアプリ。</p>
+        <ul class="footer-contact" role="list">
+          <li>住所: ベトナム ホーチミン市 第1区 Nguyen Van Trang 27</li>
+          <li>メール: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>電話: +84 28 7300 1234</li>
+          <li>営業時間: 月曜日 - 金曜日 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="プロダクト">
+        <h3>プロダクト</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/ja/#features">機能</a></li>
+          <li><a href="/colorbox-pages/ja/#apps">アプリケーション</a></li>
+          <li><a href="/colorbox-pages/ja/#providers">あなたのAI</a></li>
+          <li><a href="/colorbox-pages/ja/#how">使い方</a></li>
+          <li><a href="/colorbox-pages/ja/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/ja/guides/">ガイド</a></li>
+          <li><a href="/colorbox-pages/ja/blog/">ブログ</a></li>
+          <li><a href="/colorbox-pages/ja/#download">ダウンロード</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="会社">
+        <h3>会社</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">お問い合わせ</a></li>
+          <li><a href="mailto:partners@colorbox.dev">パートナーになる</a></li>
+          <li><a href="mailto:press@colorbox.dev">プレス</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法的情報">
+        <h3>法的情報</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/ja/privacy/">プライバシーポリシー</a></li>
+          <li><a href="/colorbox-pages/ja/terms/">利用規約</a></li>
+          <li><a href="/colorbox-pages/ja/privacy/#security">セキュリティ</a></li>
+          <li><a href="/colorbox-pages/ja/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 無断転載を禁じます。</span>
+      <span class="muted">法人登録番号: 0316 458 221</span>
+      <span class="muted">税番号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

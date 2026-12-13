@@ -1,0 +1,1339 @@
+/* The landing page: the front door of the platform.
+   It lives next to console.css but stands on its own - it is a page for
+   people who have never seen the console, so it carries its own styles
+   and its own small vocabulary. */
+
+:root {
+  --bg: #070b16;
+  --panel: #101a2e;
+  --panel-2: #16233c;
+  --line: rgba(148, 163, 184, 0.18);
+  --text: #e6edf7;
+  --muted: #93a3bd;
+  --accent: #38bdf8;
+  --accent-2: #a78bfa;
+  --ok: #4ade80;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 64px;
+
+  --radius: 16px;
+  --max: 1160px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body.landing {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* A label that is only read by a screen reader. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* The background: two glows and a grid, so the page has depth.       */
+/* ------------------------------------------------------------------ */
+
+.glow {
+  position: fixed;
+  z-index: 0;
+  width: 620px;
+  height: 620px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.glow-a {
+  top: -240px;
+  left: -160px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.55), transparent 70%);
+}
+
+.glow-b {
+  top: 120px;
+  right: -220px;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.45), transparent 70%);
+}
+
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+}
+
+/* ------------------------------------------------------------------ */
+/* The navigation.                                                      */
+/* ------------------------------------------------------------------ */
+
+.landing-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s5);
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: var(--s4) var(--s5);
+  backdrop-filter: blur(14px);
+  background: rgba(7, 11, 22, 0.72);
+  border-bottom: 1px solid var(--line);
+}
+
+.landing-brand {
+  position: relative;
+  display: inline-block;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+/* The light that comes out of the logo and runs under the name. It
+   belongs to the word alone: it starts under the first letter of the
+   name (0.9em is the width of the mark) and fades away towards its
+   end. */
+.landing-brand::after {
+  content: "";
+  position: absolute;
+  left: 0.98em;
+  right: 0;
+  top: 1.41em;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(56, 189, 248, 0.35) 0%,
+    rgba(56, 189, 248, 0.95) 18%,
+    rgba(167, 139, 250, 0.8) 48%,
+    rgba(251, 191, 36, 0.45) 74%,
+    rgba(167, 139, 250, 0) 100%
+  );
+  box-shadow:
+    0 0 10px rgba(56, 189, 248, 0.6),
+    0 0 22px rgba(167, 139, 250, 0.35);
+  animation: brandGlow 4.5s ease-in-out infinite;
+}
+
+@keyframes brandGlow {
+  0%, 100% { opacity: 0.75; }
+  50% { opacity: 1; }
+}
+
+/* The wordmark is one word: the letter C of the logo, then the rest of
+   the name. The mark is a sign, not a letter: it is centred on the word
+   instead of standing on the baseline. */
+.brand-letter {
+  position: relative;
+  top: 0.253em;
+  display: inline-block;
+  width: auto;
+  height: 1.28em;
+  margin-right: 0.01em;
+  vertical-align: baseline;
+}
+
+.landing-links {
+  display: flex;
+  gap: var(--s5);
+}
+
+.landing-links a {
+  color: var(--muted);
+  font-size: 0.94rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.landing-links a:hover { color: var(--text); }
+
+.landing-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.language-form select {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.3rem 0.4rem;
+  font-size: 0.85rem;
+}
+
+/* The list of languages, for a reader whose browser has no scripts:
+   the picker cannot navigate on its own, so the languages are given
+   as plain links. */
+.language-links {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 20;
+  margin: var(--s2) 0 0;
+  padding: var(--s2);
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.6);
+}
+
+.language-links li { margin: 0; }
+
+.language-links a {
+  display: block;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.language-links a:hover {
+  color: var(--text);
+  background: rgba(148, 163, 184, 0.12);
+}
+
+.language-form { position: relative; }
+
+/* ------------------------------------------------------------------ */
+/* The buttons.                                                         */
+/* ------------------------------------------------------------------ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: 0.55rem 1.05rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text);
+  background: rgba(148, 163, 184, 0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  background: rgba(148, 163, 184, 0.14);
+}
+
+.btn-primary {
+  color: #04121f;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.28);
+}
+
+/* The primary button keeps its colour on hover: the general rule of the
+   hover is stronger than .btn-primary, so it has to be answered here -
+   without it the button loses its ground and its dark text disappears. */
+.btn-primary:hover {
+  background: linear-gradient(135deg, #5ac8f7, #b39dfb);
+  box-shadow: 0 14px 38px rgba(56, 189, 248, 0.42);
+}
+
+.btn-ghost { background: transparent; }
+
+.btn-ghost:hover { background: rgba(148, 163, 184, 0.1); }
+
+.btn-lg {
+  padding: 0.85rem 1.6rem;
+  font-size: 1rem;
+}
+
+.arrow { transition: transform 0.18s ease; }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* ------------------------------------------------------------------ */
+/* The hero.                                                            */
+/* ------------------------------------------------------------------ */
+
+.hero {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--s7) var(--s5) var(--s7);
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: 0 0 var(--s5);
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.07);
+  color: var(--muted);
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ok);
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.6);
+  animation: pulse 2.4s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.55); }
+  70% { box-shadow: 0 0 0 12px rgba(74, 222, 128, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+}
+
+.hero h1 {
+  margin: 0 0 var(--s5);
+  font-size: clamp(2.2rem, 5.2vw, 3.6rem);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(120deg, #ffffff 20%, var(--accent) 60%, var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lede {
+  max-width: 720px;
+  margin: 0 auto var(--s6);
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s3);
+  margin-bottom: var(--s7);
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s6);
+  margin: 0;
+  padding: var(--s5) 0 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.hero-stats strong {
+  display: block;
+  font-size: 1.9rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-stats span {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+/* In the hero of two columns the numbers sit in a column of their own:
+   two by two is enough, and the window of the session keeps the eye. */
+.hero-split .hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s4) var(--s5);
+  justify-content: stretch;
+}
+
+/* The pictures of the platform. They carry the brand and they give the
+   page something to look at - a landing page of words alone says
+   nothing about what the product looks like. */
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #0b1120;
+  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.6);
+}
+
+.figure {
+  margin: var(--s6) auto 0;
+  max-width: 720px;
+  text-align: center;
+}
+
+.figure figcaption {
+  margin-top: var(--s3);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* The first number is the promise of the platform: it is not a number
+   but a price, so it wears the colour of "go" and glows a little. */
+.hero-stats li:first-child strong {
+  background: none;
+  color: var(--ok);
+  -webkit-text-fill-color: var(--ok);
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 26px rgba(74, 222, 128, 0.45);
+}
+
+/* The infinity of the font is much smaller than the digits beside
+   it, so it is printed bigger. The line box of the symbol is shorter,
+   so it is nudged until it stands on the same line as the digits. */
+.hero-stats .stat-mark {
+  position: relative;
+  top: 0;
+  font-size: 4.1rem;
+  /* The line box of the symbol is made as tall as the one of the
+     numbers, so that the captions under them stay on one row. */
+  line-height: 0.74;
+}
+
+/* ------------------------------------------------------------------ */
+/* The sections.                                                        */
+/* ------------------------------------------------------------------ */
+
+.section {
+  position: relative;
+  z-index: 1;
+}
+
+/* One shared content column for every section, so the headings, the
+   cards and the steps all start on the same left edge - and that edge
+   is the same one the navigation uses. A full-bleed band (like .alt)
+   keeps its background across the whole page because only the
+   background lives on .section; the content lives in .section-inner. */
+.section-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: var(--s7) var(--s5);
+}
+
+.section.alt {
+  background: linear-gradient(180deg, rgba(148, 163, 184, 0.05), transparent);
+  border-block: 1px solid var(--line);
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: var(--s6);
+}
+
+.section-head h2,
+.cta h2 {
+  margin: 0 0 var(--s3);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.25;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.section-head p,
+.cta p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* The badge that says a part of the page is not open yet. */
+
+.badge-soon {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0.15em 0.6em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--muted);
+  font-size: 0.55em;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* The cards. */
+
+.group-title {
+  margin: var(--s6) 0 var(--s4);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--s4);
+}
+
+/* The download holds one file, so its card keeps the width of a card
+   instead of stretching across the whole page. */
+.cards-single {
+  grid-template-columns: minmax(300px, 420px);
+}
+
+.card {
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, rgba(22, 35, 60, 0.85), rgba(10, 16, 30, 0.85));
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.55);
+}
+
+.card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: var(--s3);
+  border-radius: 12px;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.card h3 {
+  margin: 0 0 var(--s2);
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+/* A card whose title is a link - a guide, for instance. The link keeps
+   the look of the card and says so when the mouse is over it. */
+.card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card h3 a:hover { color: var(--accent); }
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* The chips of the providers. The names of the services are the same
+   in every language - they are names - so only the two last chips are
+   translated. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: 0 0 var(--s6);
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.08);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* The name of the file a person downloads, under the name of the
+   platform. It is written in a monospace face, because it is a file
+   name and not a sentence. */
+.card p.download-file {
+  margin-top: var(--s2);
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.card .btn { margin-top: var(--s4); }
+
+.download-note {
+  margin-top: var(--s5);
+  font-size: 0.9rem;
+}
+
+/* The steps. */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s4);
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  position: relative;
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+/* The steps answer the mouse like the cards do. */
+.steps li:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: 0 18px 44px rgba(2, 6, 23, 0.55);
+}
+
+.steps li:hover .step-number {
+  border-color: #38bdf8;
+  color: #7dd3fc;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.35);
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--s3);
+  border-radius: 50%;
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.steps h3 {
+  margin: 0 0 var(--s2);
+  font-size: 1.05rem;
+}
+
+.steps p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The last call to action.                                             */
+/* ------------------------------------------------------------------ */
+
+.cta {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: var(--s6) auto var(--s7);
+  padding: var(--s6) var(--s5);
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background:
+    radial-gradient(120% 140% at 50% 0%, rgba(56, 189, 248, 0.16), transparent 60%),
+    rgba(10, 16, 30, 0.7);
+}
+
+.cta p { margin-bottom: var(--s5); }
+
+/* ------------------------------------------------------------------ */
+/* The questions.                                                       */
+/* ------------------------------------------------------------------ */
+
+.faq {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: var(--s3);
+  align-items: start;
+}
+
+.faq-item {
+  padding: var(--s4) var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.faq-item[open] {
+  border-color: rgba(56, 189, 248, 0.45);
+  background: rgba(16, 26, 46, 0.85);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 650;
+  font-size: 1rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: "+";
+  flex: none;
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after { content: "\2212"; }
+
+.faq-item p {
+  margin: var(--s3) 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The footer.                                                          */
+/* ------------------------------------------------------------------ */
+
+.landing-footer {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: var(--s7) var(--s5) var(--s5);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.landing-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.landing-footer a:hover { text-decoration: underline; }
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(3, 1fr);
+  gap: var(--s6);
+}
+
+.footer-brand p {
+  margin: var(--s3) 0 var(--s4);
+  max-width: 34ch;
+}
+
+.footer-contact {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.87rem;
+}
+
+.footer-contact li { margin-bottom: var(--s2); }
+
+.footer-col h3 {
+  margin: 0 0 var(--s3);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-col li { margin-bottom: var(--s2); }
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3) var(--s5);
+  margin-top: var(--s6);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--line);
+  font-size: 0.83rem;
+}
+
+.muted { color: var(--muted); }
+
+/* A link inside a muted line keeps the colour of the page. */
+.muted a { color: var(--accent); }
+
+/* ------------------------------------------------------------------ */
+/* The hero of two columns: the promise on the left, the product on    */
+/* the right.                                                           */
+/* ------------------------------------------------------------------ */
+
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: var(--s6);
+  align-items: center;
+  max-width: var(--max);
+  text-align: left;
+}
+
+.hero-split .hero-actions { justify-content: flex-start; }
+.hero-split .hero-stats {
+  justify-content: flex-start;
+  gap: var(--s5);
+}
+.hero-split .lede { margin-left: 0; }
+.hero-split h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); }
+
+/* ------------------------------------------------------------------ */
+/* The window of the application, working.                             */
+/* ------------------------------------------------------------------ */
+
+.session {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(160deg, rgba(22, 35, 60, 0.92), rgba(8, 13, 26, 0.95));
+  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.6);
+  font-size: 0.92rem;
+}
+
+.session-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: var(--s3) var(--s4);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.session-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ok);
+  box-shadow: 0 0 10px rgba(74, 222, 128, 0.7);
+}
+
+.session-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  padding: var(--s5) var(--s4);
+}
+
+.session-line { margin: 0; }
+.session-line.user { color: var(--text); font-weight: 600; }
+.session-line.user::before {
+  content: "> ";
+  color: var(--accent);
+}
+.session-line.agent { color: var(--muted); }
+.session-line.done {
+  color: var(--ok);
+  font-weight: 650;
+}
+
+.session-tools {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  margin: 0;
+  padding: var(--s3);
+  list-style: none;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(7, 11, 22, 0.65);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+}
+
+.session-tools li {
+  display: flex;
+  gap: var(--s3);
+  color: var(--muted);
+}
+
+.session-tools code { color: var(--accent); }
+
+.session-foot {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: var(--s3) var(--s4);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.session-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* ------------------------------------------------------------------ */
+/* The capabilities: three columns of short promises.                 */
+/* ------------------------------------------------------------------ */
+
+.cap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s5);
+}
+
+.cap-group .group-title {
+  margin: 0 0 var(--s4);
+  padding-bottom: var(--s2);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.cap-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cap-item {
+  display: flex;
+  gap: var(--s3);
+  align-items: flex-start;
+}
+
+.cap-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.cap-text h4 {
+  margin: 0 0 2px;
+  font-size: 0.97rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.cap-text p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The one difference, said once.                                      */
+/* ------------------------------------------------------------------ */
+
+.compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s4);
+  margin-top: var(--s6);
+}
+
+.compare-col {
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+}
+
+.compare-us {
+  border-color: rgba(56, 189, 248, 0.35);
+  background: linear-gradient(160deg, rgba(56, 189, 248, 0.1), rgba(10, 16, 30, 0.65));
+}
+
+.compare-title {
+  margin: 0 0 var(--s3);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.compare-us .compare-title { color: var(--accent); }
+
+.compare-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compare-col li {
+  position: relative;
+  padding-left: 1.5rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.compare-col li::before {
+  content: "\00d7";
+  position: absolute;
+  left: 0;
+  opacity: 0.65;
+}
+
+.compare-us li { color: var(--text); }
+.compare-us li::before {
+  content: "\2713";
+  color: var(--ok);
+  opacity: 1;
+}
+
+/* ------------------------------------------------------------------ */
+/* The agent the reader asks for: the words on the left, the window on  */
+/* the right.                                                            */
+/* ------------------------------------------------------------------ */
+
+.role-maker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--s5);
+  align-items: center;
+  margin-top: var(--s6);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgba(56, 189, 248, 0.08), transparent 55%),
+    rgba(10, 16, 30, 0.5);
+}
+
+.role-maker-copy .group-title {
+  margin: 0 0 var(--s3);
+}
+
+.role-maker-copy > p {
+  margin: 0 0 var(--s4);
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.role-points {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+  margin: 0 0 var(--s4);
+  padding: 0;
+  list-style: none;
+  counter-reset: role-point;
+}
+
+.role-points li {
+  position: relative;
+  padding-left: var(--s5);
+  font-size: 0.92rem;
+}
+
+.role-points li::before {
+  counter-increment: role-point;
+  content: counter(role-point);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.role-maker-copy .muted {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The gallery of the applications the agent builds.                   */
+/* ------------------------------------------------------------------ */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s4);
+}
+
+.shot { margin: 0; }
+
+.shot-window {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #0b1120;
+  box-shadow: 0 20px 50px rgba(2, 6, 23, 0.5);
+}
+
+.shot-bar {
+  display: flex;
+  gap: 5px;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.shot-bar span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(148, 163, 184, 0.3);
+}
+
+.shot-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 104px;
+  background: radial-gradient(120% 120% at 50% 40%, rgba(56, 189, 248, 0.22), transparent 62%);
+}
+
+.shot-play {
+  width: 0;
+  height: 0;
+  border-top: 11px solid transparent;
+  border-bottom: 11px solid transparent;
+  border-left: 16px solid rgba(230, 237, 247, 0.85);
+}
+
+.shot-scrub {
+  height: 6px;
+  margin: 0 12px 14px;
+  border-radius: 4px;
+  background: rgba(148, 163, 184, 0.18);
+}
+
+.shot-scrub-fill {
+  display: block;
+  width: 42%;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+.shot-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.76rem;
+}
+
+.line-cmd { color: var(--text); }
+.line-ok { color: var(--ok); }
+
+.shot-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 9px;
+  height: 118px;
+  padding: 16px;
+}
+
+.shot-bars span {
+  flex: 1;
+  height: var(--h, 50%);
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(180deg, var(--accent), rgba(167, 139, 250, 0.5));
+}
+
+.shot figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: var(--s3);
+}
+
+.shot figcaption strong { font-size: 0.95rem; }
+.shot figcaption span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.gallery-lead {
+  margin: var(--s6) 0 var(--s3);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The providers, in a small matrix instead of four cards.             */
+/* ------------------------------------------------------------------ */
+
+.matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s4);
+}
+
+.matrix-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  padding: var(--s4) var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+}
+
+.matrix-item strong { font-size: 1rem; }
+.matrix-item span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* The guides: a directory, not a wall of paragraphs.                  */
+/* ------------------------------------------------------------------ */
+
+.guide-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--s2);
+  margin: 0 0 var(--s5);
+  padding: 0;
+  list-style: none;
+}
+
+.guide-item a {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s3) var(--s4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.guide-item a:hover {
+  border-color: rgba(56, 189, 248, 0.5);
+  transform: translateY(-2px);
+}
+
+.guide-icon {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.guide-title {
+  flex: 1;
+  font-weight: 600;
+}
+
+.guide-item .arrow {
+  color: var(--accent);
+  transition: transform 0.2s ease;
+}
+
+.guide-item a:hover .arrow {
+  transform: translateX(3px);
+}
+
+/* ------------------------------------------------------------------ */
+/* Small screens.                                                       */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 900px) {
+  .landing-links { display: none; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+
+  /* The two columns of the hero do not fit on a tablet: the promise
+     comes first, the window of the application under it. */
+  .hero-split { grid-template-columns: 1fr; }
+  .hero-demo { max-width: 560px; }
+  .cap-grid { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr; }
+  .compare { grid-template-columns: 1fr; }
+  .matrix { grid-template-columns: 1fr; }
+  .role-maker { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .hero { padding-top: var(--s6); }
+  .hero-stats { gap: var(--s5); }
+  .landing-actions .language-form { display: none; }
+  .footer-grid { grid-template-columns: 1fr; gap: var(--s5); }
+  .footer-bottom { flex-direction: column; gap: var(--s2); }
+  .hero-split .hero-stats { gap: var(--s4); }
+  .hero-split h1 { font-size: 1.9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pulse { animation: none; }
+  .landing-brand::after { animation: none; }
+  .btn, .card, .steps li { transition: none; }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colorbox</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://colorbox.dev/">
+<script>
+(function () {
+  var codes = ["en","fr","id","vi","zh-hans","ja"];
+  var wanted = (navigator.languages || [navigator.language || "en"]).map(function (one) {
+    return String(one).toLowerCase();
+  });
+  var chosen = null;
+  for (var i = 0; i < wanted.length && chosen === null; i += 1) {
+    var one = wanted[i];
+    for (var j = 0; j < codes.length; j += 1) {
+      if (one === codes[j] || one.split("-")[0] === codes[j].split("-")[0]) {
+        chosen = codes[j];
+        break;
+      }
+    }
+  }
+  if (chosen === null) {
+    chosen = "en";
+  }
+  window.location.replace("/colorbox-pages/" + chosen + "/");
+})();
+</script>
+</head>
+<body>
+<h1>Colorbox</h1>
+<noscript>
+<p>Choose your language:</p>
+<select id="language" onchange="window.location.href = '/colorbox-pages/' + this.value + '/';">
+<option value="en">English</option><option value="fr">Français</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option><option value="zh-hans">简体中文</option><option value="ja">日本語</option>
+</select>
+</noscript>
+</body>
+</html>

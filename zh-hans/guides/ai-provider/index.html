@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>选择模型：智能体的设置 - Colorbox 指南</title>
+  <meta name="description" content="智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。">
+  <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/ai-provider/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/ai-provider/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/ai-provider/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="选择模型：智能体的设置 - Colorbox 指南">
+  <meta property="og:description" content="智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/ai-provider/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="选择模型：智能体的设置 - Colorbox 指南">
+  <meta name="twitter:description" content="智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/ai-provider/#webpage", "url": "https://colorbox.dev/zh-hans/guides/ai-provider/", "name": "选择模型：智能体的设置 - Colorbox 指南", "description": "智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/#features">功能</a>
+      <a href="/colorbox-pages/zh-hans/#apps">应用</a>
+      <a href="/colorbox-pages/zh-hans/#providers">你的 AI</a>
+      <a href="/colorbox-pages/zh-hans/#how">工作方式</a>
+      <a href="/colorbox-pages/zh-hans/#faq">常见问题</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/ai-provider/">English</option>
+          
+            <option value="/fr/guides/ai-provider/">Français</option>
+          
+            <option value="/id/guides/ai-provider/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/ai-provider/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/ai-provider/" selected>简体中文</option>
+          
+            <option value="/ja/guides/ai-provider/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/ai-provider/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/ai-provider/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/ai-provider/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/ai-provider/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/ai-provider/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/ai-provider/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      </p>
+      <h1>选择模型：智能体的设置</h1>
+      <p class="blog-intro">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">设置</span>
+        <span class="blog-reading">
+          阅读需 8 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#where-the-choice-lives">这个选择存在哪里</a></li>
+          
+            <li><a href="#in-the-window">在智能体的窗口里</a></li>
+          
+            <li><a href="#in-the-browser">在浏览器里</a></li>
+          
+            <li><a href="#the-key">服务的密钥</a></li>
+          
+            <li><a href="#what-it-costs">该服务免费提供什么</a></li>
+          
+            <li><a href="#the-roles">角色和它们的 endpoint</a></li>
+          
+            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="where-the-choice-lives" class="blog-section">
+        <h2>这个选择存在哪里</h2>
+        
+        <p>角色的 endpoint 和角色的密钥会在四层里依次查找。环境变量层保存部署固定下来的内容；配置文件层保存项目声明的内容；代码常量层保存没人专门选择的内容；而最上面一层，是坐在屏幕前这个人的选择。</p>
+        
+        <p>您的选择是最上面那一层：窗口设置和浏览器面板写的就是它。它保存在本人机器上的覆盖配置文件里，在项目之外。它的任何东西都不会跟着代码走。</p>
+        
+        
+        <ul role="list">
+          
+          <li>环境变量层：部署为所有人固定的 endpoint 和凭据。</li>
+          
+          <li>配置文件层：项目为自己的角色声明的内容。</li>
+          
+          <li>您的选择：由设置写入的、本机覆盖配置文件。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="in-the-window" class="blog-section">
+        <h2>在智能体的窗口里</h2>
+        
+        <p>窗口的设置在 menu File 下的 Settings 里打开。智能体标签页保存着智能体的角色，角色的服务商同样属于那里：角色本来就在那里配置。</p>
+        
+        <p>这个面板是刻意做得紧凑的。服务只占一行——列表会连地址和协议一起带出来。当服务不属于目录时，才显示地址输入框。模型是可以点击的标签。密钥有自己独立的输入框。</p>
+        
+        <p>面板会向 endpoint 询问它提供哪些模型，这样您在选择之前就能看到可选项。这个请求要走网络，所以它在线程里运行，窗口不会卡住。</p>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/provider-settings.png" alt="窗口设置中的「Agents and AI Provider」标签页：角色、服务、模型和密钥。" loading="lazy">
+          
+          <figcaption>窗口设置中的「Agents and AI Provider」标签页：角色、服务、模型和密钥。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="in-the-browser" class="blog-section">
+        <h2>在浏览器里</h2>
+        
+        <p>浏览器的客户端在智能体标签页里有同样的面板。它通过同一个模块写同一层，所以两个门永远不会走偏：无论您从哪个门进来，同一个角色都落在同一个 endpoint 上。</p>
+        
+        <p>文案归浏览器管：面板返回数据和文本的 key，页面就能用读者熟悉的语言显示它们。</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-key" class="blog-section">
+        <h2>服务的密钥</h2>
+        
+        <p>没用过 AI 服务的人不知道密钥从哪里来。密钥指南的面板会针对眼前这个服务一步步说明，并给出获取密钥的页面。</p>
+        
+        <p>模型的密钥不是保险库里的密文：它是您手动输入的一个值，留在您机器的覆盖配置文件里。应用的密钥保险库是另一回事：它保存 Telegram 的 token 以及智能体要用的各个服务的 token，而智能体从不读取它们的值。</p>
+        
+        
+        <ul role="list">
+          
+          <li>模型的密钥：在智能体面板里输入，保存在覆盖配置文件里。</li>
+          
+          <li>应用的密钥：在 menu Tools 下的 Secret keys 里输入，保存在加密的存储里。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="what-it-costs" class="blog-section">
+        <h2>该服务免费提供什么</h2>
+        
+        <p>您选择的服务决定了密钥要花多少钱。有的提供持续可用的免费套餐。有的在创建账号时赠送一次额度。有的要先绑定支付方式，才会给出密钥。</p>
+        
+        <p>这里没有写具体的金额，这是有意的：金额会变，而且大多数服务并不公布。面板上的取密钥指南会针对当前所选的服务说明同样的事情，所以您可以在注册之前先读一读。</p>
+        
+        
+        <ul role="list">
+          
+          <li>Gemini（Google）、Groq 和 Mistral 有免费套餐：密钥不花钱。免费额度很小（每分钟几个请求），但足够试用 agent。</li>
+          
+          <li>Claude、MiniMax、Qwen 和 StepFun 在创建账号时赠送免费额度。额度只用一次，用完之后需要充值。免费额度通常需要手机或邮箱验证，并且属于账号所在地区。</li>
+          
+          <li>DeepSeek 会给新账号赠送一批 token，但赠送多少并不承诺：请先查看该服务的页面，再决定是否依赖它。</li>
+          
+          <li>ChatGPT（OpenAI）和 Kimi（Moonshot）没有免费套餐：密钥需要绑定支付方式。</li>
+          
+          <li>Ollama 在您自己的机器上运行：不花钱，归您所有，也完全不需要密钥。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-roles" class="blog-section">
+        <h2>角色和它们的 endpoint</h2>
+        
+        <p>智能体按角色工作：开发者、测试者、规划者、助手以及全栈那个。每个角色都能指向自己的服务和自己的模型，于是便宜的模型负责写答案，强大的模型负责写代码。</p>
+        
+        <p>没有自己选择的角色会依次沿层查找：先环境变量，再配置文件，最后代码常量。给出值的层名会被记下来，所以您始终知道角色的 endpoint 来自哪里。</p>
+        
+        
+        
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>不工作的时候</h2>
+        
+        
+        <ul role="list">
+          
+          <li>模型列表一直是空的：endpoint 没有回应请求，或者密钥不对。请检查地址和密钥。</li>
+          
+          <li>该角色返回了服务端错误：这个 endpoint 不提供该模型。请在模型标签里换一个模型。</li>
+          
+          <li>另一个门看不到这个改动：窗口和浏览器都会重新读取该文件，请关掉面板再打开。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
+          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
+          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        <ul class="footer-contact" role="list">
+          <li>地址: 27 Nguyen Van Trang, 第1郡, 胡志明市, 越南</li>
+          <li>电子邮箱: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>电话: +84 28 7300 1234</li>
+          <li>工作时间: 星期一 - 星期五, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">应用</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#how">工作方式</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="公司">
+        <h3>公司</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">联系我们</a></li>
+          <li><a href="mailto:partners@colorbox.dev">成为合作伙伴</a></li>
+          <li><a href="mailto:press@colorbox.dev">媒体</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

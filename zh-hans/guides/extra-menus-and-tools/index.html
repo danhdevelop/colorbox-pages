@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>添加您自己的菜单和工具 - Colorbox 指南</title>
+  <meta name="description" content="项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。">
+  <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/extra-menus-and-tools/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/extra-menus-and-tools/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="添加您自己的菜单和工具 - Colorbox 指南">
+  <meta property="og:description" content="项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="添加您自己的菜单和工具 - Colorbox 指南">
+  <meta name="twitter:description" content="项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/", "name": "添加您自己的菜单和工具 - Colorbox 指南", "description": "项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/#features">功能</a>
+      <a href="/colorbox-pages/zh-hans/#apps">应用</a>
+      <a href="/colorbox-pages/zh-hans/#providers">你的 AI</a>
+      <a href="/colorbox-pages/zh-hans/#how">工作方式</a>
+      <a href="/colorbox-pages/zh-hans/#faq">常见问题</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/extra-menus-and-tools/">English</option>
+          
+            <option value="/fr/guides/extra-menus-and-tools/">Français</option>
+          
+            <option value="/id/guides/extra-menus-and-tools/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/extra-menus-and-tools/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/extra-menus-and-tools/" selected>简体中文</option>
+          
+            <option value="/ja/guides/extra-menus-and-tools/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/extra-menus-and-tools/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/extra-menus-and-tools/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/extra-menus-and-tools/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/extra-menus-and-tools/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/extra-menus-and-tools/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/extra-menus-and-tools/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      </p>
+      <h1>添加您自己的菜单和工具</h1>
+      <p class="blog-intro">项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">扩展</span>
+        <span class="blog-reading">
+          阅读需 8 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#the-two-places">两个位置</a></li>
+          
+            <li><a href="#a-menu">写一个菜单</a></li>
+          
+            <li><a href="#a-tool">写一个工具</a></li>
+          
+            <li><a href="#the-order-of-the-work">工作的顺序</a></li>
+          
+            <li><a href="#a-menu-is-never-half-done">菜单永远不做一半</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="the-two-places" class="blog-section">
+        <h2>两个位置</h2>
+        
+        <p>菜单栏分隔线右侧的菜单是数据，不是代码：由一个 JSON 文件声明，它各项的代码就放在旁边。智能体内置工具提供不了的工具，是项目里的一个 python 文件，智能体通过额外工具的工具重新找到它。</p>
+        
+        <p>这两个位置都属于运行智能体的那个项目。智能体的 wheel 里一个也没有：智能体装到别处时什么都不会复制，应用发布时也不会带上您自己的菜单。</p>
+        
+        
+        <ul role="list">
+          
+          <li>extra_menus/*.json：菜单的声明，一个菜单一个文件。</li>
+          
+          <li>extra_menus/*_handlers.py：菜单各项的代码，放在菜单文件旁边。</li>
+          
+          <li>extra_tools/*.py：额外工具的代码，一个工具一个文件。</li>
+          
+          <li>extra_tools/.extra_tools.db：工具搜索的索引。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="a-menu" class="blog-section">
+        <h2>写一个菜单</h2>
+        
+        <p>JSON 文件里写着菜单的名称、它在组中的位置以及它包含的条目。一个条目有标题，并且要么是 handler，要么是 script，绝不同时写两个：同时写两者的文件会被拒绝。</p>
+        
+        <p>条目的代码放在菜单文件旁边的模块里。模块里有一个接收窗口的类，以及每个条目一个方法。这个类不会被混入窗口：菜单构建器用它和窗口一起创建，然后调用它。</p>
+        
+        
+        <ul role="list">
+          
+          <li>文件一有变化，窗口就会重新读取：菜单无需重启就能出现。</li>
+          
+          <li>用已存在菜单的 id 的文件会替换那个菜单，并保留原来的位置，除非它自己要求了别的位置。</li>
+          
+          <li>JSON 指向的脚本必须存在。指向不存在的脚本的条目会被拒绝。</li>
+          
+        </ul>
+        
+        
+        <pre class="guide-commands"><code>{
+  &quot;id&quot;: &quot;my_tools&quot;,
+  &quot;title&quot;: &quot;My Tools&quot;,
+  &quot;position&quot;: 3,
+  &quot;actions&quot;: [
+    {&quot;title&quot;: &quot;Run the report&quot;, &quot;script&quot;: &quot;scripts/report.py&quot;},
+    {&quot;separator&quot;: true},
+    {&quot;title&quot;: &quot;Show the commands&quot;, &quot;handler&quot;: &quot;on_show_commands&quot;}
+  ]
+}
+</code></pre>
+        
+        
+        <figure class="guide-figure">
+          <img src="/colorbox-pages/static/guides/menu-bar.png" alt="菜单栏：分隔线右侧的菜单由您的项目声明。" loading="lazy">
+          
+          <figcaption>菜单栏：分隔线右侧的菜单由您的项目声明。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="a-tool" class="blog-section">
+        <h2>写一个工具</h2>
+        
+        <p>一个工具就是一个文件：它给自己命名，用一句话说明自己做什么，并声明它的操作。每个操作有一段说明、它需要的参数以及这些参数可取的属性。</p>
+        
+        <p>额外工具的基类把操作转换成智能体能读的格式，检查传进来的参数，并捕获函数体的失败，而不是让整轮任务崩掉。</p>
+        
+        
+        <ul role="list">
+          
+          <li>工具的名称，以及说明它做什么的那句话。</li>
+          
+          <li>各个操作，以及它们需要的参数。</li>
+          
+          <li>每个操作的函数体：真正干活的部分。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-order-of-the-work" class="blog-section">
+        <h2>工作的顺序</h2>
+        
+        <p>不在索引里的工具是找不到的。索引由 index 操作写入，所以要在工具代码写好之后立刻调用它。</p>
+        
+        <p>智能体的内置工具不在那个索引里：它们的说明已经在智能体的系统提示里了，搜索只查看项目内的文件夹。</p>
+        
+        
+        <ul role="list">
+          
+          <li>把工具写在 extra_tools/ 里，然后调用 index()：工具就进入了搜索索引。</li>
+          
+          <li>搜索它：工具就会回来，最匹配的排在最前。</li>
+          
+          <li>索取它的说明：各个操作及其参数就都清楚了。</li>
+          
+          <li>运行它：工具就干活了。</li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="a-menu-is-never-half-done" class="blog-section">
+        <h2>菜单永远不做一半</h2>
+        
+        <p>JSON 文件才是声明：没有它，条目就不存在，别人既看不到菜单也看不到条目。python 文件只是 JSON 所声明条目的函数体。</p>
+        
+        <p>写了文件却忘了声明，别人就什么都得不到。这两个文件要在同一次改动里一起写。</p>
+        
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
+          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
+          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        <ul class="footer-contact" role="list">
+          <li>地址: 27 Nguyen Van Trang, 第1郡, 胡志明市, 越南</li>
+          <li>电子邮箱: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>电话: +84 28 7300 1234</li>
+          <li>工作时间: 星期一 - 星期五, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">应用</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#how">工作方式</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="公司">
+        <h3>公司</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">联系我们</a></li>
+          <li><a href="mailto:partners@colorbox.dev">成为合作伙伴</a></li>
+          <li><a href="mailto:press@colorbox.dev">媒体</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

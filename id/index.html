@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Colorbox - aplikasi agent AI gratis yang Anda pasang di mesin sendiri</title>
+  <meta name="description" content="Colorbox adalah aplikasi agent gratis yang Anda pasang di mesin sendiri, di macOS, Linux atau Windows. Satu installer membawa agent, jendela, dan alat-alatnya: jendela aplikasi dan desktop peramban berjalan berdampingan, agent menjawab di Telegram, ia menyimpan pengetahuannya, menulis peran agent baru, menyimpan kunci Anda di lemari, dan menerbitkan dirinya di alamat trycloudflare.com atau di domain Anda sendiri. Bawa penyedia AI yang Anda mau - model cloud dengan kunci Anda sendiri, atau model yang berjalan di mesin Anda - dan berikan agent satu tugas nyata.">
+  <meta name="keywords" content="agent AI gratis, aplikasi agent AI, unduh agent AI, AI lokal, Ollama, tim agent, agent Telegram, agent AI untuk macOS, Linux dan Windows">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/id/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Colorbox - aplikasi agent AI gratis yang Anda pasang di mesin sendiri">
+  <meta property="og:description" content="Colorbox adalah aplikasi agent gratis yang Anda pasang di mesin sendiri, di macOS, Linux atau Windows. Satu installer membawa agent, jendela, dan alat-alatnya: jendela aplikasi dan desktop peramban berjalan berdampingan, agent menjawab di Telegram, ia menyimpan pengetahuannya, menulis peran agent baru, menyimpan kunci Anda di lemari, dan menerbitkan dirinya di alamat trycloudflare.com atau di domain Anda sendiri. Bawa penyedia AI yang Anda mau - model cloud dengan kunci Anda sendiri, atau model yang berjalan di mesin Anda - dan berikan agent satu tugas nyata.">
+  <meta property="og:url" content="https://colorbox.dev/id/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox - agen AI yang bekerja di dalam desktop sungguhan">
+  <meta property="og:locale" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Colorbox - aplikasi agent AI gratis yang Anda pasang di mesin sendiri">
+  <meta name="twitter:description" content="Colorbox adalah aplikasi agent gratis yang Anda pasang di mesin sendiri, di macOS, Linux atau Windows. Satu installer membawa agent, jendela, dan alat-alatnya: jendela aplikasi dan desktop peramban berjalan berdampingan, agent menjawab di Telegram, ia menyimpan pengetahuannya, menulis peran agent baru, menyimpan kunci Anda di lemari, dan menerbitkan dirinya di alamat trycloudflare.com atau di domain Anda sendiri. Bawa penyedia AI yang Anda mau - model cloud dengan kunci Anda sendiri, atau model yang berjalan di mesin Anda - dan berikan agent satu tugas nyata.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox - agen AI yang bekerja di dalam desktop sungguhan">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/#webpage", "url": "https://colorbox.dev/id/", "name": "Colorbox - aplikasi agent AI gratis yang Anda pasang di mesin sendiri", "description": "Colorbox adalah aplikasi agent gratis yang Anda pasang di mesin sendiri, di macOS, Linux atau Windows. Satu installer membawa agent, jendela, dan alat-alatnya: jendela aplikasi dan desktop peramban berjalan berdampingan, agent menjawab di Telegram, ia menyimpan pengetahuannya, menulis peran agent baru, menyimpan kunci Anda di lemari, dan menerbitkan dirinya di alamat trycloudflare.com atau di domain Anda sendiri. Bawa penyedia AI yang Anda mau - model cloud dengan kunci Anda sendiri, atau model yang berjalan di mesin Anda - dan berikan agent satu tugas nyata.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Colorbox adalah aplikasi agent gratis yang Anda pasang di mesin sendiri, di macOS, Linux atau Windows. Satu installer membawa agent, jendela, dan alat-alatnya: jendela aplikasi dan desktop peramban berjalan berdampingan, agent menjawab di Telegram, ia menyimpan pengetahuannya, menulis peran agent baru, menyimpan kunci Anda di lemari, dan menerbitkan dirinya di alamat trycloudflare.com atau di domain Anda sendiri. Bawa penyedia AI yang Anda mau - model cloud dengan kunci Anda sendiri, atau model yang berjalan di mesin Anda - dan berikan agent satu tugas nyata.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/id/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Utama">
+      <a href="/colorbox-pages/id/#features">Fitur</a>
+      <a href="/colorbox-pages/id/#apps">Aplikasi</a>
+      <a href="/colorbox-pages/id/#providers">AI Anda</a>
+      <a href="/colorbox-pages/id/#how">Cara kerjanya</a>
+      <a href="/colorbox-pages/id/#faq">Tanya jawab</a>
+      <a href="/colorbox-pages/id/guides/">Panduan</a>
+      <a href="/colorbox-pages/id/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Bahasa</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/">English</option>
+          
+            <option value="/fr/">Français</option>
+          
+            <option value="/id/" selected>Bahasa Indonesia</option>
+          
+            <option value="/vi/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/">简体中文</option>
+          
+            <option value="/ja/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/colorbox-pages/id/#download">Unduh</a>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The hero: the application, in one line and one button.          -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="hero hero-split">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          Gratis, untuk semua platform, dipasang di mesin Anda
+        </p>
+
+        <h1>
+          Aplikasi agent yang sekali pasang dan bekerja di seluruh komputer Anda.
+        </h1>
+
+        <p class="lede">
+          Colorbox adalah aplikasi gratis yang Anda pasang di mesin Anda sendiri. Satu installer membawa agent beserta toolnya, dan Anda membawa AI yang Anda mau. Tidak ada akun yang harus dibuat, tidak ada kursi yang harus dibeli, tidak ada token yang ditagih oleh kami.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#download">
+            Unduh, gratis
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#features">Lihat apa yang ia lakukan</a>
+        </div>
+
+        <ul class="hero-stats" role="list">
+          <li><strong>GRATIS</strong><span>untuk semua orang, selamanya</span></li>
+          <li><strong>1</strong><span>berkas: macOS untuk Apple silicon, Linux dan Windows untuk x86_64 dan ARM64</span></li>
+          <li><strong>11+</strong><span>Penyedia AI yang bisa Anda tunjuk</span></li>
+          <li><strong>0&nbsp;&euro;</strong><span>tanpa langganan, tanpa biaya per kursi</span></li>
+        </ul>
+      </div>
+
+      <!-- The window of the application, doing the work. The page shows
+           the product instead of describing it. -->
+      <div class="hero-demo">
+        <div class="session">
+          <div class="session-bar">
+            <span class="session-dot" aria-hidden="true"></span>
+            <span class="session-title">Satu kalimat, satu pekerjaan selesai</span>
+          </div>
+
+          <div class="session-body">
+            <p class="session-line user">Pasang halaman status untuk API di tunnel.</p>
+            <p class="session-line agent">Membaca repository.</p>
+            <ul class="session-tools" role="list">
+              <li><code>read_file</code><span>12 berkas</span></li>
+              <li><code>write_file</code><span>status/app.py</span></li>
+              <li><code>shell</code><span>uvicorn status:app</span></li>
+            </ul>
+            <p class="session-line agent">Membuka tunnel.</p>
+            <p class="session-line done">Hidup dalam dua menit, di alamat Anda sendiri.</p>
+          </div>
+
+          <div class="session-foot">
+            <span class="session-pulse" aria-hidden="true"></span>
+            <span>Setiap langkah terjadi di layar Anda.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The features: what the installed application gives you.         -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="features" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Yang Anda dapatkan</h2>
+        <p>Anda memasangnya sekali, Anda arahkan ke model yang Anda inginkan, dan agen bekerja pada mesin di depan Anda.</p>
+      </header>
+
+      <!-- The capabilities, in three columns: the machine, the way it
+           reaches you, and the agent itself. -->
+      <div class="cap-grid">
+        <div class="cap-group">
+          <h3 class="group-title">Di mesin Anda</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9635;</span>
+              <div class="cap-text">
+                <h4>Satu installer, seluruh aplikasi</h4>
+                <p>Satu berkas, satu folder, tanpa akun.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9645;</span>
+              <div class="cap-text">
+                <h4>Jendela dan desktop peramban, berdampingan</h4>
+                <p>Keduanya terbuka bersamaan.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9641;</span>
+              <div class="cap-text">
+                <h4>Satu aplikasi, semua platform</h4>
+                <p>macOS, Linux, Windows: agen yang sama.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cap-group">
+          <h3 class="group-title">Menjangkau Anda</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9993;</span>
+              <div class="cap-text">
+                <h4>Telegram di saku Anda</h4>
+                <p>Bicara dengannya dari mana saja.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#8644;</span>
+              <div class="cap-text">
+                <h4>Alamat publik untuk agent Anda</h4>
+                <p>Nama milik Anda sendiri, lewat https.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9744;</span>
+              <div class="cap-text">
+                <h4>Jaringan sosial, tanpa salin-tempel</h4>
+                <p>Ia mengirim, dan ia menjawab.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cap-group">
+          <h3 class="group-title">Agennya sendiri</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9679;</span>
+              <div class="cap-text">
+                <h4>Sistem pengetahuan yang mengingat</h4>
+                <p>Ia menemukan apa yang telah dipelajarinya, berdasarkan makna.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9881;</span>
+              <div class="cap-text">
+                <h4>Peran agent baru, ditulis saat berjalan</h4>
+                <p>Anda bertanya kepada asisten, dia menuliskan perannya.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9919;</span>
+              <div class="cap-text">
+                <h4>Kunci Anda tetap di lemari</h4>
+                <p>Nilainya tidak pernah sampai ke obrolan.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9998;</span>
+              <div class="cap-text">
+                <h4>Alat yang mengerjakan pekerjaan, bukan sekadar membicarakannya</h4>
+                <p>Ia membaca berkas-berkas Anda dan menjalankan perintah-perintah Anda.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9673;</span>
+              <div class="cap-text">
+                <h4>Agen memperluas aplikasi tempat ia tinggal</h4>
+                <p>Ia meminta sebuah tool yang tidak dimilikinya, lalu menulisnya sendiri.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#10022;</span>
+              <div class="cap-text">
+                <h4>Tim agen di balik satu pertanyaan</h4>
+                <p>Seorang planner, seorang developer, seorang tester.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- The one difference that matters, said once. -->
+      <div class="compare">
+        <div class="compare-col">
+          <h3 class="compare-title">Agen-agen lainnya</h3>
+          <ul role="list">
+            <li>Mereka membawa tool-toolnya dan meminta Anda menyambungkannya.</li>
+            <li>Tool-toolnya ditentukan oleh orang-orang yang membangunnya.</li>
+            <li>Pekerjaan berlangsung di jendela obrolan.</li>
+          </ul>
+        </div>
+        <div class="compare-col compare-us">
+          <h3 class="compare-title">Colorbox</h3>
+          <ul role="list">
+            <li>Agen menulis sendiri tool-tool yang ia butuhkan.</li>
+            <li>Ia mendaftarkan worker dan jendela miliknya sendiri.</li>
+            <li>Ia bekerja pada komputer Anda, dan menampilkan setiap langkah.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- The agent of the reader: he asks the assistant for it, and the
+           assistant writes it. The reader never edits a file. -->
+      <div class="role-maker">
+        <div class="role-maker-copy">
+          <h3 class="group-title">Agent milik Anda sendiri, tanpa menulis berkas</h3>
+          <p>Anda tidak mengubah konfigurasi dan tidak perlu mempelajari format apa pun. Anda meminta agent kepada asisten di obrolan, dengan kata-kata Anda sendiri, dan dia mendaftarkan agent itu untuk Anda.</p>
+          <ul class="role-points" role="list">
+            <li>Pilih asisten di pemilih, atau tekan + di sebelahnya.</li>
+            <li>Katakan apa yang harus dilakukan agent: "sebuah agent yang hanya meninjau migrasi basis data saya".</li>
+            <li>Agent itu langsung muncul di pemilih, dengan instruksinya sendiri.</li>
+          </ul>
+          <p class="muted">Sebuah agent meminjam peran dari aplikasi, jadi ia tetap memakai alat, model, dan pengetahuan peran itu, lalu menambahkan cara kerjanya sendiri di atasnya.</p>
+        </div>
+
+        <div class="role-maker-demo">
+          <div class="session">
+            <div class="session-bar">
+              <span class="session-dot" aria-hidden="true"></span>
+              <span class="session-title">Meminta agent kepada asisten</span>
+            </div>
+
+            <div class="session-body">
+              <p class="session-line user">Saya butuh agent yang hanya meninjau migrasi basis data saya.</p>
+              <p class="session-line agent">Mendaftarkannya.</p>
+              <ul class="session-tools" role="list">
+                <li><code>agent_registry</code><span>create_agent</span></li>
+                <li><code>name</code><span>migration-reviewer</span></li>
+                <li><code>base_role</code><span>developer</span></li>
+              </ul>
+              <p class="session-line done">Sekarang ada di pemilih, dengan instruksinya sendiri.</p>
+            </div>
+
+            <div class="session-foot">
+              <span class="session-pulse" aria-hidden="true"></span>
+              <span>Tanpa berkas, tanpa mulai ulang.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The applications the agent builds for itself.                   -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="apps" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Aplikasi yang dibuat agent</h2>
+        <p>Deskripsikan aplikasinya dalam satu kalimat. Agen menuliskannya, memberi jendela sendiri, dan menerbitkannya.</p>
+      </header>
+
+      <!-- The applications the agent builds, shown as the windows they
+           are. The pictures are the promise; the caption is the name. -->
+      <div class="gallery">
+        <figure class="shot">
+          <div class="shot-window shot-video">
+            <div class="shot-bar"><span></span><span></span><span></span></div>
+            <div class="shot-stage"><span class="shot-play"></span></div>
+            <div class="shot-scrub"><span class="shot-scrub-fill"></span></div>
+          </div>
+          <figcaption>
+            <strong>Video dan kode</strong>
+            <span>Sebuah pemutar, sebuah pemotong, panel diff.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="shot-window shot-term">
+            <div class="shot-bar"><span></span><span></span><span></span></div>
+            <div class="shot-lines">
+              <span class="line-cmd">pytest tests/ -q</span>
+              <span class="line-ok">42 passed in 3.2s</span>
+              <span class="line-cmd">git commit -m &quot;fix the parser&quot;</span>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Pelari skrip</strong>
+            <span>Ia menjalankan perintah dan menampilkan hasilnya.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <div class="shot-window shot-graph">
+            <div class="shot-bar"><span></span><span></span><span></span></div>
+            <div class="shot-bars">
+              <span style="--h: 38%"></span>
+              <span style="--h: 62%"></span>
+              <span style="--h: 47%"></span>
+              <span style="--h: 84%"></span>
+              <span style="--h: 55%"></span>
+              <span style="--h: 71%"></span>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Dasbor</strong>
+            <span>Database Anda, setiap pagi.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="gallery-lead">Ia membangunnya untuk pekerjaan yang Anda punya:</p>
+      <ul class="chips" role="list">
+        <li>Pemasaran</li>
+        <li>Logistik</li>
+        <li>Perdagangan saham</li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The providers: the AI is the reader's choice.                    -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="providers" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Bawa AI Anda sendiri</h2>
+        <p>Tidak ada yang dibundel. Anda memberikan penyedia, alamat, dan kunci, dan aplikasi mengingatkannya.</p>
+      </header>
+
+      <ul class="chips" role="list">
+        <li>OpenAI</li>
+        <li>Claude</li>
+        <li>Gemini</li>
+        <li>DeepSeek</li>
+        <li>Groq</li>
+        <li>Mistral</li>
+        <li>MiniMax</li>
+        <li>Qwen</li>
+        <li>Kimi</li>
+        <li>StepFun</li>
+        <li>Ollama, di komputer Anda sendiri</li>
+        <li>Endpoint apa pun yang kompatibel dengan OpenAI</li>
+      </ul>
+
+      <div class="matrix">
+        <div class="matrix-item">
+          <strong>Model di cloud</strong>
+          <span>Tempel kuncinya, dan selesai.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Model di komputer Anda sendiri</strong>
+          <span>Ollama sudah cukup, dan tidak ada yang meninggalkan mesin.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Gateway Anda sendiri</strong>
+          <span>Sebuah alamat dan kunci untuk tim Anda.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Satu penyedia untuk setiap agent</strong>
+          <span>Model besar untuk planner, model kecil untuk worker.</span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The steps: from the download to a working agent.                 -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="how" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Empat menit dari unduhan sampai mulai bekerja</h2>
+        <p>Tidak ada akun, tidak ada wizard, dan tidak ada berkas konfigurasi yang harus ditulis manual.</p>
+      </header>
+
+      <ol class="steps" role="list">
+        <li>
+          <span class="step-number">1</span>
+          <h3>Unduh pemasang</h3>
+          <p>Satu berkas untuk setiap platform.</p>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <h3>Pasang dan buka</h3>
+          <p>Ia membawa jendela sendiri, dan ia bekerja tanpa internet.</p>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <h3>Pilih AI Anda</h3>
+          <p>Tempel sebuah kunci, atau arahkan ke Ollama di mesin Anda sendiri.</p>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <h3>Katakan yang Anda inginkan</h3>
+          <p>Satu kalimat sudah cukup, dan ia menampilkan setiap langkah.</p>
+        </li>
+      </ol>
+
+      <figure class="figure">
+        <img src="/colorbox-pages/static/hero-colorbox.svg"
+             alt="Desktop Colorbox dengan agen yang sedang bekerja"
+             width="560" height="380" loading="lazy" decoding="async">
+        <figcaption>Begini tampilannya: desktop sungguhan, dan agen yang bekerja di dalamnya.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The guides: the setups that need more than a button.            -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="guides" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Panduan</h2>
+        <p>Beberapa pengaturan butuh lebih dari satu klik. Panduan itu memberi tahu apa yang harus dilakukan, langkah demi langkah, dan aplikasi menunjuk ke sana saat Anda membutuhkannya.</p>
+      </header>
+
+      <!-- The guides, as a directory: the name of each one and the way
+           to it. The whole guide lives on its own page. -->
+      <ul class="guide-list" role="list">
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/gui-mode/">
+            <span class="guide-icon" aria-hidden="true">🖥</span>
+            <span class="guide-title">Jendela agen: mode desktop</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/web-mode/">
+            <span class="guide-icon" aria-hidden="true">🌐</span>
+            <span class="guide-title">Agen di browser: mode web</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/ai-provider/">
+            <span class="guide-icon" aria-hidden="true">⚙</span>
+            <span class="guide-title">Memilih model: pengaturan agen</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/telegram/">
+            <span class="guide-icon" aria-hidden="true">✈</span>
+            <span class="guide-title">Bicara dengan agen Anda dari Telegram</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/calendar/">
+            <span class="guide-icon" aria-hidden="true">📅</span>
+            <span class="guide-title">Menjadwalkan agen: kalender</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/web-desktop-cloudflare/">
+            <span class="guide-icon" aria-hidden="true">🌍</span>
+            <span class="guide-title">Terbitkan web desktop dengan tunnel Cloudflare</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/custom-domain-cloudflare-tunnel/">
+            <span class="guide-icon" aria-hidden="true">🔗</span>
+            <span class="guide-title">Menerbitkan desktop Live Mode di domain Anda sendiri</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/extra-menus-and-tools/">
+            <span class="guide-icon" aria-hidden="true">🧩</span>
+            <span class="guide-title">Tambahkan menu dan tool milik Anda sendiri</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/colorbox-pages/id/guides/join-friend-network/">
+            <span class="guide-icon" aria-hidden="true">🛰</span>
+            <span class="guide-title">Gabungkan agen desktop ke konsol jaringan Anda</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+      </ul>
+
+      <p class="muted">
+        <a href="/colorbox-pages/id/guides/">Semua panduan</a>
+      </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The download: the installer of the agent.                         -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="download" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Unduh</h2>
+        <p>Berkas biner untuk platform Anda, atau satu wheel yang berjalan di semua platform. Ini memasang agent ke folder pilihan Anda.</p>
+      </header>
+
+      <div class="cards cards-single">
+        
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">&#11015;</div>
+          <h3>Pemasang</h3>
+          <p>Membawa agent sertaPasangnya ke folder pilihan Anda. Sebuah biner untuk macOS pada Apple silicon, untuk Linux pada x86_64 dan ARM64, dan untuk Windows pada x86_64 dan ARM64, serta satu wheel yang berjalan di setiap platform, termasuk Windows.</p>
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener">
+            Unduh
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+
+      <p class="muted download-note">
+        Setiap versi membawa catatannya sendiri di halaman rilis proyek.
+      </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The questions people actually ask.                             -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="faq" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Pertanyaan dan jawaban</h2>
+        <p>Hal-hal yang ditanyakan orang sebelum mengunduhnya.</p>
+      </header>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>Apa bedanya dengan agen AI lainnya?</summary>
+          <p>Ia membawa tool-tool untuk Anda, lalu membiarkan agen membangun yang masih kurang: ia menulis sebuah tool baru, mendaftarkan jenis worker lain, menambah jendela-jendelanya sendiri, dan bisa mengubah aplikasinya sendiri.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Benarkah gratis?</summary>
+          <p>Ya: aplikasinya gratis untuk diunduh dan gratis untuk dipakai, dan Anda membayar penyedia Anda, atau tidak sama sekali jika modelnya berjalan di mesin Anda sendiri.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bisakah saya mengobrol dengan agent dari Telegram?</summary>
+          <p>Ya, Anda mengikat agen ke akun Telegram Anda di dalam aplikasi dan bicara dengannya dari mana saja.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Di mana kunci saya disimpan?</summary>
+          <p>Di penyimpanan kunci terenkripsi aplikasi: Anda mendeklarasikan sebuah kunci sekali, dan nilainya tidak pernah sampai ke obrolan, log, atau repository.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bisakah agent saya punya alamat sungguhan di internet?</summary>
+          <p>Ya, quick tunnel memberi Anda alamat di trycloudflare.com dalam satu detik, dan dengan domain milik Anda sendiri agen yang sama menjawab di nama Anda sendiri.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bisa saya punya agent sendiri?</summary>
+          <p>Bisa, dan Anda tidak menulisnya sendiri: Anda meminta agent yang Anda butuhkan kepada asisten di obrolan, dia menuliskan perannya dan mendaftarkannya, lalu agent itu langsung muncul di pemilih.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Apakah saya harus bisa memrogram?</summary>
+          <p>Tidak. Jika Anda bisa menuliskan yang Anda inginkan dalam satu kalimat, Anda bisa memakai agen.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bisakah ia bekerja tanpa internet?</summary>
+          <p>Ya, dengan model di mesin Anda sendiri. Dengan penyedia cloud, panggilan-panggilan itu pergi ke penyedia itu saja dan tidak ke mana pun lain.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bisakah tim saya ikut memakainya?</summary>
+          <p>Setiap orang memasang agen di foldernya sendiri, dan sebuah setup, sekumpulan tool, atau workflow dibagikan dengan menyalin sebuah konfigurasi.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Bagaimana cara memulainya?</summary>
+          <p>Unduh installer-nya, pilih folder, pilih AI Anda, dan berikan satu tugas nyata.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>macOS bilang tidak bisa membuka installer. Apa yang harus saya lakukan?</summary>
+          <p>Build macOS-nya belum ditandatangani dengan sertifikat Apple: buka System Settings, Privacy & Security, lalu tekan "Open Anyway" pada aplikasi yang diblokir.</p>
+        </details>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The last call to action.                                       -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="cta">
+      <h2>Agen Anda tinggal satu unduhan lagi</h2>
+      <p>Pasang, bawa AI yang Anda sukai, lalu berikan satu tugas nyata. Yang pertama gratis, dan semuanya juga.</p>
+      <a class="btn btn-primary btn-lg" href="#download">
+        Unduh, gratis
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/id/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
+        <ul class="footer-contact" role="list">
+          <li>Alamat: 27 Nguyen Van Trang, Distrik 1, Ho Chi Minh City, Vietnam</li>
+          <li>Email: <a href="mailto:hello@colorbox.dev">hello@colorbox.dev</a></li>
+          <li>Telepon: +84 28 7300 1234</li>
+          <li>Jam kerja: Senin - Jumat, 09:00 - 18:00 (GMT+7)</li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Produk">
+        <h3>Produk</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/#features">Fitur</a></li>
+          <li><a href="/colorbox-pages/id/#apps">Aplikasi</a></li>
+          <li><a href="/colorbox-pages/id/#providers">AI Anda</a></li>
+          <li><a href="/colorbox-pages/id/#how">Cara kerjanya</a></li>
+          <li><a href="/colorbox-pages/id/#faq">Tanya jawab</a></li>
+          <li><a href="/colorbox-pages/id/guides/">Panduan</a></li>
+          <li><a href="/colorbox-pages/id/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/id/#download">Unduh</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Perusahaan">
+        <h3>Perusahaan</h3>
+        <ul role="list">
+          <li><a href="mailto:hello@colorbox.dev">Hubungi kami</a></li>
+          <li><a href="mailto:partners@colorbox.dev">Menjadi mitra</a></li>
+          <li><a href="mailto:press@colorbox.dev">Pers</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/colorbox-pages/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Hak cipta dilindungi.</span>
+      <span class="muted">Nomor registrasi perusahaan: 0316 458 221</span>
+      <span class="muted">Kode pajak: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+
+</body>
+</html>

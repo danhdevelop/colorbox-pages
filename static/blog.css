@@ -1,0 +1,274 @@
+/* The blog: the list of the posts and the posts themselves.
+   It stands on the same ground as the landing page and the legal
+   pages - same colors, same type - but it is a magazine: a headline,
+   a line of text under it, and a list of cards that a reader walks
+   down. */
+
+.blog {
+  position: relative;
+  z-index: 1;
+}
+
+.blog-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--s7) var(--s5) var(--s6);
+}
+
+.blog-head {
+  padding-bottom: var(--s6);
+  border-bottom: 1px solid var(--line);
+}
+
+.blog-kicker {
+  margin: 0 0 var(--s2);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.blog-kicker a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.blog-kicker a:hover { text-decoration: underline; }
+
+.blog-head h1 {
+  margin: 0 0 var(--s3);
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.15;
+  font-weight: 780;
+  letter-spacing: -0.02em;
+}
+
+.blog-intro {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.blog-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: var(--s5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-categories li {
+  padding: var(--s1) var(--s3);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+/* ------------------------------------------------------------------ */
+/* The list of the posts.                                              */
+/* ------------------------------------------------------------------ */
+
+.blog-list {
+  padding-top: var(--s6);
+}
+
+.blog-card {
+  padding: var(--s5) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.blog-card:last-child {
+  border-bottom: none;
+}
+
+.blog-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+  margin-bottom: var(--s3);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.blog-category {
+  padding: var(--s1) var(--s3);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.blog-card h2,
+.blog-card h3 {
+  margin: 0 0 var(--s3);
+  font-size: 1.35rem;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+}
+
+.blog-card h2 a,
+.blog-card h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.blog-card h2 a:hover,
+.blog-card h3 a:hover {
+  color: var(--accent);
+}
+
+.blog-excerpt {
+  margin: 0 0 var(--s4);
+  max-width: 70ch;
+  color: var(--muted);
+}
+
+.blog-more {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.blog-more:hover { text-decoration: underline; }
+
+/* ------------------------------------------------------------------ */
+/* One post.                                                           */
+/* ------------------------------------------------------------------ */
+
+.blog-head-post {
+  padding-bottom: var(--s5);
+}
+
+.blog-head-post .blog-card-meta {
+  margin-top: var(--s4);
+}
+
+.blog-toc {
+  margin-top: var(--s6);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, rgba(22, 35, 60, 0.85), rgba(10, 16, 30, 0.85));
+}
+
+.blog-toc h2 {
+  margin: 0 0 var(--s3);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.blog-toc ol {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.blog-toc li { margin-bottom: var(--s2); break-inside: avoid; }
+
+.blog-toc a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.blog-toc a:hover { text-decoration: underline; }
+
+.blog-body { padding-top: var(--s6); }
+
+.blog-section {
+  margin-bottom: var(--s6);
+  scroll-margin-top: var(--s5);
+}
+
+.blog-section h2 {
+  margin: 0 0 var(--s3);
+  font-size: 1.25rem;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+}
+
+.blog-section p {
+  margin: 0 0 var(--s3);
+  max-width: 70ch;
+  color: var(--muted);
+}
+
+.blog-section ul {
+  margin: 0 0 var(--s3);
+  padding-left: 1.2em;
+  max-width: 70ch;
+  color: var(--muted);
+}
+
+.blog-section li { margin-bottom: var(--s2); }
+
+.blog-related {
+  margin-top: var(--s6);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.blog-related h2 {
+  margin: 0 0 var(--s3);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.blog-related ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-related li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s3);
+  margin-bottom: var(--s3);
+}
+
+.blog-related li:last-child { margin-bottom: 0; }
+
+.blog-related a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.blog-related a:hover { color: var(--accent); }
+
+.blog-related .muted {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.blog-back {
+  margin-top: var(--s6);
+  padding-top: var(--s5);
+  border-top: 1px solid var(--line);
+}
+
+.blog-back a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.blog-back a:hover { text-decoration: underline; }

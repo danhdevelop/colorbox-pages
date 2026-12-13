@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" role="img" aria-label="One organization, many dashboards, one Colorbox in each">
+  <defs>
+    <linearGradient id="orgAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- The organization. -->
+  <rect x="150" y="18" width="220" height="56" rx="12" fill="rgba(56,189,248,0.12)" stroke="#38bdf8"/>
+  <circle cx="184" cy="46" r="13" fill="rgba(56,189,248,0.22)"/>
+  <path d="M178 52 l6-12 6 12 z" fill="#9fe8ff"/>
+  <rect x="206" y="38" width="108" height="9" rx="4.5" fill="rgba(230,237,247,0.85)"/>
+  <rect x="206" y="55" width="72" height="7" rx="3.5" fill="rgba(148,163,184,0.35)"/>
+
+  <!-- The line down to the dashboards. -->
+  <path d="M260 74 V104 H110 V124 M260 104 H410 V124" stroke="rgba(148,163,184,0.4)" stroke-width="2" fill="none"/>
+
+  <!-- The three dashboards: each one is a machine of its own. -->
+  <g>
+    <rect x="24" y="124" width="172" height="152" rx="12" fill="#101a2e" stroke="rgba(148,163,184,0.22)"/>
+    <rect x="42" y="142" width="60" height="8" rx="4" fill="rgba(230,237,247,0.75)"/>
+    <rect x="42" y="158" width="98" height="6" rx="3" fill="rgba(148,163,184,0.3)"/>
+    <rect x="42" y="176" width="136" height="52" rx="8" fill="rgba(148,163,184,0.07)" stroke="rgba(148,163,184,0.18)"/>
+    <rect x="54" y="188" width="70" height="6" rx="3" fill="rgba(148,163,184,0.35)"/>
+    <rect x="54" y="202" width="52" height="6" rx="3" fill="rgba(148,163,184,0.25)"/>
+    <rect x="54" y="216" width="62" height="6" rx="3" fill="rgba(148,163,184,0.2)"/>
+    <rect x="42" y="240" width="136" height="8" rx="4" fill="rgba(148,163,184,0.16)"/>
+    <rect x="42" y="240" width="86" height="8" rx="4" fill="url(#orgAccent)"/>
+  </g>
+
+  <g>
+    <rect x="174" y="124" width="172" height="152" rx="12" fill="#101a2e" stroke="rgba(148,163,184,0.22)"/>
+    <rect x="192" y="142" width="60" height="8" rx="4" fill="rgba(230,237,247,0.75)"/>
+    <rect x="192" y="158" width="98" height="6" rx="3" fill="rgba(148,163,184,0.3)"/>
+    <rect x="192" y="176" width="136" height="52" rx="8" fill="rgba(148,163,184,0.07)" stroke="rgba(148,163,184,0.18)"/>
+    <rect x="204" y="188" width="70" height="6" rx="3" fill="rgba(148,163,184,0.35)"/>
+    <rect x="204" y="202" width="52" height="6" rx="3" fill="rgba(148,163,184,0.25)"/>
+    <rect x="204" y="216" width="62" height="6" rx="3" fill="rgba(148,163,184,0.2)"/>
+    <rect x="192" y="240" width="136" height="8" rx="4" fill="rgba(148,163,184,0.16)"/>
+    <rect x="192" y="240" width="112" height="8" rx="4" fill="url(#orgAccent)"/>
+  </g>
+
+  <g>
+    <rect x="324" y="124" width="172" height="152" rx="12" fill="#101a2e" stroke="rgba(148,163,184,0.22)"/>
+    <rect x="342" y="142" width="60" height="8" rx="4" fill="rgba(230,237,247,0.75)"/>
+    <rect x="342" y="158" width="98" height="6" rx="3" fill="rgba(148,163,184,0.3)"/>
+    <rect x="342" y="176" width="136" height="52" rx="8" fill="rgba(148,163,184,0.07)" stroke="rgba(148,163,184,0.18)"/>
+    <rect x="354" y="188" width="70" height="6" rx="3" fill="rgba(148,163,184,0.35)"/>
+    <rect x="354" y="202" width="52" height="6" rx="3" fill="rgba(148,163,184,0.25)"/>
+    <rect x="354" y="216" width="62" height="6" rx="3" fill="rgba(148,163,184,0.2)"/>
+    <rect x="342" y="240" width="136" height="8" rx="4" fill="rgba(148,163,184,0.16)"/>
+    <rect x="342" y="240" width="70" height="8" rx="4" fill="url(#orgAccent)"/>
+  </g>
+</svg>
