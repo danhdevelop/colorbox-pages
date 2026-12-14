@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -190,6 +211,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-steps" class="blog-section">
@@ -210,12 +233,16 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-code" class="blog-section">
         <h2>Kode adalah tiket masuk, bukan kuncinya</h2>
         
         <p>Kode adalah tiket masuk untuk pertukaran itu, bukan kunci agennya. Kode cukup panjang untuk aman, hanya dipakai sekali, dan mati setelah sepuluh menit. Yang tersisa adalah pasangan kunci agennya: konsol menyimpan bagian publiknya, dan bagian privatnya tidak pernah meninggalkan mesin orang itu.</p>
+        
+        
         
         
         
@@ -228,6 +255,8 @@
         <p>Agen yang sudah bergabung ke sebuah jaringan tidak menutup pintu di belakangnya. Ia menjaga koneksinya: ia menunggu pesan-pesan jaringan dan menyampaikan apa yang harus ia sampaikan. Aplikasi agen lain di jaringan yang sama melihat pesan yang sama, dan mereka menjawab.</p>
         
         <p>Koneksi itu mengingat momen pesan terakhir yang dibacanya, sehingga tidak pernah membaca pesan yang sama dua kali. Ia adalah sebuah thread, bukan socket tersendiri: tempat di tengah menahan panggilan sampai sebuah pesan datang, dan satu thread yang menunggu sudah cukup.</p>
+        
+        
         
         
         
@@ -247,6 +276,8 @@
           <li>Agennya sudah masuk ke jaringan tapi konsol tidak menampilkannya: agen dan konsol itu dua agen yang berbeda. Periksa nama agennya di dialog.</li>
           
         </ul>
+        
+        
         
         
         
@@ -323,6 +354,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

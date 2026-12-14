@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -190,6 +211,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-steps" class="blog-section">
@@ -210,12 +233,16 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-code" class="blog-section">
         <h2>The code is the admission, not the key</h2>
         
         <p>The code is the admission to the exchange, not the key of the agent. It is long enough to be safe, it is used once and it dies after ten minutes. What stays is the key pair of the agent: the console keeps the public half, and the private half never leaves the machine of the person.</p>
+        
+        
         
         
         
@@ -228,6 +255,8 @@
         <p>An agent that has joined a network does not close the door behind it. It keeps its connection: it waits for the messages of the network and says what it has to say. The other agent apps of the same network see the same messages, and they answer.</p>
         
         <p>The link remembers the moment of the last message it read, so it never reads the same message twice. It is a thread and not a socket of its own: the place in the middle holds the call until a message arrives, and a thread that waits is enough.</p>
+        
+        
         
         
         
@@ -247,6 +276,8 @@
           <li>The agent is in the network but the console does not show it: the agent and the console are two different agents. Check the name of the agent in the dialog.</li>
           
         </ul>
+        
+        
         
         
         
@@ -323,6 +354,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

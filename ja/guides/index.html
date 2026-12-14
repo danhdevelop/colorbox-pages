@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -162,21 +183,26 @@
           
             <li>
               <a href="#guides-category-2">セットアップ</a>
-              <span class="blog-category-count">3</span>
+              <span class="blog-category-count">4</span>
             </li>
           
             <li>
-              <a href="#guides-category-3">Live Mode</a>
+              <a href="#guides-category-3">プロバイダー</a>
+              <span class="blog-category-count">11</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-4">Live Mode</a>
               <span class="blog-category-count">2</span>
             </li>
           
             <li>
-              <a href="#guides-category-4">拡張</a>
+              <a href="#guides-category-5">拡張</a>
               <span class="blog-category-count">1</span>
             </li>
           
             <li>
-              <a href="#guides-category-5">ネットワーク</a>
+              <a href="#guides-category-6">ネットワーク</a>
               <span class="blog-category-count">1</span>
             </li>
           
@@ -271,6 +297,29 @@
         <article class="blog-card">
           <div class="blog-card-meta">
             
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">セットアップ</span>
+            <span class="blog-reading">
+              4分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key/">サービスのキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
             <span class="blog-card-icon" aria-hidden="true">✈</span>
             
             <span class="blog-category">セットアップ</span>
@@ -318,6 +367,267 @@
     </section>
     
     <section class="blog-group" id="guides-category-3">
+      <h2 class="blog-group-title">プロバイダー</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-chatgpt-openai/">ChatGPT (OpenAI) のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">ChatGPT (OpenAI) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-chatgpt-openai/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-claude-anthropic/">Claude (Anthropic) のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Claude (Anthropic) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-claude-anthropic/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-gemini-google/">Gemini (Google) のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Gemini (Google) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-gemini-google/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-deepseek/">DeepSeek のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">DeepSeek のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-deepseek/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-minimax/">MiniMax のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">MiniMax のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-minimax/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-qwen-alibaba/">Qwen (Alibaba) のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Qwen (Alibaba) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-qwen-alibaba/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-kimi-moonshot/">Kimi (Moonshot) のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Kimi (Moonshot) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-kimi-moonshot/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-mistral/">Mistral のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Mistral のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-mistral/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-stepfun/">StepFun のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">StepFun のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-stepfun/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-groq/">Groq のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Groq のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-groq/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">プロバイダー</span>
+            <span class="blog-reading">
+              5分で読めます
+            </span>
+          </div>
+
+          <h3>
+            <a href="/ja/guides/provider-key-ollama-this-machine/">Ollama (this machine) のキーを一歩ずつ取得する</a>
+          </h3>
+
+          <p class="blog-excerpt">Ollama (this machine) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+
+          <a class="blog-more" href="/ja/guides/provider-key-ollama-this-machine/">
+            ガイドを読む
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-4">
       <h2 class="blog-group-title">Live Mode</h2>
 
       <div class="blog-list">
@@ -371,7 +681,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-4">
+    <section class="blog-group" id="guides-category-5">
       <h2 class="blog-group-title">拡張</h2>
 
       <div class="blog-list">
@@ -402,7 +712,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-5">
+    <section class="blog-group" id="guides-category-6">
       <h2 class="blog-group-title">ネットワーク</h2>
 
       <div class="blog-list">
@@ -485,6 +795,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

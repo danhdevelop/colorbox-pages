@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Lấy khóa của Gemini (Google), từng bước - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Các bước tạo ra khóa của Gemini (Google), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/guides/provider-key-gemini-google/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-gemini-google/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-gemini-google/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-gemini-google/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-gemini-google/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-gemini-google/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-gemini-google/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-gemini-google/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Lấy khóa của Gemini (Google), từng bước - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Các bước tạo ra khóa của Gemini (Google), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta property="og:url" content="https://colorbox.dev/vi/guides/provider-key-gemini-google/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lấy khóa của Gemini (Google), từng bước - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Các bước tạo ra khóa của Gemini (Google), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key-gemini-google/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key-gemini-google/", "name": "Lấy khóa của Gemini (Google), từng bước - Hướng dẫn Colorbox", "description": "Các bước tạo ra khóa của Gemini (Google), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/vi/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/vi/#features">Tính năng</a>
+      <a href="/vi/#apps">Ứng dụng</a>
+      <a href="/vi/#providers">AI của bạn</a>
+      <a href="/vi/#how">Cách hoạt động</a>
+      <a href="/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/vi/guides/">Hướng dẫn</a>
+      <a href="/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/provider-key-gemini-google/">English</option>
+          
+            <option value="/fr/guides/provider-key-gemini-google/">Français</option>
+          
+            <option value="/id/guides/provider-key-gemini-google/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/provider-key-gemini-google/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/provider-key-gemini-google/">简体中文</option>
+          
+            <option value="/ja/guides/provider-key-gemini-google/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/provider-key-gemini-google/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/provider-key-gemini-google/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/provider-key-gemini-google/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/provider-key-gemini-google/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/provider-key-gemini-google/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/provider-key-gemini-google/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/vi/guides/">Hướng dẫn</a>
+      </p>
+      <h1>Lấy khóa của Gemini (Google), từng bước</h1>
+      <p class="blog-intro">Các bước tạo ra khóa của Gemini (Google), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Nhà cung cấp</span>
+        <span class="blog-reading">
+          Đọc 5 phút
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        <h2>Trên trang này</h2>
+        <ol role="list">
+          
+            <li><a href="#gemini-google">Gemini (Google)</a></li>
+          
+            <li><a href="#the-key-in-the-window">Khóa dán vào đâu trong cửa sổ</a></li>
+          
+            <li><a href="#one-setup-for-every-agent">Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</a></li>
+          
+            <li><a href="#when-it-does-not-work">Khi không hoạt động</a></li>
+          
+            <li><a href="#the-other-services">Các dịch vụ khác</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="gemini-google" class="blog-section">
+        <h2>Gemini (Google)</h2>
+        
+        <p>Dịch vụ này có gói miễn phí vẫn hoạt động: khóa không tốn tiền, và hạn mức miễn phí nhỏ cũng đủ để thử agent.</p>
+        
+        <p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+          
+          <li>Trong trung tâm quản trị, đi tới Dashboard &gt; Projects.</li>
+          
+          <li>Bấm Get API key.</li>
+          
+          <li>Bấm Create API key.</li>
+          
+          <li>Chép khóa và dán vào cửa sổ: tab Agents and AI Provider, ô nhập khóa.</li>
+          
+          <li>Chọn mô hình, bấm Save the provider, rồi bấm Test: một dòng màu xanh lá nghĩa là điểm cuối đã trả lời.</li>
+          
+        </ol>
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="https://aistudio.google.com/apikey" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+          
+          <li><a href="https://ai.google.dev/gemini-api/docs" rel="noopener" target="_blank">Tài liệu của API</a></li>
+          
+          <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-key-in-the-window" class="blog-section">
+        <h2>Khóa dán vào đâu trong cửa sổ</h2>
+        
+        <p>Cài đặt của cửa sổ nằm ở menu File, rồi Settings. Tab Agents and AI Provider giữ dịch vụ, mô hình và khóa của agent đang xem.</p>
+        
+        <p>Chọn dịch vụ ở dòng đầu tiên: địa chỉ và giao thức đi kèm theo, bạn không phải gõ. Dán khóa vào ô nhập khóa. Danh sách mô hình sẽ tự đầy sau một lát - đó là bằng chứng khóa đúng.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Mở menu File, rồi Settings, và vào tab Agents and AI Provider.</li>
+          
+          <li>Chọn agent ở góc trên bên trái: nhà phát triển, người kiểm thử, người lập kế hoạch, trợ lý hoặc người làm việc toàn diện.</li>
+          
+          <li>Chọn dịch vụ ở dòng đầu tiên của khung. Địa chỉ của dịch vụ đi kèm theo.</li>
+          
+          <li>Dán khóa vào ô nhập khóa. Danh sách mô hình sẽ tự đầy sau một lát.</li>
+          
+          <li>Chọn mô hình trong các thẻ nhỏ, rồi bấm Save the provider.</li>
+          
+          <li>Bấm Test. Một dòng màu xanh lá nghĩa là điểm cuối đã trả lời bằng khóa của bạn.</li>
+          
+        </ol>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-settings.png" alt="Tab Agents and AI Provider trong cài đặt của cửa sổ: agent, dịch vụ, mô hình và khóa." loading="lazy">
+          
+          <figcaption>Tab Agents and AI Provider trong cài đặt của cửa sổ: agent, dịch vụ, mô hình và khóa.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="one-setup-for-every-agent" class="blog-section">
+        <h2>Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</h2>
+        
+        <p>Khung nhà cung cấp có một ô: Áp dụng cấu hình này cho mọi agent. Khi ô được chọn, dịch vụ, mô hình và khóa được ghi MỘT LẦN, và mọi agent của máy dùng chúng.</p>
+        
+        <p>Khi ô không được chọn, chỉ agent bạn chọn ở trên tab thay đổi. Các agent khác giữ nguyên điều đã có.</p>
+        
+        <p>Ô này tự tắt sau lần lưu đầu tiên: thay đổi tiếp theo chỉ thuộc về agent đang xem. Hãy chọn lại khi bạn muốn thay đổi đó đến với tất cả.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Đang chọn: nhà phát triển, người kiểm thử, người lập kế hoạch và trợ lý đều gọi cùng dịch vụ, cùng mô hình và cùng khóa.</li>
+          
+          <li>Không chọn: chỉ agent ở góc trên bên trái thay đổi; mọi agent khác giữ điểm cuối riêng.</li>
+          
+          <li>Ô này được chọn trên máy chưa cài đặt gì: cấu hình đầu tiên được ghi một lần, cho tất cả.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-every-agent.png" alt="Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai." loading="lazy">
+          
+          <figcaption>Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Khi không hoạt động</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Danh sách mô hình vẫn trống: khóa sai, hoặc địa chỉ sai. Hãy kiểm tra dịch vụ ở dòng đầu tiên và khóa.</li>
+          
+          <li>Dịch vụ trả lời bằng lỗi về tài khoản: khóa cần một phương thức thanh toán, một lần nạp tiền, hoặc một bước kiểm tra bạn chưa hoàn thành.</li>
+          
+          <li>Khóa bị từ chối kèm thông báo về khu vực: tài khoản và khóa phải cùng khu vực. Hãy mở trang khóa ở khu vực của tài khoản của bạn.</li>
+          
+          <li>Mô hình đó không được phục vụ: hãy chọn mô hình khác trong các thẻ nhỏ.</li>
+          
+          <li>Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-other-services" class="blog-section">
+        <h2>Các dịch vụ khác</h2>
+        
+        <p>Mỗi dịch vụ có trang riêng ở đây, với các bước riêng và luật riêng của tài khoản đó.</p>
+        
+        
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="/vi/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - không có gói miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
+          
+          <li><a href="/vi/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - chạy trên máy của bạn</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Những hướng dẫn khác cùng chủ đề</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
+          <span class="guide-related-summary">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.</span>
+        </li>
+        
+        <li>
+          <a href="/vi/guides/ai-provider/">Chọn mô hình: cài đặt của các agent</a>
+          <span class="guide-related-summary">Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/vi/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/vi/#features">Tính năng</a></li>
+          <li><a href="/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/vi/#providers">AI của bạn</a></li>
+          <li><a href="/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/vi/blog/">Blog</a></li>
+          <li><a href="/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

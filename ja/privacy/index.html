@@ -75,6 +75,27 @@
   
   <link rel="stylesheet" href="/static/legal.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -169,6 +190,8 @@
           
             <li><a href="#cookies">Cookie</a></li>
           
+            <li><a href="#analytics">訪問の計測</a></li>
+          
             <li><a href="#how-long-we-keep-it">保存期間</a></li>
           
             <li><a href="#who-sees-it">それ以外で誰が見ますか</a></li>
@@ -242,7 +265,17 @@
       <section id="cookies" class="legal-section">
         <h2>Cookie</h2>
         
-        <p>Cookie は少しだけ、そしてそれだけに使います: 選んだ言語を覚えるもの、そしてサインインした状態を保つもの。他のサイトへ行ってもあなたを追跡するために使うことはありません。</p>
+        <p>Cookie は少しだけです：あなたが選んだ言語を記憶するもの、サインインした状態を保つもの、そして計測のためのもの。Cookie でウェブサイト間を追跡することはありません。</p>
+        
+        
+      </section>
+      
+      <section id="analytics" class="legal-section">
+        <h2>訪問の計測</h2>
+        
+        <p>私たちは Google Analytics（Google のサービスです）を使ってこのサイトの訪問を数えています。数えるのは、開いたページと、ダウンロードのファイルをクリックした回数です：どのファイルか、どのプラットフォームか、そしてワンクリックで取ったのか自分で選んだのか。この数字から、どのプラットフォームを作るべき、どのファイルを直すべきかが分かります。</p>
+        
+        <p>計測は私たちのサイトの中でだけ独自の Cookie を設定します。あなたに見える広告を選ぶために使うことはなく、計測があなたについて知っていることを誰にも売り渡しません。</p>
         
         
       </section>
@@ -259,6 +292,8 @@
         <h2>それ以外で誰が見ますか</h2>
         
         <p>お客様の情報は、プラットフォームの運営を助けてくれる事業者 - ホスティング、メール配信、決済 - にのみ、必要な範囲でのみ共有します。法律が開示を求める場合は、法律が禁じていなければお知らせします。</p>
+        
+        <p>この計測は Google が行っているため、Google はあなたが私たちのサイトで開いたページと、そのページでクリックした内容を受け取ります。この理由でこのサイトから外に出る情報はそれだけです。</p>
         
         
       </section>
@@ -380,6 +415,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

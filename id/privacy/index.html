@@ -75,6 +75,27 @@
   
   <link rel="stylesheet" href="/static/legal.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -169,6 +190,8 @@
           
             <li><a href="#cookies">Cookie</a></li>
           
+            <li><a href="#analytics">Pengukuran kunjungan</a></li>
+          
             <li><a href="#how-long-we-keep-it">Berapa lama kami menyimpannya</a></li>
           
             <li><a href="#who-sees-it">Siapa lagi yang melihatnya</a></li>
@@ -242,7 +265,17 @@
       <section id="cookies" class="legal-section">
         <h2>Cookie</h2>
         
-        <p>Kami memakai beberapa cookie, dan hanya beberapa: cookie yang mengingat bahasa yang Anda pilih, dan cookie yang menjaga Anda tetap masuk. Kami tidak memakai cookie untuk mengikuti Anda di situs lain.</p>
+        <p>Kami memakai sedikit cookie, dan hanya sedikit: yang mengingat bahasa yang Anda pilih, yang menjaga Anda tetap masuk, dan yang milik pengukuran kunjungan. Kami tidak memakai cookie untuk mengikuti Anda di situs lain.</p>
+        
+        
+      </section>
+      
+      <section id="analytics" class="legal-section">
+        <h2>Pengukuran kunjungan</h2>
+        
+        <p>Kami menghitung kunjungan ke situs ini dengan Google Analytics, layanan milik Google. Yang dihitung adalah halaman yang Anda buka dan klik Anda pada sebuah berkas unduhan: berkas mana, platform mana, dan apakah Anda mengambilnya dengan sekali klik atau memilihnya sendiri. Angka ini memberi tahu kami platform mana yang perlu dibangun dan berkas mana yang perlu diperbaiki.</p>
+        
+        <p>Pengukuran kunjungan memasang cookie-nya sendiri di situs kami, dan tidak mengikuti Anda di situs lain. Kami tidak menggunakannya untuk menentukan iklan yang Anda lihat, dan kami tidak menjual apa yang diketahuinya tentang Anda.</p>
         
         
       </section>
@@ -259,6 +292,8 @@
         <h2>Siapa lagi yang melihatnya</h2>
         
         <p>Kami hanya membagikan informasi Anda kepada penyedia yang membantu kami menjalankan platform - hosting, pengiriman surel, dan pembayaran - dan hanya sejauh yang mereka perlukan. Jika hukum meminta kami menyerahkannya, kami memberi tahu Anda kecuali hukum melarang kami.</p>
+        
+        <p>Pengukuran kunjungan dijalankan oleh Google, jadi Google menerima halaman-halaman yang Anda buka di situs kami dan klik yang Anda lakukan di dalamnya. Tidak ada yang lain meninggalkan situs ini untuk alasan ini.</p>
         
         
       </section>
@@ -380,6 +415,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

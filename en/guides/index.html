@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -162,21 +183,26 @@
           
             <li>
               <a href="#guides-category-2">Setup</a>
-              <span class="blog-category-count">3</span>
+              <span class="blog-category-count">4</span>
             </li>
           
             <li>
-              <a href="#guides-category-3">Live Mode</a>
+              <a href="#guides-category-3">Providers</a>
+              <span class="blog-category-count">11</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-4">Live Mode</a>
               <span class="blog-category-count">2</span>
             </li>
           
             <li>
-              <a href="#guides-category-4">Extending</a>
+              <a href="#guides-category-5">Extending</a>
               <span class="blog-category-count">1</span>
             </li>
           
             <li>
-              <a href="#guides-category-5">Networks</a>
+              <a href="#guides-category-6">Networks</a>
               <span class="blog-category-count">1</span>
             </li>
           
@@ -271,6 +297,29 @@
         <article class="blog-card">
           <div class="blog-card-meta">
             
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Setup</span>
+            <span class="blog-reading">
+              4 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key/">Get the key of your service, step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">Every service hides its key in its own console, behind its own menu, under its own rules. Every service has its own page here: what to click, what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
             <span class="blog-card-icon" aria-hidden="true">✈</span>
             
             <span class="blog-category">Setup</span>
@@ -318,6 +367,267 @@
     </section>
     
     <section class="blog-group" id="guides-category-3">
+      <h2 class="blog-group-title">Providers</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-chatgpt-openai/">Get the key of ChatGPT (OpenAI), step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of ChatGPT (OpenAI), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-chatgpt-openai/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-claude-anthropic/">Get the key of Claude (Anthropic), step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Claude (Anthropic), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-claude-anthropic/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-gemini-google/">Get the key of Gemini (Google), step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Gemini (Google), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-gemini-google/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-deepseek/">Get the key of DeepSeek, step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of DeepSeek, what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-deepseek/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-minimax/">Get the key of MiniMax, step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of MiniMax, what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-minimax/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-qwen-alibaba/">Get the key of Qwen (Alibaba), step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Qwen (Alibaba), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-qwen-alibaba/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-kimi-moonshot/">Get the key of Kimi (Moonshot), step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Kimi (Moonshot), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-kimi-moonshot/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-mistral/">Get the key of Mistral, step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Mistral, what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-mistral/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-stepfun/">Get the key of StepFun, step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of StepFun, what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-stepfun/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-groq/">Get the key of Groq, step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Groq, what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-groq/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Providers</span>
+            <span class="blog-reading">
+              5 min read
+            </span>
+          </div>
+
+          <h3>
+            <a href="/en/guides/provider-key-ollama-this-machine/">Get the key of Ollama (this machine), step by step</a>
+          </h3>
+
+          <p class="blog-excerpt">The steps that make the key of Ollama (this machine), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+          <a class="blog-more" href="/en/guides/provider-key-ollama-this-machine/">
+            Read the guide
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-4">
       <h2 class="blog-group-title">Live Mode</h2>
 
       <div class="blog-list">
@@ -371,7 +681,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-4">
+    <section class="blog-group" id="guides-category-5">
       <h2 class="blog-group-title">Extending</h2>
 
       <div class="blog-list">
@@ -402,7 +712,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-5">
+    <section class="blog-group" id="guides-category-6">
       <h2 class="blog-group-title">Networks</h2>
 
       <div class="blog-list">
@@ -485,6 +795,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

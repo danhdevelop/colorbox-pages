@@ -75,6 +75,27 @@
   
   <link rel="stylesheet" href="/static/legal.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -169,6 +190,8 @@
           
             <li><a href="#cookies">Cookie</a></li>
           
+            <li><a href="#analytics">访问统计</a></li>
+          
             <li><a href="#how-long-we-keep-it">我们保留多久</a></li>
           
             <li><a href="#who-sees-it">还有谁能看到</a></li>
@@ -242,7 +265,17 @@
       <section id="cookies" class="legal-section">
         <h2>Cookie</h2>
         
-        <p>我们只使用少量 cookie：一个记住您选择的语言，另一个让您保持登录状态。我们不会使用 cookie 在其他站点上跟踪您。</p>
+        <p>我们只使用少量 Cookie：记住您所选语言的那一个、保持您登录状态的那一个，以及访问统计的那一个。我们不会使用 Cookie 在其他网站上跟踪您。</p>
+        
+        
+      </section>
+      
+      <section id="analytics" class="legal-section">
+        <h2>访问统计</h2>
+        
+        <p>我们使用 Google Analytics（谷歌的一项服务）统计本站的访问。统计的内容是您打开的页面，以及您点击下载文件的那一次：点了哪个文件、哪个平台，以及您是直接一键下载还是自己挑选。这个数字告诉我们该优先支持哪些平台、该修复哪些文件。</p>
+        
+        <p>访问统计只会在我们的网站上放置它自己的 Cookie，不会跟踪您在其他网站上的活动。我们不会用它来决定您看到的广告，也不会把它了解到的关于您的信息出售给任何人。</p>
         
         
       </section>
@@ -259,6 +292,8 @@
         <h2>还有谁能看到</h2>
         
         <p>我们仅与帮助我们运营平台的供应商共享您的信息——主机托管、邮件投递和支付——且仅在其必需的范围内。若法律要求我们交出这些信息，我们会告知您，除非法律禁止我们这样做。</p>
+        
+        <p>访问统计由谷歌运行，因此谷歌会收到您在我们的网站上打开的页面，以及您在这些页面上的点击。除此以外，没有其他信息为了这个目的离开本站。</p>
         
         
       </section>
@@ -380,6 +415,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

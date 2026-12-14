@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="in-the-window" class="blog-section">
@@ -214,6 +237,8 @@
         <p>Le panneau est compact à dessein. Le service tient sur une ligne - la liste apporte avec elle l&#x27;adresse et le protocole. L&#x27;adresse de la personne s&#x27;affiche quand le service ne figure pas au catalogue. Les modèles sont des puces que la personne clique. La clé a son propre champ.</p>
         
         <p>Le panneau demande au point d&#x27;accès quels modèles il sert : vous voyez donc ce que vous pouvez choisir avant de le choisir. Cet appel sort vers le réseau, il s&#x27;exécute donc dans un thread et la fenêtre ne se fige jamais.</p>
+        
+        
         
         
         
@@ -237,6 +262,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-key" class="blog-section">
@@ -254,6 +281,8 @@
           <li>Les clés de l&#x27;application : saisies par le menu Tools, puis Secret keys, conservées dans le magasin chiffré.</li>
           
         </ul>
+        
+        
         
         
         
@@ -283,6 +312,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-roles" class="blog-section">
@@ -291,6 +322,8 @@
         <p>L&#x27;agent travaille avec des rôles : le développeur, le testeur, le planificateur, l&#x27;assistant et celui du full-stack. Chaque rôle peut pointer vers son propre service et son propre modèle : le modèle bon marché rédige les réponses, le modèle puissant écrit le code.</p>
         
         <p>Un rôle qui n&#x27;a pas de choix propre suit les couches : d&#x27;abord l&#x27;environnement, puis le document de la configuration, puis les constantes du code. Le nom de la couche qui a fourni la valeur est consigné : vous savez donc toujours d&#x27;où vient le point d&#x27;accès d&#x27;un rôle.</p>
+        
+        
         
         
         
@@ -310,6 +343,8 @@
           <li>Le changement n&#x27;est pas vu par l&#x27;autre porte : la fenêtre et le navigateur relisent le fichier, fermez donc le panneau et rouvrez-le.</li>
           
         </ul>
+        
+        
         
         
         
@@ -391,6 +426,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

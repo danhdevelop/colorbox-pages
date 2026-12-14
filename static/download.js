@@ -139,6 +139,11 @@
   /**
    * Point the buttons of the page at the file of the platform.
    *
+   * The platform and the name of the file are written on the button as
+   * well: the measurement of the visits counts the click on a file, and
+   * a click that does not say which file was taken is a number nobody
+   * can use.
+   *
    * @param {Object} target The file of the platform of the reader.
    * @returns {void}
    */
@@ -148,6 +153,8 @@
       var button = buttons[index];
       button.setAttribute("href", target.url);
       button.setAttribute("data-detected", target.key);
+      button.setAttribute("data-download-platform", target.key);
+      button.setAttribute("data-download-file", target.file_name || "");
       var label = button.querySelector("[data-download-label]");
       if (label) {
         label.textContent = target.label;

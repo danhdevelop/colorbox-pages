@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -190,6 +211,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-three-steps" class="blog-section">
@@ -210,6 +233,8 @@
         
         
         
+        
+        
         <figure class="guide-figure">
           <img src="/static/guides/telegram-setup.png" alt="ウィザードの最初のステップ：ボットのトークンをセットアップのパネルに貼り付けます。" loading="lazy">
           
@@ -223,6 +248,8 @@
         <h2>なぜチャット番号ではなくコードなのか</h2>
         
         <p>コードは nonce を含むボットへのディープリンクです。スキャンするとボットとのチャットが開いて nonce が送られるので、サーバーはどのチャットがあなたのものかを学びます。チャット番号を打つ必要も、他の人に読まれうるコードを打つ必要もありません。</p>
+        
+        
         
         
         
@@ -256,6 +283,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="when-it-does-not-work" class="blog-section">
@@ -271,6 +300,8 @@
           <li>チャットは接続しているのにエージェントが答えません。Live Mode のサーバーが動いていません。チャネルが属するのはサーバーだけで、ウィンドウだけではありません。</li>
           
         </ul>
+        
+        
         
         
         
@@ -352,6 +383,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

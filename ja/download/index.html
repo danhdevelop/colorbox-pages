@@ -73,6 +73,27 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -166,7 +187,7 @@
     <!-- ------------------------------------------------------------- -->
     <section id="download" class="section alt" data-download-targets>
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
+      <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
         <h2>ダウンロード</h2>
         <p>ページは、いま使っているマシンを読み取って、そのファイルのボタンに向けます。読み取れなかったら、ここでファイルを選んでください。</p>
@@ -178,7 +199,10 @@
           <span class="platform-badge" data-detected-badge hidden></span>
           <h3>macOS (Apple silicon) 用のインストーラー</h3>
           <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+             data-download-platform="macos-arm64"
+             data-download-file="colorbox-installer-macos-aarch64.dmg"
+             data-download-method="picker">
             ダウンロード
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -189,7 +213,10 @@
           <span class="platform-badge" data-detected-badge hidden></span>
           <h3>Linux (x86_64) 用のインストーラー</h3>
           <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+             data-download-platform="linux-x86_64"
+             data-download-file="colorbox-installer-linux-x86_64.zip"
+             data-download-method="picker">
             ダウンロード
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -200,7 +227,10 @@
           <span class="platform-badge" data-detected-badge hidden></span>
           <h3>Linux (ARM64) 用のインストーラー</h3>
           <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+             data-download-platform="linux-arm64"
+             data-download-file="colorbox-installer-linux-aarch64.zip"
+             data-download-method="picker">
             ダウンロード
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -211,7 +241,10 @@
           <span class="platform-badge" data-detected-badge hidden></span>
           <h3>Windows (x86_64) 用のインストーラー</h3>
           <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+             data-download-platform="windows-x86_64"
+             data-download-file="colorbox-installer-windows-x86_64.zip"
+             data-download-method="picker">
             ダウンロード
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -222,7 +255,10 @@
           <span class="platform-badge" data-detected-badge hidden></span>
           <h3>Windows (ARM64) 用のインストーラー</h3>
           <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+             data-download-platform="windows-arm64"
+             data-download-file="colorbox-installer-windows-aarch64.zip"
+             data-download-method="picker">
             ダウンロード
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -233,7 +269,10 @@
         <article class="card">
           <h3>すべてのプラットフォームのための wheel</h3>
           <p>Windows を含むすべてのプラットフォームで動く 1 つの wheel です。マシンに Python 3 が必要で、バイナリと同じようにエージェントをインストールします。</p>
-          <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener">
+          <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+             data-download-platform="wheel"
+             data-download-file=""
+             data-download-method="picker">
             ダウンロード
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -296,6 +335,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

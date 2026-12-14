@@ -23,6 +23,28 @@
   white-space: pre;
 }
 
+/* The steps of a walk through: a person follows them in order. */
+.guide-steps {
+  margin: var(--s4) 0;
+  padding-left: var(--s5);
+}
+
+.guide-steps li {
+  margin-bottom: var(--s2);
+  line-height: 1.7;
+}
+
+/* The links of a section: what the person reads, and what it opens. */
+.guide-links {
+  margin: var(--s4) 0;
+  padding-left: var(--s5);
+}
+
+.guide-links li {
+  margin-bottom: var(--s1);
+  line-height: 1.7;
+}
+
 /* ------------------------------------------------------------------ */
 /* The menu of the subjects of the guides.                             */
 /* ------------------------------------------------------------------ */

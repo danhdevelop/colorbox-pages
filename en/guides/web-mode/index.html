@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -200,6 +221,8 @@
         
         
         
+        
+        
         <figure class="guide-figure">
           <img src="/static/guides/web-desktop-menu.png" alt="The menu Web desktop of the window: the server, the tunnel and the information of the connection." loading="lazy">
           
@@ -226,6 +249,8 @@
         </ul>
         
         
+        
+        
         <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
         
@@ -238,6 +263,8 @@
         <p>The page of the browser is the client of the server. It carries the conversation and the panels of the agent: the settings of the model, the social accounts, the calendar of the tasks, and the button that starts the setup of Telegram.</p>
         
         <p>The panels of the browser and the panels of the window write the same files of the machine of the agent. A change of the endpoint of a role made in the browser is seen by the window, and the other way round.</p>
+        
+        
         
         
         
@@ -264,6 +291,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="beside-the-window" class="blog-section">
@@ -272,6 +301,8 @@
         <p>The menu Web desktop, then Open the desktop, opens the page of the browser in a window that stands beside the window of the agent. The session of the person keeps running in the agent window while the desktop stands next to it: the two show the same conversation.</p>
         
         <p>This is the shortest way to publish the agent of a machine without leaving the machine: the server runs on it, and the browser is the door.</p>
+        
+        
         
         
         
@@ -359,6 +390,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

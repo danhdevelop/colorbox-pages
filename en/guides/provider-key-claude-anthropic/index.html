@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Get the key of Claude (Anthropic), step by step - Colorbox Guides</title>
+  <meta name="description" content="The steps that make the key of Claude (Anthropic), what the account asks for, and where to paste the key in the window of the agent.">
+  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/guides/provider-key-claude-anthropic/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-claude-anthropic/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-claude-anthropic/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-claude-anthropic/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-claude-anthropic/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-claude-anthropic/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-claude-anthropic/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-claude-anthropic/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Get the key of Claude (Anthropic), step by step - Colorbox Guides">
+  <meta property="og:description" content="The steps that make the key of Claude (Anthropic), what the account asks for, and where to paste the key in the window of the agent.">
+  <meta property="og:url" content="https://colorbox.dev/en/guides/provider-key-claude-anthropic/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox guides - how to set the agent up">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Get the key of Claude (Anthropic), step by step - Colorbox Guides">
+  <meta name="twitter:description" content="The steps that make the key of Claude (Anthropic), what the account asks for, and where to paste the key in the window of the agent.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/provider-key-claude-anthropic/#webpage", "url": "https://colorbox.dev/en/guides/provider-key-claude-anthropic/", "name": "Get the key of Claude (Anthropic), step by step - Colorbox Guides", "description": "The steps that make the key of Claude (Anthropic), what the account asks for, and where to paste the key in the window of the agent.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/en/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/en/#features">Features</a>
+      <a href="/en/#apps">Applications</a>
+      <a href="/en/#providers">Your AI</a>
+      <a href="/en/#how">How it works</a>
+      <a href="/en/#faq">FAQ</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/provider-key-claude-anthropic/" selected>English</option>
+          
+            <option value="/fr/guides/provider-key-claude-anthropic/">Français</option>
+          
+            <option value="/id/guides/provider-key-claude-anthropic/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/provider-key-claude-anthropic/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/provider-key-claude-anthropic/">简体中文</option>
+          
+            <option value="/ja/guides/provider-key-claude-anthropic/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/provider-key-claude-anthropic/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/provider-key-claude-anthropic/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/provider-key-claude-anthropic/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/provider-key-claude-anthropic/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/provider-key-claude-anthropic/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/en/guides/">Guides</a>
+      </p>
+      <h1>Get the key of Claude (Anthropic), step by step</h1>
+      <p class="blog-intro">The steps that make the key of Claude (Anthropic), what the account asks for, and where to paste the key in the window of the agent.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Providers</span>
+        <span class="blog-reading">
+          5 min read
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol role="list">
+          
+            <li><a href="#claude-anthropic">Claude (Anthropic)</a></li>
+          
+            <li><a href="#the-key-in-the-window">Where the key goes in the window</a></li>
+          
+            <li><a href="#one-setup-for-every-agent">One setup for every agent, or one for each</a></li>
+          
+            <li><a href="#when-it-does-not-work">When it does not work</a></li>
+          
+            <li><a href="#the-other-services">The other services</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="claude-anthropic" class="blog-section">
+        <h2>Claude (Anthropic)</h2>
+        
+        <p>This service gives credits once, when the account is created. When they are spent, the account has to be topped up.</p>
+        
+        <p>The key is shown one time only: copy it at once, or make another one.</p>
+        
+        <p>The key belongs to a project, not to you: keep the name of the project with the key.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Open the page of the service below, create your account and sign in.</li>
+          
+          <li>In the console, go to API keys.</li>
+          
+          <li>Click Create key.</li>
+          
+          <li>Top up the balance of the account: the calls are paid from it.</li>
+          
+          <li>Copy the key and paste it in the window: the tab Agents and AI Provider, the field of the key.</li>
+          
+          <li>Choose the model, press Save the provider, then press Test: a green line means the endpoint answers.</li>
+          
+        </ol>
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">The page where the key is made</a></li>
+          
+          <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">The documentation of the API</a></li>
+          
+          <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">The plans and the prices</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-key-in-the-window" class="blog-section">
+        <h2>Where the key goes in the window</h2>
+        
+        <p>The settings of the window are reached from the menu File, then Settings. The tab Agents and AI Provider holds the service, the model and the key of the agent in view.</p>
+        
+        <p>Choose the service in the first line: the address and the protocol come with it, and you do not type them. Paste the key in the field of the key. The list of the models fills itself a moment later - that is the proof that the key is right.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Open the menu File, then Settings, and go to the tab Agents and AI Provider.</li>
+          
+          <li>Choose the agent at the top left: the developer, the tester, the planner, the assistant or the full-stack one.</li>
+          
+          <li>Choose the service in the first line of the panel. The address of the service comes with it.</li>
+          
+          <li>Paste the key in the field of the key. The list of the models fills itself a moment later.</li>
+          
+          <li>Choose the model in the chips, then press Save the provider.</li>
+          
+          <li>Press Test. A green line means that the endpoint answers with your key.</li>
+          
+        </ol>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-settings.png" alt="The tab Agents and AI Provider of the settings of the window: the agent, the service, the model and the key." loading="lazy">
+          
+          <figcaption>The tab Agents and AI Provider of the settings of the window: the agent, the service, the model and the key.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="one-setup-for-every-agent" class="blog-section">
+        <h2>One setup for every agent, or one for each</h2>
+        
+        <p>The panel of the provider has one box: Apply this setup to every agent. When it is checked, the service, the model and the key are written ONCE, and every agent of the machine uses them.</p>
+        
+        <p>When it is not checked, only the agent you chose at the top of the tab changes. The other agents keep what they had.</p>
+        
+        <p>The box turns itself off after the first save: the next change belongs to the agent in view only. Check it again when you want the change to reach everybody.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Checked: the developer, the tester, the planner and the assistant all call the same service, the same model and the same key.</li>
+          
+          <li>Unchecked: only the agent at the top left changes; every other agent keeps its own endpoint.</li>
+          
+          <li>The box is checked on a machine where nothing was configured yet: the first setup is written once, for everybody.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-every-agent.png" alt="The box at the top of the panel of the provider: it says who the setup in view is for." loading="lazy">
+          
+          <figcaption>The box at the top of the panel of the provider: it says who the setup in view is for.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>When it does not work</h2>
+        
+        
+        <ul role="list">
+          
+          <li>The list of the models stays empty: the key is wrong, or the address is. Check the service in the first line and the key.</li>
+          
+          <li>The service answers with an error about the account: the key needs a payment method, a top-up or a check you have not passed.</li>
+          
+          <li>The key is refused with a message about the region: the account and the key must be of the same region. Open the page of the keys in the region of your account.</li>
+          
+          <li>The model is not served: pick another model in the chips.</li>
+          
+          <li>Nothing changed for the other agents: the box of every agent was not checked, or the panel has to be opened again to read the file.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-other-services" class="blog-section">
+        <h2>The other services</h2>
+        
+        <p>Every service has its own page here, with its own steps and the rules of its own account.</p>
+        
+        
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="/en/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - no free package</a></li>
+          
+          <li><a href="/en/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - free tier</a></li>
+          
+          <li><a href="/en/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - free credits</a></li>
+          
+          <li><a href="/en/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - free credits</a></li>
+          
+          <li><a href="/en/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - free credits</a></li>
+          
+          <li><a href="/en/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - no free package</a></li>
+          
+          <li><a href="/en/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - free tier</a></li>
+          
+          <li><a href="/en/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - free credits</a></li>
+          
+          <li><a href="/en/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - free tier</a></li>
+          
+          <li><a href="/en/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - runs on your own machine</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>The other guides of the same subject</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/en/guides/provider-key/">Get the key of your service, step by step</a>
+          <span class="guide-related-summary">Every service hides its key in its own console, behind its own menu, under its own rules. Every service has its own page here: what to click, what the account asks for, and where to paste the key in the window of the agent.</span>
+        </li>
+        
+        <li>
+          <a href="/en/guides/ai-provider/">Choose the model: the settings of the agents</a>
+          <span class="guide-related-summary">Every role of the agent - the developer, the tester, the planner - points at the service of your choice. The settings of the window and the panel of the browser write the same place, so a role ends up at the same endpoint whichever door you used.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/en/guides/">&larr; Back to the guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/en/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/en/#features">Features</a></li>
+          <li><a href="/en/#apps">Applications</a></li>
+          <li><a href="/en/#providers">Your AI</a></li>
+          <li><a href="/en/#how">How it works</a></li>
+          <li><a href="/en/#faq">FAQ</a></li>
+          <li><a href="/en/guides/">Guides</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/en/privacy/">Privacy policy</a></li>
+          <li><a href="/en/terms/">Terms of service</a></li>
+          <li><a href="/en/privacy/#security">Security</a></li>
+          <li><a href="/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

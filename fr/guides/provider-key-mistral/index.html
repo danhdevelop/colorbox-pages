@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Obtenir la clé de Mistral, étape par étape - Guides Colorbox</title>
+  <meta name="description" content="Les étapes qui font la clé de Mistral, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/provider-key-mistral/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-mistral/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-mistral/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-mistral/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-mistral/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-mistral/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-mistral/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-mistral/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Obtenir la clé de Mistral, étape par étape - Guides Colorbox">
+  <meta property="og:description" content="Les étapes qui font la clé de Mistral, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/provider-key-mistral/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obtenir la clé de Mistral, étape par étape - Guides Colorbox">
+  <meta name="twitter:description" content="Les étapes qui font la clé de Mistral, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/provider-key-mistral/#webpage", "url": "https://colorbox.dev/fr/guides/provider-key-mistral/", "name": "Obtenir la clé de Mistral, étape par étape - Guides Colorbox", "description": "Les étapes qui font la clé de Mistral, ce que le compte exige, et où coller la clé dans la fenêtre de l'agent.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/fr/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/fr/#features">Fonctions</a>
+      <a href="/fr/#apps">Applications</a>
+      <a href="/fr/#providers">Votre IA</a>
+      <a href="/fr/#how">Comment ça marche</a>
+      <a href="/fr/#faq">Questions fréquentes</a>
+      <a href="/fr/guides/">Guides</a>
+      <a href="/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/provider-key-mistral/">English</option>
+          
+            <option value="/fr/guides/provider-key-mistral/" selected>Français</option>
+          
+            <option value="/id/guides/provider-key-mistral/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/provider-key-mistral/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/provider-key-mistral/">简体中文</option>
+          
+            <option value="/ja/guides/provider-key-mistral/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/provider-key-mistral/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/provider-key-mistral/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/provider-key-mistral/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/provider-key-mistral/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/provider-key-mistral/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/provider-key-mistral/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/fr/#download">Télécharger</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/fr/guides/">Guides</a>
+      </p>
+      <h1>Obtenir la clé de Mistral, étape par étape</h1>
+      <p class="blog-intro">Les étapes qui font la clé de Mistral, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Fournisseurs</span>
+        <span class="blog-reading">
+          5 min de lecture
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        <h2>Sur cette page</h2>
+        <ol role="list">
+          
+            <li><a href="#mistral">Mistral</a></li>
+          
+            <li><a href="#the-key-in-the-window">Où la clé va dans la fenêtre</a></li>
+          
+            <li><a href="#one-setup-for-every-agent">Une configuration pour tous les agents, ou une pour chacun</a></li>
+          
+            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
+          
+            <li><a href="#the-other-services">Les autres services</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="mistral" class="blog-section">
+        <h2>Mistral</h2>
+        
+        <p>Ce service offre une formule gratuite qui continue de fonctionner : la clé ne coûte rien, et les petites limites gratuites suffisent pour essayer l&#x27;agent.</p>
+        
+        <p>La clé n&#x27;est affichée qu&#x27;une fois : copiez-la tout de suite, ou faites-en une autre.</p>
+        
+        <p>La clé appartient à un projet, pas à vous : gardez le nom du projet avec la clé.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Ouvrez la page du service ci-dessous, créez votre compte et connectez-vous.</li>
+          
+          <li>Dans la console, allez à API Keys.</li>
+          
+          <li>Cliquez sur New key.</li>
+          
+          <li>Ajoutez un moyen de paiement au compte : sans lui, la clé ne répond pas.</li>
+          
+          <li>Copiez la clé et collez-la dans la fenêtre : l&#x27;onglet Agents and AI Provider, le champ de la clé.</li>
+          
+          <li>Choisissez le modèle, appuyez sur Save the provider, puis sur Test : une ligne verte veut dire que l&#x27;endpoint répond.</li>
+          
+        </ol>
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="https://console.mistral.ai/api-keys" rel="noopener" target="_blank">La page où la clé est créée</a></li>
+          
+          <li><a href="https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key" rel="noopener" target="_blank">La documentation de l&#x27;API</a></li>
+          
+          <li><a href="https://mistral.ai/pricing/" rel="noopener" target="_blank">Les formules et les prix</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-key-in-the-window" class="blog-section">
+        <h2>Où la clé va dans la fenêtre</h2>
+        
+        <p>Les réglages de la fenêtre se trouvent dans le menu File, puis Settings. L&#x27;onglet Agents and AI Provider porte le service, le modèle et la clé de l&#x27;agent affiché.</p>
+        
+        <p>Choisissez le service dans la première ligne : l&#x27;adresse et le protocole viennent avec, vous ne les tapez pas. Collez la clé dans le champ de la clé. La liste des modèles se remplit un instant après - c&#x27;est la preuve que la clé est juste.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Ouvrez le menu File, puis Settings, et allez à l&#x27;onglet Agents and AI Provider.</li>
+          
+          <li>Choisissez l&#x27;agent en haut à gauche : le développeur, le testeur, le planificateur, l&#x27;assistant ou l&#x27;agent full-stack.</li>
+          
+          <li>Choisissez le service dans la première ligne du panneau. L&#x27;adresse du service vient avec.</li>
+          
+          <li>Collez la clé dans le champ de la clé. La liste des modèles se remplit un instant après.</li>
+          
+          <li>Choisissez le modèle dans les puces, puis appuyez sur Save the provider.</li>
+          
+          <li>Appuyez sur Test. Une ligne verte veut dire que l&#x27;endpoint répond avec votre clé.</li>
+          
+        </ol>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-settings.png" alt="L&#x27;onglet Agents and AI Provider des réglages de la fenêtre : l&#x27;agent, le service, le modèle et la clé." loading="lazy">
+          
+          <figcaption>L&#x27;onglet Agents and AI Provider des réglages de la fenêtre : l&#x27;agent, le service, le modèle et la clé.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="one-setup-for-every-agent" class="blog-section">
+        <h2>Une configuration pour tous les agents, ou une pour chacun</h2>
+        
+        <p>Le panneau du fournisseur a une case : Appliquer cette configuration à tous les agents. Quand elle est cochée, le service, le modèle et la clé sont écrits UNE FOIS, et tous les agents de la machine s&#x27;en servent.</p>
+        
+        <p>Quand elle n&#x27;est pas cochée, seul l&#x27;agent choisi en haut de l&#x27;onglet change. Les autres agents gardent ce qu&#x27;ils avaient.</p>
+        
+        <p>La case se décoche toute seule après le premier enregistrement : le changement suivant appartient à l&#x27;agent affiché seulement. Cochez-la de nouveau quand vous voulez que le changement parvienne à tout le monde.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Cochée : le développeur, le testeur, le planificateur et l&#x27;assistant appellent tous le même service, le même modèle et la même clé.</li>
+          
+          <li>Non cochée : seul l&#x27;agent en haut à gauche change ; tous les autres gardent leur propre endpoint.</li>
+          
+          <li>La case est cochée sur une machine où rien n&#x27;a encore été configuré : la première configuration est écrite une fois, pour tout le monde.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-every-agent.png" alt="La case en haut du panneau du fournisseur : elle dit à qui la configuration affichée est destinée." loading="lazy">
+          
+          <figcaption>La case en haut du panneau du fournisseur : elle dit à qui la configuration affichée est destinée.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Quand ça ne marche pas</h2>
+        
+        
+        <ul role="list">
+          
+          <li>La liste des modèles reste vide : la clé est fausse, ou l&#x27;adresse aussi. Vérifiez le service de la première ligne et la clé.</li>
+          
+          <li>Le service répond par une erreur sur le compte : la clé a besoin d&#x27;un moyen de paiement, d&#x27;un rechargement ou d&#x27;une vérification que vous n&#x27;avez pas passée.</li>
+          
+          <li>La clé est refusée avec un message sur la région : le compte et la clé doivent être de la même région. Ouvrez la page des clés dans la région de votre compte.</li>
+          
+          <li>Le modèle n&#x27;est pas servi : choisissez-en un autre dans les puces.</li>
+          
+          <li>Rien n&#x27;a changé pour les autres agents : la case « tous les agents » n&#x27;était pas cochée, ou le panneau doit être rouvert pour relire le fichier.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-other-services" class="blog-section">
+        <h2>Les autres services</h2>
+        
+        <p>Chaque service a sa propre page ici, avec ses propres étapes et les règles de son propre compte.</p>
+        
+        
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="/fr/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - pas de formule gratuite</a></li>
+          
+          <li><a href="/fr/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - crédits gratuits</a></li>
+          
+          <li><a href="/fr/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - formule gratuite</a></li>
+          
+          <li><a href="/fr/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - crédits gratuits</a></li>
+          
+          <li><a href="/fr/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - crédits gratuits</a></li>
+          
+          <li><a href="/fr/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - crédits gratuits</a></li>
+          
+          <li><a href="/fr/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - pas de formule gratuite</a></li>
+          
+          <li><a href="/fr/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - crédits gratuits</a></li>
+          
+          <li><a href="/fr/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - formule gratuite</a></li>
+          
+          <li><a href="/fr/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - tourne sur votre machine</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/fr/guides/provider-key/">Obtenir la clé de votre service, étape par étape</a>
+          <span class="guide-related-summary">Chaque service cache sa clé dans sa propre console, derrière son propre menu, sous ses propres règles. Chaque service a sa propre page ici : quoi cliquer, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.</span>
+        </li>
+        
+        <li>
+          <a href="/fr/guides/ai-provider/">Choisir le modèle : les réglages des agents</a>
+          <span class="guide-related-summary">Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/fr/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/fr/#features">Fonctions</a></li>
+          <li><a href="/fr/#apps">Applications</a></li>
+          <li><a href="/fr/#providers">Votre IA</a></li>
+          <li><a href="/fr/#how">Comment ça marche</a></li>
+          <li><a href="/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/fr/guides/">Guides</a></li>
+          <li><a href="/fr/blog/">Blog</a></li>
+          <li><a href="/fr/#download">Télécharger</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

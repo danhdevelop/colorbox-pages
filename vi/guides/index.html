@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -162,21 +183,26 @@
           
             <li>
               <a href="#guides-category-2">Cài đặt</a>
-              <span class="blog-category-count">3</span>
+              <span class="blog-category-count">4</span>
             </li>
           
             <li>
-              <a href="#guides-category-3">Live Mode</a>
+              <a href="#guides-category-3">Nhà cung cấp</a>
+              <span class="blog-category-count">11</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-4">Live Mode</a>
               <span class="blog-category-count">2</span>
             </li>
           
             <li>
-              <a href="#guides-category-4">Mở rộng</a>
+              <a href="#guides-category-5">Mở rộng</a>
               <span class="blog-category-count">1</span>
             </li>
           
             <li>
-              <a href="#guides-category-5">Các mạng lưới</a>
+              <a href="#guides-category-6">Các mạng lưới</a>
               <span class="blog-category-count">1</span>
             </li>
           
@@ -271,6 +297,29 @@
         <article class="blog-card">
           <div class="blog-card-meta">
             
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Cài đặt</span>
+            <span class="blog-reading">
+              Đọc 4 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
             <span class="blog-card-icon" aria-hidden="true">✈</span>
             
             <span class="blog-category">Cài đặt</span>
@@ -318,6 +367,267 @@
     </section>
     
     <section class="blog-group" id="guides-category-3">
+      <h2 class="blog-group-title">Nhà cung cấp</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-chatgpt-openai/">Lấy khóa của ChatGPT (OpenAI), từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của ChatGPT (OpenAI), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-chatgpt-openai/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-claude-anthropic/">Lấy khóa của Claude (Anthropic), từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Claude (Anthropic), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-claude-anthropic/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-gemini-google/">Lấy khóa của Gemini (Google), từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Gemini (Google), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-gemini-google/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-deepseek/">Lấy khóa của DeepSeek, từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của DeepSeek, điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-deepseek/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-minimax/">Lấy khóa của MiniMax, từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của MiniMax, điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-minimax/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-qwen-alibaba/">Lấy khóa của Qwen (Alibaba), từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Qwen (Alibaba), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-qwen-alibaba/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-kimi-moonshot/">Lấy khóa của Kimi (Moonshot), từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Kimi (Moonshot), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-kimi-moonshot/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-mistral/">Lấy khóa của Mistral, từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Mistral, điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-mistral/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-stepfun/">Lấy khóa của StepFun, từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của StepFun, điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-stepfun/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-groq/">Lấy khóa của Groq, từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Groq, điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-groq/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">Nhà cung cấp</span>
+            <span class="blog-reading">
+              Đọc 5 phút
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/provider-key-ollama-this-machine/">Lấy khóa của Ollama (this machine), từng bước</a>
+          </h3>
+
+          <p class="blog-excerpt">Các bước tạo ra khóa của Ollama (this machine), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+
+          <a class="blog-more" href="/vi/guides/provider-key-ollama-this-machine/">
+            Đọc hướng dẫn
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-4">
       <h2 class="blog-group-title">Live Mode</h2>
 
       <div class="blog-list">
@@ -371,7 +681,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-4">
+    <section class="blog-group" id="guides-category-5">
       <h2 class="blog-group-title">Mở rộng</h2>
 
       <div class="blog-list">
@@ -402,7 +712,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-5">
+    <section class="blog-group" id="guides-category-6">
       <h2 class="blog-group-title">Các mạng lưới</h2>
 
       <div class="blog-list">
@@ -485,6 +795,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

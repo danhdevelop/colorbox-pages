@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>一步步获取 ChatGPT (OpenAI) 的密钥 - Colorbox 指南</title>
+  <meta name="description" content="生成 ChatGPT (OpenAI) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/provider-key-chatgpt-openai/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-chatgpt-openai/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-chatgpt-openai/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-chatgpt-openai/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-chatgpt-openai/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-chatgpt-openai/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-chatgpt-openai/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-chatgpt-openai/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="一步步获取 ChatGPT (OpenAI) 的密钥 - Colorbox 指南">
+  <meta property="og:description" content="生成 ChatGPT (OpenAI) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/provider-key-chatgpt-openai/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="一步步获取 ChatGPT (OpenAI) 的密钥 - Colorbox 指南">
+  <meta name="twitter:description" content="生成 ChatGPT (OpenAI) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-chatgpt-openai/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-chatgpt-openai/", "name": "一步步获取 ChatGPT (OpenAI) 的密钥 - Colorbox 指南", "description": "生成 ChatGPT (OpenAI) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/zh-hans/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/zh-hans/#features">功能</a>
+      <a href="/zh-hans/#apps">应用</a>
+      <a href="/zh-hans/#providers">你的 AI</a>
+      <a href="/zh-hans/#how">工作方式</a>
+      <a href="/zh-hans/#faq">常见问题</a>
+      <a href="/zh-hans/guides/">指南</a>
+      <a href="/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/provider-key-chatgpt-openai/">English</option>
+          
+            <option value="/fr/guides/provider-key-chatgpt-openai/">Français</option>
+          
+            <option value="/id/guides/provider-key-chatgpt-openai/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/provider-key-chatgpt-openai/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/provider-key-chatgpt-openai/" selected>简体中文</option>
+          
+            <option value="/ja/guides/provider-key-chatgpt-openai/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/provider-key-chatgpt-openai/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/provider-key-chatgpt-openai/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/provider-key-chatgpt-openai/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/provider-key-chatgpt-openai/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/provider-key-chatgpt-openai/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/zh-hans/guides/">指南</a>
+      </p>
+      <h1>一步步获取 ChatGPT (OpenAI) 的密钥</h1>
+      <p class="blog-intro">生成 ChatGPT (OpenAI) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">服务商</span>
+        <span class="blog-reading">
+          阅读需 5 分钟
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        <h2>本页内容</h2>
+        <ol role="list">
+          
+            <li><a href="#chatgpt-openai">ChatGPT (OpenAI)</a></li>
+          
+            <li><a href="#the-key-in-the-window">密钥在窗口里放在哪里</a></li>
+          
+            <li><a href="#one-setup-for-every-agent">一套配置给所有 agent，还是每个 agent 各一套</a></li>
+          
+            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
+          
+            <li><a href="#the-other-services">其他服务</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="chatgpt-openai" class="blog-section">
+        <h2>ChatGPT (OpenAI)</h2>
+        
+        <p>这个服务没有免费套餐：密钥需要先绑定付款方式才能使用。</p>
+        
+        <p>密钥只显示一次：立刻复制，否则要重新创建一个。</p>
+        
+        <p>密钥属于某个项目，而不属于你：请把项目名称和密钥放在一起。</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>打开下面的服务页面，注册账户并登录。</li>
+          
+          <li>在控制台中，进入 Settings &gt; API keys。</li>
+          
+          <li>点击 Create new secret key。</li>
+          
+          <li>给账户添加一种付款方式：没有它，密钥不会生效。</li>
+          
+          <li>复制密钥并粘贴到窗口里：Agents and AI Provider 标签页的密钥输入框。</li>
+          
+          <li>选择模型，点击 Save the provider，再点击 Test：出现绿色一行就表示端点有回应。</li>
+          
+        </ol>
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="https://platform.openai.com/api-keys" rel="noopener" target="_blank">创建密钥的页面</a></li>
+          
+          <li><a href="https://developers.openai.com/api/docs" rel="noopener" target="_blank">API 文档</a></li>
+          
+          <li><a href="https://platform.openai.com/api/docs/pricing" rel="noopener" target="_blank">套餐与价格</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-key-in-the-window" class="blog-section">
+        <h2>密钥在窗口里放在哪里</h2>
+        
+        <p>窗口的设置在菜单 File 里的 Settings。Agents and AI Provider 标签页放着当前 agent 的服务、模型和密钥。</p>
+        
+        <p>在第一行选择服务：地址和协议会一并带出，你不用自己输入。把密钥粘贴到密钥输入框。片刻之后模型列表会自动填满——这就是密钥正确的证明。</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>打开菜单 File，再选 Settings，进入 Agents and AI Provider 标签页。</li>
+          
+          <li>在左上角选择 agent：开发者、测试者、规划者、助手，或全栈的那个。</li>
+          
+          <li>在面板第一行选择服务。服务的地址会一并带出。</li>
+          
+          <li>把密钥粘贴到密钥输入框。片刻之后模型列表会自动填满。</li>
+          
+          <li>在模型小卡里选择模型，然后点击 Save the provider。</li>
+          
+          <li>点击 Test。出现绿色一行表示端点用你的密钥作了回答。</li>
+          
+        </ol>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-settings.png" alt="窗口设置的 Agents and AI Provider 标签页：agent、服务、模型和密钥。" loading="lazy">
+          
+          <figcaption>窗口设置的 Agents and AI Provider 标签页：agent、服务、模型和密钥。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="one-setup-for-every-agent" class="blog-section">
+        <h2>一套配置给所有 agent，还是每个 agent 各一套</h2>
+        
+        <p>服务面板里有一个方框：Apply this setup to every agent。勾上它，服务、模型和密钥只写入一次，本机的每个 agent 都使用它们。</p>
+        
+        <p>不勾时，只有你在标签页顶部选中的 agent 会改变，其他 agent 保持原样。</p>
+        
+        <p>第一次保存后这个方框会自己取消勾选：接下来的改动只属于当前这个 agent。要让改动传遍所有 agent 时，再把它勾上。</p>
+        
+        
+        <ul role="list">
+          
+          <li>勾上：开发者、测试者、规划者和助手调用的是同一个服务、同一个模型和同一把密钥。</li>
+          
+          <li>不勾：只有左上角那个 agent 改变，其他每个 agent 保留自己的端点。</li>
+          
+          <li>在还没有任何配置的机器上，这个方框是勾上的：第一套配置写入一次，给所有人共用。</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-every-agent.png" alt="服务面板最上面的方框：它说明当前这套配置是给谁的。" loading="lazy">
+          
+          <figcaption>服务面板最上面的方框：它说明当前这套配置是给谁的。</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>不工作的时候</h2>
+        
+        
+        <ul role="list">
+          
+          <li>模型列表始终是空的：密钥或地址不对。请检查第一行的服务和密钥。</li>
+          
+          <li>服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。</li>
+          
+          <li>密钥被拒绝，并提示区域问题：账户和密钥必须属于同一个区域。请在你账户所在区域打开密钥页面。</li>
+          
+          <li>该模型没有提供：请在模型小卡里换一个。</li>
+          
+          <li>其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-other-services" class="blog-section">
+        <h2>其他服务</h2>
+        
+        <p>这里每个服务都有自己的页面，带着它自己的步骤和它自己账户的规则。</p>
+        
+        
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 赠送额度</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
+          
+          <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 运行在你自己的机器上</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
+          <span class="guide-related-summary">每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</span>
+        </li>
+        
+        <li>
+          <a href="/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
+          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/zh-hans/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/zh-hans/#features">功能</a></li>
+          <li><a href="/zh-hans/#apps">应用</a></li>
+          <li><a href="/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/zh-hans/#how">工作方式</a></li>
+          <li><a href="/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/zh-hans/guides/">指南</a></li>
+          <li><a href="/zh-hans/blog/">博客</a></li>
+          <li><a href="/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

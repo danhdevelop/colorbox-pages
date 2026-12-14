@@ -73,6 +73,27 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -160,7 +181,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download">
+          <a class="btn btn-primary btn-lg" data-download-button href="#download"
+             data-download-method="one-click">
             <span data-download-label>ダウンロード - 無料です</span>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -577,6 +599,102 @@
         </li>
         
         <li class="guide-item">
+          <a href="/ja/guides/provider-key/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">サービスのキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-chatgpt-openai/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">ChatGPT (OpenAI) のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-claude-anthropic/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Claude (Anthropic) のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-gemini-google/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Gemini (Google) のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-deepseek/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">DeepSeek のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-minimax/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">MiniMax のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-qwen-alibaba/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Qwen (Alibaba) のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-kimi-moonshot/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Kimi (Moonshot) のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-mistral/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Mistral のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-stepfun/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">StepFun のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-groq/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Groq のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
+          <a href="/ja/guides/provider-key-ollama-this-machine/">
+            <span class="guide-icon" aria-hidden="true">🔑</span>
+            <span class="guide-title">Ollama (this machine) のキーを一歩ずつ取得する</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        
+        <li class="guide-item">
           <a href="/ja/guides/telegram/">
             <span class="guide-icon" aria-hidden="true">✈</span>
             <span class="guide-title">Telegram からエージェントと話す</span>
@@ -637,14 +755,15 @@
     <!-- ------------------------------------------------------------- -->
     <section id="download" class="section alt" data-download-targets>
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
+      <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
         <h2>ダウンロード</h2>
         <p>あなたのプラットフォーム用のバイナリ、またはすべてのプラットフォームで動くwheelのどちらかです。選んだフォルダにエージェントをインストールします。</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download">
+        <a class="btn btn-primary btn-lg" data-download-button href="#download"
+           data-download-method="one-click">
           <span data-download-label>ダウンロード - 無料です</span>
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
@@ -733,7 +852,8 @@
     <section class="cta">
       <h2>あなたのエージェントはダウンロードするだけ</h2>
       <p>インストールして、好きなAIを持ち込んで、実際のタスクを渡します。最初の一回も、その先もすべて無料です。</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download">
+      <a class="btn btn-primary btn-lg" data-download-button href="#download"
+         data-download-method="one-click">
         <span data-download-label>ダウンロード - 無料です</span>
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
@@ -788,6 +908,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

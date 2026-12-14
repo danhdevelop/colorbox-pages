@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-quick-tunnel" class="blog-section">
@@ -214,6 +237,8 @@
         <p>L&#x27;adresse ressemble à quelquechose.trycloudflare.com. C&#x27;est Cloudflare qui la donne, elle ne demande ni compte ni domaine. Sa seule faiblesse : c&#x27;est un nouveau tunnel à chaque fois, donc l&#x27;adresse change à chaque publication du bureau.</p>
         
         <p>Le gestionnaire de tunnels fait partie de l&#x27;application : il embarque l&#x27;outil de Cloudflare, il n&#x27;y a donc rien à installer. Il lit le port du service dans l&#x27;environnement : le tunnel pointe ainsi toujours sur le port où le bureau écoute réellement.</p>
+        
+        
         
         
         
@@ -245,6 +270,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-port" class="blog-section">
@@ -253,6 +280,8 @@
         <p>L&#x27;application publiée par le tunnel doit pointer vers l&#x27;adresse locale du bureau, et cette adresse porte un port. C&#x27;est le port que montre le panneau de Live Mode, et c&#x27;est généralement 8765.</p>
         
         <p>Un port erroné est la raison la plus fréquente d&#x27;une page qui répond avec une erreur du service : le tunnel est debout, la route est ouverte, et la porte qu&#x27;elle mène n&#x27;est pas celle du bureau.</p>
+        
+        
         
         
         
@@ -274,6 +303,8 @@
           <li>Le bureau s&#x27;ouvre mais demande un token : le token qui l&#x27;a ouvert n&#x27;était pas le token de cette instance.</li>
           
         </ul>
+        
+        
         
         
         
@@ -355,6 +386,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

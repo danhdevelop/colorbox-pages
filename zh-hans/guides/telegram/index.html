@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -190,6 +211,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-three-steps" class="blog-section">
@@ -210,6 +233,8 @@
         
         
         
+        
+        
         <figure class="guide-figure">
           <img src="/static/guides/telegram-setup.png" alt="向导第一步：把 bot 的 token 粘贴到设置面板里。" loading="lazy">
           
@@ -223,6 +248,8 @@
         <h2>为什么用代码而不是聊天编号</h2>
         
         <p>这段代码里是一个指向该 bot 的深度链接，里面带有一个随机数。扫它会打开与 bot 的聊天并发送这个随机数，服务器因此知道哪个聊天是您的。您永远不需要输入聊天编号，也永远不需要输入可能被他人看到的验证码。</p>
+        
+        
         
         
         
@@ -256,6 +283,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="when-it-does-not-work" class="blog-section">
@@ -271,6 +300,8 @@
           <li>聊天连上了但智能体不回答：Live Mode 服务器没有在运行。这个通道属于服务器，而不只属于窗口。</li>
           
         </ul>
+        
+        
         
         
         
@@ -352,6 +383,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

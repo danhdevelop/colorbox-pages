@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -190,6 +211,8 @@
         
         
         
+        
+        
         <figure class="guide-figure">
           <img src="/static/guides/calendar.png" alt="予約済みタスクのカレンダー：月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスク。" loading="lazy">
           
@@ -223,6 +246,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-states" class="blog-section">
@@ -247,6 +272,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="where-to-see-it" class="blog-section">
@@ -265,6 +292,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-report-of-the-morning" class="blog-section">
@@ -273,6 +302,8 @@
         <p>マシンの電源が入っていなかったとき、いくつかのタスクが待っていました。エージェントは起動直後にまとめて実行しません。取り逃したタスクのまとめを書き出すので、あなたがどうするかを決めます。</p>
         
         <p>そのまとめはストアの中の一つのタスクで、カレンダーに他のタスクと同じように現れます。</p>
+        
+        
         
         
         
@@ -360,6 +391,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

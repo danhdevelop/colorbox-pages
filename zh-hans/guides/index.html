@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -162,21 +183,26 @@
           
             <li>
               <a href="#guides-category-2">设置</a>
-              <span class="blog-category-count">3</span>
+              <span class="blog-category-count">4</span>
             </li>
           
             <li>
-              <a href="#guides-category-3">Live Mode</a>
+              <a href="#guides-category-3">服务商</a>
+              <span class="blog-category-count">11</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-4">Live Mode</a>
               <span class="blog-category-count">2</span>
             </li>
           
             <li>
-              <a href="#guides-category-4">扩展</a>
+              <a href="#guides-category-5">扩展</a>
               <span class="blog-category-count">1</span>
             </li>
           
             <li>
-              <a href="#guides-category-5">网络</a>
+              <a href="#guides-category-6">网络</a>
               <span class="blog-category-count">1</span>
             </li>
           
@@ -271,6 +297,29 @@
         <article class="blog-card">
           <div class="blog-card-meta">
             
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">设置</span>
+            <span class="blog-reading">
+              阅读需 4 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
             <span class="blog-card-icon" aria-hidden="true">✈</span>
             
             <span class="blog-category">设置</span>
@@ -318,6 +367,267 @@
     </section>
     
     <section class="blog-group" id="guides-category-3">
+      <h2 class="blog-group-title">服务商</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-chatgpt-openai/">一步步获取 ChatGPT (OpenAI) 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 ChatGPT (OpenAI) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-chatgpt-openai/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-claude-anthropic/">一步步获取 Claude (Anthropic) 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Claude (Anthropic) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-claude-anthropic/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-gemini-google/">一步步获取 Gemini (Google) 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Gemini (Google) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-gemini-google/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-deepseek/">一步步获取 DeepSeek 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 DeepSeek 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-deepseek/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-minimax/">一步步获取 MiniMax 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 MiniMax 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-minimax/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-qwen-alibaba/">一步步获取 Qwen (Alibaba) 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Qwen (Alibaba) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-qwen-alibaba/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-kimi-moonshot/">一步步获取 Kimi (Moonshot) 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Kimi (Moonshot) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-kimi-moonshot/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-mistral/">一步步获取 Mistral 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Mistral 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-mistral/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-stepfun/">一步步获取 StepFun 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 StepFun 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-stepfun/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-groq/">一步步获取 Groq 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Groq 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-groq/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔑</span>
+            
+            <span class="blog-category">服务商</span>
+            <span class="blog-reading">
+              阅读需 5 分钟
+            </span>
+          </div>
+
+          <h3>
+            <a href="/zh-hans/guides/provider-key-ollama-this-machine/">一步步获取 Ollama (this machine) 的密钥</a>
+          </h3>
+
+          <p class="blog-excerpt">生成 Ollama (this machine) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+
+          <a class="blog-more" href="/zh-hans/guides/provider-key-ollama-this-machine/">
+            阅读指南
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-4">
       <h2 class="blog-group-title">Live Mode</h2>
 
       <div class="blog-list">
@@ -371,7 +681,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-4">
+    <section class="blog-group" id="guides-category-5">
       <h2 class="blog-group-title">扩展</h2>
 
       <div class="blog-list">
@@ -402,7 +712,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-5">
+    <section class="blog-group" id="guides-category-6">
       <h2 class="blog-group-title">网络</h2>
 
       <div class="blog-list">
@@ -485,6 +795,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

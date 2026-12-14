@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-quick-tunnel" class="blog-section">
@@ -214,6 +237,8 @@
         <p>地址长得像 something.trycloudflare.com。它由 Cloudflare 给出，不需要账号，也不需要域名。它唯一的弱点是：每次都是一条新隧道，所以每次发布桌面地址都会变。</p>
         
         <p>隧道管理器是应用的一部分：它自带 Cloudflare 的工具，所以没有什么要安装。它从环境变量读取服务端口，因此隧道总是指向桌面真正监听的端口。</p>
+        
+        
         
         
         
@@ -245,6 +270,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-port" class="blog-section">
@@ -253,6 +280,8 @@
         <p>隧道的发布应用必须指向桌面的本地地址，而这个地址里带着端口。这个端口就是 Live Mode 面板显示的那个，通常是 8765。</p>
         
         <p>端口填错是页面返回服务端错误最常见的原因：隧道起来了，路也通，但它通向的那扇门不是桌面的那扇。</p>
+        
+        
         
         
         
@@ -274,6 +303,8 @@
           <li>桌面打开了却要求 token：打开它的那个 token 不是这个实例的 token。</li>
           
         </ul>
+        
+        
         
         
         
@@ -355,6 +386,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

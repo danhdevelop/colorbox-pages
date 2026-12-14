@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="in-the-window" class="blog-section">
@@ -214,6 +237,8 @@
         <p>这个面板是刻意做得紧凑的。服务只占一行——列表会连地址和协议一起带出来。当服务不属于目录时，才显示地址输入框。模型是可以点击的标签。密钥有自己独立的输入框。</p>
         
         <p>面板会向 endpoint 询问它提供哪些模型，这样您在选择之前就能看到可选项。这个请求要走网络，所以它在线程里运行，窗口不会卡住。</p>
+        
+        
         
         
         
@@ -237,6 +262,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-key" class="blog-section">
@@ -254,6 +281,8 @@
           <li>应用的密钥：在 menu Tools 下的 Secret keys 里输入，保存在加密的存储里。</li>
           
         </ul>
+        
+        
         
         
         
@@ -283,6 +312,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-roles" class="blog-section">
@@ -291,6 +322,8 @@
         <p>智能体按角色工作：开发者、测试者、规划者、助手以及全栈那个。每个角色都能指向自己的服务和自己的模型，于是便宜的模型负责写答案，强大的模型负责写代码。</p>
         
         <p>没有自己选择的角色会依次沿层查找：先环境变量，再配置文件，最后代码常量。给出值的层名会被记下来，所以您始终知道角色的 endpoint 来自哪里。</p>
+        
+        
         
         
         
@@ -310,6 +343,8 @@
           <li>另一个门看不到这个改动：窗口和浏览器都会重新读取该文件，请关掉面板再打开。</li>
           
         </ul>
+        
+        
         
         
         
@@ -391,6 +426,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Ambil kunci Groq, langkah demi langkah - Panduan Colorbox</title>
+  <meta name="description" content="Langkah-langkah untuk membuat kunci Groq, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/id/guides/provider-key-groq/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-groq/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-groq/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-groq/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-groq/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-groq/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-groq/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-groq/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Ambil kunci Groq, langkah demi langkah - Panduan Colorbox">
+  <meta property="og:description" content="Langkah-langkah untuk membuat kunci Groq, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta property="og:url" content="https://colorbox.dev/id/guides/provider-key-groq/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+  <meta property="og:locale" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ambil kunci Groq, langkah demi langkah - Panduan Colorbox">
+  <meta name="twitter:description" content="Langkah-langkah untuk membuat kunci Groq, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-groq/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-groq/", "name": "Ambil kunci Groq, langkah demi langkah - Panduan Colorbox", "description": "Langkah-langkah untuk membuat kunci Groq, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/id/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Utama">
+      <a href="/id/#features">Fitur</a>
+      <a href="/id/#apps">Aplikasi</a>
+      <a href="/id/#providers">AI Anda</a>
+      <a href="/id/#how">Cara kerjanya</a>
+      <a href="/id/#faq">Tanya jawab</a>
+      <a href="/id/guides/">Panduan</a>
+      <a href="/id/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Bahasa</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/provider-key-groq/">English</option>
+          
+            <option value="/fr/guides/provider-key-groq/">Français</option>
+          
+            <option value="/id/guides/provider-key-groq/" selected>Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/provider-key-groq/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/provider-key-groq/">简体中文</option>
+          
+            <option value="/ja/guides/provider-key-groq/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/provider-key-groq/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/provider-key-groq/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/provider-key-groq/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/provider-key-groq/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/provider-key-groq/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/provider-key-groq/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/id/#download">Unduh</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/id/guides/">Panduan</a>
+      </p>
+      <h1>Ambil kunci Groq, langkah demi langkah</h1>
+      <p class="blog-intro">Langkah-langkah untuk membuat kunci Groq, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Penyedia</span>
+        <span class="blog-reading">
+          Baca 5 menit
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Di halaman ini">
+        <h2>Di halaman ini</h2>
+        <ol role="list">
+          
+            <li><a href="#groq">Groq</a></li>
+          
+            <li><a href="#the-key-in-the-window">Ke mana kunci ditempel di jendela</a></li>
+          
+            <li><a href="#one-setup-for-every-agent">Satu pengaturan untuk semua agent, atau satu untuk masing-masing</a></li>
+          
+            <li><a href="#when-it-does-not-work">Ketika tidak berhasil</a></li>
+          
+            <li><a href="#the-other-services">Layanan lainnya</a></li>
+          
+        </ol>
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+      <section id="groq" class="blog-section">
+        <h2>Groq</h2>
+        
+        <p>Layanan ini memberi paket gratis yang tetap berjalan: kuncinya tidak memakan biaya, dan batas gratis yang kecil cukup untuk mencoba agent.</p>
+        
+        <p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
+          
+          <li>Di konsol, buka API Keys.</li>
+          
+          <li>Klik Create API key.</li>
+          
+          <li>Salin kunci dan tempel di jendela: tab Agents and AI Provider, kolom kunci.</li>
+          
+          <li>Pilih model, tekan Save the provider, lalu tekan Test: baris hijau berarti endpoint menjawab.</li>
+          
+        </ol>
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="https://console.groq.com/keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
+          
+          <li><a href="https://console.groq.com/docs/quickstart" rel="noopener" target="_blank">Dokumentasi API</a></li>
+          
+          <li><a href="https://console.groq.com/docs/models" rel="noopener" target="_blank">Paket dan harganya</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+      <section id="the-key-in-the-window" class="blog-section">
+        <h2>Ke mana kunci ditempel di jendela</h2>
+        
+        <p>Pengaturan jendela ada di menu File, lalu Settings. Tab Agents and AI Provider memuat layanan, model, dan kunci agent yang sedang dilihat.</p>
+        
+        <p>Pilih layanan di baris pertama: alamat dan protokolnya ikut membawa, Anda tidak perlu mengetiknya. Tempel kunci di kolom kunci. Daftar model akan terisi sendiri sesaat kemudian - itu bukti kuncinya benar.</p>
+        
+        
+        
+        <ol class="guide-steps" role="list">
+          
+          <li>Buka menu File, lalu Settings, dan masuk ke tab Agents and AI Provider.</li>
+          
+          <li>Pilih agent di kiri atas: pengembang, penguji, perencana, asisten, atau yang serba bisa.</li>
+          
+          <li>Pilih layanan di baris pertama panel. Alamat layanan ikut membawa.</li>
+          
+          <li>Tempel kunci di kolom kunci. Daftar model akan terisi sendiri sesaat kemudian.</li>
+          
+          <li>Pilih model di kartu-kartu kecil, lalu tekan Save the provider.</li>
+          
+          <li>Tekan Test. Baris hijau berarti endpoint menjawab dengan kunci Anda.</li>
+          
+        </ol>
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-settings.png" alt="Tab Agents and AI Provider pada pengaturan jendela: agent, layanan, model, dan kunci." loading="lazy">
+          
+          <figcaption>Tab Agents and AI Provider pada pengaturan jendela: agent, layanan, model, dan kunci.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="one-setup-for-every-agent" class="blog-section">
+        <h2>Satu pengaturan untuk semua agent, atau satu untuk masing-masing</h2>
+        
+        <p>Panel penyedia punya satu kotak: Terapkan pengaturan ini ke semua agent. Saat dicentang, layanan, model, dan kunci ditulis SEKALI, dan setiap agent di mesin ini memakainya.</p>
+        
+        <p>Saat tidak dicentang, hanya agent yang Anda pilih di atas tab yang berubah. Agent lain tetap pada miliknya.</p>
+        
+        <p>Kotak ini mati sendiri setelah penyimpanan pertama: perubahan berikutnya milik agent yang sedang dilihat saja. Centang lagi saat Anda ingin perubahannya sampai ke semua orang.</p>
+        
+        
+        <ul role="list">
+          
+          <li>Dicentang: pengembang, penguji, perencana, dan asisten semuanya memanggil layanan, model, dan kunci yang sama.</li>
+          
+          <li>Tidak dicentang: hanya agent di kiri atas yang berubah; setiap agent lain tetap memakai endpoint-nya sendiri.</li>
+          
+          <li>Kotak ini tercentang di mesin yang belum pernah dikonfigurasi: pengaturan pertama ditulis sekali, untuk semua orang.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+        <figure class="guide-figure">
+          <img src="/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
+          
+          <figcaption>Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa.</figcaption>
+          
+        </figure>
+        
+      </section>
+      
+      <section id="when-it-does-not-work" class="blog-section">
+        <h2>Ketika tidak berhasil</h2>
+        
+        
+        <ul role="list">
+          
+          <li>Daftar model tetap kosong: kuncinya salah, atau alamatnya. Periksa layanan di baris pertama dan kuncinya.</li>
+          
+          <li>Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.</li>
+          
+          <li>Kunci ditolak dengan pesan tentang wilayah: akun dan kunci harus dari wilayah yang sama. Buka halaman kunci di wilayah akun Anda.</li>
+          
+          <li>Model itu tidak dilayani: pilih model lain di kartu-kartu kecil.</li>
+          
+          <li>Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.</li>
+          
+        </ul>
+        
+        
+        
+        
+        
+      </section>
+      
+      <section id="the-other-services" class="blog-section">
+        <h2>Layanan lainnya</h2>
+        
+        <p>Setiap layanan punya halaman sendiri di sini, dengan langkah-langkahnya sendiri dan aturan akunnya sendiri.</p>
+        
+        
+        
+        
+        <ul class="guide-links" role="list">
+          
+          <li><a href="/id/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - kredit gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
+          
+          <li><a href="/id/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - berjalan di mesin Anda</a></li>
+          
+        </ul>
+        
+        
+        
+      </section>
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Panduan lain dengan topik yang sama</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/id/guides/provider-key/">Ambil kunci layanan Anda, langkah demi langkah</a>
+          <span class="guide-related-summary">Setiap layanan menyembunyikan kuncinya di konsolnya sendiri, di balik menunya sendiri, di bawah aturannya sendiri. Setiap layanan punya halaman sendiri di sini: apa yang harus diklik, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.</span>
+        </li>
+        
+        <li>
+          <a href="/id/guides/ai-provider/">Memilih model: pengaturan agen</a>
+          <span class="guide-related-summary">Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/id/guides/">&larr; Kembali ke daftar panduan</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/id/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Produk">
+        <h3>Produk</h3>
+        <ul role="list">
+          <li><a href="/id/#features">Fitur</a></li>
+          <li><a href="/id/#apps">Aplikasi</a></li>
+          <li><a href="/id/#providers">AI Anda</a></li>
+          <li><a href="/id/#how">Cara kerjanya</a></li>
+          <li><a href="/id/#faq">Tanya jawab</a></li>
+          <li><a href="/id/guides/">Panduan</a></li>
+          <li><a href="/id/blog/">Blog</a></li>
+          <li><a href="/id/#download">Unduh</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/id/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Hak cipta dilindungi.</span>
+      <span class="muted">Nomor registrasi perusahaan: 0316 458 221</span>
+      <span class="muted">Kode pajak: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

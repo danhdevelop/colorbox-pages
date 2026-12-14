@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="in-the-window" class="blog-section">
@@ -214,6 +237,8 @@
         <p>Khung cố tình gọn gàng. Dịch vụ là một dòng - danh sách mang theo cả địa chỉ và giao thức. Địa chỉ của bạn hiện ra khi dịch vụ không có trong danh mục. Các mô hình là những thẻ nhỏ để bạn bấm. Khóa có một ô riêng.</p>
         
         <p>Khung hỏi điểm cuối xem nó phục vụ những mô hình nào, nên bạn thấy được lựa chọn trước khi chọn. Lời gọi đó đi ra mạng, nên nó chạy ở một luồng riêng và cửa sổ không bao giờ bị treo.</p>
+        
+        
         
         
         
@@ -237,6 +262,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-key" class="blog-section">
@@ -254,6 +281,8 @@
           <li>Khóa của ứng dụng: gõ trong menu Tools, rồi Secret keys, giữ trong kho lưu trữ đã mã hóa.</li>
           
         </ul>
+        
+        
         
         
         
@@ -283,6 +312,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-roles" class="blog-section">
@@ -291,6 +322,8 @@
         <p>Agent làm việc theo vai trò: nhà phát triển, người kiểm thử, người lập kế hoạch, trợ lý và người làm việc toàn diện. Mỗi vai trò có thể trỏ tới dịch vụ và mô hình riêng của nó, nên mô hình rẻ viết câu trả lời còn mô hình mạnh viết code.</p>
         
         <p>Một vai trò không có lựa chọn riêng sẽ đi theo các lớp: môi trường trước, rồi tài liệu cấu hình, rồi hằng số trong mã. Tên của lớp đã đưa ra giá trị được ghi lại, nên bạn luôn biết điểm cuối của một vai trò đến từ đâu.</p>
+        
+        
         
         
         
@@ -310,6 +343,8 @@
           <li>Cửa bên kia chưa thấy thay đổi: cửa sổ và trình duyệt đọc lại tệp, nên hãy đóng khung lại rồi mở ra.</li>
           
         </ul>
+        
+        
         
         
         
@@ -391,6 +426,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

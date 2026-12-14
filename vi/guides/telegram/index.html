@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -190,6 +211,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-three-steps" class="blog-section">
@@ -210,6 +233,8 @@
         
         
         
+        
+        
         <figure class="guide-figure">
           <img src="/static/guides/telegram-setup.png" alt="Bước đầu tiên của trình hướng dẫn: token của bot, dán vào khung cài đặt." loading="lazy">
           
@@ -223,6 +248,8 @@
         <h2>Vì sao dùng mã chứ không dùng số của hộp thoại</h2>
         
         <p>Mã đó chứa một liên kết sâu tới bot kèm một số ngẫu nhiên. Quét nó mở hộp thoại với bot và gửi số ngẫu nhiên ấy, nên máy chủ biết hộp thoại nào là của bạn. Bạn không bao giờ phải gõ số của hộp thoại, và không bao giờ phải gõ một mã mà người khác có thể đọc.</p>
+        
+        
         
         
         
@@ -256,6 +283,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="when-it-does-not-work" class="blog-section">
@@ -271,6 +300,8 @@
           <li>Hộp thoại đã kết nối nhưng agent không trả lời: máy chủ Live Mode chưa chạy. Kênh thuộc về máy chủ, không thuộc riêng cửa sổ.</li>
           
         </ul>
+        
+        
         
         
         
@@ -352,6 +383,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -200,6 +221,8 @@
         
         
         
+        
+        
         <figure class="guide-figure">
           <img src="/static/guides/web-desktop-menu.png" alt="Menu Bàn làm việc web của cửa sổ: máy chủ, tunnel và thông tin kết nối." loading="lazy">
           
@@ -226,6 +249,8 @@
         </ul>
         
         
+        
+        
         <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
         
@@ -238,6 +263,8 @@
         <p>Trang của trình duyệt là phía trình duyệt của máy chủ. Nó mang cuộc trò chuyện và các khung của agent: cài đặt của mô hình, các tài khoản mạng xã hội, lịch công việc, và nút bắt đầu cài đặt Telegram.</p>
         
         <p>Các khung của trình duyệt và các khung của cửa sổ ghi vào cùng những tệp trên máy của agent. Một thay đổi điểm cuối của một vai trò làm trong trình duyệt thì cửa sổ thấy được, và ngược lại cũng vậy.</p>
+        
+        
         
         
         
@@ -264,6 +291,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="beside-the-window" class="blog-section">
@@ -272,6 +301,8 @@
         <p>Menu Bàn làm việc web, rồi Mở bàn làm việc, mở trang của trình duyệt trong một cửa sổ đứng cạnh cửa sổ của agent. Phiên làm việc của người vẫn chạy trong cửa sổ agent trong khi bàn làm việc đứng cạnh: cả hai hiện cùng một cuộc trò chuyện.</p>
         
         <p>Đây là con đường ngắn nhất để công khai agent của một máy mà không cần rời máy: máy chủ chạy trên chính nó, và trình duyệt là cánh cửa.</p>
+        
+        
         
         
         
@@ -359,6 +390,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

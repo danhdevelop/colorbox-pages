@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -202,6 +223,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="a-menu" class="blog-section">
@@ -221,6 +244,8 @@
           <li>JSON 指向的脚本必须存在。指向不存在的脚本的条目会被拒绝。</li>
           
         </ul>
+        
+        
         
         
         <pre class="guide-commands"><code>{
@@ -265,6 +290,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-order-of-the-work" class="blog-section">
@@ -289,6 +316,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="a-menu-is-never-half-done" class="blog-section">
@@ -297,6 +326,8 @@
         <p>JSON 文件才是声明：没有它，条目就不存在，别人既看不到菜单也看不到条目。python 文件只是 JSON 所声明条目的函数体。</p>
         
         <p>写了文件却忘了声明，别人就什么都得不到。这两个文件要在同一次改动里一起写。</p>
+        
+        
         
         
         
@@ -379,6 +410,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

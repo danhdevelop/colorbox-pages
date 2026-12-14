@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="in-the-window" class="blog-section">
@@ -214,6 +237,8 @@
         <p>The panel is compact on purpose. The service is one line - the list brings the address and the protocol with it. The address of the person is shown when the service is not one of the catalog. The models are chips the person clicks. The key has a field of its own.</p>
         
         <p>The panel asks the endpoint which models it serves, so you see what you can choose before you choose it. That call goes out to the network, so it runs in a thread and the window never freezes.</p>
+        
+        
         
         
         
@@ -237,6 +262,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-key" class="blog-section">
@@ -254,6 +281,8 @@
           <li>The keys of the application: typed in the menu Tools, then Secret keys, kept in the encrypted store.</li>
           
         </ul>
+        
+        
         
         
         
@@ -283,6 +312,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-roles" class="blog-section">
@@ -291,6 +322,8 @@
         <p>The agent works with roles: the developer, the tester, the planner, the assistant and the full-stack one. Each role can point at its own service and its own model, so the cheap model writes the answers and the strong one writes the code.</p>
         
         <p>A role without a choice of its own follows the layers: the environment first, then the document of the configuration, then the constants of the code. The name of the layer that gave the value is written down, so you always know where the endpoint of a role comes from.</p>
+        
+        
         
         
         
@@ -310,6 +343,8 @@
           <li>The change is not seen by the other door: the window and the browser read the file again, so close the panel and open it again.</li>
           
         </ul>
+        
+        
         
         
         
@@ -391,6 +426,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

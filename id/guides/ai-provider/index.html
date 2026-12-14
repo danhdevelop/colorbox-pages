@@ -76,6 +76,27 @@
   <link rel="stylesheet" href="/static/blog.css">
   <link rel="stylesheet" href="/static/guides.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -204,6 +225,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="in-the-window" class="blog-section">
@@ -214,6 +237,8 @@
         <p>Panel itu sengaja dibuat ringkas. Layanan cukup satu baris - daftar membawa alamat dan protokolnya. Alamat orang ditampilkan bila layanannya bukan salah satu dari katalog. Model-model adalah chip yang diklik orang. Kunci punya kolomnya sendiri.</p>
         
         <p>Panel menanyakan ke endpoint model apa saja yang dilayani, sehingga Anda melihat apa yang bisa dipilih sebelum memilih. Panggilan itu keluar ke jaringan, jadi ia berjalan di dalam sebuah thread dan jendela tidak pernah membeku.</p>
+        
+        
         
         
         
@@ -237,6 +262,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-key" class="blog-section">
@@ -254,6 +281,8 @@
           <li>Kunci aplikasi: diketik di menu Tools, lalu Secret keys, disimpan di penyimpanan terenkripsi.</li>
           
         </ul>
+        
+        
         
         
         
@@ -283,6 +312,8 @@
         
         
         
+        
+        
       </section>
       
       <section id="the-roles" class="blog-section">
@@ -291,6 +322,8 @@
         <p>Agen bekerja dengan peran: developer, tester, planner, assistant, dan yang full-stack. Setiap peran bisa diarahkan ke layanan dan modelnya sendiri, sehingga model yang murah menulis jawabannya dan model yang kuat menulis kodenya.</p>
         
         <p>Peran tanpa pilihan sendiri mengikuti lapisan-lapisan itu: environment lebih dulu, lalu dokumen konfigurasi, lalu konstanta kode. Nama lapisan yang memberikan nilainya dicatat, sehingga Anda selalu tahu dari mana endpoint sebuah peran berasal.</p>
+        
+        
         
         
         
@@ -310,6 +343,8 @@
           <li>Perubahan tidak terlihat dari pintu yang lain: jendela dan browser membaca ulang berkasnya, jadi tutup panelnya lalu buka lagi.</li>
           
         </ul>
+        
+        
         
         
         
@@ -391,6 +426,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>

@@ -75,6 +75,27 @@
   
   <link rel="stylesheet" href="/static/legal.css">
 
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
 </head>
 <body class="landing">
 
@@ -169,6 +190,8 @@
           
             <li><a href="#cookies">Cookies</a></li>
           
+            <li><a href="#analytics">La mesure des visites</a></li>
+          
             <li><a href="#how-long-we-keep-it">Durée de conservation</a></li>
           
             <li><a href="#who-sees-it">Qui d&#x27;autre le voit</a></li>
@@ -242,7 +265,17 @@
       <section id="cookies" class="legal-section">
         <h2>Cookies</h2>
         
-        <p>Nous utilisons quelques cookies, et peu de cookies : celui qui mémorise la langue que vous avez choisie et celui qui vous garde connecté. Nous n&#x27;utilisons pas de cookies pour vous suivre sur d&#x27;autres sites.</p>
+        <p>Nous utilisons quelques cookies, et peu de cookies : celui qui mémorise la langue que vous avez choisie, celui qui vous garde connecté, et celui de la mesure des visites. Nous n&#x27;utilisons pas de cookies pour vous suivre sur d&#x27;autres sites.</p>
+        
+        
+      </section>
+      
+      <section id="analytics" class="legal-section">
+        <h2>La mesure des visites</h2>
+        
+        <p>Nous comptons les visites du site avec Google Analytics, un service de Google. Ce qui est compté, c&#x27;est la page que vous avez ouverte et le clic sur un fichier du téléchargement : quel fichier, quelle plateforme, et si vous l&#x27;avez pris en un clic ou si vous l&#x27;avez choisi vous-même. Ce nombre nous dit quelles plateformes construire et quels fichiers réparer.</p>
+        
+        <p>La mesure des visites met un cookie à elle sur notre site, et elle ne vous suit pas sur les autres sites. Nous ne l&#x27;utilisons pas pour choisir la publicité que vous voyez, et nous ne vendons pas ce qu&#x27;elle nous dit de vous.</p>
         
         
       </section>
@@ -259,6 +292,8 @@
         <h2>Qui d&#x27;autre le voit</h2>
         
         <p>Nous ne partageons vos informations qu&#x27;avec les prestataires qui nous aident à faire tourner la plateforme - hébergement, envoi d&#x27;e-mails et paiement - et seulement dans la mesure où ils en ont besoin. Si la loi nous demande de les remettre, nous vous en informons, sauf si la loi nous l&#x27;interdit.</p>
+        
+        <p>La mesure des visites est tenue par Google : Google reçoit donc les pages que vous avez ouvertes sur notre site et les clics que vous y avez faits. Rien d&#x27;autre ne quitte le site pour cette raison.</p>
         
         
       </section>
@@ -380,6 +415,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
 
 </body>
 </html>
