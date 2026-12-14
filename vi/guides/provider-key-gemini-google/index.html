@@ -58,6 +58,11 @@
   <meta property="og:locale:alternate" content="ja_JP">
   
 
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lấy khóa của Gemini (Google), từng bước - Hướng dẫn Colorbox">
@@ -220,9 +225,9 @@
           
           <li>Bấm Create API key.</li>
           
-          <li>Chép khóa và dán vào cửa sổ: tab Agents and AI Provider, ô nhập khóa.</li>
+          <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
           
-          <li>Chọn mô hình, bấm Save the provider, rồi bấm Test: một dòng màu xanh lá nghĩa là điểm cuối đã trả lời.</li>
+          <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
           
         </ol>
         
@@ -244,25 +249,25 @@
       <section id="the-key-in-the-window" class="blog-section">
         <h2>Khóa dán vào đâu trong cửa sổ</h2>
         
-        <p>Cài đặt của cửa sổ nằm ở menu File, rồi Settings. Tab Agents and AI Provider giữ dịch vụ, mô hình và khóa của agent đang xem.</p>
+        <p>Cửa sổ tự mở biểu mẫu ngắn này khi agent của cửa sổ còn thiếu endpoint, khóa hoặc mô hình. Bạn cũng có thể mở nó từ menu File, rồi Set up the AI provider.</p>
         
-        <p>Chọn dịch vụ ở dòng đầu tiên: địa chỉ và giao thức đi kèm theo, bạn không phải gõ. Dán khóa vào ô nhập khóa. Danh sách mô hình sẽ tự đầy sau một lát - đó là bằng chứng khóa đúng.</p>
+        <p>Biểu mẫu hỏi bốn thứ: dịch vụ, địa chỉ, khóa và mô hình. Chọn dịch vụ ở dòng đầu tiên - địa chỉ đi kèm với nó - rồi dán khóa, viết tên mô hình và bấm Lưu.</p>
         
         
         
         <ol class="guide-steps" role="list">
           
-          <li>Mở menu File, rồi Settings, và vào tab Agents and AI Provider.</li>
+          <li>Mở menu File, rồi Set up the AI provider. Cửa sổ tự mở biểu mẫu này khi agent còn thiếu những gì nó cần.</li>
           
-          <li>Chọn agent ở góc trên bên trái: nhà phát triển, người kiểm thử, người lập kế hoạch, trợ lý hoặc người làm việc toàn diện.</li>
+          <li>Chọn dịch vụ ở dòng đầu tiên: địa chỉ của dịch vụ đi kèm với nó.</li>
           
-          <li>Chọn dịch vụ ở dòng đầu tiên của khung. Địa chỉ của dịch vụ đi kèm theo.</li>
+          <li>Dán khóa vào ô khóa.</li>
           
-          <li>Dán khóa vào ô nhập khóa. Danh sách mô hình sẽ tự đầy sau một lát.</li>
+          <li>Viết tên mô hình vào ô mô hình.</li>
           
-          <li>Chọn mô hình trong các thẻ nhỏ, rồi bấm Save the provider.</li>
+          <li>Bấm Lưu. Agent của cửa sổ sẽ gọi dịch vụ đó từ giờ trở đi.</li>
           
-          <li>Bấm Test. Một dòng màu xanh lá nghĩa là điểm cuối đã trả lời bằng khóa của bạn.</li>
+          <li>Liên kết dưới biểu mẫu mở hướng dẫn của dịch vụ: hướng dẫn nói khóa được tạo ở đâu, từng bước một.</li>
           
         </ol>
         
@@ -270,9 +275,9 @@
         
         
         <figure class="guide-figure">
-          <img src="/static/guides/provider-settings.png" alt="Tab Agents and AI Provider trong cài đặt của cửa sổ: agent, dịch vụ, mô hình và khóa." loading="lazy">
+          <img src="/static/guides/provider-setup.png" alt="Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình." loading="lazy">
           
-          <figcaption>Tab Agents and AI Provider trong cài đặt của cửa sổ: agent, dịch vụ, mô hình và khóa.</figcaption>
+          <figcaption>Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình.</figcaption>
           
         </figure>
         
@@ -281,7 +286,7 @@
       <section id="one-setup-for-every-agent" class="blog-section">
         <h2>Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</h2>
         
-        <p>Khung nhà cung cấp có một ô: Áp dụng cấu hình này cho mọi agent. Khi ô được chọn, dịch vụ, mô hình và khóa được ghi MỘT LẦN, và mọi agent của máy dùng chúng.</p>
+        <p>Biểu mẫu ngắn của thiết lập và bảng nhà cung cấp có cùng một ô: Áp dụng thiết lập này cho mọi agent. Khi được chọn, dịch vụ, mô hình và khóa được ghi MỘT LẦN, và mọi agent của máy đều dùng chúng.</p>
         
         <p>Khi ô không được chọn, chỉ agent bạn chọn ở trên tab thay đổi. Các agent khác giữ nguyên điều đã có.</p>
         

@@ -58,6 +58,11 @@
   <meta property="og:locale:alternate" content="ja_JP">
   
 
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="一步步获取 ChatGPT (OpenAI) 的密钥 - Colorbox 指南">
@@ -222,9 +227,9 @@
           
           <li>给账户添加一种付款方式：没有它，密钥不会生效。</li>
           
-          <li>复制密钥并粘贴到窗口里：Agents and AI Provider 标签页的密钥输入框。</li>
+          <li>复制密钥，粘贴到设置简表中的密钥字段里。</li>
           
-          <li>选择模型，点击 Save the provider，再点击 Test：出现绿色一行就表示端点有回应。</li>
+          <li>填写模型名称，点击保存，agent 从此就调用该服务。</li>
           
         </ol>
         
@@ -246,25 +251,25 @@
       <section id="the-key-in-the-window" class="blog-section">
         <h2>密钥在窗口里放在哪里</h2>
         
-        <p>窗口的设置在菜单 File 里的 Settings。Agents and AI Provider 标签页放着当前 agent 的服务、模型和密钥。</p>
+        <p>当窗口中的 agent 缺少地址、密钥或模型时，窗口会自动打开这张简表。你也可以从 File 菜单中选择“Set up the AI provider...”来打开它。</p>
         
-        <p>在第一行选择服务：地址和协议会一并带出，你不用自己输入。把密钥粘贴到密钥输入框。片刻之后模型列表会自动填满——这就是密钥正确的证明。</p>
+        <p>这张表单要填四样东西：服务、地址、密钥和模型。先在第一行选择服务——地址会一起带来——然后粘贴密钥、填写模型名称，点击保存。</p>
         
         
         
         <ol class="guide-steps" role="list">
           
-          <li>打开菜单 File，再选 Settings，进入 Agents and AI Provider 标签页。</li>
+          <li>打开 File 菜单，选择“Set up the AI provider...”。当 agent 缺少所需的东西时，窗口会自动打开这张表单。</li>
           
-          <li>在左上角选择 agent：开发者、测试者、规划者、助手，或全栈的那个。</li>
+          <li>在第一行选择服务：服务的地址会一起带来。</li>
           
-          <li>在面板第一行选择服务。服务的地址会一并带出。</li>
+          <li>把密钥粘贴到密钥字段里。</li>
           
-          <li>把密钥粘贴到密钥输入框。片刻之后模型列表会自动填满。</li>
+          <li>把模型名称写进模型字段里。</li>
           
-          <li>在模型小卡里选择模型，然后点击 Save the provider。</li>
+          <li>点击保存。窗口中的 agent 从此就调用该服务。</li>
           
-          <li>点击 Test。出现绿色一行表示端点用你的密钥作了回答。</li>
+          <li>表单下面的链接打开该服务的指南：它一步一步说明密钥在哪里办理。</li>
           
         </ol>
         
@@ -272,9 +277,9 @@
         
         
         <figure class="guide-figure">
-          <img src="/static/guides/provider-settings.png" alt="窗口设置的 Agents and AI Provider 标签页：agent、服务、模型和密钥。" loading="lazy">
+          <img src="/static/guides/provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
           
-          <figcaption>窗口设置的 Agents and AI Provider 标签页：agent、服务、模型和密钥。</figcaption>
+          <figcaption>AI 服务商设置简表：服务、地址、密钥和模型。</figcaption>
           
         </figure>
         
@@ -283,7 +288,7 @@
       <section id="one-setup-for-every-agent" class="blog-section">
         <h2>一套配置给所有 agent，还是每个 agent 各一套</h2>
         
-        <p>服务面板里有一个方框：Apply this setup to every agent。勾上它，服务、模型和密钥只写入一次，本机的每个 agent 都使用它们。</p>
+        <p>设置简表和服务商面板里都有一个选项：Apply this setup to every agent。勾选后，服务、模型和密钥只写入一次，机器上的每个智能体都会使用它们。</p>
         
         <p>不勾时，只有你在标签页顶部选中的 agent 会改变，其他 agent 保持原样。</p>
         

@@ -695,6 +695,67 @@ body.landing {
 }
 
 /* ------------------------------------------------------------------ */
+/* The platforms of the installer, side by side.                       */
+/* ------------------------------------------------------------------ */
+
+.plat-scroll {
+  overflow-x: auto;
+}
+
+.plat-table {
+  width: 100%;
+  min-width: 640px;
+  margin: var(--s4) 0 var(--s5);
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.plat-table th,
+.plat-table td {
+  padding: var(--s3) var(--s4);
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.plat-table thead th {
+  background: rgba(56, 189, 248, 0.08);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.plat-table tbody th {
+  color: var(--text);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.plat-table tbody td {
+  color: var(--muted);
+}
+
+/* The note that explains the one platform that needs an explanation. */
+
+.note {
+  margin: 0 0 var(--s5);
+  padding: var(--s5);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: var(--radius);
+  background: rgba(56, 189, 248, 0.06);
+}
+
+.note h3 {
+  margin: 0 0 var(--s2);
+  font-size: 1.05rem;
+}
+
+.note p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+/* ------------------------------------------------------------------ */
 /* The last call to action.                                             */
 /* ------------------------------------------------------------------ */
 

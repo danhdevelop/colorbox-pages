@@ -58,6 +58,11 @@
   <meta property="og:locale:alternate" content="ja_JP">
   
 
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Obtenir la clé de Gemini (Google), étape par étape - Guides Colorbox">
@@ -220,9 +225,9 @@
           
           <li>Cliquez sur Create API key.</li>
           
-          <li>Copiez la clé et collez-la dans la fenêtre : l&#x27;onglet Agents and AI Provider, le champ de la clé.</li>
+          <li>Copiez la clé et collez-la dans la forme courte de la configuration, dans le champ de la clé.</li>
           
-          <li>Choisissez le modèle, appuyez sur Save the provider, puis sur Test : une ligne verte veut dire que l&#x27;endpoint répond.</li>
+          <li>Écrivez le nom du modèle, appuyez sur Enregistrer, et l&#x27;agent appelle ce service à partir de maintenant.</li>
           
         </ol>
         
@@ -244,25 +249,25 @@
       <section id="the-key-in-the-window" class="blog-section">
         <h2>Où la clé va dans la fenêtre</h2>
         
-        <p>Les réglages de la fenêtre se trouvent dans le menu File, puis Settings. L&#x27;onglet Agents and AI Provider porte le service, le modèle et la clé de l&#x27;agent affiché.</p>
+        <p>La fenêtre ouvre la forme courte toute seule quand l&#x27;agent de la fenêtre n&#x27;a pas son adresse, sa clé ou son modèle. Vous pouvez aussi l&#x27;ouvrir par le menu File, puis Set up the AI provider.</p>
         
-        <p>Choisissez le service dans la première ligne : l&#x27;adresse et le protocole viennent avec, vous ne les tapez pas. Collez la clé dans le champ de la clé. La liste des modèles se remplit un instant après - c&#x27;est la preuve que la clé est juste.</p>
+        <p>Le formulaire demande quatre choses : le service, l&#x27;adresse, la clé et le modèle. Choisissez le service dans la première ligne - l&#x27;adresse vient avec lui - puis collez la clé, écrivez le nom du modèle et appuyez sur Enregistrer.</p>
         
         
         
         <ol class="guide-steps" role="list">
           
-          <li>Ouvrez le menu File, puis Settings, et allez à l&#x27;onglet Agents and AI Provider.</li>
+          <li>Ouvrez le menu File, puis Set up the AI provider. La fenêtre ouvre ce formulaire toute seule quand l&#x27;agent n&#x27;a pas ce qu&#x27;il lui faut.</li>
           
-          <li>Choisissez l&#x27;agent en haut à gauche : le développeur, le testeur, le planificateur, l&#x27;assistant ou l&#x27;agent full-stack.</li>
+          <li>Choisissez le service dans la première ligne : l&#x27;adresse du service vient avec lui.</li>
           
-          <li>Choisissez le service dans la première ligne du panneau. L&#x27;adresse du service vient avec.</li>
+          <li>Collez la clé dans le champ de la clé.</li>
           
-          <li>Collez la clé dans le champ de la clé. La liste des modèles se remplit un instant après.</li>
+          <li>Écrivez le nom du modèle dans le champ du modèle.</li>
           
-          <li>Choisissez le modèle dans les puces, puis appuyez sur Save the provider.</li>
+          <li>Appuyez sur Enregistrer. L&#x27;agent de la fenêtre appelle ce service à partir de maintenant.</li>
           
-          <li>Appuyez sur Test. Une ligne verte veut dire que l&#x27;endpoint répond avec votre clé.</li>
+          <li>Le lien sous le formulaire ouvre le guide du service : il dit où la clé se fait, étape par étape.</li>
           
         </ol>
         
@@ -270,9 +275,9 @@
         
         
         <figure class="guide-figure">
-          <img src="/static/guides/provider-settings.png" alt="L&#x27;onglet Agents and AI Provider des réglages de la fenêtre : l&#x27;agent, le service, le modèle et la clé." loading="lazy">
+          <img src="/static/guides/provider-setup.png" alt="La forme courte de la configuration du fournisseur d&#x27;IA : le service, l&#x27;adresse, la clé et le modèle." loading="lazy">
           
-          <figcaption>L&#x27;onglet Agents and AI Provider des réglages de la fenêtre : l&#x27;agent, le service, le modèle et la clé.</figcaption>
+          <figcaption>La forme courte de la configuration du fournisseur d&#x27;IA : le service, l&#x27;adresse, la clé et le modèle.</figcaption>
           
         </figure>
         
@@ -281,7 +286,7 @@
       <section id="one-setup-for-every-agent" class="blog-section">
         <h2>Une configuration pour tous les agents, ou une pour chacun</h2>
         
-        <p>Le panneau du fournisseur a une case : Appliquer cette configuration à tous les agents. Quand elle est cochée, le service, le modèle et la clé sont écrits UNE FOIS, et tous les agents de la machine s&#x27;en servent.</p>
+        <p>La forme courte de la configuration et le panneau du fournisseur ont une case : Apply this setup to every agent. Quand elle est cochée, le service, le modèle et la clé sont écrits UNE FOIS, et tous les agents de la machine les utilisent.</p>
         
         <p>Quand elle n&#x27;est pas cochée, seul l&#x27;agent choisi en haut de l&#x27;onglet change. Les autres agents gardent ce qu&#x27;ils avaient.</p>
         
