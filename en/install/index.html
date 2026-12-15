@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>The installation page of Colorbox - what the installer does</title>
+  <meta name="description" content="What the installer of Colorbox does on your machine: the four steps, the size of the download, the platforms the agent runs on, and where the agent lands.">
+  <meta name="keywords" content="install Colorbox, AI agent installer, WSL, AI agent for macOS, AI agent for Linux, AI agent for Windows">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/install/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="The installation page of Colorbox - what the installer does">
+  <meta property="og:description" content="What the installer of Colorbox does on your machine: the four steps, the size of the download, the platforms the agent runs on, and where the agent lands.">
+  <meta property="og:url" content="https://colorbox.dev/en/install/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox - an AI agent working inside a real desktop">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The installation page of Colorbox - what the installer does">
+  <meta name="twitter:description" content="What the installer of Colorbox does on your machine: the four steps, the size of the download, the platforms the agent runs on, and where the agent lands.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox - an AI agent working inside a real desktop">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/install/#webpage", "url": "https://colorbox.dev/en/install/", "name": "The installation page of Colorbox - what the installer does", "description": "What the installer of Colorbox does on your machine: the four steps, the size of the download, the platforms the agent runs on, and where the agent lands.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "What the installer of Colorbox does on your machine: the four steps, the size of the download, the platforms the agent runs on, and where the agent lands.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/en/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/en/#features">Features</a>
+      <a href="/en/#apps">Applications</a>
+      <a href="/en/#providers">Your AI</a>
+      <a href="/en/#how">How it works</a>
+      <a href="/en/#faq">FAQ</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/install/" selected>English</option>
+          
+            <option value="/fr/install/">Français</option>
+          
+            <option value="/id/install/">Bahasa Indonesia</option>
+          
+            <option value="/vi/install/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/install/">简体中文</option>
+          
+            <option value="/ja/install/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/install/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/install/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/install/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/install/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/install/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/install/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/en/#download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The hero: what the installer does to the machine.                -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          Free, for every platform, yours to install
+        </p>
+
+        <h1>
+          What the installer does, and where the agent lands
+        </h1>
+
+        <p class="lede">
+          The installer is a program of its own. It puts the Colorbox agent into a folder of your choice, on the machine in front of you, and leaves a shortcut on your desktop. The agent is what runs afterwards.
+        </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The documentation of the installation.                          -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>The four steps of the installation</h2>
+      </header>
+
+      <ol class="steps" role="list">
+        <li>
+          <span class="step-number">1</span>
+          <h3>Prepare the machine</h3>
+          <p>On Linux and macOS the installer brings uv and git, and the libraries that draw the window of the agent. On Windows it turns WSL on and puts Ubuntu in it instead. Windows may ask for a restart there, and the installer goes on by itself after it.</p>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <h3>Install the agent</h3>
+          <p>You choose the folder, and it becomes the working folder of the agent: the wheel goes into a virtual environment inside it, the agent prepares its own state - the environment files, the database of the roles, the menus and the tools of the project - and a shortcut lands on your desktop.</p>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <h3>Point it at the AI you want</h3>
+          <p>Paste a key, or point it at Ollama on your own machine.</p>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <h3>Say what you want</h3>
+          <p>One sentence is enough, and it shows every step.</p>
+        </li>
+      </ol>
+
+      <!-- The size of the installation, told honestly: the time depends
+           on the connection of the reader, so no time is promised. -->
+      <div class="note">
+        <h3>The installation downloads about 3 GB</h3>
+        <p>The libraries of the agent, the browser it drives, and on Windows the Linux distribution itself. The model of the compressor (681 MB) comes later: the agent fetches it when it starts its compression service. How long it takes depends on the speed of your connection, so we do not promise a time - we tell you the size.</p>
+      </div>
+
+      <!-- The platforms, side by side: the same agent, three places. -->
+      <h3 class="group-title">Where the agent runs on each platform</h3>
+      <div class="plat-scroll">
+      <table class="plat-table">
+        <thead>
+          <tr>
+            <th scope="col">Platform</th>
+            <th scope="col">Linux on x86_64 and ARM64</th>
+            <th scope="col">macOS on Apple silicon</th>
+            <th scope="col">Windows on x86_64 and ARM64</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Where the agent runs</th>
+            <td>On the machine itself, natively.</td>
+            <td>On the machine itself, natively.</td>
+            <td>Inside WSL, a distribution of Linux that Windows carries.</td>
+          </tr>
+          <tr>
+            <th scope="row">What the installer prepares</th>
+            <td>uv and git, and the libraries of the desktop.</td>
+            <td>uv and git, and the libraries of the desktop.</td>
+            <td>WSL, with Ubuntu in it.</td>
+          </tr>
+          <tr>
+            <th scope="row">Where the files land</th>
+            <td>In the folder you chose.</td>
+            <td>In the folder you chose.</td>
+            <td>In the Linux filesystem of the distribution, never on the Windows drive.</td>
+          </tr>
+          <tr>
+            <th scope="row">The shortcut on the desktop</th>
+            <td>A desktop file that starts the agent.</td>
+            <td>An application bundle that starts the agent.</td>
+            <td>A Windows link that starts the agent through wsl.exe.</td>
+          </tr>
+          <tr>
+            <th scope="row">The account the agent runs as</th>
+            <td>Your own user.</td>
+            <td>Your own user.</td>
+            <td>A Linux user of the distribution, never root.</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- The one difference that makes Windows its own case. -->
+      <div class="note">
+        <h3>On Windows, the agent lives inside WSL</h3>
+        <p>The agent is a Linux program, so on Windows it runs inside WSL - the distribution of Linux that Windows carries. The installer turns WSL on, puts Ubuntu in it, and asks which Linux account the agent runs as: never root, because an agent that works your files should not be able to break the machine. The agent and your project live in the Linux filesystem of the distribution, and the shortcut on the desktop is a normal Windows link that starts wsl.exe and the agent inside it. The project belongs in the Linux filesystem: reading files from a Windows drive is slower.</p>
+      </div>
+
+      <!-- The one way out of the block of macOS. -->
+      <div class="note">
+        <h3>macOS says it cannot open the installer. What do I do?</h3>
+        <p>The macOS build is not signed with an Apple certificate yet: open the System Settings, Privacy & Security, and press "Open Anyway" on the application that was blocked.</p>
+      </div>
+
+      <figure class="figure">
+        <img src="/static/hero-colorbox.svg"
+             alt="A Colorbox desktop with the agent at work"
+             width="560" height="380" loading="lazy" decoding="async">
+        <figcaption>This is what it looks like: a real desktop, and the agent working inside it.</figcaption>
+      </figure>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the file and the landing page are both here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/en/download/">
+          Choose your platform
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost" href="/en/#download">
+          Download
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost" href="/en/">
+          Back to the landing page
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/en/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/en/#features">Features</a></li>
+          <li><a href="/en/#apps">Applications</a></li>
+          <li><a href="/en/#providers">Your AI</a></li>
+          <li><a href="/en/#how">How it works</a></li>
+          <li><a href="/en/#faq">FAQ</a></li>
+          <li><a href="/en/guides/">Guides</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/#download">Download</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/en/privacy/">Privacy policy</a></li>
+          <li><a href="/en/terms/">Terms of service</a></li>
+          <li><a href="/en/privacy/#security">Security</a></li>
+          <li><a href="/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. All rights reserved.</span>
+      <span class="muted">Company registration number: 0316 458 221</span>
+      <span class="muted">Tax code: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

@@ -198,7 +198,6 @@
           <li><strong>GRATUIT</strong><span>pour tout le monde, pour toujours</span></li>
           <li><strong>1</strong><span>fichier : macOS sur Apple silicon, Linux et Windows en x86_64 et en ARM64</span></li>
           <li><strong>11+</strong><span>Fournisseurs d'IA vers lesquels vous pouvez le pointer</span></li>
-          <li><strong>0&nbsp;&euro;</strong><span>pas d'abonnement, pas de frais par poste</span></li>
         </ul>
       </div>
 
@@ -372,13 +371,7 @@
       <div class="role-maker">
         <div class="role-maker-copy">
           <h3 class="group-title">Un agent à vous, sans écrire un fichier</h3>
-          <p>Vous n'editez aucune configuration et n'apprenez aucun format. Vous demandez l'agent à l'assistant, dans le chat, avec vos propres mots, et il l'enregistre pour vous.</p>
-          <ul class="role-points" role="list">
-            <li>Choisissez l'assistant dans le sélecteur, ou pressez le + à côté.</li>
-            <li>Dites ce que l'agent doit faire : "un agent qui relit uniquement mes migrations de base de données".</li>
-            <li>L'agent apparaît tout de suite dans le sélecteur, avec ses propres instructions.</li>
-          </ul>
-          <p class="muted">Un agent emprunte un rôle de l'application : il garde les outils, le modèle et la connaissance de ce rôle, et ajoute sa propre façon de travailler par-dessus.</p>
+          <p>Vous demandez l'agent à l'assistant, dans le chat, avec vos propres mots, et il écrit le rôle et l'enregistre pour vous.</p>
         </div>
 
         <div class="role-maker-demo">
@@ -530,98 +523,16 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Ce que fait l'installateur, et où l'agent se pose</h2>
-        <p>L'installateur est un programme à part entière. Il place l'agent Colorbox dans un dossier de votre choix, sur la machine qui est devant vous, et laisse un raccourci sur votre bureau. C'est l'agent qui tourne ensuite.</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>Préparer la machine</h3>
-          <p>Sur Linux et macOS, l'installateur installe uv et git, ainsi que les bibliothèques qui dessinent la fenêtre de l'agent. Sur Windows, il active WSL et y installe Ubuntu à la place. Windows peut demander un redémarrage à ce moment-là, et l'installateur reprend tout seul après.</p>
-        </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>Installer l'agent</h3>
-          <p>Vous choisissez le dossier, et il devient le dossier de travail de l'agent : la roue est installée dans un environnement virtuel à l'intérieur, l'agent prépare son propre état - les fichiers d'environnement, la base de données des rôles, les menus et les outils du projet - et un raccourci atterrit sur votre bureau.</p>
-        </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>Pointer l'IA que vous voulez</h3>
-          <p>Collez une clé, ou pointez-le vers Ollama sur votre machine.</p>
-        </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>Dites ce que vous voulez</h3>
-          <p>Une phrase suffit, et il montre chaque étape.</p>
-        </li>
-      </ol>
-
-      <!-- The size of the installation, told honestly: the time depends
-           on the connection of the reader, so no time is promised. -->
-      <div class="note">
-        <h3>L'installation télécharge environ 3 Go</h3>
-        <p>Les bibliothèques de l'agent, le navigateur qu'il pilote, et sur Windows la distribution Linux elle-même. Le modèle du compresseur (681 Mo) vient plus tard : l'agent le télécharge au démarrage de son service de compression. La durée dépend de la vitesse de votre connexion, alors nous ne promettons pas de temps - nous vous disons la taille.</p>
+      <!-- The documentation of the installation lives on its own page:
+           the landing page says what the installer is and points at it. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/fr/install/">
+          Lire la page d'installation
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
-
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">Où l'agent tourne sur chaque plateforme</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">Plateforme</th>
-            <th scope="col">Linux sur x86_64 et ARM64</th>
-            <th scope="col">macOS sur Apple silicon</th>
-            <th scope="col">Windows sur x86_64 et ARM64</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Où l'agent tourne</th>
-            <td>Sur la machine elle-même, nativement.</td>
-            <td>Sur la machine elle-même, nativement.</td>
-            <td>Dans WSL, une distribution Linux que Windows embarque.</td>
-          </tr>
-          <tr>
-            <th scope="row">Ce que l'installateur prépare</th>
-            <td>uv et git, et les bibliothèques du bureau.</td>
-            <td>uv et git, et les bibliothèques du bureau.</td>
-            <td>WSL, avec Ubuntu dedans.</td>
-          </tr>
-          <tr>
-            <th scope="row">Où atterrissent les fichiers</th>
-            <td>Dans le dossier que vous avez choisi.</td>
-            <td>Dans le dossier que vous avez choisi.</td>
-            <td>Dans le système de fichiers Linux de la distribution, jamais sur le disque Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Le raccourci sur le bureau</th>
-            <td>Un fichier de bureau qui lance l'agent.</td>
-            <td>Un paquet d'application qui lance l'agent.</td>
-            <td>Un lien Windows qui lance l'agent via wsl.exe.</td>
-          </tr>
-          <tr>
-            <th scope="row">Le compte sous lequel l'agent tourne</th>
-            <td>Votre propre utilisateur.</td>
-            <td>Votre propre utilisateur.</td>
-            <td>Un utilisateur Linux de la distribution, jamais root.</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Sur Windows, l'agent vit à l'intérieur de WSL</h3>
-        <p>L'agent est un programme Linux, donc sur Windows il tourne dans WSL - la distribution Linux que Windows embarque. L'installateur active WSL, y installe Ubuntu, et demande sous quel compte Linux l'agent doit tourner : jamais root, parce qu'un agent qui travaille vos fichiers ne doit pas pouvoir casser la machine. L'agent et votre projet vivent dans le système de fichiers Linux de la distribution, et le raccourci sur le bureau est un lien Windows ordinaire qui lance wsl.exe puis l'agent à l'intérieur. Le projet a sa place dans le système de fichiers Linux : lire des fichiers depuis un disque Windows est plus lent.</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="Un poste de travail Colorbox avec l'agent au travail"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>Voilà à quoi cela ressemble : un vrai bureau, et l'agent qui travaille à l'intérieur.</figcaption>
-      </figure>
       </div>
     </section>
 
@@ -635,183 +546,15 @@
         <p>Certaines configurations demandent plus qu'un clic. Les guides expliquent quoi faire, étape par étape, et l'application y renvoie quand vous en avez besoin.</p>
       </header>
 
-      <!-- The guides, as a directory: the name of each one and the way
-           to it. The whole guide lives on its own page. -->
-      <ul class="guide-list" role="list">
-        
-        <li class="guide-item">
-          <a href="/fr/guides/gui-mode/">
-            <span class="guide-icon" aria-hidden="true">🖥</span>
-            <span class="guide-title">La fenêtre de l&#x27;agent : le mode bureau</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/web-mode/">
-            <span class="guide-icon" aria-hidden="true">🌐</span>
-            <span class="guide-title">L&#x27;agent dans un navigateur : le mode web</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/ai-provider/">
-            <span class="guide-icon" aria-hidden="true">⚙</span>
-            <span class="guide-title">Choisir le modèle : les réglages des agents</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de votre service, étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-chatgpt-openai/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de ChatGPT (OpenAI), étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-claude-anthropic/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Claude (Anthropic), étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-gemini-google/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Gemini (Google), étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-deepseek/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de DeepSeek, étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-minimax/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de MiniMax, étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-qwen-alibaba/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Qwen (Alibaba), étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-kimi-moonshot/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Kimi (Moonshot), étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-mistral/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Mistral, étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-stepfun/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de StepFun, étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-groq/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Groq, étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/provider-key-ollama-this-machine/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Obtenir la clé de Ollama (this machine), étape par étape</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/telegram/">
-            <span class="guide-icon" aria-hidden="true">✈</span>
-            <span class="guide-title">Parlez à votre agent depuis Telegram</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/calendar/">
-            <span class="guide-icon" aria-hidden="true">📅</span>
-            <span class="guide-title">Planifier l&#x27;agent : le calendrier</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/web-desktop-cloudflare/">
-            <span class="guide-icon" aria-hidden="true">🌍</span>
-            <span class="guide-title">Publiez le bureau web avec un tunnel Cloudflare</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/custom-domain-cloudflare-tunnel/">
-            <span class="guide-icon" aria-hidden="true">🔗</span>
-            <span class="guide-title">Publier le bureau de Live Mode sur votre propre domaine</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/extra-menus-and-tools/">
-            <span class="guide-icon" aria-hidden="true">🧩</span>
-            <span class="guide-title">Ajoutez vos propres menus et vos propres outils</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/fr/guides/join-friend-network/">
-            <span class="guide-icon" aria-hidden="true">🛰</span>
-            <span class="guide-title">Joindre un agent de bureau à la console de votre réseau</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-      </ul>
-
-      <p class="muted">
-        <a href="/fr/guides/">Tous les guides</a>
-      </p>
+      <!-- The guides live on their own page: the landing page says that
+           they exist and points at them, so the copy of the page stays
+           short. -->
+      <div class="download-actions">
+        <a class="btn btn-ghost" href="/fr/guides/">
+          Tous les guides
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
       </div>
     </section>
 
@@ -864,8 +607,8 @@
         </details>
 
         <details class="faq-item">
-          <summary>Puis-je parler à l'agent depuis Telegram ?</summary>
-          <p>Oui, vous liez l'agent à votre compte Telegram dans l'application et lui parlez depuis n'importe où.</p>
+          <summary>Dois-je savoir coder ?</summary>
+          <p>Non. Si vous pouvez écrire ce que vous voulez en une phrase, vous pouvez utiliser l'agent.</p>
         </details>
 
         <details class="faq-item">
@@ -874,43 +617,24 @@
         </details>
 
         <details class="faq-item">
-          <summary>Mon agent peut-il avoir une vraie adresse sur Internet ?</summary>
-          <p>Oui, un tunnel rapide vous donne en une seconde une adresse sur trycloudflare.com, et avec votre propre domaine le même agent répond sous votre propre nom.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Puis-je avoir mon propre agent ?</summary>
-          <p>Oui, et c'est vous n'écrivez pas : vous demandez à l'assistant, dans le chat, l'agent dont vous avez besoin, il écrit le rôle et l'enregistre, et l'agent apparaît tout de suite dans le sélecteur.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Dois-je savoir coder ?</summary>
-          <p>Non. Si vous pouvez écrire ce que vous voulez en une phrase, vous pouvez utiliser l'agent.</p>
-        </details>
-
-        <details class="faq-item">
           <summary>Peut-elle fonctionner hors ligne ?</summary>
           <p>Oui, avec un modèle sur votre machine. Avec un fournisseur cloud, les appels vont chez ce fournisseur et nulle part ailleurs.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Mon équipe peut-elle l'utiliser aussi ?</summary>
-          <p>Chacun installe l'agent dans son propre dossier, et une configuration, un ensemble d'outils ou un flux de travail se partage en copiant une configuration.</p>
+          <summary>Est-ce que ça marche sur Windows, et qu'est-ce que WSL ?</summary>
+          <p>Oui : sur Windows l'agent tourne dans WSL, la distribution Linux que Windows embarque.</p>
+          <p class="muted">
+            <a href="/fr/install/">Lire la page d'installation</a>
+          </p>
         </details>
 
         <details class="faq-item">
           <summary>Comment commencer ?</summary>
-          <p>Téléchargez l'installeur, choisissez le dossier, choisissez votre IA et donnez-lui une vraie tâche.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Est-ce que ça marche sur Windows, et qu'est-ce que WSL ?</summary>
-          <p>Oui. L'agent est un programme Linux, donc sur Windows il tourne dans WSL - la distribution Linux que Windows embarque. L'installateur active WSL, y installe Ubuntu, et installe l'agent dans un dossier de cette distribution, à l'intérieur du système de fichiers Linux. Le raccourci sur votre bureau est un lien Windows ordinaire qui lance l'agent via wsl.exe. Windows peut demander un redémarrage quand WSL est activé : l'installateur revient tout seul et continue.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>macOS dit qu'il ne peut pas ouvrir l'installateur. Que faire ?</summary>
-          <p>La version macOS n'est pas encore signée avec un certificat Apple : ouvrez les Réglages Système, Confidentialité et sécurité, et appuyez sur « Ouvrir quand même » sur l'application qui a été bloquée.</p>
+          <p>Prenez l'installeur dans la section de téléchargement, choisissez le dossier, et donnez à l'agent une vraie tâche.</p>
+          <p class="muted">
+            <a href="#download">Télécharger</a>
+          </p>
         </details>
       </div>
       </div>

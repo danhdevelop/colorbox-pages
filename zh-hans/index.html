@@ -198,7 +198,6 @@
           <li><strong>免费</strong><span>面向所有人，永久免费</span></li>
           <li><strong>1</strong><span>文件：Apple silicon 版 macOS、Linux 与 Windows 的 x86_64 与 ARM64</span></li>
           <li><strong>11+</strong><span>你可以指向的 AI 服务商</span></li>
-          <li><strong>0&nbsp;&euro;</strong><span>无需订阅，不按席位收费</span></li>
         </ul>
       </div>
 
@@ -372,13 +371,7 @@
       <div class="role-maker">
         <div class="role-maker-copy">
           <h3 class="group-title">属于你自己的智能体，不必写任何文件</h3>
-          <p>你不用改配置，也不用学任何格式。你在对话里用自己的话向助手要一个智能体，它替你把这个智能体注册好。</p>
-          <ul class="role-points" role="list">
-            <li>在选择器里选中助手，或者按它旁边的 + 号。</li>
-            <li>说明这个智能体要做什么："一个只审查我的数据库迁移的智能体"。</li>
-            <li>这个智能体立刻出现在选择器里，带着它自己的指令。</li>
-          </ul>
-          <p class="muted">智能体借用应用里的一个角色，因此保留那个角色的工具、模型和知识，并在其上加上自己的工作方式。</p>
+          <p>你在对话里用自己的话向助手要一个智能体，它替你把这个智能体的角色写出来并注册好。</p>
         </div>
 
         <div class="role-maker-demo">
@@ -530,98 +523,16 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>安装器做什么，agent 又落在哪里</h2>
-        <p>安装器本身就是一个程序。它把 Colorbox agent 放进你选定的文件夹里，装在你面前的这台机器上，并在你的桌面留下一个快捷方式。之后运行起来的就是 agent。</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>准备机器</h3>
-          <p>在 Linux 和 macOS 上，安装器会装上 uv 和 git，以及绘制 agent 窗口所需的库。在 Windows 上，它改为开启 WSL 并在里面装上 Ubuntu。Windows 可能会在那一步要求重启，安装器会在重启后自己继续。</p>
-        </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>安装 agent</h3>
-          <p>由你来选文件夹，它随后就是 agent 的工作目录：wheel 会装进其中的虚拟环境里，agent 准备好自己的状态——环境文件、角色数据库、项目的菜单和工具——最后在你的桌面上放好一个快捷方式。</p>
-        </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>指向你想要的 AI</h3>
-          <p>粘贴一把密钥，或者指向你自己电脑上的 Ollama。</p>
-        </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>说出你想要什么</h3>
-          <p>一句话就够，而且每一步都看得见。</p>
-        </li>
-      </ol>
-
-      <!-- The size of the installation, told honestly: the time depends
-           on the connection of the reader, so no time is promised. -->
-      <div class="note">
-        <h3>安装过程大约要下载 3 GB</h3>
-        <p>agent 的各个库、它所驱动的浏览器，在 Windows 上还有那套 Linux 发行版本身。压缩模型的权重（681 MB）稍后才来：agent 在启动压缩服务时才去取。时间取决于你的网速，所以我们不承诺时间 - 我们告诉你体积。</p>
+      <!-- The documentation of the installation lives on its own page:
+           the landing page says what the installer is and points at it. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/zh-hans/install/">
+          阅读安装页
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
-
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">在各平台上 agent 跑在哪里</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">平台</th>
-            <th scope="col">x86_64 和 ARM64 上的 Linux</th>
-            <th scope="col">Apple silicon 上的 macOS</th>
-            <th scope="col">x86_64 和 ARM64 上的 Windows</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">agent 跑在哪里</th>
-            <td>就在本机上，原生运行。</td>
-            <td>就在本机上，原生运行。</td>
-            <td>在 WSL 里面，也就是 Windows 自带的 Linux 发行版。</td>
-          </tr>
-          <tr>
-            <th scope="row">安装器准备什么</th>
-            <td>uv 和 git，以及桌面所需的库。</td>
-            <td>uv 和 git，以及桌面所需的库。</td>
-            <td>WSL，并在其中装上 Ubuntu。</td>
-          </tr>
-          <tr>
-            <th scope="row">文件落在哪里</th>
-            <td>在你选择的文件夹里。</td>
-            <td>在你选择的文件夹里。</td>
-            <td>在发行版的 Linux 文件系统里，绝不会落在 Windows 磁盘上。</td>
-          </tr>
-          <tr>
-            <th scope="row">桌面上的快捷方式</th>
-            <td>一个启动 agent 的 desktop 文件。</td>
-            <td>一个启动 agent 的应用 bundle。</td>
-            <td>一个通过 wsl.exe 启动 agent 的 Windows 链接。</td>
-          </tr>
-          <tr>
-            <th scope="row">agent 以哪个账户运行</th>
-            <td>你自己的用户。</td>
-            <td>你自己的用户。</td>
-            <td>发行版里的 Linux 用户，绝不是 root。</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>在 Windows 上，agent 住在 WSL 里面</h3>
-        <p>agent 是一个 Linux 程序，所以在 Windows 上它跑在 WSL 里——Windows 自带的 Linux 发行版。安装器会开启 WSL、装上 Ubuntu，并询问 agent 以哪个 Linux 账户运行：绝不是 root，因为一个会动你文件的 agent 不该有能力弄坏机器。agent 和你的项目都放在发行版的 Linux 文件系统里，桌面上的快捷方式是一个普通的 Windows 链接，先启动 wsl.exe，再在里面跑 agent。项目应当放在 Linux 文件系统里：从 Windows 磁盘读取文件会更慢。</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="一台 Colorbox 电脑，智能体正在其中工作"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>它长这样：一个真实的桌面，以及正在里面工作的智能体。</figcaption>
-      </figure>
       </div>
     </section>
 
@@ -635,183 +546,15 @@
         <p>有些设置不止一个按钮那么快。指南一步一步告诉你怎么做，应用会在你需要的时候指向它。</p>
       </header>
 
-      <!-- The guides, as a directory: the name of each one and the way
-           to it. The whole guide lives on its own page. -->
-      <ul class="guide-list" role="list">
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/gui-mode/">
-            <span class="guide-icon" aria-hidden="true">🖥</span>
-            <span class="guide-title">智能体的窗口：桌面模式</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/web-mode/">
-            <span class="guide-icon" aria-hidden="true">🌐</span>
-            <span class="guide-title">浏览器里的智能体：Web 模式</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/ai-provider/">
-            <span class="guide-icon" aria-hidden="true">⚙</span>
-            <span class="guide-title">选择模型：智能体的设置</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取你所用服务的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-chatgpt-openai/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 ChatGPT (OpenAI) 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-claude-anthropic/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Claude (Anthropic) 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-gemini-google/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Gemini (Google) 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-deepseek/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 DeepSeek 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-minimax/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 MiniMax 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-qwen-alibaba/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Qwen (Alibaba) 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-kimi-moonshot/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Kimi (Moonshot) 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-mistral/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Mistral 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-stepfun/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 StepFun 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-groq/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Groq 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/provider-key-ollama-this-machine/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">一步步获取 Ollama (this machine) 的密钥</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/telegram/">
-            <span class="guide-icon" aria-hidden="true">✈</span>
-            <span class="guide-title">在 Telegram 上和您的智能体对话</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/calendar/">
-            <span class="guide-icon" aria-hidden="true">📅</span>
-            <span class="guide-title">给智能体安排日程：日历</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/web-desktop-cloudflare/">
-            <span class="guide-icon" aria-hidden="true">🌍</span>
-            <span class="guide-title">用 Cloudflare 隧道发布 Web 桌面</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/custom-domain-cloudflare-tunnel/">
-            <span class="guide-icon" aria-hidden="true">🔗</span>
-            <span class="guide-title">把你的 Live Mode 桌面发布到自己的域名上</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/extra-menus-and-tools/">
-            <span class="guide-icon" aria-hidden="true">🧩</span>
-            <span class="guide-title">添加您自己的菜单和工具</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/zh-hans/guides/join-friend-network/">
-            <span class="guide-icon" aria-hidden="true">🛰</span>
-            <span class="guide-title">把桌面代理接入你所在网络的控制台</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-      </ul>
-
-      <p class="muted">
-        <a href="/zh-hans/guides/">全部指南</a>
-      </p>
+      <!-- The guides live on their own page: the landing page says that
+           they exist and points at them, so the copy of the page stays
+           short. -->
+      <div class="download-actions">
+        <a class="btn btn-ghost" href="/zh-hans/guides/">
+          全部指南
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
       </div>
     </section>
 
@@ -864,8 +607,8 @@
         </details>
 
         <details class="faq-item">
-          <summary>我能在 Telegram 上和智能体对话吗？</summary>
-          <p>可以。在应用里把智能体绑定到你的 Telegram 账号，就能从任何地方和它对话。</p>
+          <summary>我必须会编程吗？</summary>
+          <p>不用。只要你能用一句话说出想要什么，就能用这个智能体。</p>
         </details>
 
         <details class="faq-item">
@@ -874,43 +617,24 @@
         </details>
 
         <details class="faq-item">
-          <summary>我的智能体能有真正的公网地址吗？</summary>
-          <p>可以。快速隧道一秒就给你一个 trycloudflare.com 上的地址；配上你自己的域名，同一个智能体就用你的名字来回答。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>我可以有属于自己的智能体吗？</summary>
-          <p>可以，而且不用你自己写：你在对话里向助手要需要的智能体，它把角色写出来并注册好，这个智能体立刻就出现在选择器里。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>我必须会编程吗？</summary>
-          <p>不用。只要你能用一句话说出想要什么，就能用这个智能体。</p>
-        </details>
-
-        <details class="faq-item">
           <summary>它能离线运行吗？</summary>
           <p>可以，用跑在自己电脑上的模型即可。用云端服务商时，请求只发往那一家，别处一概不去。</p>
         </details>
 
         <details class="faq-item">
-          <summary>我的团队也能用吗？</summary>
-          <p>每个人把智能体装在自己的文件夹里；一套配置、一组工具或一条工作流，靠复制配置来共享。</p>
+          <summary>在 Windows 上能用吗，WSL 是什么？</summary>
+          <p>可以：在 Windows 上 agent 跑在 WSL 里——Windows 自带的 Linux 发行版。</p>
+          <p class="muted">
+            <a href="/zh-hans/install/">阅读安装页</a>
+          </p>
         </details>
 
         <details class="faq-item">
           <summary>我该怎么开始？</summary>
-          <p>下载安装包，选好文件夹，选好你的 AI，然后给它一件真正的活。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>在 Windows 上能用吗，WSL 是什么？</summary>
-          <p>可以。agent 是一个 Linux 程序，所以在 Windows 上它跑在 WSL 里——Windows 自带的 Linux 发行版。安装器会开启 WSL、装上 Ubuntu，并把 agent 装进该发行版的一个文件夹里，也就是 Linux 文件系统内部。你桌面上的快捷方式是一个普通的 Windows 链接，通过 wsl.exe 启动 agent。开启 WSL 时 Windows 可能会要求重启：安装器会自己回来并继续。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>macOS 说无法打开安装程序。我该怎么办？</summary>
-          <p>macOS 版本还没有用 Apple 证书签名：打开系统设置里的“隐私与安全性”，在被拦截的应用上点“Open Anyway”。</p>
+          <p>从下载这一节取安装包，选好文件夹，然后给 agent 一件真正的活。</p>
+          <p class="muted">
+            <a href="#download">下载</a>
+          </p>
         </details>
       </div>
       </div>

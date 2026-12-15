@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Trang cài đặt của Colorbox - trình cài đặt làm gì</title>
+  <meta name="description" content="Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.">
+  <meta name="keywords" content="cài Colorbox, trình cài đặt agent AI, WSL, agent AI cho macOS, agent AI cho Linux, agent AI cho Windows">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/install/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Trang cài đặt của Colorbox - trình cài đặt làm gì">
+  <meta property="og:description" content="Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.">
+  <meta property="og:url" content="https://colorbox.dev/vi/install/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox - một agent AI làm việc bên trong một chiếc máy tính thật">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trang cài đặt của Colorbox - trình cài đặt làm gì">
+  <meta name="twitter:description" content="Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox - một agent AI làm việc bên trong một chiếc máy tính thật">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/install/#webpage", "url": "https://colorbox.dev/vi/install/", "name": "Trang cài đặt của Colorbox - trình cài đặt làm gì", "description": "Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/vi/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/vi/#features">Tính năng</a>
+      <a href="/vi/#apps">Ứng dụng</a>
+      <a href="/vi/#providers">AI của bạn</a>
+      <a href="/vi/#how">Cách hoạt động</a>
+      <a href="/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/vi/guides/">Hướng dẫn</a>
+      <a href="/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/install/">English</option>
+          
+            <option value="/fr/install/">Français</option>
+          
+            <option value="/id/install/">Bahasa Indonesia</option>
+          
+            <option value="/vi/install/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/install/">简体中文</option>
+          
+            <option value="/ja/install/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/install/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/install/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/install/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/install/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/install/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/install/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/vi/#download">Tải về</a>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The hero: what the installer does to the machine.                -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          Miễn phí, cho mọi nền tảng, cài ngay trên máy bạn
+        </p>
+
+        <h1>
+          Trình cài đặt làm gì, và agent chạy ở đâu
+        </h1>
+
+        <p class="lede">
+          Trình cài đặt là một chương trình riêng. Nó đặt agent Colorbox vào thư mục bạn chọn, trên máy đang ở trước mặt bạn, và để lại một lối tắt trên màn hình nền. Agent là thứ chạy sau đó.
+        </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The documentation of the installation.                          -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Bốn bước cài đặt</h2>
+      </header>
+
+      <ol class="steps" role="list">
+        <li>
+          <span class="step-number">1</span>
+          <h3>Chuẩn bị máy</h3>
+          <p>Trên Linux và macOS, trình cài đặt đưa vào uv và git, cùng các thư viện vẽ cửa sổ của agent. Trên Windows, nó bật WSL và cài Ubuntu vào đó. Windows có thể yêu cầu khởi động lại ở bước đó, và trình cài đặt tự đi tiếp sau khi khởi động lại.</p>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <h3>Cài agent</h3>
+          <p>Bạn chọn thư mục, và nó trở thành thư mục làm việc của agent: gói wheel được cài vào một môi trường ảo bên trong nó, agent tự chuẩn bị trạng thái của mình - các tệp môi trường, cơ sở dữ liệu của các vai trò, menu và công cụ của dự án - và một lối tắt nằm trên màn hình nền của bạn.</p>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <h3>Chỉ nó tới AI bạn muốn dùng</h3>
+          <p>Dán một khóa, hoặc trỏ nó tới Ollama trên máy của bạn.</p>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <h3>Nói điều bạn muốn</h3>
+          <p>Một câu là đủ, và nó hiện từng bước.</p>
+        </li>
+      </ol>
+
+      <!-- The size of the installation, told honestly: the time depends
+           on the connection of the reader, so no time is promised. -->
+      <div class="note">
+        <h3>Quá trình cài đặt tải khoảng 3 GB</h3>
+        <p>Các thư viện của agent, trình duyệt mà nó điều khiển, và trên Windows là bản phân phối Linux. Mô hình của bộ nén (681 MB) đến sau: agent tải nó khi khởi động dịch vụ nén. Thời gian phụ thuộc vào tốc độ kết nối của bạn, nên chúng tôi không hứa một khoảng thời gian - chúng tôi nói cho bạn biết dung lượng.</p>
+      </div>
+
+      <!-- The platforms, side by side: the same agent, three places. -->
+      <h3 class="group-title">Agent chạy ở đâu trên từng nền tảng</h3>
+      <div class="plat-scroll">
+      <table class="plat-table">
+        <thead>
+          <tr>
+            <th scope="col">Nền tảng</th>
+            <th scope="col">Linux trên x86_64 và ARM64</th>
+            <th scope="col">macOS trên Apple silicon</th>
+            <th scope="col">Windows trên x86_64 và ARM64</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Agent chạy ở đâu</th>
+            <td>Ngay trên máy đó, chạy native.</td>
+            <td>Ngay trên máy đó, chạy native.</td>
+            <td>Bên trong WSL, một bản phân phối Linux do Windows mang theo.</td>
+          </tr>
+          <tr>
+            <th scope="row">Trình cài đặt chuẩn bị gì</th>
+            <td>uv và git, cùng các thư viện của màn hình nền.</td>
+            <td>uv và git, cùng các thư viện của màn hình nền.</td>
+            <td>WSL, với Ubuntu bên trong.</td>
+          </tr>
+          <tr>
+            <th scope="row">Các tệp nằm ở đâu</th>
+            <td>Trong thư mục bạn chọn.</td>
+            <td>Trong thư mục bạn chọn.</td>
+            <td>Trong hệ thống tệp Linux của bản phân phối, không bao giờ nằm trên ổ đĩa Windows.</td>
+          </tr>
+          <tr>
+            <th scope="row">Lối tắt trên màn hình nền</th>
+            <td>Một tệp trên màn hình nền khởi chạy agent.</td>
+            <td>Một gói ứng dụng khởi chạy agent.</td>
+            <td>Một liên kết Windows khởi chạy agent qua wsl.exe.</td>
+          </tr>
+          <tr>
+            <th scope="row">Tài khoản mà agent chạy bằng</th>
+            <td>Tài khoản người dùng của chính bạn.</td>
+            <td>Tài khoản người dùng của chính bạn.</td>
+            <td>Một người dùng Linux của bản phân phối, không bao giờ là root.</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- The one difference that makes Windows its own case. -->
+      <div class="note">
+        <h3>Trên Windows, agent sống bên trong WSL</h3>
+        <p>Agent là một chương trình Linux, nên trên Windows nó chạy bên trong WSL - bản phân phối Linux do Windows mang theo. Trình cài đặt bật WSL, đặt Ubuntu vào đó, và hỏi agent chạy bằng tài khoản Linux nào: không bao giờ là root, vì một agent làm việc trên tệp của bạn không nên có khả năng làm hỏng máy. Agent và dự án của bạn nằm trong hệ thống tệp Linux của bản phân phối, và lối tắt trên màn hình nền là một liên kết Windows bình thường khởi chạy wsl.exe rồi chạy agent bên trong đó. Dự án nên nằm trong hệ thống tệp Linux: đọc tệp từ ổ đĩa Windows chậm hơn.</p>
+      </div>
+
+      <!-- The one way out of the block of macOS. -->
+      <div class="note">
+        <h3>macOS nói rằng không thể mở trình cài đặt. Tôi phải làm gì?</h3>
+        <p>Bản dựng cho macOS chưa được ký bằng chứng thư của Apple: mở System Settings, Privacy & Security, rồi bấm "Open Anyway" trên ứng dụng đã bị chặn.</p>
+      </div>
+
+      <figure class="figure">
+        <img src="/static/hero-colorbox.svg"
+             alt="Một chiếc máy tính của Colorbox với agent đang làm việc"
+             width="560" height="380" loading="lazy" decoding="async">
+        <figcaption>Đây là hình dạng của nó: một chiếc máy thật, và agent đang làm việc bên trong.</figcaption>
+      </figure>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the file and the landing page are both here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/vi/download/">
+          Chọn nền tảng của bạn
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost" href="/vi/#download">
+          Tải về
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost" href="/vi/">
+          Quay lại trang giới thiệu
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/vi/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/vi/#features">Tính năng</a></li>
+          <li><a href="/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/vi/#providers">AI của bạn</a></li>
+          <li><a href="/vi/#how">Cách hoạt động</a></li>
+          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/vi/blog/">Blog</a></li>
+          <li><a href="/vi/#download">Tải về</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Bảo lưu mọi quyền.</span>
+      <span class="muted">Mã số doanh nghiệp: 0316 458 221</span>
+      <span class="muted">Mã số thuế: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

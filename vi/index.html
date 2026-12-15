@@ -198,7 +198,6 @@
           <li><strong>MIỄN PHÍ</strong><span>cho mọi người, mãi mãi</span></li>
           <li><strong>1</strong><span>tệp: macOS cho Apple silicon, Linux và Windows cho x86_64 và ARM64</span></li>
           <li><strong>11+</strong><span>Các nhà cung cấp AI mà bạn có thể trỏ tới</span></li>
-          <li><strong>0&nbsp;&euro;</strong><span>không thuê bao, không phí theo suất</span></li>
         </ul>
       </div>
 
@@ -372,13 +371,7 @@
       <div class="role-maker">
         <div class="role-maker-copy">
           <h3 class="group-title">Agent của riêng bạn, không phải viết tệp</h3>
-          <p>Bạn không sửa cấu hình và cũng không cần học định dạng nào. Bạn nhờ trợ lý tạo agent trong khung chat, bằng chính lời của bạn, và nó đăng ký agent đó giúp bạn.</p>
-          <ul class="role-points" role="list">
-            <li>Chọn trợ lý trong bộ chọn, hoặc bấm nút + ngay bên cạnh.</li>
-            <li>Nói agent phải làm gì: "một agent chỉ xem lại các bản di chuyển cơ sở dữ liệu của tôi".</li>
-            <li>Agent xuất hiện ngay trong bộ chọn, với phần chỉ dẫn riêng của nó.</li>
-          </ul>
-          <p class="muted">Một agent mượn một vai trò của ứng dụng, nên nó giữ nguyên công cụ, mô hình và kiến thức của vai trò đó, rồi thêm cách làm việc riêng của nó vào trên đó.</p>
+          <p>Bạn nhờ trợ lý tạo agent trong khung chat, bằng chính lời của bạn, và nó viết ra vai trò đó rồi đăng ký giúp bạn.</p>
         </div>
 
         <div class="role-maker-demo">
@@ -530,98 +523,16 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Trình cài đặt làm gì, và agent chạy ở đâu</h2>
-        <p>Trình cài đặt là một chương trình riêng. Nó đặt agent Colorbox vào thư mục bạn chọn, trên máy đang ở trước mặt bạn, và để lại một lối tắt trên màn hình nền. Agent là thứ chạy sau đó.</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>Chuẩn bị máy</h3>
-          <p>Trên Linux và macOS, trình cài đặt đưa vào uv và git, cùng các thư viện vẽ cửa sổ của agent. Trên Windows, nó bật WSL và cài Ubuntu vào đó. Windows có thể yêu cầu khởi động lại ở bước đó, và trình cài đặt tự đi tiếp sau khi khởi động lại.</p>
-        </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>Cài agent</h3>
-          <p>Bạn chọn thư mục, và nó trở thành thư mục làm việc của agent: gói wheel được cài vào một môi trường ảo bên trong nó, agent tự chuẩn bị trạng thái của mình - các tệp môi trường, cơ sở dữ liệu của các vai trò, menu và công cụ của dự án - và một lối tắt nằm trên màn hình nền của bạn.</p>
-        </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>Chỉ nó tới AI bạn muốn dùng</h3>
-          <p>Dán một khóa, hoặc trỏ nó tới Ollama trên máy của bạn.</p>
-        </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>Nói điều bạn muốn</h3>
-          <p>Một câu là đủ, và nó hiện từng bước.</p>
-        </li>
-      </ol>
-
-      <!-- The size of the installation, told honestly: the time depends
-           on the connection of the reader, so no time is promised. -->
-      <div class="note">
-        <h3>Quá trình cài đặt tải khoảng 3 GB</h3>
-        <p>Các thư viện của agent, trình duyệt mà nó điều khiển, và trên Windows là bản phân phối Linux. Mô hình của bộ nén (681 MB) đến sau: agent tải nó khi khởi động dịch vụ nén. Thời gian phụ thuộc vào tốc độ kết nối của bạn, nên chúng tôi không hứa một khoảng thời gian - chúng tôi nói cho bạn biết dung lượng.</p>
+      <!-- The documentation of the installation lives on its own page:
+           the landing page says what the installer is and points at it. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/vi/install/">
+          Đọc trang cài đặt
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
-
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">Agent chạy ở đâu trên từng nền tảng</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">Nền tảng</th>
-            <th scope="col">Linux trên x86_64 và ARM64</th>
-            <th scope="col">macOS trên Apple silicon</th>
-            <th scope="col">Windows trên x86_64 và ARM64</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Agent chạy ở đâu</th>
-            <td>Ngay trên máy đó, chạy native.</td>
-            <td>Ngay trên máy đó, chạy native.</td>
-            <td>Bên trong WSL, một bản phân phối Linux do Windows mang theo.</td>
-          </tr>
-          <tr>
-            <th scope="row">Trình cài đặt chuẩn bị gì</th>
-            <td>uv và git, cùng các thư viện của màn hình nền.</td>
-            <td>uv và git, cùng các thư viện của màn hình nền.</td>
-            <td>WSL, với Ubuntu bên trong.</td>
-          </tr>
-          <tr>
-            <th scope="row">Các tệp nằm ở đâu</th>
-            <td>Trong thư mục bạn chọn.</td>
-            <td>Trong thư mục bạn chọn.</td>
-            <td>Trong hệ thống tệp Linux của bản phân phối, không bao giờ nằm trên ổ đĩa Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Lối tắt trên màn hình nền</th>
-            <td>Một tệp trên màn hình nền khởi chạy agent.</td>
-            <td>Một gói ứng dụng khởi chạy agent.</td>
-            <td>Một liên kết Windows khởi chạy agent qua wsl.exe.</td>
-          </tr>
-          <tr>
-            <th scope="row">Tài khoản mà agent chạy bằng</th>
-            <td>Tài khoản người dùng của chính bạn.</td>
-            <td>Tài khoản người dùng của chính bạn.</td>
-            <td>Một người dùng Linux của bản phân phối, không bao giờ là root.</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Trên Windows, agent sống bên trong WSL</h3>
-        <p>Agent là một chương trình Linux, nên trên Windows nó chạy bên trong WSL - bản phân phối Linux do Windows mang theo. Trình cài đặt bật WSL, đặt Ubuntu vào đó, và hỏi agent chạy bằng tài khoản Linux nào: không bao giờ là root, vì một agent làm việc trên tệp của bạn không nên có khả năng làm hỏng máy. Agent và dự án của bạn nằm trong hệ thống tệp Linux của bản phân phối, và lối tắt trên màn hình nền là một liên kết Windows bình thường khởi chạy wsl.exe rồi chạy agent bên trong đó. Dự án nên nằm trong hệ thống tệp Linux: đọc tệp từ ổ đĩa Windows chậm hơn.</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="Một chiếc máy tính của Colorbox với agent đang làm việc"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>Đây là hình dạng của nó: một chiếc máy thật, và agent đang làm việc bên trong.</figcaption>
-      </figure>
       </div>
     </section>
 
@@ -635,183 +546,15 @@
         <p>Một số cấu hình cần nhiều hơn một cú nhấp. Các hướng dẫn nói cần làm gì, từng bước một, và ứng dụng trỏ tới chúng khi bạn cần.</p>
       </header>
 
-      <!-- The guides, as a directory: the name of each one and the way
-           to it. The whole guide lives on its own page. -->
-      <ul class="guide-list" role="list">
-        
-        <li class="guide-item">
-          <a href="/vi/guides/gui-mode/">
-            <span class="guide-icon" aria-hidden="true">🖥</span>
-            <span class="guide-title">Cửa sổ của agent: chế độ bàn làm việc</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/web-mode/">
-            <span class="guide-icon" aria-hidden="true">🌐</span>
-            <span class="guide-title">Agent trong trình duyệt: chế độ web</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/ai-provider/">
-            <span class="guide-icon" aria-hidden="true">⚙</span>
-            <span class="guide-title">Chọn mô hình: cài đặt của các agent</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của dịch vụ, từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-chatgpt-openai/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của ChatGPT (OpenAI), từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-claude-anthropic/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Claude (Anthropic), từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-gemini-google/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Gemini (Google), từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-deepseek/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của DeepSeek, từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-minimax/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của MiniMax, từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-qwen-alibaba/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Qwen (Alibaba), từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-kimi-moonshot/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Kimi (Moonshot), từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-mistral/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Mistral, từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-stepfun/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của StepFun, từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-groq/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Groq, từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/provider-key-ollama-this-machine/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Lấy khóa của Ollama (this machine), từng bước</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/telegram/">
-            <span class="guide-icon" aria-hidden="true">✈</span>
-            <span class="guide-title">Trò chuyện với agent của bạn qua Telegram</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/calendar/">
-            <span class="guide-icon" aria-hidden="true">📅</span>
-            <span class="guide-title">Hẹn giờ cho agent: lịch</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/web-desktop-cloudflare/">
-            <span class="guide-icon" aria-hidden="true">🌍</span>
-            <span class="guide-title">Công khai bàn làm việc web bằng một tunnel của Cloudflare</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/custom-domain-cloudflare-tunnel/">
-            <span class="guide-icon" aria-hidden="true">🔗</span>
-            <span class="guide-title">Xuất bản bàn làm việc của Live Mode trên tên miền của bạn</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/extra-menus-and-tools/">
-            <span class="guide-icon" aria-hidden="true">🧩</span>
-            <span class="guide-title">Thêm menu riêng và công cụ riêng của bạn</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/vi/guides/join-friend-network/">
-            <span class="guide-icon" aria-hidden="true">🛰</span>
-            <span class="guide-title">Kết nối một trợ lý trên máy với trung tâm quản trị của mạng lưới của bạn</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-      </ul>
-
-      <p class="muted">
-        <a href="/vi/guides/">Tất cả hướng dẫn</a>
-      </p>
+      <!-- The guides live on their own page: the landing page says that
+           they exist and points at them, so the copy of the page stays
+           short. -->
+      <div class="download-actions">
+        <a class="btn btn-ghost" href="/vi/guides/">
+          Tất cả hướng dẫn
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
       </div>
     </section>
 
@@ -864,8 +607,8 @@
         </details>
 
         <details class="faq-item">
-          <summary>Tôi có thể nói chuyện với agent qua Telegram không?</summary>
-          <p>Có, bạn gắn agent với tài khoản Telegram của mình trong ứng dụng và trò chuyện với nó từ mọi nơi.</p>
+          <summary>Tôi có phải biết lập trình không?</summary>
+          <p>Không. Nếu bạn viết được điều mình muốn trong một câu, bạn dùng được agent.</p>
         </details>
 
         <details class="faq-item">
@@ -874,43 +617,24 @@
         </details>
 
         <details class="faq-item">
-          <summary>Agent của tôi có thể có một địa chỉ thật trên internet không?</summary>
-          <p>Có, một tunnel nhanh cho bạn một địa chỉ trên trycloudflare.com trong một giây, và với tên miền riêng, agent đó trả lời trên tên của bạn.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Tôi có thể có agent riêng của mình không?</summary>
-          <p>Có, và bạn không phải tự viết: bạn nhờ trợ lý tạo agent bạn cần trong khung chat, nó viết ra vai trò đó và đăng ký, rồi agent xuất hiện ngay trong bộ chọn.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Tôi có phải biết lập trình không?</summary>
-          <p>Không. Nếu bạn viết được điều mình muốn trong một câu, bạn dùng được agent.</p>
-        </details>
-
-        <details class="faq-item">
           <summary>Nó có chạy được khi không có mạng không?</summary>
           <p>Có, với một mô hình chạy trên máy của bạn. Với một nhà cung cấp đám mây, các lời gọi đi tới nhà cung cấp đó và không đi đâu khác.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Đội của tôi có dùng được không?</summary>
-          <p>Mỗi người cài agent vào thư mục riêng của mình, và một bộ cài đặt, một bộ công cụ hay một quy trình được chia sẻ bằng cách sao chép một tệp cấu hình.</p>
+          <summary>Nó có chạy trên Windows không, và WSL là gì?</summary>
+          <p>Có: trên Windows agent chạy bên trong WSL, bản phân phối Linux do Windows mang theo.</p>
+          <p class="muted">
+            <a href="/vi/install/">Đọc trang cài đặt</a>
+          </p>
         </details>
 
         <details class="faq-item">
           <summary>Làm sao để bắt đầu?</summary>
-          <p>Tải trình cài đặt, chọn thư mục, chọn AI của bạn và giao cho nó một việc thật.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Nó có chạy trên Windows không, và WSL là gì?</summary>
-          <p>Có. Agent là một chương trình Linux, nên trên Windows nó chạy bên trong WSL - bản phân phối Linux do Windows mang theo. Trình cài đặt bật WSL, đặt Ubuntu vào đó, và cài agent vào một thư mục của bản phân phối đó, bên trong hệ thống tệp Linux. Lối tắt trên màn hình nền của bạn là một liên kết Windows bình thường khởi chạy agent qua wsl.exe. Windows có thể yêu cầu khởi động lại khi WSL được bật: trình cài đặt tự quay lại và đi tiếp.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>macOS nói rằng không thể mở trình cài đặt. Tôi phải làm gì?</summary>
-          <p>Bản dựng cho macOS chưa được ký bằng chứng thư của Apple: mở System Settings, Privacy & Security, rồi bấm "Open Anyway" trên ứng dụng đã bị chặn.</p>
+          <p>Lấy trình cài đặt ở mục tải về, chọn thư mục, rồi giao cho agent một việc thật.</p>
+          <p class="muted">
+            <a href="#download">Tải về</a>
+          </p>
         </details>
       </div>
       </div>

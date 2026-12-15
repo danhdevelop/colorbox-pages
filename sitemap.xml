@@ -483,6 +483,126 @@
   </url>
 
   <url>
+    <loc>https://colorbox.dev/en/install/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/install/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/install/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/install/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/install/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/install/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://colorbox.dev/en/donate/</loc>
 
     <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/donate/"/>

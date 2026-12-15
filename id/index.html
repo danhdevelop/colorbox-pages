@@ -198,7 +198,6 @@
           <li><strong>GRATIS</strong><span>untuk semua orang, selamanya</span></li>
           <li><strong>1</strong><span>berkas: macOS untuk Apple silicon, Linux dan Windows untuk x86_64 dan ARM64</span></li>
           <li><strong>11+</strong><span>Penyedia AI yang bisa Anda tunjuk</span></li>
-          <li><strong>0&nbsp;&euro;</strong><span>tanpa langganan, tanpa biaya per kursi</span></li>
         </ul>
       </div>
 
@@ -372,13 +371,7 @@
       <div class="role-maker">
         <div class="role-maker-copy">
           <h3 class="group-title">Agent milik Anda sendiri, tanpa menulis berkas</h3>
-          <p>Anda tidak mengubah konfigurasi dan tidak perlu mempelajari format apa pun. Anda meminta agent kepada asisten di obrolan, dengan kata-kata Anda sendiri, dan dia mendaftarkan agent itu untuk Anda.</p>
-          <ul class="role-points" role="list">
-            <li>Pilih asisten di pemilih, atau tekan + di sebelahnya.</li>
-            <li>Katakan apa yang harus dilakukan agent: "sebuah agent yang hanya meninjau migrasi basis data saya".</li>
-            <li>Agent itu langsung muncul di pemilih, dengan instruksinya sendiri.</li>
-          </ul>
-          <p class="muted">Sebuah agent meminjam peran dari aplikasi, jadi ia tetap memakai alat, model, dan pengetahuan peran itu, lalu menambahkan cara kerjanya sendiri di atasnya.</p>
+          <p>Anda meminta agent kepada asisten di obrolan, dengan kata-kata Anda sendiri, dan dia menuliskan perannya serta mendaftarkannya untuk Anda.</p>
         </div>
 
         <div class="role-maker-demo">
@@ -530,98 +523,16 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Apa yang dilakukan installer, dan di mana agent berada</h2>
-        <p>Installer adalah program tersendiri. Ia menaruh agent Colorbox ke dalam folder pilihan Anda, di mesin di depan Anda, dan meninggalkan pintasan di desktop Anda. Yang berjalan setelah itu adalah agent-nya.</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>Menyiapkan mesin</h3>
-          <p>Di Linux dan macOS, installer memasang uv dan git, serta pustaka yang menggambar jendela agent. Di Windows, ia menyalakan WSL dan memasang Ubuntu di dalamnya. Windows mungkin meminta restart di titik itu, dan installer melanjutkan sendiri setelahnya.</p>
-        </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>Memasang agent</h3>
-          <p>Anda memilih folder, dan folder itu menjadi folder kerja agent: wheel dipasang ke dalam virtual environment di dalamnya, agent menyiapkan keadaannya sendiri - berkas environment, basis data peran, menu, dan alat proyek - dan sebuah pintasan mendarat di desktop Anda.</p>
-        </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>Arahkan ke AI yang Anda inginkan</h3>
-          <p>Tempel sebuah kunci, atau arahkan ke Ollama di mesin Anda sendiri.</p>
-        </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>Katakan yang Anda inginkan</h3>
-          <p>Satu kalimat sudah cukup, dan ia menampilkan setiap langkah.</p>
-        </li>
-      </ol>
-
-      <!-- The size of the installation, told honestly: the time depends
-           on the connection of the reader, so no time is promised. -->
-      <div class="note">
-        <h3>Pemasangan mengunduh sekitar 3 GB</h3>
-        <p>Pustaka agent, peramban yang dikendalinya, dan di Windows distribusi Linux itu sendiri. Model kompresor (681 MB) datang belakangan: agent mengambilnya saat layanan kompresinya dimulai. Lamanya bergantung pada kecepatan koneksi Anda, jadi kami tidak menjanjikan waktu - kami memberitahu ukurannya.</p>
+      <!-- The documentation of the installation lives on its own page:
+           the landing page says what the installer is and points at it. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/id/install/">
+          Baca halaman instalasi
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
-
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">Di mana agent berjalan pada tiap platform</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">Platform</th>
-            <th scope="col">Linux pada x86_64 dan ARM64</th>
-            <th scope="col">macOS pada Apple silicon</th>
-            <th scope="col">Windows pada x86_64 dan ARM64</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Di mana agent berjalan</th>
-            <td>Di mesin itu sendiri, secara native.</td>
-            <td>Di mesin itu sendiri, secara native.</td>
-            <td>Di dalam WSL, distribusi Linux yang dibawa Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Apa yang disiapkan installer</th>
-            <td>uv dan git, serta pustaka desktop.</td>
-            <td>uv dan git, serta pustaka desktop.</td>
-            <td>WSL, dengan Ubuntu di dalamnya.</td>
-          </tr>
-          <tr>
-            <th scope="row">Di mana berkas-berkas mendarat</th>
-            <td>Di folder yang Anda pilih.</td>
-            <td>Di folder yang Anda pilih.</td>
-            <td>Di sistem berkas Linux distribusi itu, tidak pernah di drive Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Pintasan di desktop</th>
-            <td>Berkas desktop yang memulai agent.</td>
-            <td>Paket aplikasi yang memulai agent.</td>
-            <td>Tautan Windows yang memulai agent lewat wsl.exe.</td>
-          </tr>
-          <tr>
-            <th scope="row">Akun yang dipakai agent</th>
-            <td>Pengguna Anda sendiri.</td>
-            <td>Pengguna Anda sendiri.</td>
-            <td>Pengguna Linux dari distribusi itu, tidak pernah root.</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Di Windows, agent hidup di dalam WSL</h3>
-        <p>Agent adalah program Linux, jadi di Windows ia berjalan di dalam WSL - distribusi Linux yang dibawa Windows. Installer menyalakan WSL, memasang Ubuntu di dalamnya, dan menanyakan akun Linux mana yang dipakai agent: tidak pernah root, karena agent yang bekerja pada berkas Anda tidak boleh bisa merusak mesin. Agent dan proyek Anda berada di sistem berkas Linux distribusi itu, dan pintasan di desktop adalah tautan Windows biasa yang menjalankan wsl.exe lalu agent di dalamnya. Proyek sebaiknya berada di sistem berkas Linux: membaca berkas dari drive Windows lebih lambat.</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="Desktop Colorbox dengan agen yang sedang bekerja"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>Begini tampilannya: desktop sungguhan, dan agen yang bekerja di dalamnya.</figcaption>
-      </figure>
       </div>
     </section>
 
@@ -635,183 +546,15 @@
         <p>Beberapa pengaturan butuh lebih dari satu klik. Panduan itu memberi tahu apa yang harus dilakukan, langkah demi langkah, dan aplikasi menunjuk ke sana saat Anda membutuhkannya.</p>
       </header>
 
-      <!-- The guides, as a directory: the name of each one and the way
-           to it. The whole guide lives on its own page. -->
-      <ul class="guide-list" role="list">
-        
-        <li class="guide-item">
-          <a href="/id/guides/gui-mode/">
-            <span class="guide-icon" aria-hidden="true">🖥</span>
-            <span class="guide-title">Jendela agen: mode desktop</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/web-mode/">
-            <span class="guide-icon" aria-hidden="true">🌐</span>
-            <span class="guide-title">Agen di browser: mode web</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/ai-provider/">
-            <span class="guide-icon" aria-hidden="true">⚙</span>
-            <span class="guide-title">Memilih model: pengaturan agen</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci layanan Anda, langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-chatgpt-openai/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci ChatGPT (OpenAI), langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-claude-anthropic/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Claude (Anthropic), langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-gemini-google/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Gemini (Google), langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-deepseek/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci DeepSeek, langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-minimax/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci MiniMax, langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-qwen-alibaba/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Qwen (Alibaba), langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-kimi-moonshot/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Kimi (Moonshot), langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-mistral/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Mistral, langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-stepfun/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci StepFun, langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-groq/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Groq, langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/provider-key-ollama-this-machine/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ambil kunci Ollama (this machine), langkah demi langkah</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/telegram/">
-            <span class="guide-icon" aria-hidden="true">✈</span>
-            <span class="guide-title">Bicara dengan agen Anda dari Telegram</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/calendar/">
-            <span class="guide-icon" aria-hidden="true">📅</span>
-            <span class="guide-title">Menjadwalkan agen: kalender</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/web-desktop-cloudflare/">
-            <span class="guide-icon" aria-hidden="true">🌍</span>
-            <span class="guide-title">Terbitkan web desktop dengan tunnel Cloudflare</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/custom-domain-cloudflare-tunnel/">
-            <span class="guide-icon" aria-hidden="true">🔗</span>
-            <span class="guide-title">Menerbitkan desktop Live Mode di domain Anda sendiri</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/extra-menus-and-tools/">
-            <span class="guide-icon" aria-hidden="true">🧩</span>
-            <span class="guide-title">Tambahkan menu dan tool milik Anda sendiri</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/id/guides/join-friend-network/">
-            <span class="guide-icon" aria-hidden="true">🛰</span>
-            <span class="guide-title">Gabungkan agen desktop ke konsol jaringan Anda</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-      </ul>
-
-      <p class="muted">
-        <a href="/id/guides/">Semua panduan</a>
-      </p>
+      <!-- The guides live on their own page: the landing page says that
+           they exist and points at them, so the copy of the page stays
+           short. -->
+      <div class="download-actions">
+        <a class="btn btn-ghost" href="/id/guides/">
+          Semua panduan
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
       </div>
     </section>
 
@@ -864,8 +607,8 @@
         </details>
 
         <details class="faq-item">
-          <summary>Bisakah saya mengobrol dengan agent dari Telegram?</summary>
-          <p>Ya, Anda mengikat agen ke akun Telegram Anda di dalam aplikasi dan bicara dengannya dari mana saja.</p>
+          <summary>Apakah saya harus bisa memrogram?</summary>
+          <p>Tidak. Jika Anda bisa menuliskan yang Anda inginkan dalam satu kalimat, Anda bisa memakai agen.</p>
         </details>
 
         <details class="faq-item">
@@ -874,43 +617,24 @@
         </details>
 
         <details class="faq-item">
-          <summary>Bisakah agent saya punya alamat sungguhan di internet?</summary>
-          <p>Ya, quick tunnel memberi Anda alamat di trycloudflare.com dalam satu detik, dan dengan domain milik Anda sendiri agen yang sama menjawab di nama Anda sendiri.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Bisa saya punya agent sendiri?</summary>
-          <p>Bisa, dan Anda tidak menulisnya sendiri: Anda meminta agent yang Anda butuhkan kepada asisten di obrolan, dia menuliskan perannya dan mendaftarkannya, lalu agent itu langsung muncul di pemilih.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Apakah saya harus bisa memrogram?</summary>
-          <p>Tidak. Jika Anda bisa menuliskan yang Anda inginkan dalam satu kalimat, Anda bisa memakai agen.</p>
-        </details>
-
-        <details class="faq-item">
           <summary>Bisakah ia bekerja tanpa internet?</summary>
           <p>Ya, dengan model di mesin Anda sendiri. Dengan penyedia cloud, panggilan-panggilan itu pergi ke penyedia itu saja dan tidak ke mana pun lain.</p>
         </details>
 
         <details class="faq-item">
-          <summary>Bisakah tim saya ikut memakainya?</summary>
-          <p>Setiap orang memasang agen di foldernya sendiri, dan sebuah setup, sekumpulan tool, atau workflow dibagikan dengan menyalin sebuah konfigurasi.</p>
+          <summary>Apakah berjalan di Windows, dan apa itu WSL?</summary>
+          <p>Bisa: di Windows agent berjalan di dalam WSL, distribusi Linux yang dibawa Windows.</p>
+          <p class="muted">
+            <a href="/id/install/">Baca halaman instalasi</a>
+          </p>
         </details>
 
         <details class="faq-item">
           <summary>Bagaimana cara memulainya?</summary>
-          <p>Unduh installer-nya, pilih folder, pilih AI Anda, dan berikan satu tugas nyata.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Apakah berjalan di Windows, dan apa itu WSL?</summary>
-          <p>Bisa. Agent adalah program Linux, jadi di Windows ia berjalan di dalam WSL - distribusi Linux yang dibawa Windows. Installer menyalakan WSL, memasang Ubuntu di dalamnya, dan memasang agent di dalam folder distribusi itu, di sistem berkas Linux. Pintasan di desktop Anda adalah tautan Windows biasa yang memulai agent lewat wsl.exe. Windows mungkin meminta restart saat WSL dinyalakan: installer kembali sendiri dan melanjutkan.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>macOS bilang tidak bisa membuka installer. Apa yang harus saya lakukan?</summary>
-          <p>Build macOS-nya belum ditandatangani dengan sertifikat Apple: buka System Settings, Privacy & Security, lalu tekan "Open Anyway" pada aplikasi yang diblokir.</p>
+          <p>Ambil installer dari bagian unduhan, pilih folder, dan berikan agent satu tugas nyata.</p>
+          <p class="muted">
+            <a href="#download">Unduh</a>
+          </p>
         </details>
       </div>
       </div>

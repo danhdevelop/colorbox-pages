@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Colorbox 的安装页 —— 安装器做什么</title>
+  <meta name="description" content="Colorbox 的安装器在你的机器上做什么：四个步骤、下载的体积、agent 跑在哪些平台上，以及 agent 落在哪里。">
+  <meta name="keywords" content="安装 Colorbox, AI 智能体安装包, WSL, 适用于 macOS 的 AI 智能体, 适用于 Linux 的 AI 智能体, 适用于 Windows 的 AI 智能体">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/install/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/install/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/install/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/install/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/install/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/install/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/install/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/install/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Colorbox 的安装页 —— 安装器做什么">
+  <meta property="og:description" content="Colorbox 的安装器在你的机器上做什么：四个步骤、下载的体积、agent 跑在哪些平台上，以及 agent 落在哪里。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/install/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox - 在真实桌面中工作的 AI 智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Colorbox 的安装页 —— 安装器做什么">
+  <meta name="twitter:description" content="Colorbox 的安装器在你的机器上做什么：四个步骤、下载的体积、agent 跑在哪些平台上，以及 agent 落在哪里。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox - 在真实桌面中工作的 AI 智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/install/#webpage", "url": "https://colorbox.dev/zh-hans/install/", "name": "Colorbox 的安装页 —— 安装器做什么", "description": "Colorbox 的安装器在你的机器上做什么：四个步骤、下载的体积、agent 跑在哪些平台上，以及 agent 落在哪里。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Colorbox 的安装器在你的机器上做什么：四个步骤、下载的体积、agent 跑在哪些平台上，以及 agent 落在哪里。", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/zh-hans/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/zh-hans/#features">功能</a>
+      <a href="/zh-hans/#apps">应用</a>
+      <a href="/zh-hans/#providers">你的 AI</a>
+      <a href="/zh-hans/#how">工作方式</a>
+      <a href="/zh-hans/#faq">常见问题</a>
+      <a href="/zh-hans/guides/">指南</a>
+      <a href="/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/install/">English</option>
+          
+            <option value="/fr/install/">Français</option>
+          
+            <option value="/id/install/">Bahasa Indonesia</option>
+          
+            <option value="/vi/install/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/install/" selected>简体中文</option>
+          
+            <option value="/ja/install/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/install/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/install/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/install/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/install/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/install/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/install/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/zh-hans/#download">下载</a>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The hero: what the installer does to the machine.                -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          免费，覆盖所有平台，装在你自己的机器上
+        </p>
+
+        <h1>
+          安装器做什么，agent 又落在哪里
+        </h1>
+
+        <p class="lede">
+          安装器本身就是一个程序。它把 Colorbox agent 放进你选定的文件夹里，装在你面前的这台机器上，并在你的桌面留下一个快捷方式。之后运行起来的就是 agent。
+        </p>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The documentation of the installation.                          -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>安装的四个步骤</h2>
+      </header>
+
+      <ol class="steps" role="list">
+        <li>
+          <span class="step-number">1</span>
+          <h3>准备机器</h3>
+          <p>在 Linux 和 macOS 上，安装器会装上 uv 和 git，以及绘制 agent 窗口所需的库。在 Windows 上，它改为开启 WSL 并在里面装上 Ubuntu。Windows 可能会在那一步要求重启，安装器会在重启后自己继续。</p>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <h3>安装 agent</h3>
+          <p>由你来选文件夹，它随后就是 agent 的工作目录：wheel 会装进其中的虚拟环境里，agent 准备好自己的状态——环境文件、角色数据库、项目的菜单和工具——最后在你的桌面上放好一个快捷方式。</p>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <h3>指向你想要的 AI</h3>
+          <p>粘贴一把密钥，或者指向你自己电脑上的 Ollama。</p>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <h3>说出你想要什么</h3>
+          <p>一句话就够，而且每一步都看得见。</p>
+        </li>
+      </ol>
+
+      <!-- The size of the installation, told honestly: the time depends
+           on the connection of the reader, so no time is promised. -->
+      <div class="note">
+        <h3>安装过程大约要下载 3 GB</h3>
+        <p>agent 的各个库、它所驱动的浏览器，在 Windows 上还有那套 Linux 发行版本身。压缩模型的权重（681 MB）稍后才来：agent 在启动压缩服务时才去取。时间取决于你的网速，所以我们不承诺时间 - 我们告诉你体积。</p>
+      </div>
+
+      <!-- The platforms, side by side: the same agent, three places. -->
+      <h3 class="group-title">在各平台上 agent 跑在哪里</h3>
+      <div class="plat-scroll">
+      <table class="plat-table">
+        <thead>
+          <tr>
+            <th scope="col">平台</th>
+            <th scope="col">x86_64 和 ARM64 上的 Linux</th>
+            <th scope="col">Apple silicon 上的 macOS</th>
+            <th scope="col">x86_64 和 ARM64 上的 Windows</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">agent 跑在哪里</th>
+            <td>就在本机上，原生运行。</td>
+            <td>就在本机上，原生运行。</td>
+            <td>在 WSL 里面，也就是 Windows 自带的 Linux 发行版。</td>
+          </tr>
+          <tr>
+            <th scope="row">安装器准备什么</th>
+            <td>uv 和 git，以及桌面所需的库。</td>
+            <td>uv 和 git，以及桌面所需的库。</td>
+            <td>WSL，并在其中装上 Ubuntu。</td>
+          </tr>
+          <tr>
+            <th scope="row">文件落在哪里</th>
+            <td>在你选择的文件夹里。</td>
+            <td>在你选择的文件夹里。</td>
+            <td>在发行版的 Linux 文件系统里，绝不会落在 Windows 磁盘上。</td>
+          </tr>
+          <tr>
+            <th scope="row">桌面上的快捷方式</th>
+            <td>一个启动 agent 的 desktop 文件。</td>
+            <td>一个启动 agent 的应用 bundle。</td>
+            <td>一个通过 wsl.exe 启动 agent 的 Windows 链接。</td>
+          </tr>
+          <tr>
+            <th scope="row">agent 以哪个账户运行</th>
+            <td>你自己的用户。</td>
+            <td>你自己的用户。</td>
+            <td>发行版里的 Linux 用户，绝不是 root。</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- The one difference that makes Windows its own case. -->
+      <div class="note">
+        <h3>在 Windows 上，agent 住在 WSL 里面</h3>
+        <p>agent 是一个 Linux 程序，所以在 Windows 上它跑在 WSL 里——Windows 自带的 Linux 发行版。安装器会开启 WSL、装上 Ubuntu，并询问 agent 以哪个 Linux 账户运行：绝不是 root，因为一个会动你文件的 agent 不该有能力弄坏机器。agent 和你的项目都放在发行版的 Linux 文件系统里，桌面上的快捷方式是一个普通的 Windows 链接，先启动 wsl.exe，再在里面跑 agent。项目应当放在 Linux 文件系统里：从 Windows 磁盘读取文件会更慢。</p>
+      </div>
+
+      <!-- The one way out of the block of macOS. -->
+      <div class="note">
+        <h3>macOS 说无法打开安装程序。我该怎么办？</h3>
+        <p>macOS 版本还没有用 Apple 证书签名：打开系统设置里的“隐私与安全性”，在被拦截的应用上点“Open Anyway”。</p>
+      </div>
+
+      <figure class="figure">
+        <img src="/static/hero-colorbox.svg"
+             alt="一台 Colorbox 电脑，智能体正在其中工作"
+             width="560" height="380" loading="lazy" decoding="async">
+        <figcaption>它长这样：一个真实的桌面，以及正在里面工作的智能体。</figcaption>
+      </figure>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the file and the landing page are both here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/zh-hans/download/">
+          选择你的平台
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost" href="/zh-hans/#download">
+          下载
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost" href="/zh-hans/">
+          返回首页
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/zh-hans/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/zh-hans/#features">功能</a></li>
+          <li><a href="/zh-hans/#apps">应用</a></li>
+          <li><a href="/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/zh-hans/#how">工作方式</a></li>
+          <li><a href="/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/zh-hans/guides/">指南</a></li>
+          <li><a href="/zh-hans/blog/">博客</a></li>
+          <li><a href="/zh-hans/#download">下载</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. 版权所有。</span>
+      <span class="muted">公司注册号: 0316 458 221</span>
+      <span class="muted">税号: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

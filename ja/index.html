@@ -198,7 +198,6 @@
           <li><strong>無料</strong><span>誰にでも、永遠に</span></li>
           <li><strong>1</strong><span>ファイル: Apple silicon向けmacOS、LinuxとWindowsのx86_64とARM64</span></li>
           <li><strong>11+</strong><span>接続できるAIプロバイダー</span></li>
-          <li><strong>0&nbsp;&euro;</strong><span>サブスクなし、席の料金なし</span></li>
         </ul>
       </div>
 
@@ -372,13 +371,7 @@
       <div class="role-maker">
         <div class="role-maker-copy">
           <h3 class="group-title">ファイルを作らずに、あなたの専用のエージェント</h3>
-          <p>設定を書き換える必要も、形式を学ぶ必要もありません。チャットで自分の言葉でアシスタントにエージェントを頼めば、それが登録まで行います。</p>
-          <ul class="role-points" role="list">
-            <li>セレクターでアシスタントを選ぶか、横にある + を押します。</li>
-            <li>エージェントにさせたいことを伝えてください："自分のデータベースの移行だけを確認するエージェント"。</li>
-            <li>そのエージェントは独自の指示を持って、セレクターにすぐ現れます。</li>
-          </ul>
-          <p class="muted">エージェントはアプリケーションの役割を借りるので、その役割のツール・モデル・知識はそのまま残り、その上にある自分自身の働き方が加わります。</p>
+          <p>チャットで、いつもの言葉でアシスタントにエージェントを頼むだけです。それが役割を書いて登録します。</p>
         </div>
 
         <div class="role-maker-demo">
@@ -530,98 +523,16 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>インストーラーが何をするか、そして agent はどこに入るか</h2>
-        <p>インストーラーはそれ自身が一つのプログラムです。Colorbox の agent を、あなたが選んだフォルダーに、手元のマシンへ入れ、デスクトップにショートカットを残します。そのあと動くのは agent です。</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>マシンを用意する</h3>
-          <p>Linux と macOS では、インストーラーが uv と git、そして agent のウィンドウを描くためのライブラリを入れます。Windows では代わりに WSL を有効にして、その中に Ubuntu を入れます。Windows はそこで再起動を求めることがあります。インストーラーは再起動のあと自分で続きを進めます。</p>
-        </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>agent を入れる</h3>
-          <p>フォルダーはあなたが選びます。そしてそれは agent の作業フォルダになります。wheel はその中の仮想環境へ入り、agent は自分の状態を用意します。環境ファイル、ロールのデータベース、プロジェクトのメニューとツールです。そしてデスクトップにショートカットが置かれます。</p>
-        </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>使いたい AI を指定する</h3>
-          <p>キーを貼り付けるか、自分のパソコンにあるOllamaを指定します。</p>
-        </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>やりたいことを伝える</h3>
-          <p>一言で足りる。手順もすべて見えます。</p>
-        </li>
-      </ol>
-
-      <!-- The size of the installation, told honestly: the time depends
-           on the connection of the reader, so no time is promised. -->
-      <div class="note">
-        <h3>インストールでは 3 GB をダウンロードします</h3>
-        <p>agent のライブラリ、それが操作するブラウザ、そして Windows では Linux ディストリビューションそのもの。圧縮モデルの重み (681 MB) は後で、agent が圧縮サービスを起動するときに取得します。時間がかかるかは回線速度次第なので、時間は約束しません - サイズをお伝えします。</p>
+      <!-- The documentation of the installation lives on its own page:
+           the landing page says what the installer is and points at it. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/ja/install/">
+          インストールのページを読む
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
-
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">プラットフォームごとに agent はどこで動くか</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">プラットフォーム</th>
-            <th scope="col">x86_64 と ARM64 の Linux</th>
-            <th scope="col">Apple silicon の macOS</th>
-            <th scope="col">x86_64 と ARM64 の Windows</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">agent が動く場所</th>
-            <td>そのマシン上で、ネイティブに。</td>
-            <td>そのマシン上で、ネイティブに。</td>
-            <td>Windows が持つ Linux ディストリビューション、WSL の中。</td>
-          </tr>
-          <tr>
-            <th scope="row">インストーラーが用意するもの</th>
-            <td>uv と git、そしてデスクトップのライブラリ。</td>
-            <td>uv と git、そしてデスクトップのライブラリ。</td>
-            <td>WSL。その中に Ubuntu。</td>
-          </tr>
-          <tr>
-            <th scope="row">ファイルが置かれる場所</th>
-            <td>あなたが選んだフォルダーに。</td>
-            <td>あなたが選んだフォルダーに。</td>
-            <td>ディストリビューションの Linux ファイルシステムの中|Windows のドライブ上には決して置きません。</td>
-          </tr>
-          <tr>
-            <th scope="row">デスクトップのショートカット</th>
-            <td>agent を起動する desktop ファイル。</td>
-            <td>agent を起動するアプリケーションバンドル。</td>
-            <td>wsl.exe 経由で agent を起動する Windows のリンク。</td>
-          </tr>
-          <tr>
-            <th scope="row">agent が実行されるアカウント</th>
-            <td>あなたのユーザー。</td>
-            <td>あなたのユーザー。</td>
-            <td>そのディストリビューションの Linux ユーザー。root ではありません。</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Windows では agent は WSL の中に住む</h3>
-        <p>agent は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持つ Linux ディストリビューションです。インストーラーは WSL を有効にし、その中に Ubuntu を入れ、そして agent をどの Linux アカウントで動かすかを尋ねます。root ではありません。ファイルに手を加える agent がマシンを壊せるあってはならないからです。agent とプロジェクトはディストリビューションの Linux ファイルシステムの中にあり、デスクトップのショートカットはふつうの Windows リンクで、wsl.exe を起動してその中の agent を動かします。プロジェクトは Linux ファイルシステムに置いてください。Windows のドライブからファイルを読むのは遅くなるからです。</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="エージェントが働く、Colorbox のデスクトップ"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>姿はこうです。本物のデスクトップと、その中で働くエージェント。</figcaption>
-      </figure>
       </div>
     </section>
 
@@ -635,183 +546,15 @@
         <p>手順が一つより多い設定もあります。ガイドは手順ごとに何をすればいいかを示し、必要なときにアプリがその場所を指します。</p>
       </header>
 
-      <!-- The guides, as a directory: the name of each one and the way
-           to it. The whole guide lives on its own page. -->
-      <ul class="guide-list" role="list">
-        
-        <li class="guide-item">
-          <a href="/ja/guides/gui-mode/">
-            <span class="guide-icon" aria-hidden="true">🖥</span>
-            <span class="guide-title">エージェントのウィンドウ：デスクトップモード</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/web-mode/">
-            <span class="guide-icon" aria-hidden="true">🌐</span>
-            <span class="guide-title">ブラウザの中のエージェント：Web モード</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/ai-provider/">
-            <span class="guide-icon" aria-hidden="true">⚙</span>
-            <span class="guide-title">モデルを選ぶ：エージェントの設定</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">サービスのキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-chatgpt-openai/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">ChatGPT (OpenAI) のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-claude-anthropic/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Claude (Anthropic) のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-gemini-google/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Gemini (Google) のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-deepseek/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">DeepSeek のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-minimax/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">MiniMax のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-qwen-alibaba/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Qwen (Alibaba) のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-kimi-moonshot/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Kimi (Moonshot) のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-mistral/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Mistral のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-stepfun/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">StepFun のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-groq/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Groq のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/provider-key-ollama-this-machine/">
-            <span class="guide-icon" aria-hidden="true">🔑</span>
-            <span class="guide-title">Ollama (this machine) のキーを一歩ずつ取得する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/telegram/">
-            <span class="guide-icon" aria-hidden="true">✈</span>
-            <span class="guide-title">Telegram からエージェントと話す</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/calendar/">
-            <span class="guide-icon" aria-hidden="true">📅</span>
-            <span class="guide-title">エージェントのスケジュール：カレンダー</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/web-desktop-cloudflare/">
-            <span class="guide-icon" aria-hidden="true">🌍</span>
-            <span class="guide-title">Cloudflare のトンネルで Web デスクトップを公開する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/custom-domain-cloudflare-tunnel/">
-            <span class="guide-icon" aria-hidden="true">🔗</span>
-            <span class="guide-title">自分のドメインで Live Mode のデスクトップを公開する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/extra-menus-and-tools/">
-            <span class="guide-icon" aria-hidden="true">🧩</span>
-            <span class="guide-title">独自のメニューと独自のツールを追加する</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-        <li class="guide-item">
-          <a href="/ja/guides/join-friend-network/">
-            <span class="guide-icon" aria-hidden="true">🛰</span>
-            <span class="guide-title">デスクトップのエージェントをネットワークのコンソールに参加させる</span>
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </li>
-        
-      </ul>
-
-      <p class="muted">
-        <a href="/ja/guides/">すべてのガイド</a>
-      </p>
+      <!-- The guides live on their own page: the landing page says that
+           they exist and points at them, so the copy of the page stays
+           short. -->
+      <div class="download-actions">
+        <a class="btn btn-ghost" href="/ja/guides/">
+          すべてのガイド
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
       </div>
     </section>
 
@@ -864,8 +607,8 @@
         </details>
 
         <details class="faq-item">
-          <summary>Telegram からエージェントと話せますか？</summary>
-          <p>はい。アプリケーションでエージェントを自分のTelegramアカウントに結びつければ、どこからでも話しかけられます。</p>
+          <summary>プログラミングの知識は必要ですか？</summary>
+          <p>いいえ。欲しいことを一言で書けるなら、エージェントは使えます。</p>
         </details>
 
         <details class="faq-item">
@@ -874,43 +617,24 @@
         </details>
 
         <details class="faq-item">
-          <summary>エージェントにインターネット上の本物のアドレスを持たせられますか？</summary>
-          <p>はい。クイックトンネルなら一瞬でtrycloudflare.comのアドレスが得られ、自分のドメインを使えば、同じエージェントが自分の名前で答えます。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>自分専用のエージェントを持てますか？</summary>
-          <p>はい、しかも自分で書く必要はありません。チャットで必要なエージェントをアシスタントに求めると、それが役割を書いて登録し、エージェントはすぐにセレクターに現れます。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>プログラミングの知識は必要ですか？</summary>
-          <p>いいえ。欲しいことを一言で書けるなら、エージェントは使えます。</p>
-        </details>
-
-        <details class="faq-item">
           <summary>オフラインで動きますか？</summary>
           <p>はい、自分のパソコンで動くモデルを使えばそうなります。クラウドサービスを使う場合、呼び出しはそのサービスにだけ届き、他のどこへも行きません。</p>
         </details>
 
         <details class="faq-item">
-          <summary>チームでも使えますか？</summary>
-          <p>各自が自分のフォルダにエージェントを入れます。設定、ツールの集まり、ワークフローは、設定をコピーして共有します。</p>
+          <summary>Windows で動くのか、WSL とは何か。</summary>
+          <p>はい。Windows では agent は WSL の中で動きます。Windows が持つ Linux ディストリビューションです。</p>
+          <p class="muted">
+            <a href="/ja/install/">インストールのページを読む</a>
+          </p>
         </details>
 
         <details class="faq-item">
           <summary>どう始めればいいですか？</summary>
-          <p>インストーラーをダウンロードし、フォルダを選び、AIを選び、本物の仕事をひとつ渡します。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Windows で動くのか、WSL とは何か。</summary>
-          <p>はい。agent は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持つ Linux ディストリビューションです。インストーラーは WSL を有効にし、その中に Ubuntu を入れ、Linux ファイルシステムの中、そのディストリビューションのフォルダーに agent を入れます。デスクトップのショートカットはふつうの Windows リンクで、wsl.exe 経由で agent を起動します。WSL を有効にするとき Windows は再起動を求めることがあります。インストーラーは自分で戻って続きを進めます。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>macOS がインストーラーを開けないと言っています。どうすればよいですか？</summary>
-          <p>macOS版はまだAppleの証明書で署名されていません。システム設定の「プライバシーとセキュリティ」を開き、ブロックされたアプリケーションで「Open Anyway」を押してください。</p>
+          <p>ダウンロードの節からインストーラーを取り出し、フォルダーを選んで、agent に真っ当な仕事を一つ渡します。</p>
+          <p class="muted">
+            <a href="#download">ダウンロード</a>
+          </p>
         </details>
       </div>
       </div>
