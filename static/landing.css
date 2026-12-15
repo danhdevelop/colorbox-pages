@@ -607,8 +607,10 @@ body.landing {
 
 /* The buttons of the download section: the one that takes the file of
    the machine of the reader, and the one that lets the reader pick the
-   file when the machine cannot be named. */
-.download-actions {
+   file when the machine cannot be named. The buttons of a card of the
+   donation are a row like this one: the ways to pay the tier. */
+.download-actions,
+.card-actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--s3);
