@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="96" height="96" baseProfile="tiny-ps" version="1.2">
+  <title>Colorbox</title>
+  <desc>The mark of Colorbox: a C opening to the right, in three quarters - the sky blue of the top, the violet of the left and the amber of the bottom.</desc>
+  <!-- The mark for BIMI. The brand mark (logo.svg) paints its ring with
+       a gradient; this one paints the three quarters of the same ring
+       with the three colours of that gradient, because the profile of
+       SVG Tiny PS asks a mark to be made of flat colours. The ring is
+       the same one: a circle of radius 8 centred on (16, 16), cut in
+       three quarters of ninety degrees. -->
+  <rect x="0" y="0" width="32" height="32" fill="#0b1020"/>
+  <path d="M21.66 10.34 A8 8 0 0 0 10.343 10.343" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M10.343 10.343 A8 8 0 0 0 10.343 21.657" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
+  <path d="M10.343 21.657 A8 8 0 0 0 21.66 21.66" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+</svg>
