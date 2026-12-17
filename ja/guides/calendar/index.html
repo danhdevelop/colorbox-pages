@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>エージェントのスケジュール：カレンダー - Colorbox ガイド</title>
-  <meta name="description" content="エージェントは今後の作業を予約し、カレンダーがそれを表示します。タスクの月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスクです。繰り返しのルールは一か所にまとまっているので、ウィンドウもブラウザも同じものを表示します。">
+  <title>タスクを予約して、カレンダーで追いかける - Colorbox ガイド</title>
+  <meta name="description" content="エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="エージェントのスケジュール：カレンダー - Colorbox ガイド">
-  <meta property="og:description" content="エージェントは今後の作業を予約し、カレンダーがそれを表示します。タスクの月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスクです。繰り返しのルールは一か所にまとまっているので、ウィンドウもブラウザも同じものを表示します。">
+  <meta property="og:title" content="タスクを予約して、カレンダーで追いかける - Colorbox ガイド">
+  <meta property="og:description" content="エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/calendar/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="エージェントのスケジュール：カレンダー - Colorbox ガイド">
-  <meta name="twitter:description" content="エージェントは今後の作業を予約し、カレンダーがそれを表示します。タスクの月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスクです。繰り返しのルールは一か所にまとまっているので、ウィンドウもブラウザも同じものを表示します。">
+  <meta name="twitter:title" content="タスクを予約して、カレンダーで追いかける - Colorbox ガイド">
+  <meta name="twitter:description" content="エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/calendar/#webpage", "url": "https://colorbox.dev/ja/guides/calendar/", "name": "エージェントのスケジュール：カレンダー - Colorbox ガイド", "description": "エージェントは今後の作業を予約し、カレンダーがそれを表示します。タスクの月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスクです。繰り返しのルールは一か所にまとまっているので、ウィンドウもブラウザも同じものを表示します。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/calendar/#webpage", "url": "https://colorbox.dev/ja/guides/calendar/", "name": "タスクを予約して、カレンダーで追いかける - Colorbox ガイド", "description": "エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,169 +176,392 @@
       <p class="blog-kicker">
         <a href="/ja/guides/">ガイド</a>
       </p>
-      <h1>エージェントのスケジュール：カレンダー</h1>
-      <p class="blog-intro">エージェントは今後の作業を予約し、カレンダーがそれを表示します。タスクの月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスクです。繰り返しのルールは一か所にまとまっているので、ウィンドウもブラウザも同じものを表示します。</p>
+      <h1>タスクを予約して、カレンダーで追いかける</h1>
+      <p class="blog-intro">エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">セットアップ</span>
         <span class="blog-reading">
-          5分で読めます
+          
+            およそ 8 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-calendar-is">カレンダーとは</a></li>
-          
-            <li><a href="#how-a-task-is-made">タスクの作り方</a></li>
-          
-            <li><a href="#the-states">タスクの状態</a></li>
-          
-            <li><a href="#where-to-see-it">どこで見るか</a></li>
-          
-            <li><a href="#the-report-of-the-morning">朝のレポート</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">エージェントにタスクを頼む</a></li>
+            
+              <li><a href="#guide-step-2">カレンダーを開く</a></li>
+            
+              <li><a href="#guide-step-3">その日のタスクを読む</a></li>
+            
+              <li><a href="#guide-step-4">繰り返すタスクを追う</a></li>
+            
+              <li><a href="#guide-step-5">タスクを取り消す</a></li>
+            
+              <li><a href="#guide-step-6">カレンダーからタスクを加える</a></li>
+            
+              <li><a href="#guide-step-7">朝の報告を読む</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-calendar-is" class="blog-section">
-        <h2>カレンダーとは</h2>
+
         
-        <p>カレンダーは、エージェントが予約した作業を月単位で見たものです。作業が保管される場所ではなく、あくまで表示です。タスクはスケジューラのストアに生きており、カレンダーはそれを読み取って、表示中の月の日々に広げます。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>仕事は予約され、カレンダーはその月を表示します：毎日のタスク、その状態、そして自分の時刻を待っているタスク。</p>
+        </section>
         
-        <p>エージェントのウィンドウもブラウザのパネルも同じ月を表示します。両方ともエージェントの同じモデルを使うからです。繰り返すタスクは一度だけ書かれ、落ちるすべての日は同じコードで計算されます。</p>
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>動いているエージェント</strong>
+              <span>エージェントのウィンドウか、ブラウザー。カレンダーはスケジューラのストアの表示であり、スケジューラはエージェントと一緒に動きます。</span>
+            </li>
+            
+            <li>
+              <strong>プロジェクトのあるフォルダ</strong>
+              <span>あなたのファイルのある場所。予約されたタスクは、チャットで頼むものと同じように、あなたの権限でそこで動きます。</span>
+            </li>
+            
+            <li>
+              <strong>予約したいこと</strong>
+              <span>後日にやりたい仕事と、それをやりたい時刻。エージェントはその両方をスケジューラのストアに書きます。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/calendar.png" alt="予約済みタスクのカレンダー：月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスク。" loading="lazy">
+
+        <section class="guide-path">
           
-          <figcaption>予約済みタスクのカレンダー：月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスク。</figcaption>
           
-        </figure>
-        
-      </section>
-      
-      <section id="how-a-task-is-made" class="blog-section">
-        <h2>タスクの作り方</h2>
-        
-        <p>タスクを作るのにフォームを埋める必要はありません。エージェントに求めてください。エージェントはスケジューラを呼び出し、実行される時刻、運ぶ指示、繰り返しの方法とともにタスクをストアに書き込みます。</p>
-        
-        <p>繰り返すタスクは 5 つのルールのいずれかです。1 回だけ、毎時、毎日、毎週、毎数分。終了したタスクは最後の実行を保持し、失敗したタスクは失敗を保持するので、カレンダーは起きたことの真相を表示します。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">エージェントにタスクを頼む</h3>
+            
+            <p>チャットに、エージェントが何をするか、いつするかを書きます：平日마다八時に、プロジェクトのニュースを読む。エージェントはスケジューラを呼び、スケジューラは実行の時刻、指示、繰り返し方の付いたタスクを書き留めます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              エージェントはタスクが予約されたと答え、呼んだツールがその答えの上に書かれます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              スケジューラのストアはこのマシンのものです：ウィンドウもブラウザーも同じタスクを読みます。エージェントを閉じていても、タスクはあなたを待っています。
+            </p>
+            
+          </article>
           
-          <li>1 回：タスクは指定の時刻に実行され、それだけです。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">カレンダーを開く</h3>
+            
+            <p>チャットの横にあるカレンダーのボタンを押します。タスクの月が開き、その月の日々と、選ばれた日のパネルが現れます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/calendar.png" alt="予約済みタスクのカレンダー：月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスク。" loading="lazy">
+              
+              <figcaption>予約済みタスクのカレンダー：月、その日に選んだ日のタスク、そしてエージェントが待っているすべてのタスク。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              月が開きます：各日は持つタスクの数を記し、右のパネルは選ばれた日を見せます。
+            </p>
+            
+            
+          </article>
           
-          <li>毎時：タスクは 1 時間ごとに実行されます。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">その日のタスクを読む</h3>
+            
+            <p>月の日をクリックして選びます。その日の一覧がその日のタスクを、それぞれの状態とともに持っています。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              その日のタスクが状態とともに並びます：待機中、実行中、完了、失敗、キャンセル。
+            </p>
+            
+            
+          </article>
           
-          <li>毎日：タスクは 1 日ごとに実行されます。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">繰り返すタスクを追う</h3>
+            
+            <p>繰り返すタスクは一度書かれ、それが落ちる日はすべて同じコードが計算します。月の週を辿りながら、毎日のタスクを探してください。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              タスクは自分の規則の日に現れます：一回、毎時、毎日、毎週、または数分ごと。
+            </p>
+            
+            
+          </article>
           
-          <li>毎週：タスクは 1 週間ごとに実行されます。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">タスクを取り消す</h3>
+            
+            <p>その日の一覧、あるいはすべてのタスクの一覧でタスクを選び、取り消すボタンを押します。エージェントに尋ねる必要はありません：タスクはただちに取消されます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              タスクはキャンセルの状態になり、もう実行されません。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              実行中のタスクは取消されません：その答えを待ってから取消してください。
+            </p>
+            
+          </article>
           
-          <li>間隔：タスクは数分ごとに実行されます。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">カレンダーからタスクを加える</h3>
+            
+            <p>タスクを加えるボタンを押して日を選びます。ウィンドウがメッセージ欄にその依頼を書きます：書き足して送ると、エージェントがそのタスクを予約します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ウィンドウのチャットがその依頼を持ちます。送る準備ができています。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              依頼を送らないと、何も予約されません：カレンダーが自分でタスクを作ることはありません。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-states" class="blog-section">
-        <h2>タスクの状態</h2>
-        
-        <p>タスクは常に 5 つの状態のどれかにあり、カレンダーはタスクの隣に状態を書くので、まだ先のものとすでに終わったものが一目で分かります。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              ステップ 7 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">朝の報告を読む</h3>
+            
+            <p>マシンの電源が入っていなかったとき、いくつかのタスクが待っていました。エージェントは起動直後にまとめて実行しません。取り逃したタスクのまとめを書き出すので、あなたがどうするかを決めます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              そのまとめはストアの中の一つのタスクで、他のものと同じようにカレンダーに現れます。
+            </p>
+            
+            
+          </article>
           
-          <li>待機中：タスクは実行時刻を待っています。</li>
           
-          <li>実行中：タスクはエージェントに渡され、応答を待っています。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-          <li>完了：タスクは終わっています。あるいは最後の実行が終わっています。</li>
+          <p>エージェントはあなたのスケジュールで動き、カレンダーはその月を表示します。次に価値があるのは Telegram のチャットと、あるサービスのキーです。</p>
           
-          <li>失敗：タスクの最後の配信が成功しませんでした。</li>
           
-          <li>キャンセル：タスクはあなたかエージェントによって取り消されました。</li>
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/gui-mode/">自分のマシンでエージェントを開いて、最初の依頼を出す</a>
+              <span class="guide-related-summary">自分のパソコンでエージェントを開き、最初の依頼を伝え、ウィンドウの使い方を覚えます。左がチャット、上がメニュー、右がパネルです。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/web-mode/">ブラウザーの中でエージェントを動かし、どこからでも接続する</a>
+              <span class="guide-related-summary">エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/telegram/">Telegram からエージェントと話す</a>
+              <span class="guide-related-summary">ボットを作り、そのトークンを貼り付け、チャットを開きます：あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-        
-        
-      </section>
-      
-      <section id="where-to-see-it" class="blog-section">
-        <h2>どこで見るか</h2>
-        
-        
-        <ul role="list">
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
           
-          <li>エージェントのウィンドウで：チャットの横にあるカレンダーボタンを押すと、タスクの月が開きます。</li>
+          <section id="what-the-calendar-is" class="blog-section">
+            <h3>カレンダーとは</h3>
+            
+
+
+<p>カレンダーは、エージェントが予約した作業を月単位で見たものです。作業が保管される場所ではなく、あくまで表示です。タスクはスケジューラのストアに生きており、カレンダーはそれを読み取って、表示中の月の日々に広げます。</p>
+
+<p>エージェントのウィンドウもブラウザのパネルも同じ月を表示します。両方ともエージェントの同じモデルを使うからです。繰り返すタスクは一度だけ書かれ、落ちるすべての日は同じコードで計算されます。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>ブラウザで：カレンダーは Live Mode のデスクトップのアプリケーションの一つで、同じ月を表示します。</li>
+          <section id="how-a-task-is-made" class="blog-section">
+            <h3>タスクの作り方</h3>
+            
+
+
+<p>タスクを作るのにフォームを埋める必要はありません。エージェントに求めてください。エージェントはスケジューラを呼び出し、実行される時刻、運ぶ指示、繰り返しの方法とともにタスクをストアに書き込みます。</p>
+
+<p>繰り返すタスクは 5 つのルールのいずれかです。1 回だけ、毎時、毎日、毎週、毎数分。終了したタスクは最後の実行を保持し、失敗したタスクは失敗を保持するので、カレンダーは起きたことの真相を表示します。</p>
+
+
+<ul role="list">
+  
+  <li>1 回：タスクは指定の時刻に実行され、それだけです。</li>
+  
+  <li>毎時：タスクは 1 時間ごとに実行されます。</li>
+  
+  <li>毎日：タスクは 1 日ごとに実行されます。</li>
+  
+  <li>毎週：タスクは 1 週間ごとに実行されます。</li>
+  
+  <li>間隔：タスクは数分ごとに実行されます。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>選んだ日のタスクは、その日の一覧からエージェントに尋ねずに取り消せます。</li>
+          <section id="the-states" class="blog-section">
+            <h3>タスクの状態</h3>
+            
+
+
+<p>タスクは常に 5 つの状態のどれかにあり、カレンダーはタスクの隣に状態を書くので、まだ先のものとすでに終わったものが一目で分かります。</p>
+
+
+<ul role="list">
+  
+  <li>待機中：タスクは実行時刻を待っています。</li>
+  
+  <li>実行中：タスクはエージェントに渡され、応答を待っています。</li>
+  
+  <li>完了：タスクは終わっています。あるいは最後の実行が終わっています。</li>
+  
+  <li>失敗：タスクの最後の配信が成功しませんでした。</li>
+  
+  <li>キャンセル：タスクはあなたかエージェントによって取り消されました。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="where-to-see-it" class="blog-section">
+            <h3>どこで見るか</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>エージェントのウィンドウで：チャットの横にあるカレンダーボタンを押すと、タスクの月が開きます。</li>
+  
+  <li>ブラウザで：カレンダーは Live Mode のデスクトップのアプリケーションの一つで、同じ月を表示します。</li>
+  
+  <li>選んだ日のタスクは、その日の一覧からエージェントに尋ねずに取り消せます。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-report-of-the-morning" class="blog-section">
+            <h3>朝のレポート</h3>
+            
+
+
+<p>そのまとめはストアの中の一つのタスクで、カレンダーに他のタスクと同じように現れます。</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-report-of-the-morning" class="blog-section">
-        <h2>朝のレポート</h2>
-        
-        <p>マシンの電源が入っていなかったとき、いくつかのタスクが待っていました。エージェントは起動直後にまとめて実行しません。取り逃したタスクのまとめを書き出すので、あなたがどうするかを決めます。</p>
-        
-        <p>そのまとめはストアの中の一つのタスクで、カレンダーに他のタスクと同じように現れます。</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/gui-mode/">エージェントのウィンドウ：デスクトップモード</a>
-          <span class="guide-related-summary">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/web-mode/">ブラウザの中のエージェント：Web モード</a>
-          <span class="guide-related-summary">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/telegram/">Telegram からエージェントと話す</a>
-          <span class="guide-related-summary">Telegram のボットは、あなたのマシンのアシスタントになります。ウィンドウを閉じているときはエージェントはそこに報告し、あなたはスマホから答えます。セットアップは 3 ステップで、一度和すれば終わりです。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

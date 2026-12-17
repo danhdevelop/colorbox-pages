@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>The agent in a browser: the web mode - Colorbox Guides</title>
-  <meta name="description" content="The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.">
+  <title>Run the agent in a browser and reach it from anywhere - Colorbox Guides</title>
+  <meta name="description" content="Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.">
   <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="The agent in a browser: the web mode - Colorbox Guides">
-  <meta property="og:description" content="The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.">
+  <meta property="og:title" content="Run the agent in a browser and reach it from anywhere - Colorbox Guides">
+  <meta property="og:description" content="Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.">
   <meta property="og:url" content="https://colorbox.dev/en/guides/web-mode/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The agent in a browser: the web mode - Colorbox Guides">
-  <meta name="twitter:description" content="The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.">
+  <meta name="twitter:title" content="Run the agent in a browser and reach it from anywhere - Colorbox Guides">
+  <meta name="twitter:description" content="Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/web-mode/#webpage", "url": "https://colorbox.dev/en/guides/web-mode/", "name": "The agent in a browser: the web mode - Colorbox Guides", "description": "The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/web-mode/#webpage", "url": "https://colorbox.dev/en/guides/web-mode/", "name": "Run the agent in a browser and reach it from anywhere - Colorbox Guides", "description": "Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,168 +176,380 @@
       <p class="blog-kicker">
         <a href="/en/guides/">Guides</a>
       </p>
-      <h1>The agent in a browser: the web mode</h1>
-      <p class="blog-intro">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</p>
+      <h1>Run the agent in a browser and reach it from anywhere</h1>
+      <p class="blog-intro">Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Getting started</span>
         <span class="blog-reading">
-          6 min read
+          
+            about 10 min to finish
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="On this page">
-        <h2>On this page</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-web-mode-is">What the web mode is</a></li>
-          
-            <li><a href="#start-the-server">Start the server</a></li>
-          
-            <li><a href="#the-client">The client of the browser</a></li>
-          
-            <li><a href="#the-token">The token that opens the desktop</a></li>
-          
-            <li><a href="#beside-the-window">The desktop beside the window</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="The steps">
+        
+          <h2>The steps</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Start the server of the web mode</a></li>
+            
+              <li><a href="#guide-step-2">Open the desktop in the browser</a></li>
+            
+              <li><a href="#guide-step-3">Write your first request in the browser</a></li>
+            
+              <li><a href="#guide-step-4">Take the address and the token</a></li>
+            
+              <li><a href="#guide-step-5">Reach the agent from another computer</a></li>
+            
+              <li><a href="#guide-step-6">Stop the server when you are done</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-web-mode-is" class="blog-section">
-        <h2>What the web mode is</h2>
+
         
-        <p>The web mode is the agent with a face made of HTML. A server answers on one port: the page of the desktop and the conversation that flows in it travel over the same port, so one address is enough to reach everything.</p>
+        <section class="guide-outcome">
+          <h2>What you will do</h2>
+          <p>The agent serves its page in a browser, and you can reach that page from another computer with the address and the token.</p>
+        </section>
         
-        <p>The server has no need of a screen. It runs on a laptop, on a small machine in a corner, or on a server of your own, and the person reaches it from anywhere. Every browser that connects gets its own chat box, so two people can use the same server at the same time without reading each other&#x27;s messages.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Before you start</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Colorbox, installed</strong>
+              <span>The application you downloaded, or the sources of the project on your machine. There is no account to make and nothing to pay for.</span>
+            </li>
+            
+            <li>
+              <strong>A folder with your project</strong>
+              <span>The place your files live. The agent works on it, with your rights, and it opens the folder for you when the window is ready.</span>
+            </li>
+            
+            <li>
+              <strong>A model that answers</strong>
+              <span>The default model of the application works out of the box. To use a service of your own, follow the guide of the model.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>One port, two things: the page of the desktop and the WebSocket of the conversation.</li>
           
-          <li>The address of the server is the same for the page and for the conversation.</li>
-          
-          <li>The server writes a small file when it starts: the addresses it answers on, and the token that opens it.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/web-desktop-menu.png" alt="The menu Web desktop of the window: the server, the tunnel and the information of the connection." loading="lazy">
-          
-          <figcaption>The menu Web desktop of the window: the server, the tunnel and the information of the connection.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="start-the-server" class="blog-section">
-        <h2>Start the server</h2>
-        
-        <p>The server is started from the window of the agent, or from a terminal when the agent runs on a machine without a screen.</p>
-        
-        
-        <ul role="list">
-          
-          <li>From the window: the menu Web desktop, then Start server. The entries that need a running server are greyed out when there is none.</li>
-          
-          <li>From a terminal: the command above. The port 8765 is the usual one; another port is chosen with the option --port.</li>
-          
-          <li>The server writes its addresses and its token in the file of the session information when it starts.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>python main.py --live --port 8765
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Step 1 of 6
+            </p>
+            <h3 class="guide-step-title">Start the server of the web mode</h3>
+            
+            <p>Open the window of the agent and take the menu Web desktop, then Start server. On a machine without a screen, the server is started from a terminal with the command below.</p>
+            
+            
+            <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="the-client" class="blog-section">
-        <h2>The client of the browser</h2>
-        
-        <p>The page of the browser is the client of the server. It carries the conversation and the panels of the agent: the settings of the model, the social accounts, the calendar of the tasks, and the button that starts the setup of Telegram.</p>
-        
-        <p>The panels of the browser and the panels of the window write the same files of the machine of the agent. A change of the endpoint of a role made in the browser is seen by the window, and the other way round.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>The token that opens the desktop</h2>
-        
-        <p>The desktop does not open to everybody who finds the address: a token opens it. The token is written by the server when it starts, and the window shows it in the menu Web desktop, then Connection information.</p>
-        
-        <p>The token and the public address can be copied from the same menu. Send the two together to the person who has to reach the desktop: the address without the token opens nothing.</p>
-        
-        
-        <ul role="list">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The entry Start server turns into Stop server, and the menu shows the address the server answers on, with the port 8765.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The port is already taken by another program: start the server with another port, --port 8780, and the address changes with it.
+            </p>
+            
+          </article>
           
-          <li>Web desktop, then Connection information: the token and the addresses.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Step 2 of 6
+            </p>
+            <h3 class="guide-step-title">Open the desktop in the browser</h3>
+            
+            <p>Take the menu Web desktop, then Open the desktop. The browser opens the page of the agent on the address of the server.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/web-desktop-menu.png" alt="The menu Web desktop of the window: the server, the tunnel and the information of the connection." loading="lazy">
+              
+              <figcaption>The menu Web desktop of the window: the server, the tunnel and the information of the connection.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The page opens: the chat on the left, the panels on the right, and the menus on top. It is the window of the agent, drawn in the browser.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              Nothing opens when the server is not started: the entries that need it are greyed out until the server answers.
+            </p>
+            
+          </article>
           
-          <li>Web desktop, then Copy token: the token alone, on the clipboard.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Step 3 of 6
+            </p>
+            <h3 class="guide-step-title">Write your first request in the browser</h3>
+            
+            <p>The chat waits for you at the bottom of the page. Write what you want and send it, exactly as you would in the window of the agent.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The answer appears in the chat, written line by line, and every tool the agent called is written above the answer.
+            </p>
+            
+            
+          </article>
           
-          <li>Web desktop, then Copy public URL: the public address alone.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Step 4 of 6
+            </p>
+            <h3 class="guide-step-title">Take the address and the token</h3>
+            
+            <p>The desktop does not open to everybody who finds the address: a token opens it. Take the menu Web desktop, then Connection information, and copy the public address and the token.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The panel shows the address of the server and the token, with a button to copy each of them.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              Copy token copies the token alone, and Copy public URL copies the address alone. The person who comes needs the two.
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Step 5 of 6
+            </p>
+            <h3 class="guide-step-title">Reach the agent from another computer</h3>
+            
+            <p>Paste the address and the token into the bar of the browser of the other computer. The address alone opens nothing: it is the token that opens the desktop.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The same page opens on the other computer, with its own chat box: every browser that connects gets its own conversation.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The other computer must be able to reach the port of the server. A server behind a router is reached through a tunnel: the guide of the tunnel is among the guides at the end of this page.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Step 6 of 6
+            </p>
+            <h3 class="guide-step-title">Stop the server when you are done</h3>
+            
+            <p>Take the menu Web desktop, then Stop server. The server writes its addresses and its token in the file of the session information when it starts, and it keeps them for the next start.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The entry Start server comes back, and the port is free again.
+            </p>
+            
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>You are done</h2>
+          
+          <p>The agent answers in a browser, and you reach it from wherever you are. The next things worth doing are the model of your own choice and the key of a service.</p>
+          
+          
+          <p class="guide-done-next">Where to go next</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/en/guides/web-desktop-cloudflare/">Publish the web desktop with a tunnel of Cloudflare</a>
+              <span class="guide-related-summary">Publish the desktop of Live Mode with a tunnel of Cloudflare, and reach it from anywhere: start the server, publish the desktop, take the address and the token, and open the page.</span>
+            </li>
+            
+            <li>
+              <a href="/en/guides/gui-mode/">Open the agent on your machine and make your first request</a>
+              <span class="guide-related-summary">Open the agent on your computer, ask it your first thing, and find your way around the window: the chat on the left, the menus on top, the panels on the right.</span>
+            </li>
+            
+            <li>
+              <a href="/en/guides/ai-provider/">Give the agent the model of your choice</a>
+              <span class="guide-related-summary">Open the settings of the agents, pick the service and the model of a role, paste your key, and see the agent answer with it.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Going further</h2>
+          
+          <section id="what-the-web-mode-is" class="blog-section">
+            <h3>What the web mode is</h3>
+            
+
+
+<p>The web mode is the agent with a face made of HTML. A server answers on one port: the page of the desktop and the conversation that flows in it travel over the same port, so one address is enough to reach everything.</p>
+
+<p>The server has no need of a screen. It runs on a laptop, on a small machine in a corner, or on a server of your own, and the person reaches it from anywhere. Every browser that connects gets its own chat box, so two people can use the same server at the same time without reading each other&#x27;s messages.</p>
+
+
+<ul role="list">
+  
+  <li>One port, two things: the page of the desktop and the WebSocket of the conversation.</li>
+  
+  <li>The address of the server is the same for the page and for the conversation.</li>
+  
+  <li>The server writes a small file when it starts: the addresses it answers on, and the token that opens it.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="start-the-server" class="blog-section">
+            <h3>Start the server</h3>
+            
+
+
+<p>The server is started from the window of the agent, or from a terminal when the agent runs on a machine without a screen.</p>
+
+
+<ul role="list">
+  
+  <li>From the window: the menu Web desktop, then Start server. The entries that need a running server are greyed out when there is none.</li>
+  
+  <li>From a terminal: the command above. The port 8765 is the usual one; another port is chosen with the option --port.</li>
+  
+  <li>The server writes its addresses and its token in the file of the session information when it starts.</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+
+
+
+          </section>
+          
+          <section id="the-client" class="blog-section">
+            <h3>The client of the browser</h3>
+            
+
+
+<p>The page of the browser is the client of the server. It carries the conversation and the panels of the agent: the settings of the model, the social accounts, the calendar of the tasks, and the button that starts the setup of Telegram.</p>
+
+<p>The panels of the browser and the panels of the window write the same files of the machine of the agent. A change of the endpoint of a role made in the browser is seen by the window, and the other way round.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>The token that opens the desktop</h3>
+            
+
+
+<p>The desktop does not open to everybody who finds the address: a token opens it. The token is written by the server when it starts, and the window shows it in the menu Web desktop, then Connection information.</p>
+
+<p>The token and the public address can be copied from the same menu. Send the two together to the person who has to reach the desktop: the address without the token opens nothing.</p>
+
+
+<ul role="list">
+  
+  <li>Web desktop, then Connection information: the token and the addresses.</li>
+  
+  <li>Web desktop, then Copy token: the token alone, on the clipboard.</li>
+  
+  <li>Web desktop, then Copy public URL: the public address alone.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="beside-the-window" class="blog-section">
+            <h3>The desktop beside the window</h3>
+            
+
+
+<p>The menu Web desktop, then Open the desktop, opens the page of the browser in a window that stands beside the window of the agent. The session of the person keeps running in the agent window while the desktop stands next to it: the two show the same conversation.</p>
+
+<p>This is the shortest way to publish the agent of a machine without leaving the machine: the server runs on it, and the browser is the door.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-      </section>
-      
-      <section id="beside-the-window" class="blog-section">
-        <h2>The desktop beside the window</h2>
-        
-        <p>The menu Web desktop, then Open the desktop, opens the page of the browser in a window that stands beside the window of the agent. The session of the person keeps running in the agent window while the desktop stands next to it: the two show the same conversation.</p>
-        
-        <p>This is the shortest way to publish the agent of a machine without leaving the machine: the server runs on it, and the browser is the door.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>The other guides of the same subject</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/en/guides/web-desktop-cloudflare/">Publish the web desktop with a tunnel of Cloudflare</a>
-          <span class="guide-related-summary">The desktop of Live Mode is served on your machine and published by a tunnel of Cloudflare. This guide explains the chain of the pieces - the server, the tunnel, the address and the token - and the two kinds of tunnel you can use.</span>
-        </li>
-        
-        <li>
-          <a href="/en/guides/gui-mode/">The window of the agent: the desktop mode</a>
-          <span class="guide-related-summary">The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.</span>
-        </li>
-        
-        <li>
-          <a href="/en/guides/ai-provider/">Choose the model: the settings of the agents</a>
-          <span class="guide-related-summary">Every role of the agent - the developer, the tester, the planner - points at the service of your choice. The settings of the window and the panel of the browser write the same place, so a role ends up at the same endpoint whichever door you used.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

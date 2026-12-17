@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Bicara dengan agen Anda dari Telegram - Panduan Colorbox</title>
-  <meta name="description" content="Sebuah bot di Telegram menjadi asisten mesin Anda. Agen melapor ke sana saat jendela ditutup, dan Anda menjawabnya dari ponsel. Pemasangannya tiga langkah, dan cukup dilakukan sekali.">
+  <meta name="description" content="Buat bot, tempel tokennya, dan buka obrolannya: agent Anda menjawab di telepon Anda, dan memberi laporan di sana ketika jendela tertutup.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Bicara dengan agen Anda dari Telegram - Panduan Colorbox">
-  <meta property="og:description" content="Sebuah bot di Telegram menjadi asisten mesin Anda. Agen melapor ke sana saat jendela ditutup, dan Anda menjawabnya dari ponsel. Pemasangannya tiga langkah, dan cukup dilakukan sekali.">
+  <meta property="og:description" content="Buat bot, tempel tokennya, dan buka obrolannya: agent Anda menjawab di telepon Anda, dan memberi laporan di sana ketika jendela tertutup.">
   <meta property="og:url" content="https://colorbox.dev/id/guides/telegram/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bicara dengan agen Anda dari Telegram - Panduan Colorbox">
-  <meta name="twitter:description" content="Sebuah bot di Telegram menjadi asisten mesin Anda. Agen melapor ke sana saat jendela ditutup, dan Anda menjawabnya dari ponsel. Pemasangannya tiga langkah, dan cukup dilakukan sekali.">
+  <meta name="twitter:description" content="Buat bot, tempel tokennya, dan buka obrolannya: agent Anda menjawab di telepon Anda, dan memberi laporan di sana ketika jendela tertutup.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/telegram/#webpage", "url": "https://colorbox.dev/id/guides/telegram/", "name": "Bicara dengan agen Anda dari Telegram - Panduan Colorbox", "description": "Sebuah bot di Telegram menjadi asisten mesin Anda. Agen melapor ke sana saat jendela ditutup, dan Anda menjawabnya dari ponsel. Pemasangannya tiga langkah, dan cukup dilakukan sekali.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/telegram/#webpage", "url": "https://colorbox.dev/id/guides/telegram/", "name": "Bicara dengan agen Anda dari Telegram - Panduan Colorbox", "description": "Buat bot, tempel tokennya, dan buka obrolannya: agent Anda menjawab di telepon Anda, dan memberi laporan di sana ketika jendela tertutup.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,160 +177,364 @@
         <a href="/id/guides/">Panduan</a>
       </p>
       <h1>Bicara dengan agen Anda dari Telegram</h1>
-      <p class="blog-intro">Sebuah bot di Telegram menjadi asisten mesin Anda. Agen melapor ke sana saat jendela ditutup, dan Anda menjawabnya dari ponsel. Pemasangannya tiga langkah, dan cukup dilakukan sekali.</p>
+      <p class="blog-intro">Buat bot, tempel tokennya, dan buka obrolannya: agent Anda menjawab di telepon Anda, dan memberi laporan di sana ketika jendela tertutup.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Setup</span>
         <span class="blog-reading">
-          Baca 6 menit
+          
+            sekitar 10 menit untuk selesai
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Di halaman ini">
-        <h2>Di halaman ini</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-channel-is">Apa itu kanal ini</a></li>
-          
-            <li><a href="#the-three-steps">Tiga langkah pemasangan</a></li>
-          
-            <li><a href="#why-the-code">Mengapa kode, bukan nomor obrolan</a></li>
-          
-            <li><a href="#the-token">Token bot</a></li>
-          
-            <li><a href="#when-it-does-not-work">Ketika tidak berhasil</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Buat bot Anda dengan BotFather</a></li>
+            
+              <li><a href="#guide-step-2">Buka pengaturan obrolan</a></li>
+            
+              <li><a href="#guide-step-3">Tempelkan tokennya</a></li>
+            
+              <li><a href="#guide-step-4">Buka obrolannya dan tekan Start</a></li>
+            
+              <li><a href="#guide-step-5">Tulis kepada asisten Anda dari telepon</a></li>
+            
+              <li><a href="#guide-step-6">Biarkan agent memberi laporan kepada Anda</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-channel-is" class="blog-section">
-        <h2>Apa itu kanal ini</h2>
+
         
-        <p>Server Live Mode adalah proses yang berjalan lama. Saat jendela agen ditutup, ia tidak punya cara untuk menghubungi Anda. Kanal Telegram adalah cara itu: agen melapor kepada Anda di sana, dan Anda menjawabnya dari ponsel.</p>
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Asisten Anda menjawab di obrolan Telegram, di telepon Anda, dan agent memberi laporan di sana ketika jendela tertutup.</p>
+        </section>
         
-        <p>Desktop adalah kanal pertama. Selama sebuah desktop terhubung, agen melapor di sana. Saat desktop tidak ada lagi, agen beralih ke Telegram. Dan pesan yang masuk lewat Telegram selalu dijawab di Telegram, bahkan ketika ada desktop yang terhubung: Anda bertanya dari ponsel, Anda dijawab di ponsel.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Telegram di telepon Anda</strong>
+              <span>Aplikasi Telegram, di telepon tempat Anda menjawab. Aplikasi ini gratis, dan akun teleponnya adalah akun obrolannya.</span>
+            </li>
+            
+            <li>
+              <strong>Jendela agen</strong>
+              <span>Pengaturannya dibuat di jendela agent, dan token botnya tetap berada di mesin Anda sendiri: tidak ada yang dikirim ke kami.</span>
+            </li>
+            
+            <li>
+              <strong>Agent yang sedang berjalan</strong>
+              <span>Server Live Mode adalah proses yang berjalan lama. Kanal Telegram miliknya: jalankan sebelum pengaturan, atau jawabannya tidak akan pernah kembali.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-three-steps" class="blog-section">
-        <h2>Tiga langkah pemasangan</h2>
-        
-        <p>Pemasangan dimulai dari tombol panel obrolan - yang membawa nama obrolan Telegram yang menjalankan sesi. Jendela agen dan panel browser menampilkan langkah-langkah yang sama dengan kata-kata yang sama.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Langkah pertama: buat bot Anda dan tempel tokennya. Buka @BotFather, kirim /newbot, berikan nama tampilan dan nama pengguna yang diakhiri dengan bot, lalu tempel token yang ia balas.</li>
           
-          <li>Langkah kedua: buka obrolannya dan tekan Start. Jendela menampilkan kode untuk dipindai dengan Telegram, atau tombol yang langsung membuka obrolannya.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 6
+            </p>
+            <h3 class="guide-step-title">Buat bot Anda dengan BotFather</h3>
+            
+            <p>Buka @BotFather di Telegram dan kirimkan /newbot. Beri dia nama tampilan - My Assistant, misalnya - dan nama pengguna yang berakhiran bot. BotFather menjawab dengan token bot itu: baris panjang karakter.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              BotFather menjawab dengan token bot baru Anda. Anda hanya melihatnya sekali saja.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Nama pengguna itu sudah dipakai: pilih yang lain, atau buka bot yang Anda buat sebelumnya dan ambil lagi tokennya.
+            </p>
+            
+          </article>
           
-          <li>Langkah ketiga: Anda terhubung. Asisten Anda adalah salah satu obrolan Telegram Anda, dan jendela memberi tahu yang mana.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 6
+            </p>
+            <h3 class="guide-step-title">Buka pengaturan obrolan</h3>
+            
+            <p>Di jendela agent, buka panel obrolan dan tekan tombol obrolan Telegram - yang membawa nama obrolan yang mengatur sesi ini.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-setup.png" alt="Langkah pertama sang pandu: token bot, ditempel di panel pemasangan." loading="lazy">
+              
+              <figcaption>Langkah pertama sang pandu: token bot, ditempel di panel pemasangan.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Pengaturan terbuka pada langkah pertamanya: token bot, dan tiga langkah wizard itu.
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-setup.png" alt="Langkah pertama sang pandu: token bot, ditempel di panel pemasangan." loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 6
+            </p>
+            <h3 class="guide-step-title">Tempelkan tokennya</h3>
+            
+            <p>Tempelkan token yang diberikan BotFather di kolom token pengaturan, lalu tekan Continue.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Pengaturan meminta berikutnya: kode yang mengikat obrolan Anda dengan asisten ini.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Token ditolak: ia disalin dengan spasi di dalamnya, atau ia milik bot lain. Salin lagi seluruh barisnya.
+            </p>
+            
+          </article>
           
-          <figcaption>Langkah pertama sang pandu: token bot, ditempel di panel pemasangan.</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 6
+            </p>
+            <h3 class="guide-step-title">Buka obrolannya dan tekan Start</h3>
+            
+            <p>Pindai kodenya dengan Telegram, atau tekan tombol yang membuka obrolan. Lalu tekan Start di obrolan dengan bot Anda: itulah yang mengikat obrolan Anda dengan asisten ini.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-qr.png" alt="Langkah kedua sang pandu: kode yang mengikat obrolan Anda dengan asisten ini." loading="lazy">
+              
+              <figcaption>Langkah kedua sang pandu: kode yang mengikat obrolan Anda dengan asisten ini.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Obrolan dengan bot Anda terbuka, dan pengaturan beralih ke langkah terakhir: Anda terhubung.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Kode itu adalah tautan dalam yang memuat sebuah rahasia: Anda tidak pernah mengetik nomor obrolan, dan tidak pernah mengetik kode yang bisa dibaca orang lain.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="why-the-code" class="blog-section">
-        <h2>Mengapa kode, bukan nomor obrolan</h2>
-        
-        <p>Kode itu memuat sebuah deep link ke bot dengan sebuah nonce di dalamnya. Memindainya membuka obrolan dengan bot dan mengirim nonce itu, sehingga server mengetahui obrolan mana yang milik Anda. Anda tidak pernah mengetik nomor obrolan, dan tidak pernah mengetik kode yang bisa dibaca orang lain.</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-qr.png" alt="Langkah kedua sang pandu: kode yang mengikat obrolan Anda dengan asisten ini." loading="lazy">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 6
+            </p>
+            <h3 class="guide-step-title">Tulis kepada asisten Anda dari telepon</h3>
+            
+            <p>Tulis pesan singkat di obrolan Telegram dan kirimkan. Pesan Anda sampai ke agent di mesin Anda, dan jawabannya kembali di obrolan yang sama.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jawabannya muncul di obrolan Telegram, di telepon Anda.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tidak ada yang kembali: server Live Mode tidak berjalan. Kanal itu milik server, bukan milik jendela saja.
+            </p>
+            
+          </article>
           
-          <figcaption>Langkah kedua sang pandu: kode yang mengikat obrolan Anda dengan asisten ini.</figcaption>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Langkah 6 dari 6
+            </p>
+            <h3 class="guide-step-title">Biarkan agent memberi laporan kepada Anda</h3>
+            
+            <p>Tutup jendela agent, atau biarkan saja, dan biarkan agent bekerja. Selama ada desktop yang terhubung, agent melapor di sana; ketika desktopnya hilang, agent beralih ke Telegram.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Pesan dari agent tiba di obrolan Telegram, di telepon Anda.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Pesan yang tiba di Telegram selalu dijawab di Telegram, bahkan ketika ada desktop yang terhubung: Anda bertanya dari telepon, Anda dijawab di telepon.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>Token bot</h2>
-        
-        <p>Token bot adalah sebuah rahasia: ia tidak pernah dicatat log dan tidak pernah dikirim balik ke klien. Ia tetap di mesin Anda, dan hanya mengizinkan aplikasi ini berbicara dengan bot Anda sendiri.</p>
-        
-        <p>Telegram hanya mengizinkan satu pembaca pesan-pesan sebuah bot. Pembaca kedua dengan token yang sama berakhir dalam konflik dan merusak kedua sisi. Aplikasi mencatat siapa yang memegang token, dan sebuah heartbeat memberi tahu saat pemegangnya hilang.</p>
-        
-        
-        <ul role="list">
           
-          <li>Token tetap di mesin ini: tidak ada yang dikirim kepada kami.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Selesai</h2>
           
-          <li>Hanya satu pembaca per token: jangan jalankan dua instans dengan bot yang sama.</li>
+          <p>Agent Anda menjawab di telepon Anda dan memberi laporan di sana ketika jendela tertutup. Hal berikutnya yang layak dilakukan adalah agent di peramban dan kalender tugas-tugasnya.</p>
           
-          <li>Sebuah pesan dipotong pada 4096 karakter, dan sebuah berkas dibaca sampai 20 megabyte.</li>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Ketika tidak berhasil</h2>
-        
-        
-        <ul role="list">
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/id/guides/web-mode/">Jalankan agen di peramban dan jangkau dari mana saja</a>
+              <span class="guide-related-summary">Jalankan server agen, buka desktopnya di peramban, dan jangkau dari komputer lain dengan alamat dan token yang diberikannya.</span>
+            </li>
+            
+            <li>
+              <a href="/id/guides/ai-provider/">Beri agen model pilihan Anda</a>
+              <span class="guide-related-summary">Buka pengaturan agen, pilih layanan dan model untuk sebuah peran, tempelkan kunci Anda, dan lihat agen menjawab dengan model itu.</span>
+            </li>
+            
+          </ul>
           
-          <li>Token ditolak: ia disalin dengan spasi di dalamnya, atau ia milik bot lain. Salin lagi seluruh barisnya.</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
           
-          <li>Mesin ini tidak bisa menjangkau API Telegram: jaringan komputer ini tidak bisa sampai ke sana. Token Anda kemungkinan besar benar.</li>
+          <section id="what-the-channel-is" class="blog-section">
+            <h3>Apa itu kanal ini</h3>
+            
+
+
+<p>Server Live Mode adalah proses yang berjalan lama. Saat jendela agen ditutup, ia tidak punya cara untuk menghubungi Anda. Kanal Telegram adalah cara itu: agen melapor kepada Anda di sana, dan Anda menjawabnya dari ponsel.</p>
+
+<p>Desktop adalah kanal pertama. Selama sebuah desktop terhubung, agen melapor di sana. Saat desktop tidak ada lagi, agen beralih ke Telegram. Dan pesan yang masuk lewat Telegram selalu dijawab di Telegram, bahkan ketika ada desktop yang terhubung: Anda bertanya dari ponsel, Anda dijawab di ponsel.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Obrolannya terhubung tetapi agen tidak menjawab: server Live Mode tidak sedang berjalan. Kanal ini milik server, bukan milik jendela saja.</li>
+          <section id="the-three-steps" class="blog-section">
+            <h3>Tiga langkah pemasangan</h3>
+            
+
+
+<p>Pemasangan dimulai dari tombol panel obrolan - yang membawa nama obrolan Telegram yang menjalankan sesi. Jendela agen dan panel browser menampilkan langkah-langkah yang sama dengan kata-kata yang sama.</p>
+
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="why-the-code" class="blog-section">
+            <h3>Mengapa kode, bukan nomor obrolan</h3>
+            
+
+
+<p>Kode itu memuat sebuah deep link ke bot dengan sebuah nonce di dalamnya. Memindainya membuka obrolan dengan bot dan mengirim nonce itu, sehingga server mengetahui obrolan mana yang milik Anda. Anda tidak pernah mengetik nomor obrolan, dan tidak pernah mengetik kode yang bisa dibaca orang lain.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>Token bot</h3>
+            
+
+
+<p>Token bot adalah sebuah rahasia: ia tidak pernah dicatat log dan tidak pernah dikirim balik ke klien. Ia tetap di mesin Anda, dan hanya mengizinkan aplikasi ini berbicara dengan bot Anda sendiri.</p>
+
+<p>Telegram hanya mengizinkan satu pembaca pesan-pesan sebuah bot. Pembaca kedua dengan token yang sama berakhir dalam konflik dan merusak kedua sisi. Aplikasi mencatat siapa yang memegang token, dan sebuah heartbeat memberi tahu saat pemegangnya hilang.</p>
+
+
+<ul role="list">
+  
+  <li>Token tetap di mesin ini: tidak ada yang dikirim kepada kami.</li>
+  
+  <li>Hanya satu pembaca per token: jangan jalankan dua instans dengan bot yang sama.</li>
+  
+  <li>Sebuah pesan dipotong pada 4096 karakter, dan sebuah berkas dibaca sampai 20 megabyte.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Ketika tidak berhasil</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Token ditolak: ia disalin dengan spasi di dalamnya, atau ia milik bot lain. Salin lagi seluruh barisnya.</li>
+  
+  <li>Mesin ini tidak bisa menjangkau API Telegram: jaringan komputer ini tidak bisa sampai ke sana. Token Anda kemungkinan besar benar.</li>
+  
+  <li>Obrolannya terhubung tetapi agen tidak menjawab: server Live Mode tidak sedang berjalan. Kanal ini milik server, bukan milik jendela saja.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Panduan lain dengan topik yang sama</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/id/guides/web-mode/">Agen di browser: mode web</a>
-          <span class="guide-related-summary">Mode web menyajikan agen di browser: satu port membawa halaman dan percakapan, setiap browser yang terhubung mendapat obrolannya sendiri, dan server tidak butuh layar sama sekali.</span>
-        </li>
-        
-        <li>
-          <a href="/id/guides/ai-provider/">Memilih model: pengaturan agen</a>
-          <span class="guide-related-summary">Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

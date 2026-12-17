@@ -183,3 +183,230 @@
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+/* ------------------------------------------------------------------ */
+/* A guide that is a path of steps.                                    */
+/* ------------------------------------------------------------------ */
+
+/* What the reader will hold at the end of the guide. */
+.guide-outcome {
+  margin-bottom: var(--s6);
+  padding: var(--s4) var(--s5);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--panel);
+}
+
+.guide-outcome h2 {
+  margin: 0 0 var(--s2);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guide-outcome p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* What the reader needs before the first step. */
+.guide-requirements {
+  margin-bottom: var(--s6);
+}
+
+.guide-requirements h2 {
+  margin: 0 0 var(--s3);
+  font-size: 1.1rem;
+}
+
+.guide-requirements ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-requirements li {
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--line);
+}
+
+.guide-requirements li:first-child {
+  border-top: none;
+}
+
+.guide-requirements strong {
+  display: block;
+  font-weight: 650;
+}
+
+.guide-requirements span {
+  display: block;
+  margin-top: var(--s1);
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+/* The path: the steps the reader follows in order. */
+.guide-path {
+  margin-bottom: var(--s6);
+}
+
+.guide-path > h2 {
+  margin: 0 0 var(--s4);
+  font-size: 1.1rem;
+}
+
+.guide-step {
+  position: relative;
+  margin-bottom: var(--s4);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  scroll-margin-top: var(--s5);
+}
+
+.guide-step-number {
+  margin: 0 0 var(--s2);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guide-step-title {
+  margin: 0 0 var(--s3);
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.guide-step p {
+  margin: 0 0 var(--s3);
+  line-height: 1.75;
+}
+
+/* What the reader will see: the sentence that says the step worked. */
+.guide-step-expect {
+  margin: var(--s4) 0 0;
+  padding: var(--s3) var(--s4);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--panel-2);
+  font-size: 0.95rem;
+}
+
+/* What to do when the step does not work: the trouble of the step. */
+.guide-step-note {
+  margin: var(--s3) 0 0;
+  padding: var(--s3) var(--s4);
+  border-left: 3px solid var(--accent-2);
+  border-radius: 0 8px 8px 0;
+  background: var(--panel-2);
+  font-size: 0.95rem;
+}
+
+.guide-step-label {
+  display: block;
+  margin-bottom: var(--s1);
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* The end of the path: what the reader holds, and what comes next. */
+.guide-done {
+  margin: var(--s6) 0;
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.guide-done h2 {
+  margin: 0 0 var(--s3);
+  font-size: 1.15rem;
+}
+
+.guide-done p {
+  margin: 0 0 var(--s3);
+  line-height: 1.7;
+}
+
+.guide-done-next {
+  margin: var(--s4) 0 var(--s2);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guide-done ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-done li {
+  padding: var(--s2) 0;
+  border-top: 1px solid var(--line);
+}
+
+.guide-done li:first-child {
+  border-top: none;
+}
+
+.guide-done a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.guide-done a:hover {
+  color: var(--accent);
+}
+
+/* The card of a guide that is a path of steps: what it hands the reader.
+
+   The card of the index is a "blog-card" - the same card as the one of
+   the blog - and its parts carry the same name. */
+.blog-card-outcome {
+  margin: var(--s3) 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.blog-card-outcome-label {
+  display: block;
+  margin-bottom: var(--s1);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* The parts of the guide that go beyond the task. */
+.guide-further {
+  margin-top: var(--s6);
+  padding-top: var(--s5);
+  border-top: 1px solid var(--line);
+}
+
+.guide-further > h2 {
+  margin: 0 0 var(--s4);
+  font-size: 1.1rem;
+}
+
+.guide-further .blog-section h3 {
+  margin: 0 0 var(--s3);
+  font-size: 1.05rem;
+}

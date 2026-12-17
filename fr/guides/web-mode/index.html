@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>L&#x27;agent dans un navigateur : le mode web - Guides Colorbox</title>
-  <meta name="description" content="Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.">
+  <title>Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où - Guides Colorbox</title>
+  <meta name="description" content="Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.">
   <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="L&#x27;agent dans un navigateur : le mode web - Guides Colorbox">
-  <meta property="og:description" content="Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.">
+  <meta property="og:title" content="Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où - Guides Colorbox">
+  <meta property="og:description" content="Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.">
   <meta property="og:url" content="https://colorbox.dev/fr/guides/web-mode/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="L&#x27;agent dans un navigateur : le mode web - Guides Colorbox">
-  <meta name="twitter:description" content="Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.">
+  <meta name="twitter:title" content="Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où - Guides Colorbox">
+  <meta name="twitter:description" content="Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/web-mode/#webpage", "url": "https://colorbox.dev/fr/guides/web-mode/", "name": "L'agent dans un navigateur : le mode web - Guides Colorbox", "description": "Le mode web sert l'agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n'a besoin d'aucun écran.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/web-mode/#webpage", "url": "https://colorbox.dev/fr/guides/web-mode/", "name": "Faites tourner l'agent dans un navigateur et joignez-le de n'importe où - Guides Colorbox", "description": "Démarrez le serveur de l'agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l'adresse et le jeton qu'il vous donne.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,168 +176,380 @@
       <p class="blog-kicker">
         <a href="/fr/guides/">Guides</a>
       </p>
-      <h1>L&#x27;agent dans un navigateur : le mode web</h1>
-      <p class="blog-intro">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</p>
+      <h1>Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</h1>
+      <p class="blog-intro">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Pour commencer</span>
         <span class="blog-reading">
-          6 min de lecture
+          
+            environ 10 min pour finir
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Sur cette page">
-        <h2>Sur cette page</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-web-mode-is">Ce qu&#x27;est le mode web</a></li>
-          
-            <li><a href="#start-the-server">Démarrer le serveur</a></li>
-          
-            <li><a href="#the-client">Le client du navigateur</a></li>
-          
-            <li><a href="#the-token">Le token qui ouvre le bureau</a></li>
-          
-            <li><a href="#beside-the-window">Le bureau à côté de la fenêtre</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Les étapes">
+        
+          <h2>Les étapes</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Démarrez le serveur du mode web</a></li>
+            
+              <li><a href="#guide-step-2">Ouvrez le bureau dans le navigateur</a></li>
+            
+              <li><a href="#guide-step-3">Écrivez votre première demande dans le navigateur</a></li>
+            
+              <li><a href="#guide-step-4">Prenez l&#x27;adresse et le jeton</a></li>
+            
+              <li><a href="#guide-step-5">Joignez l&#x27;agent depuis un autre ordinateur</a></li>
+            
+              <li><a href="#guide-step-6">Arrêtez le serveur quand vous avez fini</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-web-mode-is" class="blog-section">
-        <h2>Ce qu&#x27;est le mode web</h2>
+
         
-        <p>Le mode web, c&#x27;est l&#x27;agent avec un visage fait de HTML. Un serveur répond sur un port : la page du bureau et la conversation qui y coule passent par le même port, une seule adresse suffit donc pour tout atteindre.</p>
+        <section class="guide-outcome">
+          <h2>Ce que vous allez faire</h2>
+          <p>L&#x27;agent sert sa page dans un navigateur, et vous pouvez joindre cette page depuis un autre ordinateur avec l&#x27;adresse et le jeton.</p>
+        </section>
         
-        <p>Le serveur n&#x27;a besoin d&#x27;aucun écran. Il tourne sur un portable, sur une petite machine dans un coin, ou sur un serveur qui vous appartient, et la personne y accède depuis n&#x27;importe où. Chaque navigateur qui se connecte obtient sa propre zone de chat : deux personnes peuvent donc se servir du même serveur en même temps sans lire les messages l&#x27;une de l&#x27;autre.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Avant de commencer</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Colorbox, installé</strong>
+              <span>L&#x27;application que vous avez téléchargée, ou les sources du projet sur votre machine. Il n&#x27;y a pas de compte à créer et rien à payer.</span>
+            </li>
+            
+            <li>
+              <strong>Un dossier avec votre projet</strong>
+              <span>L&#x27;endroit où vivent vos fichiers. L&#x27;agent y travaille, avec vos droits, et l&#x27;ouvre pour vous quand la fenêtre est prête.</span>
+            </li>
+            
+            <li>
+              <strong>Un modèle qui répond</strong>
+              <span>Le modèle par défaut de l&#x27;application marche tout seul. Pour utiliser un service de votre choix, suivez le guide du modèle.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Un port, deux choses : la page du bureau et le WebSocket de la conversation.</li>
           
-          <li>L&#x27;adresse du serveur est la même pour la page et pour la conversation.</li>
-          
-          <li>Le serveur écrit un petit fichier à son démarrage : les adresses sur lesquelles il répond, et le token qui l&#x27;ouvre.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/web-desktop-menu.png" alt="Le menu Web desktop de la fenêtre : le serveur, le tunnel et les informations de connexion." loading="lazy">
-          
-          <figcaption>Le menu Web desktop de la fenêtre : le serveur, le tunnel et les informations de connexion.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="start-the-server" class="blog-section">
-        <h2>Démarrer le serveur</h2>
-        
-        <p>Le serveur se démarre depuis la fenêtre de l&#x27;agent, ou depuis un terminal quand l&#x27;agent tourne sur une machine sans écran.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Depuis la fenêtre : le menu Web desktop, puis Start server. Les entrées qui demandent un serveur en marche sont grisées quand il n&#x27;y en a pas.</li>
-          
-          <li>Depuis un terminal : la commande ci-dessus. Le port 8765 est le port habituel ; un autre port se choisit avec l&#x27;option --port.</li>
-          
-          <li>Le serveur écrit ses adresses et son token dans le fichier des informations de session à son démarrage.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>python main.py --live --port 8765
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Étape 1 sur 6
+            </p>
+            <h3 class="guide-step-title">Démarrez le serveur du mode web</h3>
+            
+            <p>Ouvrez la fenêtre de l&#x27;agent et prenez le menu Web desktop, puis Start server. Sur une machine sans écran, le serveur se démarre depuis un terminal avec la commande ci-dessous.</p>
+            
+            
+            <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="the-client" class="blog-section">
-        <h2>Le client du navigateur</h2>
-        
-        <p>La page du navigateur est le client du serveur. Elle porte la conversation et les panneaux de l&#x27;agent : les réglages du modèle, les comptes sociaux, le calendrier des tâches, et le bouton qui lance la configuration de Telegram.</p>
-        
-        <p>Les panneaux du navigateur et les panneaux de la fenêtre écrivent les mêmes fichiers sur la machine de l&#x27;agent. Un changement du point d&#x27;accès d&#x27;un rôle fait dans le navigateur est vu par la fenêtre, et réciproquement.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>Le token qui ouvre le bureau</h2>
-        
-        <p>Le bureau ne s&#x27;ouvre pas à quiconque trouve l&#x27;adresse : c&#x27;est un token qui l&#x27;ouvre. Le token est écrit par le serveur à son démarrage, et la fenêtre l&#x27;affiche dans le menu Web desktop, puis Connection information.</p>
-        
-        <p>Le token et l&#x27;adresse publique se copient depuis le même menu. Envoyez les deux ensemble à la personne qui doit atteindre le bureau : l&#x27;adresse sans le token n&#x27;ouvre rien.</p>
-        
-        
-        <ul role="list">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              L&#x27;entrée Start server devient Stop server, et le menu montre l&#x27;adresse à laquelle le serveur répond, avec le port 8765.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le port est déjà pris par un autre programme : démarrez le serveur avec un autre port, --port 8780, et l&#x27;adresse change avec lui.
+            </p>
+            
+          </article>
           
-          <li>Web desktop, puis Connection information : le token et les adresses.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Étape 2 sur 6
+            </p>
+            <h3 class="guide-step-title">Ouvrez le bureau dans le navigateur</h3>
+            
+            <p>Prenez le menu Web desktop, puis Open the desktop. Le navigateur ouvre la page de l&#x27;agent sur l&#x27;adresse du serveur.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/web-desktop-menu.png" alt="Le menu Web desktop de la fenêtre : le serveur, le tunnel et les informations de connexion." loading="lazy">
+              
+              <figcaption>Le menu Web desktop de la fenêtre : le serveur, le tunnel et les informations de connexion.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La page s&#x27;ouvre : le chat à gauche, les panneaux à droite, et les menus en haut. C&#x27;est la fenêtre de l&#x27;agent, dessinée dans le navigateur.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Rien ne s&#x27;ouvre quand le serveur n&#x27;est pas démarré : les entrées qui en ont besoin sont grisées jusqu&#x27;à ce que le serveur réponde.
+            </p>
+            
+          </article>
           
-          <li>Web desktop, puis Copy token : le token seul, dans le presse-papiers.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Étape 3 sur 6
+            </p>
+            <h3 class="guide-step-title">Écrivez votre première demande dans le navigateur</h3>
+            
+            <p>Le chat vous attend en bas de la page. Écrivez ce que vous voulez et envoyez, comme vous le feriez dans la fenêtre de l&#x27;agent.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La réponse apparaît dans le chat, écrite ligne par ligne, et chaque outil que l&#x27;agent a appelé est écrit au-dessus de la réponse.
+            </p>
+            
+            
+          </article>
           
-          <li>Web desktop, puis Copy public URL : l&#x27;adresse publique seule.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Étape 4 sur 6
+            </p>
+            <h3 class="guide-step-title">Prenez l&#x27;adresse et le jeton</h3>
+            
+            <p>Le bureau ne s&#x27;ouvre pas à tout le monde qui trouve l&#x27;adresse : c&#x27;est un jeton qui l&#x27;ouvre. Prenez le menu Web desktop, puis Connection information, et copiez l&#x27;adresse publique et le jeton.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le panneau montre l&#x27;adresse du serveur et le jeton, avec un bouton pour copier chacun d&#x27;eux.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Copy token copie le jeton seul, et Copy public URL copie l&#x27;adresse seule. La personne qui vient a besoin des deux.
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Étape 5 sur 6
+            </p>
+            <h3 class="guide-step-title">Joignez l&#x27;agent depuis un autre ordinateur</h3>
+            
+            <p>Collez l&#x27;adresse et le jeton dans la barre du navigateur de l&#x27;autre ordinateur. L&#x27;adresse seule n&#x27;ouvre rien : c&#x27;est le jeton qui ouvre le bureau.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La même page s&#x27;ouvre sur l&#x27;autre ordinateur, avec sa propre boîte de chat : chaque navigateur qui se connecte a sa propre conversation.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              L&#x27;autre ordinateur doit pouvoir atteindre le port du serveur. Un serveur derrière un routeur s&#x27;atteint par un tunnel : le guide du tunnel est parmi les guides à la fin de cette page.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Étape 6 sur 6
+            </p>
+            <h3 class="guide-step-title">Arrêtez le serveur quand vous avez fini</h3>
+            
+            <p>Prenez le menu Web desktop, puis Stop server. Le serveur écrit ses adresses et son jeton dans le fichier d&#x27;information de la session quand il démarre, et il les garde pour le prochain démarrage.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              L&#x27;entrée Start server revient, et le port est de nouveau libre.
+            </p>
+            
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>C'est fait</h2>
+          
+          <p>L&#x27;agent répond dans un navigateur, et vous le joignez d&#x27;où que vous soyez. Les prochaines choses qui valent la peine sont le modèle de votre choix et la clé d&#x27;un service.</p>
+          
+          
+          <p class="guide-done-next">Où aller ensuite</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/fr/guides/web-desktop-cloudflare/">Publiez le bureau web avec un tunnel Cloudflare</a>
+              <span class="guide-related-summary">Publiez le desktop de Live Mode avec un tunnel de Cloudflare, et joignez-le depuis n&#x27;importe où : démarrez le serveur, publiez le desktop, prenez l&#x27;adresse et le token, et ouvrez la page.</span>
+            </li>
+            
+            <li>
+              <a href="/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
+              <span class="guide-related-summary">Ouvrez l&#x27;agent sur votre ordinateur, demandez-lui votre première chose, et faites le tour de la fenêtre : le chat à gauche, les menus en haut, les panneaux à droite.</span>
+            </li>
+            
+            <li>
+              <a href="/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
+              <span class="guide-related-summary">Ouvrez les réglages des agents, choisissez le service et le modèle d&#x27;un rôle, collez votre clé et voyez l&#x27;agent y répondre.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Pour aller plus loin</h2>
+          
+          <section id="what-the-web-mode-is" class="blog-section">
+            <h3>Ce qu&#x27;est le mode web</h3>
+            
+
+
+<p>Le mode web, c&#x27;est l&#x27;agent avec un visage fait de HTML. Un serveur répond sur un port : la page du bureau et la conversation qui y coule passent par le même port, une seule adresse suffit donc pour tout atteindre.</p>
+
+<p>Le serveur n&#x27;a besoin d&#x27;aucun écran. Il tourne sur un portable, sur une petite machine dans un coin, ou sur un serveur qui vous appartient, et la personne y accède depuis n&#x27;importe où. Chaque navigateur qui se connecte obtient sa propre zone de chat : deux personnes peuvent donc se servir du même serveur en même temps sans lire les messages l&#x27;une de l&#x27;autre.</p>
+
+
+<ul role="list">
+  
+  <li>Un port, deux choses : la page du bureau et le WebSocket de la conversation.</li>
+  
+  <li>L&#x27;adresse du serveur est la même pour la page et pour la conversation.</li>
+  
+  <li>Le serveur écrit un petit fichier à son démarrage : les adresses sur lesquelles il répond, et le token qui l&#x27;ouvre.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="start-the-server" class="blog-section">
+            <h3>Démarrer le serveur</h3>
+            
+
+
+<p>Le serveur se démarre depuis la fenêtre de l&#x27;agent, ou depuis un terminal quand l&#x27;agent tourne sur une machine sans écran.</p>
+
+
+<ul role="list">
+  
+  <li>Depuis la fenêtre : le menu Web desktop, puis Start server. Les entrées qui demandent un serveur en marche sont grisées quand il n&#x27;y en a pas.</li>
+  
+  <li>Depuis un terminal : la commande ci-dessus. Le port 8765 est le port habituel ; un autre port se choisit avec l&#x27;option --port.</li>
+  
+  <li>Le serveur écrit ses adresses et son token dans le fichier des informations de session à son démarrage.</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+
+
+
+          </section>
+          
+          <section id="the-client" class="blog-section">
+            <h3>Le client du navigateur</h3>
+            
+
+
+<p>La page du navigateur est le client du serveur. Elle porte la conversation et les panneaux de l&#x27;agent : les réglages du modèle, les comptes sociaux, le calendrier des tâches, et le bouton qui lance la configuration de Telegram.</p>
+
+<p>Les panneaux du navigateur et les panneaux de la fenêtre écrivent les mêmes fichiers sur la machine de l&#x27;agent. Un changement du point d&#x27;accès d&#x27;un rôle fait dans le navigateur est vu par la fenêtre, et réciproquement.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>Le token qui ouvre le bureau</h3>
+            
+
+
+<p>Le bureau ne s&#x27;ouvre pas à quiconque trouve l&#x27;adresse : c&#x27;est un token qui l&#x27;ouvre. Le token est écrit par le serveur à son démarrage, et la fenêtre l&#x27;affiche dans le menu Web desktop, puis Connection information.</p>
+
+<p>Le token et l&#x27;adresse publique se copient depuis le même menu. Envoyez les deux ensemble à la personne qui doit atteindre le bureau : l&#x27;adresse sans le token n&#x27;ouvre rien.</p>
+
+
+<ul role="list">
+  
+  <li>Web desktop, puis Connection information : le token et les adresses.</li>
+  
+  <li>Web desktop, puis Copy token : le token seul, dans le presse-papiers.</li>
+  
+  <li>Web desktop, puis Copy public URL : l&#x27;adresse publique seule.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="beside-the-window" class="blog-section">
+            <h3>Le bureau à côté de la fenêtre</h3>
+            
+
+
+<p>Le menu Web desktop, puis Open the desktop, ouvre la page du navigateur dans une fenêtre qui se tient à côté de la fenêtre de l&#x27;agent. La session de la personne continue de tourner dans la fenêtre de l&#x27;agent pendant que le bureau se tient à côté : les deux montrent la même conversation.</p>
+
+<p>C&#x27;est le moyen le plus court de publier l&#x27;agent d&#x27;une machine sans quitter la machine : le serveur y tourne, et le navigateur est la porte.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-      </section>
-      
-      <section id="beside-the-window" class="blog-section">
-        <h2>Le bureau à côté de la fenêtre</h2>
-        
-        <p>Le menu Web desktop, puis Open the desktop, ouvre la page du navigateur dans une fenêtre qui se tient à côté de la fenêtre de l&#x27;agent. La session de la personne continue de tourner dans la fenêtre de l&#x27;agent pendant que le bureau se tient à côté : les deux montrent la même conversation.</p>
-        
-        <p>C&#x27;est le moyen le plus court de publier l&#x27;agent d&#x27;une machine sans quitter la machine : le serveur y tourne, et le navigateur est la porte.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Les autres guides du même sujet</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/fr/guides/web-desktop-cloudflare/">Publiez le bureau web avec un tunnel Cloudflare</a>
-          <span class="guide-related-summary">Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.</span>
-        </li>
-        
-        <li>
-          <a href="/fr/guides/gui-mode/">La fenêtre de l&#x27;agent : le mode bureau</a>
-          <span class="guide-related-summary">La fenêtre est l&#x27;agent lui-même : le chat à gauche, les panneaux à droite, les menus en haut. Il tourne sur votre machine, il travaille sur vos fichiers, et chaque outil qu&#x27;il appelle vous est montré au moment où il l&#x27;appelle.</span>
-        </li>
-        
-        <li>
-          <a href="/fr/guides/ai-provider/">Choisir le modèle : les réglages des agents</a>
-          <span class="guide-related-summary">Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

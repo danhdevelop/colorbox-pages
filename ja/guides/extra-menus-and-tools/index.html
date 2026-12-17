@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>独自のメニューと独自のツールを追加する - Colorbox ガイド</title>
-  <meta name="description" content="プロジェクトの 2 つのフォルダがアプリケーションを変えます。メニューバーの右のグループのメニューは JSON ファイルで宣言され、組み込みツールが提供しないツールは python で書かれます。どちらもエージェントではなくプロジェクトに属します。">
+  <meta name="description" content="エージェントのウィンドウにメニューを一つ、自分のツールを一つ加えます：メニューの JSON ファイルを書き、項目ごとの python を書き、ツールを書いて、インデックスを作ってエージェントが見つけるようにします。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="独自のメニューと独自のツールを追加する - Colorbox ガイド">
-  <meta property="og:description" content="プロジェクトの 2 つのフォルダがアプリケーションを変えます。メニューバーの右のグループのメニューは JSON ファイルで宣言され、組み込みツールが提供しないツールは python で書かれます。どちらもエージェントではなくプロジェクトに属します。">
+  <meta property="og:description" content="エージェントのウィンドウにメニューを一つ、自分のツールを一つ加えます：メニューの JSON ファイルを書き、項目ごとの python を書き、ツールを書いて、インデックスを作ってエージェントが見つけるようにします。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/extra-menus-and-tools/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="独自のメニューと独自のツールを追加する - Colorbox ガイド">
-  <meta name="twitter:description" content="プロジェクトの 2 つのフォルダがアプリケーションを変えます。メニューバーの右のグループのメニューは JSON ファイルで宣言され、組み込みツールが提供しないツールは python で書かれます。どちらもエージェントではなくプロジェクトに属します。">
+  <meta name="twitter:description" content="エージェントのウィンドウにメニューを一つ、自分のツールを一つ加えます：メニューの JSON ファイルを書き、項目ごとの python を書き、ツールを書いて、インデックスを作ってエージェントが見つけるようにします。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/ja/guides/extra-menus-and-tools/", "name": "独自のメニューと独自のツールを追加する - Colorbox ガイド", "description": "プロジェクトの 2 つのフォルダがアプリケーションを変えます。メニューバーの右のグループのメニューは JSON ファイルで宣言され、組み込みツールが提供しないツールは python で書かれます。どちらもエージェントではなくプロジェクトに属します。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/ja/guides/extra-menus-and-tools/", "name": "独自のメニューと独自のツールを追加する - Colorbox ガイド", "description": "エージェントのウィンドウにメニューを一つ、自分のツールを一つ加えます：メニューの JSON ファイルを書き、項目ごとの python を書き、ツールを書いて、インデックスを作ってエージェントが見つけるようにします。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,83 +177,86 @@
         <a href="/ja/guides/">ガイド</a>
       </p>
       <h1>独自のメニューと独自のツールを追加する</h1>
-      <p class="blog-intro">プロジェクトの 2 つのフォルダがアプリケーションを変えます。メニューバーの右のグループのメニューは JSON ファイルで宣言され、組み込みツールが提供しないツールは python で書かれます。どちらもエージェントではなくプロジェクトに属します。</p>
+      <p class="blog-intro">エージェントのウィンドウにメニューを一つ、自分のツールを一つ加えます：メニューの JSON ファイルを書き、項目ごとの python を書き、ツールを書いて、インデックスを作ってエージェントが見つけるようにします。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">拡張</span>
         <span class="blog-reading">
-          8分で読めます
+          
+            およそ 30 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#the-two-places">2 つの場所</a></li>
-          
-            <li><a href="#a-menu">メニューを書く</a></li>
-          
-            <li><a href="#a-tool">ツールを書く</a></li>
-          
-            <li><a href="#the-order-of-the-work">作業の順序</a></li>
-          
-            <li><a href="#a-menu-is-never-half-done">メニューは中途半端にしない</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">メニューの JSON ファイルを書く</a></li>
+            
+              <li><a href="#guide-step-2">項目ごとの python を書く</a></li>
+            
+              <li><a href="#guide-step-3">ウィンドウでメニューを見る</a></li>
+            
+              <li><a href="#guide-step-4">プロジェクトのツールを書く</a></li>
+            
+              <li><a href="#guide-step-5">ツールをインデックスして、もう一度見つける</a></li>
+            
+              <li><a href="#guide-step-6">ツールを動かす</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-two-places" class="blog-section">
-        <h2>2 つの場所</h2>
+
         
-        <p>区切り線の右にあるメニューは、コードではなくデータです。JSON ファイルが宣言し、エントリのコードはその隣に置かれます。エージェントの組み込みツールが提供しないツールはプロジェクトの python ファイルで、エージェントは extra tools のツールで再び見つけます。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>エージェントのウィンドウはあなたのプロジェクトのメニューを運び、エージェントは必要なときにあなたのプロジェクトのツールを見つけます。</p>
+        </section>
         
-        <p>どちらの場所も、エージェントを実行するプロジェクトに属します。エージェントの wheel はどちらも持ちません。他所にインストールしても何もコピーされず、アプリケーションのリリースも独自のメニューを運びません。</p>
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>あなた自身のプロジェクト</strong>
+              <span>extra_menus/ と extra_tools/ のフォルダはプロジェクトの根にあります。両者はプロジェクトのものだけです：エージェントのホイールはどれも運びませんし、アプリケーションのリリースにもあなたのメニューは含まれません。</span>
+            </li>
+            
+            <li>
+              <strong>プロジェクトを動かす python</strong>
+              <span>あなたが書くコードは python で、エージェントも同じ python で起動されます。プロジェクトのライブラリが特定の版を求めるときには版が重要です。</span>
+            </li>
+            
+            <li>
+              <strong>エージェントのウィンドウ、動作中</strong>
+              <span>ウィンドウはそのフォルダのファイルを読み直すので、メニューは再起動せずに現れます。ツールはインデックスが書かれたときに現れます。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>extra_menus/*.json：メニューの宣言。メニュー 1 つにつき 1 ファイル。</li>
           
-          <li>extra_menus/*_handlers.py：メニューのエントリのコード。メニューのファイルの隣に置きます。</li>
-          
-          <li>extra_tools/*.py：extra tools のコード。ツール 1 つにつき 1 ファイル。</li>
-          
-          <li>extra_tools/.extra_tools.db：ツールの検索のインデックス。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="a-menu" class="blog-section">
-        <h2>メニューを書く</h2>
-        
-        <p>JSON ファイルはメニューの名前、グループ内での位置、持つエントリを保持します。エントリはタイトルと、handler か script のどちらか一方を持ち、両方を書いたファイルは拒否されます。</p>
-        
-        <p>エントリのコードは、メニューファイルの隣のモジュールにあります。モジュールはウィンドウを受け取るクラス 1 つと、エントリごとのメソッド 1 つを保持します。クラスはウィンドウに混ぜられません。メニューのビルダーがウィンドウと共に生成して呼び出します。</p>
-        
-        
-        <ul role="list">
-          
-          <li>ウィンドウはファイルが変わるといつでも読み直します。再起動なしでメニューが現れます。</li>
-          
-          <li>既に存在するメニューの id を持つファイルは、そのメニューを置き換え、位置の指定がなければ元の位置を保ちます。</li>
-          
-          <li>JSON が指すスクリプトは存在しなければなりません。存在しないスクリプトを指定したエントリは拒否されます。</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>{
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">メニューの JSON ファイルを書く</h3>
+            
+            <p>メニューバーの右のグループにあるメニューはどれもプロジェクトの一つのファイルです：extra_menus/my_tools.json。ファイルはメニューの名前、グループの中での位置、持つ項目を記します。項目にはタイトルがあり、handler か script のどちらかです - 両方を同時に書くことはできません。区切り線は {&quot;separator&quot;: true} と書きます。メニューのタイトルは言語カタログの鍵を持つことができ、そのときメニューは読み手のことばで話します。</p>
+            
+            
+            <pre class="guide-commands"><code>{
   &quot;id&quot;: &quot;my_tools&quot;,
   &quot;title&quot;: &quot;My Tools&quot;,
   &quot;position&quot;: 3,
@@ -264,100 +267,316 @@
   ]
 }
 </code></pre>
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/menu-bar.png" alt="メニューバー：区切り線の右にあるメニューが、プロジェクトが宣言したものです。" loading="lazy">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              そのファイルは正しい JSON で、ウィンドウはそれについて何も文句を書きません。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              handler と script の両方を書いた項目は拒否され、存在しない script を書いた項目も拒否されます。
+            </p>
+            
+          </article>
           
-          <figcaption>メニューバー：区切り線の右にあるメニューが、プロジェクトが宣言したものです。</figcaption>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">項目ごとの python を書く</h3>
+            
+            <p>項目のコードはメニューのファイルの隣のモジュールにあります：extra_menus/my_tools_handlers.py。モジュールはウィンドウを受け取るクラス一つと、項目ごとに handler を呼ぶメソッドを持ちます。クラスはウィンドウに混ぜられません：メニューの作り手がウィンドウとともにそれを作り、呼びます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              モジュールはエラーなしで取り込まれ、ウィンドウはそれについて何も文句を書きません。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              モジュールはメニューのファイルの末尾に _handlers をつけたものです。JSON ファイルが handlers という鍵で別のモジュールを指すときは別です。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="a-tool" class="blog-section">
-        <h2>ツールを書く</h2>
-        
-        <p>ツールは 1 ファイルです。名前を自分自身につけ、何をするかを 1 文で述べ、オペレーションを宣言します。各オペレーションには説明、必要なパラメータ、そのパラメータが取る性質があります。</p>
-        
-        <p>extra tools の基底はオペレーションをエージェントが読む形に変え、届いたパラメータを検査し、本体の失敗を捉えてターンを丸ごと倒しません。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">ウィンドウでメニューを見る</h3>
+            
+            <p>ウィンドウはそのフォルダのファイルが変わるたびに読み直すので、メニューは再起動せずに現れます。メニューバーの仕切りの右側に、プロジェクトの他のメニューと並んで立ちます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/menu-bar.png" alt="メニューバー：区切り線の右にあるメニューが、プロジェクトが宣言したものです。" loading="lazy">
+              
+              <figcaption>メニューバー：区切り線の右にあるメニューが、プロジェクトが宣言したものです。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              あなたのメニュー名がメニューバーにあり、その項目もその中にあるのが見えます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              メニューが現れないなら、そのファイルは壊れています：ウィンドウはその理由をログに書きます。すでにあるメニューの id を持つファイルは、そのメニューを置き換えます。
+            </p>
+            
+          </article>
           
-          <li>ツールの名前と、何をするかを述べた文。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">プロジェクトのツールを書く</h3>
+            
+            <p>エージェントの組み込みツールが誰も提供しない機能は、プロジェクトの一つのファイルです：extra_tools/my_tool.py。ファイルは ExtraTool を拡張し、ツールに名前をつけ、何をするかを一文で述べ、その操作を宣言します。各操作には説明、必要なパラメータ、そしてそのパラメータが取る性質があります。基底は操作をエージェントが読む形に変え、届いたパラメータを確かめ、本体の失敗を捕まえて、ターン全体を倒す代わりにします。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              そのファイルは正しい python モジュールで、ツールのクラスは ExtraTool を継承しています。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              エージェントの組み込みツールはこのようには書かれません：その指示はすでにエージェントのシステムプロンプトにあります。
+            </p>
+            
+          </article>
           
-          <li>必要なパラメータとともに、オペレーション。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">ツールをインデックスして、もう一度見つける</h3>
+            
+            <p>追加ツールの検索はプロジェクトのフォルダを読み、そのインデックスを書きます：各ツールの名前、説明、ベクトルです。ツールのコードを書いたらすぐ index 操作を呼び、続いてそれを検索し、それから説明を求めます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ツールは検索から戻ってきます。いちばん合うものが先で、describe が操作とパラメータを教えてくれます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              インデックスにないツールは見つかりません：インデックスは index 操作が書くもので、ファイルを書いたから書かれるものではありません。
+            </p>
+            
+          </article>
           
-          <li>各オペレーションの本体：実際の作業。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">ツールを動かす</h3>
+            
+            <p>execute 操作は、エージェントが渡したパラメータでツールの操作を一つ動かします。ツール本体が仕事をし、答えはエージェントに戻り、それが今のターンで使われます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ツールの答えが戻って、エージェントがそれを使います。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              失敗した本体がターンを倒すことはありません：失敗は捕まえられ、その呼び出しの答えとして戻ります。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-order-of-the-work" class="blog-section">
-        <h2>作業の順序</h2>
-        
-        <p>インデックスに入っていないツールは見つかりません。インデックスは index オペレーションが書くので、ツールのコードを書き終えたらすぐ呼び出します。</p>
-        
-        <p>エージェントの組み込みツールはそのインデックスにありません。その指示はエージェントのシステムプロンプトにすでにあり、検索はプロジェクトフォルダの中だけを見ます。</p>
-        
-        
-        <ul role="list">
           
-          <li>extra_tools/ にツールを書いてから index() を呼びます。ツールが検索のインデックスに入ります。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-          <li>検索します。ツールが返ってきます。一番近いものが先に来ます。</li>
+          <p>あなたのプロジェクトは自分自身のメニューとツールを運びます。次，值得やることはツールに鍵を与えることです：利用者の鍵は金庫にあり、コードの中には決して書きません。</p>
           
-          <li>説明を求めます。オペレーションとパラメータが分かります。</li>
           
-          <li>実行します。ツールが作業を行います。</li>
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/gui-mode/">自分のマシンでエージェントを開いて、最初の依頼を出す</a>
+              <span class="guide-related-summary">自分のパソコンでエージェントを開き、最初の依頼を伝え、ウィンドウの使い方を覚えます。左がチャット、上がメニュー、右がパネルです。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/web-mode/">ブラウザーの中でエージェントを動かし、どこからでも接続する</a>
+              <span class="guide-related-summary">エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
+          
+          <section id="the-two-places" class="blog-section">
+            <h3>2 つの場所</h3>
+            
+
+
+<p>区切り線の右にあるメニューは、コードではなくデータです。JSON ファイルが宣言し、エントリのコードはその隣に置かれます。エージェントの組み込みツールが提供しないツールはプロジェクトの python ファイルで、エージェントは extra tools のツールで再び見つけます。</p>
+
+<p>どちらの場所も、エージェントを実行するプロジェクトに属します。エージェントの wheel はどちらも持ちません。他所にインストールしても何もコピーされず、アプリケーションのリリースも独自のメニューを運びません。</p>
+
+
+<ul role="list">
+  
+  <li>extra_menus/*.json：メニューの宣言。メニュー 1 つにつき 1 ファイル。</li>
+  
+  <li>extra_menus/*_handlers.py：メニューのエントリのコード。メニューのファイルの隣に置きます。</li>
+  
+  <li>extra_tools/*.py：extra tools のコード。ツール 1 つにつき 1 ファイル。</li>
+  
+  <li>extra_tools/.extra_tools.db：ツールの検索のインデックス。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu" class="blog-section">
+            <h3>メニューを書く</h3>
+            
+
+
+<p>JSON ファイルはメニューの名前、グループ内での位置、持つエントリを保持します。エントリはタイトルと、handler か script のどちらか一方を持ち、両方を書いたファイルは拒否されます。</p>
+
+<p>エントリのコードは、メニューファイルの隣のモジュールにあります。モジュールはウィンドウを受け取るクラス 1 つと、エントリごとのメソッド 1 つを保持します。クラスはウィンドウに混ぜられません。メニューのビルダーがウィンドウと共に生成して呼び出します。</p>
+
+
+<ul role="list">
+  
+  <li>ウィンドウはファイルが変わるといつでも読み直します。再起動なしでメニューが現れます。</li>
+  
+  <li>既に存在するメニューの id を持つファイルは、そのメニューを置き換え、位置の指定がなければ元の位置を保ちます。</li>
+  
+  <li>JSON が指すスクリプトは存在しなければなりません。存在しないスクリプトを指定したエントリは拒否されます。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-tool" class="blog-section">
+            <h3>ツールを書く</h3>
+            
+
+
+<p>ツールは 1 ファイルです。名前を自分自身につけ、何をするかを 1 文で述べ、オペレーションを宣言します。各オペレーションには説明、必要なパラメータ、そのパラメータが取る性質があります。</p>
+
+<p>extra tools の基底はオペレーションをエージェントが読む形に変え、届いたパラメータを検査し、本体の失敗を捉えてターンを丸ごと倒しません。</p>
+
+
+<ul role="list">
+  
+  <li>ツールの名前と、何をするかを述べた文。</li>
+  
+  <li>必要なパラメータとともに、オペレーション。</li>
+  
+  <li>各オペレーションの本体：実際の作業。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-order-of-the-work" class="blog-section">
+            <h3>作業の順序</h3>
+            
+
+
+<p>インデックスに入っていないツールは見つかりません。インデックスは index オペレーションが書くので、ツールのコードを書き終えたらすぐ呼び出します。</p>
+
+<p>エージェントの組み込みツールはそのインデックスにありません。その指示はエージェントのシステムプロンプトにすでにあり、検索はプロジェクトフォルダの中だけを見ます。</p>
+
+
+<ul role="list">
+  
+  <li>extra_tools/ にツールを書いてから index() を呼びます。ツールが検索のインデックスに入ります。</li>
+  
+  <li>検索します。ツールが返ってきます。一番近いものが先に来ます。</li>
+  
+  <li>説明を求めます。オペレーションとパラメータが分かります。</li>
+  
+  <li>実行します。ツールが作業を行います。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu-is-never-half-done" class="blog-section">
+            <h3>メニューは中途半端にしない</h3>
+            
+
+
+<p>JSON ファイルが宣言です。それがなければエントリは存在せず、人はメニューもエントリも見ません。python ファイルは、JSON が宣言したエントリの本体にすぎません。</p>
+
+<p>ファイルを書いて宣言を忘れると、人には何も残りません。2 つのファイルは同じ変更の中で一緒に書きます。</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-      </section>
-      
-      <section id="a-menu-is-never-half-done" class="blog-section">
-        <h2>メニューは中途半端にしない</h2>
-        
-        <p>JSON ファイルが宣言です。それがなければエントリは存在せず、人はメニューもエントリも見ません。python ファイルは、JSON が宣言したエントリの本体にすぎません。</p>
-        
-        <p>ファイルを書いて宣言を忘れると、人には何も残りません。2 つのファイルは同じ変更の中で一緒に書きます。</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/gui-mode/">エージェントのウィンドウ：デスクトップモード</a>
-          <span class="guide-related-summary">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/web-mode/">ブラウザの中のエージェント：Web モード</a>
-          <span class="guide-related-summary">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Talk to your agent from Telegram - Colorbox Guides</title>
-  <meta name="description" content="A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.">
+  <meta name="description" content="Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.">
   <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Talk to your agent from Telegram - Colorbox Guides">
-  <meta property="og:description" content="A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.">
+  <meta property="og:description" content="Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.">
   <meta property="og:url" content="https://colorbox.dev/en/guides/telegram/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Talk to your agent from Telegram - Colorbox Guides">
-  <meta name="twitter:description" content="A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.">
+  <meta name="twitter:description" content="Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/telegram/#webpage", "url": "https://colorbox.dev/en/guides/telegram/", "name": "Talk to your agent from Telegram - Colorbox Guides", "description": "A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/telegram/#webpage", "url": "https://colorbox.dev/en/guides/telegram/", "name": "Talk to your agent from Telegram - Colorbox Guides", "description": "Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,160 +177,364 @@
         <a href="/en/guides/">Guides</a>
       </p>
       <h1>Talk to your agent from Telegram</h1>
-      <p class="blog-intro">A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.</p>
+      <p class="blog-intro">Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Setup</span>
         <span class="blog-reading">
-          6 min read
+          
+            about 10 min to finish
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="On this page">
-        <h2>On this page</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-channel-is">What the channel is</a></li>
-          
-            <li><a href="#the-three-steps">The three steps of the setup</a></li>
-          
-            <li><a href="#why-the-code">Why the code and not the chat number</a></li>
-          
-            <li><a href="#the-token">The token of the bot</a></li>
-          
-            <li><a href="#when-it-does-not-work">When it does not work</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="The steps">
+        
+          <h2>The steps</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Create your bot with BotFather</a></li>
+            
+              <li><a href="#guide-step-2">Open the setup of the chat</a></li>
+            
+              <li><a href="#guide-step-3">Paste the token</a></li>
+            
+              <li><a href="#guide-step-4">Open the chat and press Start</a></li>
+            
+              <li><a href="#guide-step-5">Write to your assistant from the phone</a></li>
+            
+              <li><a href="#guide-step-6">Let the agent report to you</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-channel-is" class="blog-section">
-        <h2>What the channel is</h2>
+
         
-        <p>The Live Mode server is a long-running process. When the window of the agent is closed, it has no way to reach you. The channel of Telegram is that way: the agent reports to you there, and you answer it from your phone.</p>
+        <section class="guide-outcome">
+          <h2>What you will do</h2>
+          <p>Your assistant answers in a chat of Telegram, on your phone, and the agent reports to you there when the window is closed.</p>
+        </section>
         
-        <p>The desktop is the first channel. While a desktop is connected, the agent reports there. When the desktop is gone, the agent switches to Telegram. And a message that arrived on Telegram is always answered on Telegram, even when a desktop is connected: you asked from your phone, you are answered on your phone.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Before you start</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Telegram on your phone</strong>
+              <span>The application of Telegram, on the phone you answer from. It is free, and the account of the phone is the one of the chat.</span>
+            </li>
+            
+            <li>
+              <strong>The window of the agent</strong>
+              <span>The setup is made in the window of the agent, and the token of the bot stays on your own machine: nothing is sent to us.</span>
+            </li>
+            
+            <li>
+              <strong>The agent running</strong>
+              <span>The server of Live Mode is a long-running process. The channel of Telegram belongs to it: start it before the setup, or the answers never come back.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-three-steps" class="blog-section">
-        <h2>The three steps of the setup</h2>
-        
-        <p>The setup is started from the button of the chat panel - the one that carries the name of the Telegram chat that drives the session. The window of the agent and the panel of the browser show the same steps with the same words.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Step one: create your bot and paste its token. Open @BotFather, send it /newbot, give it a display name and a username that ends with bot, and paste the token it answers with.</li>
           
-          <li>Step two: open the chat and press Start. The window shows a code to scan with Telegram, or a button that opens the chat directly.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Step 1 of 6
+            </p>
+            <h3 class="guide-step-title">Create your bot with BotFather</h3>
+            
+            <p>Open @BotFather in Telegram and send it /newbot. Give it a display name - My Assistant, for example - and a username that ends with bot. BotFather answers with the token of the bot: a long line of characters.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              BotFather answers with the token of your new bot. It is the only time you see it.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The username is already taken: choose another one, or open the bot you made before and take its token again.
+            </p>
+            
+          </article>
           
-          <li>Step three: you are connected. Your assistant is one of your Telegram chats, and the window says which one.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Step 2 of 6
+            </p>
+            <h3 class="guide-step-title">Open the setup of the chat</h3>
+            
+            <p>In the window of the agent, open the chat panel and press the button of the Telegram chat - the one that carries the name of the chat that drives the session.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-setup.png" alt="The first step of the wizard: the token of the bot, pasted in the panel of the setup." loading="lazy">
+              
+              <figcaption>The first step of the wizard: the token of the bot, pasted in the panel of the setup.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The setup opens with its first step: the token of the bot, and the three steps of the wizard.
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-setup.png" alt="The first step of the wizard: the token of the bot, pasted in the panel of the setup." loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Step 3 of 6
+            </p>
+            <h3 class="guide-step-title">Paste the token</h3>
+            
+            <p>Paste the token that BotFather gave you in the field of the token of the setup, and press Continue.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The setup asks for the next thing: the code that binds your chat to this assistant.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The token is refused: it was copied with a space in it, or it belongs to another bot. Copy the whole line again.
+            </p>
+            
+          </article>
           
-          <figcaption>The first step of the wizard: the token of the bot, pasted in the panel of the setup.</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Step 4 of 6
+            </p>
+            <h3 class="guide-step-title">Open the chat and press Start</h3>
+            
+            <p>Scan the code with Telegram, or press the button that opens the chat. Then press Start in the chat with your bot: that is what links your chat to this assistant.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-qr.png" alt="The second step of the wizard: the code that binds your chat to this assistant." loading="lazy">
+              
+              <figcaption>The second step of the wizard: the code that binds your chat to this assistant.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The chat with your bot opens, and the setup passes to its last step: you are connected.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The code is a deep link with a secret in it: you never type a chat number, and you never type a code that could be read by somebody else.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="why-the-code" class="blog-section">
-        <h2>Why the code and not the chat number</h2>
-        
-        <p>The code holds a deep link to the bot with a nonce in it. Scanning it opens the chat with the bot and sends the nonce, so the server learns which chat is yours. You never type a chat number, and you never type a code that could be read by somebody else.</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-qr.png" alt="The second step of the wizard: the code that binds your chat to this assistant." loading="lazy">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Step 5 of 6
+            </p>
+            <h3 class="guide-step-title">Write to your assistant from the phone</h3>
+            
+            <p>Write a small message in the chat of Telegram and send it. Your message reaches the agent of your machine, and its answer comes back in the same chat.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The answer appears in the chat of Telegram, on your phone.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              Nothing comes back: the server of Live Mode is not running. The channel belongs to the server, not to the window alone.
+            </p>
+            
+          </article>
           
-          <figcaption>The second step of the wizard: the code that binds your chat to this assistant.</figcaption>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Step 6 of 6
+            </p>
+            <h3 class="guide-step-title">Let the agent report to you</h3>
+            
+            <p>Close the window of the agent, or leave it as it is, and let the agent work. While a desktop is connected the agent reports there; when the desktop is gone, the agent switches to Telegram.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The message of the agent arrives in the chat of Telegram, on your phone.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              A message that arrived on Telegram is always answered on Telegram, even when a desktop is connected: you asked from your phone, you are answered on your phone.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>The token of the bot</h2>
-        
-        <p>The token of the bot is a secret: it is never logged and never sent back to the client. It stays on the machine, and it only lets the application talk to your own bot.</p>
-        
-        <p>Telegram allows only one reader of the messages of a bot. A second reader of the same token ends in a conflict and breaks both sides. The application writes down who holds the token, and a heartbeat says when the holder is gone.</p>
-        
-        
-        <ul role="list">
           
-          <li>The token stays on this machine: nothing is sent to us.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>You are done</h2>
           
-          <li>Only one reader per token: do not run two instances with the same bot.</li>
+          <p>Your agent answers you on your phone and reports to you there when the window is closed. The next things worth doing are the agent in a browser and the calendar of the tasks.</p>
           
-          <li>A message is cut at 4096 characters, and a file is read up to 20 megabytes.</li>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>When it does not work</h2>
-        
-        
-        <ul role="list">
+          <p class="guide-done-next">Where to go next</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/en/guides/web-mode/">Run the agent in a browser and reach it from anywhere</a>
+              <span class="guide-related-summary">Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.</span>
+            </li>
+            
+            <li>
+              <a href="/en/guides/ai-provider/">Give the agent the model of your choice</a>
+              <span class="guide-related-summary">Open the settings of the agents, pick the service and the model of a role, paste your key, and see the agent answer with it.</span>
+            </li>
+            
+          </ul>
           
-          <li>The token is refused: it was copied with a space in it, or it belongs to another bot. Copy the whole line again.</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Going further</h2>
           
-          <li>The machine cannot reach the API of Telegram: the network of this computer cannot get there. The token is most probably right.</li>
+          <section id="what-the-channel-is" class="blog-section">
+            <h3>What the channel is</h3>
+            
+
+
+<p>The Live Mode server is a long-running process. When the window of the agent is closed, it has no way to reach you. The channel of Telegram is that way: the agent reports to you there, and you answer it from your phone.</p>
+
+<p>The desktop is the first channel. While a desktop is connected, the agent reports there. When the desktop is gone, the agent switches to Telegram. And a message that arrived on Telegram is always answered on Telegram, even when a desktop is connected: you asked from your phone, you are answered on your phone.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>The chat is connected but the agent does not answer: the server of Live Mode is not running. The channel belongs to the server, not to the window alone.</li>
+          <section id="the-three-steps" class="blog-section">
+            <h3>The three steps of the setup</h3>
+            
+
+
+<p>The setup is started from the button of the chat panel - the one that carries the name of the Telegram chat that drives the session. The window of the agent and the panel of the browser show the same steps with the same words.</p>
+
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="why-the-code" class="blog-section">
+            <h3>Why the code and not the chat number</h3>
+            
+
+
+<p>The code holds a deep link to the bot with a nonce in it. Scanning it opens the chat with the bot and sends the nonce, so the server learns which chat is yours. You never type a chat number, and you never type a code that could be read by somebody else.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>The token of the bot</h3>
+            
+
+
+<p>The token of the bot is a secret: it is never logged and never sent back to the client. It stays on the machine, and it only lets the application talk to your own bot.</p>
+
+<p>Telegram allows only one reader of the messages of a bot. A second reader of the same token ends in a conflict and breaks both sides. The application writes down who holds the token, and a heartbeat says when the holder is gone.</p>
+
+
+<ul role="list">
+  
+  <li>The token stays on this machine: nothing is sent to us.</li>
+  
+  <li>Only one reader per token: do not run two instances with the same bot.</li>
+  
+  <li>A message is cut at 4096 characters, and a file is read up to 20 megabytes.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>When it does not work</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>The token is refused: it was copied with a space in it, or it belongs to another bot. Copy the whole line again.</li>
+  
+  <li>The machine cannot reach the API of Telegram: the network of this computer cannot get there. The token is most probably right.</li>
+  
+  <li>The chat is connected but the agent does not answer: the server of Live Mode is not running. The channel belongs to the server, not to the window alone.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>The other guides of the same subject</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/en/guides/web-mode/">The agent in a browser: the web mode</a>
-          <span class="guide-related-summary">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</span>
-        </li>
-        
-        <li>
-          <a href="/en/guides/ai-provider/">Choose the model: the settings of the agents</a>
-          <span class="guide-related-summary">Every role of the agent - the developer, the tester, the planner - points at the service of your choice. The settings of the window and the panel of the browser write the same place, so a role ends up at the same endpoint whichever door you used.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

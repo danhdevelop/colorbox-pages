@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>选择模型：智能体的设置 - Colorbox 指南</title>
-  <meta name="description" content="智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。">
+  <title>给智能体换上你选择的模型 - Colorbox 指南</title>
+  <meta name="description" content="打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="选择模型：智能体的设置 - Colorbox 指南">
-  <meta property="og:description" content="智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。">
+  <meta property="og:title" content="给智能体换上你选择的模型 - Colorbox 指南">
+  <meta property="og:description" content="打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/ai-provider/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="选择模型：智能体的设置 - Colorbox 指南">
-  <meta name="twitter:description" content="智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。">
+  <meta name="twitter:title" content="给智能体换上你选择的模型 - Colorbox 指南">
+  <meta name="twitter:description" content="打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/ai-provider/#webpage", "url": "https://colorbox.dev/zh-hans/guides/ai-provider/", "name": "选择模型：智能体的设置 - Colorbox 指南", "description": "智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/ai-provider/#webpage", "url": "https://colorbox.dev/zh-hans/guides/ai-provider/", "name": "给智能体换上你选择的模型 - Colorbox 指南", "description": "打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,204 +176,448 @@
       <p class="blog-kicker">
         <a href="/zh-hans/guides/">指南</a>
       </p>
-      <h1>选择模型：智能体的设置</h1>
-      <p class="blog-intro">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</p>
+      <h1>给智能体换上你选择的模型</h1>
+      <p class="blog-intro">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">设置</span>
         <span class="blog-reading">
-          阅读需 8 分钟
+          
+            大约 12 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#where-the-choice-lives">这个选择存在哪里</a></li>
-          
-            <li><a href="#in-the-window">在智能体的窗口里</a></li>
-          
-            <li><a href="#in-the-browser">在浏览器里</a></li>
-          
-            <li><a href="#the-key">服务的密钥</a></li>
-          
-            <li><a href="#what-it-costs">该服务免费提供什么</a></li>
-          
-            <li><a href="#the-roles">角色和它们的 endpoint</a></li>
-          
-            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">打开智能体的设置</a></li>
+            
+              <li><a href="#guide-step-2">选择你想改动的角色</a></li>
+            
+              <li><a href="#guide-step-3">选择服务和它的地址</a></li>
+            
+              <li><a href="#guide-step-4">粘贴你的密钥</a></li>
+            
+              <li><a href="#guide-step-5">选择模型</a></li>
+            
+              <li><a href="#guide-step-6">保存设置，并说清它给谁用</a></li>
+            
+              <li><a href="#guide-step-7">用它发出你的第一个请求</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="where-the-choice-lives" class="blog-section">
-        <h2>这个选择存在哪里</h2>
+
         
-        <p>角色的 endpoint 和角色的密钥会在四层里依次查找。环境变量层保存部署固定下来的内容；配置文件层保存项目声明的内容；代码常量层保存没人专门选择的内容；而最上面一层，是坐在屏幕前这个人的选择。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>智能体的某个角色指向你选择的服务和模型，用着你自己的密钥，无论在窗口里还是在浏览器里。</p>
+        </section>
         
-        <p>您的选择是最上面那一层：窗口设置和浏览器面板写的就是它。它保存在本人机器上的覆盖配置文件里，在项目之外。它的任何东西都不会跟着代码走。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>已安装 Colorbox</strong>
+              <span>你下载的应用，或者你机器上的项目源码。不用注册账号，也不用付费。</span>
+            </li>
+            
+            <li>
+              <strong>某个服务上的账号</strong>
+              <span>你所选服务上的账号，以及它的密钥。密钥指南说明了每个服务把密钥藏在哪里。</span>
+            </li>
+            
+            <li>
+              <strong>一个会回答的模型</strong>
+              <span>应用自带的模型开箱即用。想用你自己的服务，请看模型的指南。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>环境变量层：部署为所有人固定的 endpoint 和凭据。</li>
           
-          <li>配置文件层：项目为自己的角色声明的内容。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">打开智能体的设置</h3>
+            
+            <p>在智能体窗口里，选择 File 菜单，然后 Settings。Agents &amp; AI Provider 标签页里是各个角色和它们各自的服务。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              服务提供者的面板打开了：上面是角色列表，下面是服务、模型和密钥。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              当智能体缺少接入地址、密钥或模型时，窗口会自己打开这个面板：表单会自己出现在你面前。
+            </p>
+            
+          </article>
           
-          <li>您的选择：由设置写入的、本机覆盖配置文件。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">选择你想改动的角色</h3>
+            
+            <p>角色在面板的顶部：developer、tester、planner、assistant 和 full-stack。选那个要改动的角色。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              角色的名字写在面板顶部，下面的字段显示这个角色现在在用什么。
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="in-the-window" class="blog-section">
-        <h2>在智能体的窗口里</h2>
-        
-        <p>窗口的设置在 menu File 下的 Settings 里打开。智能体标签页保存着智能体的角色，角色的服务商同样属于那里：角色本来就在那里配置。</p>
-        
-        <p>这个面板是刻意做得紧凑的。服务只占一行——列表会连地址和协议一起带出来。当服务不属于目录时，才显示地址输入框。模型是可以点击的标签。密钥有自己独立的输入框。</p>
-        
-        <p>面板会向 endpoint 询问它提供哪些模型，这样您在选择之前就能看到可选项。这个请求要走网络，所以它在线程里运行，窗口不会卡住。</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-settings.png" alt="窗口设置中的「Agents and AI Provider」标签页：角色、服务、模型和密钥。" loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">选择服务和它的地址</h3>
+            
+            <p>服务只有一行，列表会连同地址和协议一起带来。选你想要的服务：如果模型跑在你自己机器上，就选 Ollama。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-settings.png" alt="窗口设置中的「Agents and AI Provider」标签页：角色、服务、模型和密钥。" loading="lazy">
+              
+              <figcaption>窗口设置中的「Agents and AI Provider」标签页：角色、服务、模型和密钥。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              服务那一行显示接入地址，面板会向接入地址询问它提供哪些模型。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              接入地址不回答时，模型列表一直是空的：检查地址，也确认服务是不是你要的那个。
+            </p>
+            
+          </article>
           
-          <figcaption>窗口设置中的「Agents and AI Provider」标签页：角色、服务、模型和密钥。</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">粘贴你的密钥</h3>
+            
+            <p>把密钥粘贴到密钥字段里。字段下方的链接打开该服务的指南：它一步一步说明密钥在哪里生成。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              密钥字段里放着你的密钥，服务指南的链接就在它下面。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              密钥属于你账号所在的地区，也属于生成它的那个项目。一个地区的密钥在另一个地区不能用。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="in-the-browser" class="blog-section">
-        <h2>在浏览器里</h2>
-        
-        <p>浏览器的客户端在智能体标签页里有同样的面板。它通过同一个模块写同一层，所以两个门永远不会走偏：无论您从哪个门进来，同一个角色都落在同一个 endpoint 上。</p>
-        
-        <p>文案归浏览器管：面板返回数据和文本的 key，页面就能用读者熟悉的语言显示它们。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-key" class="blog-section">
-        <h2>服务的密钥</h2>
-        
-        <p>没用过 AI 服务的人不知道密钥从哪里来。服务商面板里的密钥指南链接会针对眼前这个服务一步步说明，并给出获取密钥的页面。</p>
-        
-        <p>模型的密钥不是保险库里的密文：它是您手动输入的一个值，留在您机器的覆盖配置文件里。应用的密钥保险库是另一回事：它保存 Telegram 的 token 以及智能体要用的各个服务的 token，而智能体从不读取它们的值。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">选择模型</h3>
+            
+            <p>接入地址的模型是一排标签：点你想要的。面板向接入地址要这份清单，所以你在选择之前就看得见能选什么。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              你点的那个标签被标出来，模型的名字写进模型字段。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              服务对模型回了一个错误：接入地址不提供它。换一个标签。
+            </p>
+            
+          </article>
           
-          <li>模型的密钥：在智能体面板里输入，保存在覆盖配置文件里。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">保存设置，并说清它给谁用</h3>
+            
+            <p>按 Save。面板顶部的方框说明这份设置给谁用：勾上 Apply this setup to every agent，服务、模型和密钥就一次写给所有人。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-every-agent.png" alt="服务面板最上面的方框：它说明当前这套配置是给谁的。" loading="lazy">
+              
+              <figcaption>服务面板最上面的方框：它说明当前这套配置是给谁的。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              面板关上了，设置写进了你自己机器上的覆盖文件，在项目之外。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              第一次保存后方框自己取消勾选：下一次改动只属于正在看的那个角色。要让改动传遍所有人时，再勾一次。
+            </p>
+            
+          </article>
           
-          <li>应用的密钥：在 menu Tools 下的 Secret keys 里输入，保存在加密的存储里。</li>
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              第 7 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">用它发出你的第一个请求</h3>
+            
+            <p>回到聊天，写一件小事。那个角色的智能体会调用你选的服务。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              回答回来了，智能体调用过的工具写在它上面。另一扇门——窗口或浏览器——显示的是同一个选择。
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="what-it-costs" class="blog-section">
-        <h2>该服务免费提供什么</h2>
-        
-        <p>您选择的服务决定了密钥要花多少钱。有的提供持续可用的免费套餐。有的在创建账号时赠送一次额度。有的要先绑定支付方式，才会给出密钥。</p>
-        
-        <p>这里没有写具体的金额，这是有意的：金额会变，而且大多数服务并不公布。站点上的取密钥指南会针对当前所选的服务说明同样的事情，所以您可以在注册之前先读一读。</p>
-        
-        
-        <ul role="list">
           
-          <li>Gemini（Google）、Groq 和 Mistral 有免费套餐：密钥不花钱。免费额度很小（每分钟几个请求），但足够试用 agent。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-          <li>Claude、MiniMax、Qwen 和 StepFun 在创建账号时赠送免费额度。额度只用一次，用完之后需要充值。免费额度通常需要手机或邮箱验证，并且属于账号所在地区。</li>
+          <p>那个角色调用你选择的模型，用着你自己的密钥。接下来值得做的事是另一个服务的密钥，以及浏览器里的智能体。</p>
           
-          <li>DeepSeek 会给新账号赠送一批 token，但赠送多少并不承诺：请先查看该服务的页面，再决定是否依赖它。</li>
           
-          <li>ChatGPT（OpenAI）和 Kimi（Moonshot）没有免费套餐：密钥需要绑定支付方式。</li>
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/gui-mode/">在自己的电脑上打开智能体，发出第一个请求</a>
+              <span class="guide-related-summary">在你的电脑上打开智能体，问它你要做的第一件事，并熟悉这个窗口：左边是聊天，上面是菜单，右边是面板。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/web-mode/">在浏览器里运行智能体，从任何地方连上它</a>
+              <span class="guide-related-summary">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</span>
+            </li>
+            
+          </ul>
           
-          <li>Ollama 在您自己的机器上运行：不花钱，归您所有，也完全不需要密钥。</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>想了解更多</h2>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-roles" class="blog-section">
-        <h2>角色和它们的 endpoint</h2>
-        
-        <p>智能体按角色工作：开发者、测试者、规划者、助手以及全栈那个。每个角色都能指向自己的服务和自己的模型，于是便宜的模型负责写答案，强大的模型负责写代码。</p>
-        
-        <p>没有自己选择的角色会依次沿层查找：先环境变量，再配置文件，最后代码常量。给出值的层名会被记下来，所以您始终知道角色的 endpoint 来自哪里。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>不工作的时候</h2>
-        
-        
-        <ul role="list">
+          <section id="where-the-choice-lives" class="blog-section">
+            <h3>这个选择存在哪里</h3>
+            
+
+
+<p>角色的 endpoint 和角色的密钥会在四层里依次查找。环境变量层保存部署固定下来的内容；配置文件层保存项目声明的内容；代码常量层保存没人专门选择的内容；而最上面一层，是坐在屏幕前这个人的选择。</p>
+
+<p>您的选择是最上面那一层：窗口设置和浏览器面板写的就是它。它保存在本人机器上的覆盖配置文件里，在项目之外。它的任何东西都不会跟着代码走。</p>
+
+
+<ul role="list">
+  
+  <li>环境变量层：部署为所有人固定的 endpoint 和凭据。</li>
+  
+  <li>配置文件层：项目为自己的角色声明的内容。</li>
+  
+  <li>您的选择：由设置写入的、本机覆盖配置文件。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>模型列表一直是空的：endpoint 没有回应请求，或者密钥不对。请检查地址和密钥。</li>
+          <section id="in-the-window" class="blog-section">
+            <h3>在智能体的窗口里</h3>
+            
+
+
+<p>窗口的设置在 menu File 下的 Settings 里打开。智能体标签页保存着智能体的角色，角色的服务商同样属于那里：角色本来就在那里配置。</p>
+
+<p>这个面板是刻意做得紧凑的。服务只占一行——列表会连地址和协议一起带出来。当服务不属于目录时，才显示地址输入框。模型是可以点击的标签。密钥有自己独立的输入框。</p>
+
+<p>面板会向 endpoint 询问它提供哪些模型，这样您在选择之前就能看到可选项。这个请求要走网络，所以它在线程里运行，窗口不会卡住。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>该角色返回了服务端错误：这个 endpoint 不提供该模型。请在模型标签里换一个模型。</li>
+          <section id="in-the-browser" class="blog-section">
+            <h3>在浏览器里</h3>
+            
+
+
+<p>浏览器的客户端在智能体标签页里有同样的面板。它通过同一个模块写同一层，所以两个门永远不会走偏：无论您从哪个门进来，同一个角色都落在同一个 endpoint 上。</p>
+
+<p>文案归浏览器管：面板返回数据和文本的 key，页面就能用读者熟悉的语言显示它们。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>另一个门看不到这个改动：窗口和浏览器都会重新读取该文件，请关掉面板再打开。</li>
+          <section id="the-key" class="blog-section">
+            <h3>服务的密钥</h3>
+            
+
+
+<p>没用过 AI 服务的人不知道密钥从哪里来。服务商面板里的密钥指南链接会针对眼前这个服务一步步说明，并给出获取密钥的页面。</p>
+
+<p>模型的密钥不是保险库里的密文：它是您手动输入的一个值，留在您机器的覆盖配置文件里。应用的密钥保险库是另一回事：它保存 Telegram 的 token 以及智能体要用的各个服务的 token，而智能体从不读取它们的值。</p>
+
+
+<ul role="list">
+  
+  <li>模型的密钥：在智能体面板里输入，保存在覆盖配置文件里。</li>
+  
+  <li>应用的密钥：在 menu Tools 下的 Secret keys 里输入，保存在加密的存储里。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="what-it-costs" class="blog-section">
+            <h3>该服务免费提供什么</h3>
+            
+
+
+<p>您选择的服务决定了密钥要花多少钱。有的提供持续可用的免费套餐。有的在创建账号时赠送一次额度。有的要先绑定支付方式，才会给出密钥。</p>
+
+<p>这里没有写具体的金额，这是有意的：金额会变，而且大多数服务并不公布。站点上的取密钥指南会针对当前所选的服务说明同样的事情，所以您可以在注册之前先读一读。</p>
+
+
+<ul role="list">
+  
+  <li>Gemini（Google）、Groq 和 Mistral 有免费套餐：密钥不花钱。免费额度很小（每分钟几个请求），但足够试用 agent。</li>
+  
+  <li>Claude、MiniMax、Qwen 和 StepFun 在创建账号时赠送免费额度。额度只用一次，用完之后需要充值。免费额度通常需要手机或邮箱验证，并且属于账号所在地区。</li>
+  
+  <li>DeepSeek 会给新账号赠送一批 token，但赠送多少并不承诺：请先查看该服务的页面，再决定是否依赖它。</li>
+  
+  <li>ChatGPT（OpenAI）和 Kimi（Moonshot）没有免费套餐：密钥需要绑定支付方式。</li>
+  
+  <li>Ollama 在您自己的机器上运行：不花钱，归您所有，也完全不需要密钥。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-roles" class="blog-section">
+            <h3>角色和它们的 endpoint</h3>
+            
+
+
+<p>智能体按角色工作：开发者、测试者、规划者、助手以及全栈那个。每个角色都能指向自己的服务和自己的模型，于是便宜的模型负责写答案，强大的模型负责写代码。</p>
+
+<p>没有自己选择的角色会依次沿层查找：先环境变量，再配置文件，最后代码常量。给出值的层名会被记下来，所以您始终知道角色的 endpoint 来自哪里。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>不工作的时候</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>模型列表一直是空的：endpoint 没有回应请求，或者密钥不对。请检查地址和密钥。</li>
+  
+  <li>该角色返回了服务端错误：这个 endpoint 不提供该模型。请在模型标签里换一个模型。</li>
+  
+  <li>另一个门看不到这个改动：窗口和浏览器都会重新读取该文件，请关掉面板再打开。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
-          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
-          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Xuất bản bàn làm việc của Live Mode trên tên miền của bạn - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Bàn làm việc của Live Mode được xuất bản bằng một tunnel của Cloudflare. Một tunnel nhanh cho bạn một địa chỉ ngẫu nhiên, và địa chỉ đó chết cùng tunnel. Hướng dẫn này cho bạn biết cách đưa cho bàn làm việc một địa chỉ của riêng mình - một địa chỉ sống sót qua việc khởi động lại máy.">
+  <meta name="description" content="Công khai desktop của Live Mode trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Xuất bản bàn làm việc của Live Mode trên tên miền của bạn - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Bàn làm việc của Live Mode được xuất bản bằng một tunnel của Cloudflare. Một tunnel nhanh cho bạn một địa chỉ ngẫu nhiên, và địa chỉ đó chết cùng tunnel. Hướng dẫn này cho bạn biết cách đưa cho bàn làm việc một địa chỉ của riêng mình - một địa chỉ sống sót qua việc khởi động lại máy.">
+  <meta property="og:description" content="Công khai desktop của Live Mode trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Xuất bản bàn làm việc của Live Mode trên tên miền của bạn - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Bàn làm việc của Live Mode được xuất bản bằng một tunnel của Cloudflare. Một tunnel nhanh cho bạn một địa chỉ ngẫu nhiên, và địa chỉ đó chết cùng tunnel. Hướng dẫn này cho bạn biết cách đưa cho bàn làm việc một địa chỉ của riêng mình - một địa chỉ sống sót qua việc khởi động lại máy.">
+  <meta name="twitter:description" content="Công khai desktop của Live Mode trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/", "name": "Xuất bản bàn làm việc của Live Mode trên tên miền của bạn - Hướng dẫn Colorbox", "description": "Bàn làm việc của Live Mode được xuất bản bằng một tunnel của Cloudflare. Một tunnel nhanh cho bạn một địa chỉ ngẫu nhiên, và địa chỉ đó chết cùng tunnel. Hướng dẫn này cho bạn biết cách đưa cho bàn làm việc một địa chỉ của riêng mình - một địa chỉ sống sót qua việc khởi động lại máy.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/", "name": "Xuất bản bàn làm việc của Live Mode trên tên miền của bạn - Hướng dẫn Colorbox", "description": "Công khai desktop của Live Mode trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,219 +177,467 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Xuất bản bàn làm việc của Live Mode trên tên miền của bạn</h1>
-      <p class="blog-intro">Bàn làm việc của Live Mode được xuất bản bằng một tunnel của Cloudflare. Một tunnel nhanh cho bạn một địa chỉ ngẫu nhiên, và địa chỉ đó chết cùng tunnel. Hướng dẫn này cho bạn biết cách đưa cho bàn làm việc một địa chỉ của riêng mình - một địa chỉ sống sót qua việc khởi động lại máy.</p>
+      <p class="blog-intro">Công khai desktop của Live Mode trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          Đọc 8 phút
+          
+            khoảng 25 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#what-a-custom-domain-gives-you">Tên miền riêng cho bạn điều gì</a></li>
-          
-            <li><a href="#before-you-start">Trước khi bắt đầu</a></li>
-          
-            <li><a href="#the-two-ways">Hai cách tạo tunnel</a></li>
-          
-            <li><a href="#with-the-dashboard">Với bảng điều khiển của Cloudflare</a></li>
-          
-            <li><a href="#with-the-command-line">Với dòng lệnh</a></li>
-          
-            <li><a href="#fill-the-dialog">Điền vào hộp thoại Tunnel Settings</a></li>
-          
-            <li><a href="#publish-and-check">Xuất bản bàn làm việc và kiểm tra</a></li>
-          
-            <li><a href="#when-it-does-not-work">Khi không hoạt động</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Trỏ tên miền của bạn về Cloudflare</a></li>
+            
+              <li><a href="#guide-step-2">Tạo tunnel trên bảng điều khiển</a></li>
+            
+              <li><a href="#guide-step-3">Chép token của tunnel</a></li>
+            
+              <li><a href="#guide-step-4">Đưa địa chỉ cho tunnel</a></li>
+            
+              <li><a href="#guide-step-5">Điền vào hộp thoại Tunnel Settings</a></li>
+            
+              <li><a href="#guide-step-6">Công khai desktop với địa chỉ của bạn</a></li>
+            
+              <li><a href="#guide-step-7">Mở tên miền của bạn trong trình duyệt</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-a-custom-domain-gives-you" class="blog-section">
-        <h2>Tên miền riêng cho bạn điều gì</h2>
+
         
-        <p>Bàn làm việc của Live Mode được xuất bản trên internet bằng một tunnel của Cloudflare. Cách nhanh nhất là tunnel nhanh: nó cho bàn làm việc một địa chỉ như gì đó.trycloudflare.com, và không hỏi gì cả.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Desktop của Live Mode trả lời trên tên miền của chính bạn, và giữ nguyên địa chỉ đó khi máy khởi động lại.</p>
+        </section>
         
-        <p>Địa chỉ đó đủ để cho người khác xem bàn làm việc trong một buổi chiều. Nó có hai giới hạn. Nó đổi mỗi lần tunnel khởi động, vì mỗi lần đều là một tunnel mới. Và nó không nói gì về bạn là ai: địa chỉ thuộc về Cloudflare, không thuộc về bạn.</p>
+
         
-        <p>Một tunnel có tên với tên miền của chính bạn cho bàn làm việc một địa chỉ như ws.example.com. Địa chỉ đó là của bạn, nó giữ nguyên khi máy khởi động lại, và đó là địa chỉ bạn có thể lưu vào dấu trang hoặc gửi cho ai đó.</p>
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Một tên miền của chính bạn</strong>
+              <span>Tên bạn muốn dùng để tới desktop, đã mua ở đâu đó. Đó là tên miền mà các máy chủ tên của nó sẽ là của Cloudflare.</span>
+            </li>
+            
+            <li>
+              <strong>Một tài khoản Cloudflare</strong>
+              <span>Tài khoản miễn phí giữ tunnel và vùng của tên miền bạn. Bảng điều khiển của Cloudflare là nơi tunnel được tạo.</span>
+            </li>
+            
+            <li>
+              <strong>Desktop của Live Mode, đang chạy</strong>
+              <span>Máy chủ của desktop chạy trên máy sẽ mang tunnel. Nó được khởi động từ menu Web desktop của cửa sổ.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="before-you-start" class="blog-section">
-        <h2>Trước khi bắt đầu</h2>
-        
-        <p>Một tên miền riêng cần ba thứ. Một tên miền do bạn sở hữu, có các máy chủ tên của Cloudflare - nếu không, Cloudflare không thể trỏ địa chỉ cho bạn. Bàn làm việc của Live Mode, đang chạy trên máy sẽ mang tunnel. Và hộp thoại Tunnel Settings của ứng dụng, nơi địa chỉ và bí mật của tunnel được ghi lại.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Một tên miền có các máy chủ tên của Cloudflare. Vùng được hiện trên bảng điều khiển của Cloudflare, ngay dưới tên miền mà nó chứa.</li>
           
-          <li>Bàn làm việc của Live Mode, đang chạy trên máy sẽ xuất bản nó.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 7
+            </p>
+            <h3 class="guide-step-title">Trỏ tên miền của bạn về Cloudflare</h3>
+            
+            <p>Trên bảng điều khiển của Cloudflare, thêm tên miền của bạn như một site. Bảng điều khiển đưa cho bạn hai máy chủ tên. Hãy đến nơi bạn đã mua tên miền và thay các máy chủ tên của nó bằng hai máy chủ tên đó.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Vùng của tên miền bạn hiện trạng thái Active, và các máy chủ tên của nhà đăng ký là của Cloudflare.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Trạng thái Active có thể mất vài phút, và tới một ngày khi tên miền vừa được mua. Phần còn lại của hướng dẫn có thể chuẩn bị trong lúc bạn chờ.
+            </p>
+            
+          </article>
           
-          <li>Hộp thoại Tunnel Settings của ứng dụng, nằm trong bảng Live Mode.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 7
+            </p>
+            <h3 class="guide-step-title">Tạo tunnel trên bảng điều khiển</h3>
+            
+            <p>Trên bảng điều khiển của Cloudflare, mở Networks, rồi Tunnels, và tạo một tunnel. Đặt cho nó cái tên bạn muốn thấy về sau - tên chỉ là một nhãn, nhưng dễ nhận ra hơn.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trang của tunnel mở ra, và hiện một câu lệnh dài cài đặt công cụ của Cloudflare trên một máy và đưa token của tunnel.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Bạn không cần gõ câu lệnh đó ở đây: token ở cuối câu lệnh là thứ duy nhất bạn cần, và ứng dụng đã mang sẵn công cụ đó.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-two-ways" class="blog-section">
-        <h2>Hai cách tạo tunnel</h2>
-        
-        <p>Một tunnel có tên chạy bằng một bí mật: một token mà bảng điều khiển của Cloudflare đưa cho, hoặc tệp thông tin xác thực đi kèm với tunnel. Cả hai cách đều dẫn tới cùng một chỗ - cùng hộp thoại, cùng địa chỉ - và chỉ khác nhau ở chỗ tunnel được tạo ra.</p>
-        
-        <p>Cách qua bảng điều khiển ngắn hơn, và là cách nên chọn nếu bạn chưa từng tạo tunnel nào. Cách dòng lệnh là cách nên chọn nếu bạn đã chạy cloudflared trên các máy của mình, vì nó giữ mọi tunnel của tài khoản ở một chỗ.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-dashboard" class="blog-section">
-        <h2>Với bảng điều khiển của Cloudflare</h2>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 7
+            </p>
+            <h3 class="guide-step-title">Chép token của tunnel</h3>
+            
+            <p>Trên trang của tunnel, lấy đoạn văn bản dài ở cuối câu lệnh và chép lại. Đây là bí mật chạy tunnel. Token là một bí mật: nó ở lại máy của bạn và không bao giờ được viết vào mã của một dự án.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Token đã nằm trong bộ nhớ tạm. Hộp thoại của ứng dụng sẽ hỏi nó ở những bước sau.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Token bạn chép không phải token của tunnel: token trong câu lệnh kết thúc bằng một đoạn văn bản dài, sau từ --token.
+            </p>
+            
+          </article>
           
-          <li>Trên bảng điều khiển của Cloudflare, mở Networks &gt; Tunnels và tạo một tunnel. Đặt cho nó tên bạn muốn thấy trong hộp thoại - tên chỉ là nhãn, nhưng sau này dễ nhận ra hơn.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 7
+            </p>
+            <h3 class="guide-step-title">Đưa địa chỉ cho tunnel</h3>
+            
+            <p>Trên trang của tunnel, thêm một public hostname: hostname là địa chỉ bạn đã chọn - example.com hoặc ws.example.com - và service là địa chỉ cục bộ của desktop, http://localhost:8765. Cổng là cổng mà bảng Live Mode hiển thị.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Hostname được liệt kê trên trang của tunnel, cùng service mà nó trỏ tới.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Một service có cổng sai sẽ cho một trang trả lời bằng lỗi của service. Hãy lấy cổng từ bảng Live Mode.
+            </p>
+            
+          </article>
           
-          <li>Sau đó Cloudflare hỏi hệ điều hành của máy này và hiện ra một câu lệnh dài. Đoạn text dài ở cuối câu lệnh đó là token của tunnel. Hãy sao chép nó: đó là bí mật chạy tunnel, và hộp thoại sẽ hỏi nó.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 7
+            </p>
+            <h3 class="guide-step-title">Điền vào hộp thoại Tunnel Settings</h3>
+            
+            <p>Lấy menu Web desktop, rồi Tunnel, rồi Tunnel Settings. Chọn tunnel có tên ở ô nói desktop được công khai ra sao, viết địa chỉ của desktop, tên của tunnel, và dán token vào ô bí mật. Rồi lưu hộp thoại.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="Hộp thoại Tunnel Settings của cửa sổ, với tunnel có tên được chọn." loading="lazy">
+              
+              <figcaption>Hộp thoại Tunnel Settings của cửa sổ, với tunnel có tên được chọn.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Cửa sổ nói rằng tunnel của desktop đã được thiết lập. Thay đổi đó được dùng khi desktop được công khai lần sau.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Hộp thoại không chịu lưu khi không có bí mật: token của tunnel, hoặc tệp JSON của thông tin đăng nhập của nó. Một token được gõ vào được lưu trong một tệp chỉ bạn mới đọc được, và hộp thoại không bao giờ hiện lại nó.
+            </p>
+            
+          </article>
           
-          <li>Trên trang của tunnel, thêm một published application. Hostname là địa chỉ của bàn làm việc mà bạn đã chọn - example.com hoặc ws.example.com - và service là địa chỉ cục bộ của bàn làm việc, ví dụ http://localhost:8765. Port là port mà bảng Live Mode hiện ra.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 7
+            </p>
+            <h3 class="guide-step-title">Công khai desktop với địa chỉ của bạn</h3>
+            
+            <p>Lấy menu Web desktop, rồi Tunnel, rồi Publish Live Mode. Tunnel của tên miền bạn khởi động và công khai desktop trên địa chỉ của bạn.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Cửa sổ ghi địa chỉ của tên miền bạn vào thông tin kết nối. Địa chỉ đang chạy không đổi: địa chỉ mới được dùng khi desktop được công khai lần sau.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Tunnel không khởi động khi token sai hoặc hết hạn. Chép lại từ bảng điều khiển, hoặc chọn tệp thông tin đăng nhập thay thế.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-command-line" class="blog-section">
-        <h2>Với dòng lệnh</h2>
-        
-        <p>Trên máy đã có cloudflared, việc đăng nhập chỉ hỏi một lần. Nó đưa ra chứng chỉ cert.pem, nhờ đó dòng lệnh quản lý được các tunnel của tài khoản.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Bước 7 trên 7
+            </p>
+            <h3 class="guide-step-title">Mở tên miền của bạn trong trình duyệt</h3>
+            
+            <p>Mở địa chỉ của tên miền bạn trong một trình duyệt. Trang hỏi token trong thông tin kết nối, và desktop mở ra sau đó.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trang của agent mở ra trên địa chỉ của chính bạn: khung chat ở bên trái, các bảng ở bên phải, và các menu ở trên.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Địa chỉ bảo rằng không có gì đang lắng nghe: tuyến đường còn thiếu. Thêm public hostname trên bảng điều khiển, hoặc chạy lệnh route dns ở dòng lệnh.
+            </p>
+            
+          </article>
           
-          <li>Tệp thông tin xác thực được ghi vào thư mục .cloudflared trong home của bạn. Đó là tệp mà hộp thoại hỏi khi bạn chọn cách dùng thông tin xác thực.</li>
           
-          <li>Lệnh route dns là thứ trỏ tên miền của tài khoản bạn về tunnel. Địa chỉ mà nó nhận là cùng hostname mà bạn đưa cho hộp thoại.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
           
-        </ul>
+          <p>Desktop của Live Mode trả lời trên tên miền của chính bạn, và giữ nguyên địa chỉ đó khi máy khởi động lại. Việc đáng làm tiếp theo là tunnel không cần tên miền, vốn không đòi hỏi gì cả.</p>
+          
+          
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
+              <span class="guide-related-summary">Công khai desktop của Live Mode bằng một tunnel của Cloudflare, và tới nó từ bất cứ đâu: khởi động máy chủ, công khai desktop, lấy địa chỉ và token, rồi mở trang.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
-        
-        
-        <pre class="guide-commands"><code>cloudflared tunnel login
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
+          
+          <section id="what-a-custom-domain-gives-you" class="blog-section">
+            <h3>Tên miền riêng cho bạn điều gì</h3>
+            
+
+
+<p>Bàn làm việc của Live Mode được xuất bản trên internet bằng một tunnel của Cloudflare. Cách nhanh nhất là tunnel nhanh: nó cho bàn làm việc một địa chỉ như gì đó.trycloudflare.com, và không hỏi gì cả.</p>
+
+<p>Địa chỉ đó đủ để cho người khác xem bàn làm việc trong một buổi chiều. Nó có hai giới hạn. Nó đổi mỗi lần tunnel khởi động, vì mỗi lần đều là một tunnel mới. Và nó không nói gì về bạn là ai: địa chỉ thuộc về Cloudflare, không thuộc về bạn.</p>
+
+<p>Một tunnel có tên với tên miền của chính bạn cho bàn làm việc một địa chỉ như ws.example.com. Địa chỉ đó là của bạn, nó giữ nguyên khi máy khởi động lại, và đó là địa chỉ bạn có thể lưu vào dấu trang hoặc gửi cho ai đó.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="before-you-start" class="blog-section">
+            <h3>Trước khi bắt đầu</h3>
+            
+
+
+<p>Ba thứ cần có trước khi bắt đầu đã được viết ở trên, trong khối ghi trước khi bạn bắt đầu. Dưới đây là nơi mỗi thứ đến từ đâu.</p>
+
+
+<ul role="list">
+  
+  <li>Một tên miền có các máy chủ tên của Cloudflare. Vùng được hiện trên bảng điều khiển của Cloudflare, ngay dưới tên miền mà nó chứa.</li>
+  
+  <li>Bàn làm việc của Live Mode, đang chạy trên máy sẽ xuất bản nó.</li>
+  
+  <li>Hộp thoại Tunnel Settings của ứng dụng, nằm trong bảng Live Mode.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-two-ways" class="blog-section">
+            <h3>Hai cách tạo tunnel</h3>
+            
+
+
+<p>Một tunnel có tên chạy bằng một bí mật: một token mà bảng điều khiển của Cloudflare đưa cho, hoặc tệp thông tin xác thực đi kèm với tunnel. Cả hai cách đều dẫn tới cùng một chỗ - cùng hộp thoại, cùng địa chỉ - và chỉ khác nhau ở chỗ tunnel được tạo ra.</p>
+
+<p>Cách qua bảng điều khiển ngắn hơn, và là cách nên chọn nếu bạn chưa từng tạo tunnel nào. Cách dòng lệnh là cách nên chọn nếu bạn đã chạy cloudflared trên các máy của mình, vì nó giữ mọi tunnel của tài khoản ở một chỗ.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-dashboard" class="blog-section">
+            <h3>Với bảng điều khiển của Cloudflare</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Trên bảng điều khiển của Cloudflare, mở Networks &gt; Tunnels và tạo một tunnel. Đặt cho nó tên bạn muốn thấy trong hộp thoại - tên chỉ là nhãn, nhưng sau này dễ nhận ra hơn.</li>
+  
+  <li>Sau đó Cloudflare hỏi hệ điều hành của máy này và hiện ra một câu lệnh dài. Đoạn text dài ở cuối câu lệnh đó là token của tunnel. Hãy sao chép nó: đó là bí mật chạy tunnel, và hộp thoại sẽ hỏi nó.</li>
+  
+  <li>Trên trang của tunnel, thêm một published application. Hostname là địa chỉ của bàn làm việc mà bạn đã chọn - example.com hoặc ws.example.com - và service là địa chỉ cục bộ của bàn làm việc, ví dụ http://localhost:8765. Port là port mà bảng Live Mode hiện ra.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-command-line" class="blog-section">
+            <h3>Với dòng lệnh</h3>
+            
+
+
+<p>Trên máy đã có cloudflared, việc đăng nhập chỉ hỏi một lần. Nó đưa ra chứng chỉ cert.pem, nhờ đó dòng lệnh quản lý được các tunnel của tài khoản.</p>
+
+
+<ul role="list">
+  
+  <li>Tệp thông tin xác thực được ghi vào thư mục .cloudflared trong home của bạn. Đó là tệp mà hộp thoại hỏi khi bạn chọn cách dùng thông tin xác thực.</li>
+  
+  <li>Lệnh route dns là thứ trỏ tên miền của tài khoản bạn về tunnel. Địa chỉ mà nó nhận là cùng hostname mà bạn đưa cho hộp thoại.</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>cloudflared tunnel login
 cloudflared tunnel create ai-agent
 cloudflared tunnel route dns ai-agent ws.example.com
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="fill-the-dialog" class="blog-section">
-        <h2>Điền vào hộp thoại Tunnel Settings</h2>
-        
-        <p>Trong hộp thoại Tunnel Settings, chọn tên miền riêng và viết địa chỉ của bàn làm việc vào ô địa chỉ: example.com cho gốc của tên miền, hoặc ws.example.com cho một tên ở trước. Tên của tunnel là tên bạn đã đặt trên bảng điều khiển hoặc trong dòng lệnh.</p>
-        
-        <p>Sau đó đưa bí mật cho hộp thoại: token bạn đã sao chép, hoặc tệp thông tin xác thực. Token được gõ vào được lưu trong một tệp chỉ bạn đọc được, và hộp thoại không bao giờ hiện nó lại nữa.</p>
-        
-        
-        <ul role="list">
+
+
+
+          </section>
           
-          <li>Địa chỉ của bàn làm việc: example.com cho gốc của tên miền, hoặc ws.example.com cho một tên ở trước.</li>
+          <section id="fill-the-dialog" class="blog-section">
+            <h3>Điền vào hộp thoại Tunnel Settings</h3>
+            
+
+
+<p>Trong hộp thoại Tunnel Settings, chọn tên miền riêng và viết địa chỉ của bàn làm việc vào ô địa chỉ: example.com cho gốc của tên miền, hoặc ws.example.com cho một tên ở trước. Tên của tunnel là tên bạn đã đặt trên bảng điều khiển hoặc trong dòng lệnh.</p>
+
+<p>Sau đó đưa bí mật cho hộp thoại: token bạn đã sao chép, hoặc tệp thông tin xác thực. Token được gõ vào được lưu trong một tệp chỉ bạn đọc được, và hộp thoại không bao giờ hiện nó lại nữa.</p>
+
+
+<ul role="list">
+  
+  <li>Địa chỉ của bàn làm việc: example.com cho gốc của tên miền, hoặc ws.example.com cho một tên ở trước.</li>
+  
+  <li>Tên của tunnel: ai-agent, ví dụ.</li>
+  
+  <li>Token, hoặc tệp thông tin xác thực của tunnel.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>Tên của tunnel: ai-agent, ví dụ.</li>
+          <section id="publish-and-check" class="blog-section">
+            <h3>Xuất bản bàn làm việc và kiểm tra</h3>
+            
+
+
+<p>Lưu hộp thoại và xuất bản lại bàn làm việc. Địa chỉ đang chạy không đổi: một tunnel đang chạy giữ địa chỉ mà nó được nhận. Địa chỉ mới được dùng lần sau khi bàn làm việc được xuất bản.</p>
+
+<p>Sau đó mở địa chỉ của tên miền trong một trình duyệt. Nếu bàn làm việc trả lời ở đó, tunnel đã đúng. Nếu địa chỉ báo không có gì lắng nghe, thì thiếu route: published application trên bảng điều khiển, hoặc lệnh route dns.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Token, hoặc tệp thông tin xác thực của tunnel.</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Khi không hoạt động</h3>
+            
+
+
+<p>Phần lớn lúc, địa chỉ không trả lời vì một trong ba thứ còn thiếu. Route chưa có trên bảng điều khiển, nên không có gì trỏ về tunnel. Bí mật sai, nên tunnel không bao giờ khởi động. Hoặc port của service không phải port mà bàn làm việc lắng nghe.</p>
+
+
+<ul role="list">
+  
+  <li>Địa chỉ vẫn trống: thiếu route. Thêm published application trên bảng điều khiển, hoặc chạy lại lệnh route dns.</li>
+  
+  <li>Tunnel không khởi động: token sai hoặc đã hết hạn. Sao chép lại từ bảng điều khiển, hoặc chọn tệp thông tin xác thực thay thế.</li>
+  
+  <li>Trang trả lời bằng lỗi của service: port không phải port của bàn làm việc. Lấy port từ bảng Live Mode.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="Hộp thoại Tunnel Settings của cửa sổ, với tên miền riêng đã được chọn." loading="lazy">
-          
-          <figcaption>Hộp thoại Tunnel Settings của cửa sổ, với tên miền riêng đã được chọn.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="publish-and-check" class="blog-section">
-        <h2>Xuất bản bàn làm việc và kiểm tra</h2>
-        
-        <p>Lưu hộp thoại và xuất bản lại bàn làm việc. Địa chỉ đang chạy không đổi: một tunnel đang chạy giữ địa chỉ mà nó được nhận. Địa chỉ mới được dùng lần sau khi bàn làm việc được xuất bản.</p>
-        
-        <p>Sau đó mở địa chỉ của tên miền trong một trình duyệt. Nếu bàn làm việc trả lời ở đó, tunnel đã đúng. Nếu địa chỉ báo không có gì lắng nghe, thì thiếu route: published application trên bảng điều khiển, hoặc lệnh route dns.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Khi không hoạt động</h2>
-        
-        <p>Phần lớn lúc, địa chỉ không trả lời vì một trong ba thứ còn thiếu. Route chưa có trên bảng điều khiển, nên không có gì trỏ về tunnel. Bí mật sai, nên tunnel không bao giờ khởi động. Hoặc port của service không phải port mà bàn làm việc lắng nghe.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Địa chỉ vẫn trống: thiếu route. Thêm published application trên bảng điều khiển, hoặc chạy lại lệnh route dns.</li>
-          
-          <li>Tunnel không khởi động: token sai hoặc đã hết hạn. Sao chép lại từ bảng điều khiển, hoặc chọn tệp thông tin xác thực thay thế.</li>
-          
-          <li>Trang trả lời bằng lỗi của service: port không phải port của bàn làm việc. Lấy port từ bảng Live Mode.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
-          <span class="guide-related-summary">Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

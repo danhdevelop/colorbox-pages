@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>モデルを選ぶ：エージェントの設定 - Colorbox ガイド</title>
-  <meta name="description" content="エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。">
+  <title>エージェントに欲しいモデルを与える - Colorbox ガイド</title>
+  <meta name="description" content="エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="モデルを選ぶ：エージェントの設定 - Colorbox ガイド">
-  <meta property="og:description" content="エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。">
+  <meta property="og:title" content="エージェントに欲しいモデルを与える - Colorbox ガイド">
+  <meta property="og:description" content="エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/ai-provider/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="モデルを選ぶ：エージェントの設定 - Colorbox ガイド">
-  <meta name="twitter:description" content="エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。">
+  <meta name="twitter:title" content="エージェントに欲しいモデルを与える - Colorbox ガイド">
+  <meta name="twitter:description" content="エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/ai-provider/#webpage", "url": "https://colorbox.dev/ja/guides/ai-provider/", "name": "モデルを選ぶ：エージェントの設定 - Colorbox ガイド", "description": "エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/ai-provider/#webpage", "url": "https://colorbox.dev/ja/guides/ai-provider/", "name": "エージェントに欲しいモデルを与える - Colorbox ガイド", "description": "エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,204 +176,448 @@
       <p class="blog-kicker">
         <a href="/ja/guides/">ガイド</a>
       </p>
-      <h1>モデルを選ぶ：エージェントの設定</h1>
-      <p class="blog-intro">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</p>
+      <h1>エージェントに欲しいモデルを与える</h1>
+      <p class="blog-intro">エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">セットアップ</span>
         <span class="blog-reading">
-          8分で読めます
+          
+            およそ 12 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#where-the-choice-lives">選択が保存される場所</a></li>
-          
-            <li><a href="#in-the-window">エージェントのウィンドウで</a></li>
-          
-            <li><a href="#in-the-browser">ブラウザで</a></li>
-          
-            <li><a href="#the-key">サービスのキー</a></li>
-          
-            <li><a href="#what-it-costs">このサービスが無料で用意するもの</a></li>
-          
-            <li><a href="#the-roles">ロールとそのエンドポイント</a></li>
-          
-            <li><a href="#when-it-does-not-work">うまく動かないとき</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">エージェントの設定を開く</a></li>
+            
+              <li><a href="#guide-step-2">変えたいロールを選ぶ</a></li>
+            
+              <li><a href="#guide-step-3">サービスとそのアドレスを選ぶ</a></li>
+            
+              <li><a href="#guide-step-4">キーを貼り付ける</a></li>
+            
+              <li><a href="#guide-step-5">モデルを選ぶ</a></li>
+            
+              <li><a href="#guide-step-6">設定を保存して誰のためのものかを書く</a></li>
+            
+              <li><a href="#guide-step-7">それを使って最初の依頼をする</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="where-the-choice-lives" class="blog-section">
-        <h2>選択が保存される場所</h2>
+
         
-        <p>ロールのエンドポイントとキーは、4つの層から探されます。環境変数はデプロイメントが決めたものを持ち、設定ドキュメントはプロジェクトが宣言したものを持ち、コードの定数は誰も選ばなかったものを持ちます。その上に、画面の前にいる人の選択が乗っています。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>エージェントのロールは、選んだサービスとモデル、あなたのキーを指しています。ウィンドウでもブラウザーでも同じです。</p>
+        </section>
         
-        <p>あなたの選択は一番上の層です。ウィンドウの設定とブラウザのパネルが書き込む場所です。プロジェクトではなく、あなたのマシンにあるオーバーライドのファイルに存在します。コードと一緒に旅するものは何もありません。</p>
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Colorbox、インストール済み</strong>
+              <span>ダウンロードしたアプリケーションか、自分のマシンにあるプロジェクトのソースです。アカウントを作る必要も、支払う必要もありません。</span>
+            </li>
+            
+            <li>
+              <strong>サービスのアカウント</strong>
+              <span>選んだサービスのアカウントと、そのキーです。キーのガイドは各サービスがキーをどこ隠しているかを示します。</span>
+            </li>
+            
+            <li>
+              <strong>答えてくれるモデル</strong>
+              <span>アプリケーションの既定のモデルですぐに使えます。自分のサービスを使うには、モデルのガイドに従ってください。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>環境変数：デプロイメントがみんなのために固定したエンドポイントと認証情報。</li>
           
-          <li>設定ドキュメント：プロジェクトが自分のロールについて宣言した内容。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">エージェントの設定を開く</h3>
+            
+            <p>エージェントのウィンドウで File メニューを選び、Settings を開きます。Agents &amp; AI Provider のタブにロールと各ロールのサービスが入っています。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              プロバイダーのパネルが開きます。上にロールの一覧、下にサービスとモデルとキーがあります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              エージェントがエンドポイントやキーやモデルを持っていないとき、ウィンドウはこのパネルを自分で開きます。フォームがあなたの前に現れます。
+            </p>
+            
+          </article>
           
-          <li>あなたの選択：設定が書き込んだ、マシンのオーバーライドのファイル。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">変えたいロールを選ぶ</h3>
+            
+            <p>ロールはパネルの上にあります：developer、tester、planner、assistant、full-stack。変えたいロールを選びます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ロールの名前がパネルの上に書かれ、下の欄がそのロールが今使っているものを示します。
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="in-the-window" class="blog-section">
-        <h2>エージェントのウィンドウで</h2>
-        
-        <p>ウィンドウの設定は「menu File」から「Settings」で開きます。エージェントのタブにはエージェントのロールが収まっており、ロールのプロバイダもそこにあります。ロールはすでにそこで設定されています。</p>
-        
-        <p>パネルは意図的にコンパクトです。サービスは1行で、一覧にはアドレスとプロトコルが付いてきます。カタログにないサービスの場合だけ、その人のアドレスが表示されます。モデルはクリックするチップです。キーには専用のフィールドがあります。</p>
-        
-        <p>パネルはエンドポイントにどのモデルが提供されているか問い合わせるので、選ぶ前に選択肢が見えます。この呼び出しはネットワークに出るためスレッドで実行され、ウィンドウが固まることはありません。</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-settings.png" alt="ウィンドウの設定の「Agents and AI Provider」タブ：ロール、サービス、モデル、キー。" loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">サービスとそのアドレスを選ぶ</h3>
+            
+            <p>サービスは一行で、一覧がアドレスとプロトコルも持ってきます。好きなサービスを選んでください。モデルが自分のマシンで動くなら Ollama です。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-settings.png" alt="ウィンドウの設定の「Agents and AI Provider」タブ：ロール、サービス、モデル、キー。" loading="lazy">
+              
+              <figcaption>ウィンドウの設定の「Agents and AI Provider」タブ：ロール、サービス、モデル、キー。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              サービスの行がエンドポイントのアドレスを示し、パネルがそのエンドポイント、どのモデルを提供するか尋ねます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              エンドポイントが答えないとき、モデルの一覧は空のままです：アドレスを確かめ、サービスが本当にほしいものかを確かめてください。
+            </p>
+            
+          </article>
           
-          <figcaption>ウィンドウの設定の「Agents and AI Provider」タブ：ロール、サービス、モデル、キー。</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーを貼り付ける</h3>
+            
+            <p>キーの欄にキーを貼り付けます。欄の下のリンクはサービスのガイドを開きます。キーが作られる場所を一歩ずつ示します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              キーの欄にあなたのキーがあり、サービスのガイドのリンクはその下にあります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              キーはあなたのアカウントの地域と、作られたプロジェクトに属します。一方の地域のキーは他方の地域では効きません。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="in-the-browser" class="blog-section">
-        <h2>ブラウザで</h2>
-        
-        <p>ブラウザのクライアントにも同じパネルがあり、エージェントのタブに置かれています。同じモジュールを通して同じ層に書き込むので、両方の入口がずれることはありません。どちらから使っても、同じロールは同じエンドポイントに到達します。</p>
-        
-        <p>文言はブラウザ側の持ち物です。パネルはデータとテキストのキーで応答するので、ページは読者の言語で表示できます。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-key" class="blog-section">
-        <h2>サービスのキー</h2>
-        
-        <p>AI サービスを使ったことがない人は、キーがどこから来るのかわかりません。プロバイダーのパネルにあるキーのガイドのリンクは、表示中のサービスについて手順を追って説明し、キーが作られるページも示します。</p>
-        
-        <p>モデルのキーは保管庫の秘密鍵ではありません。あなたが入力する値で、マシンのオーバーライドのファイルに残ります。アプリケーションのキーの保管庫は別のものです。Telegram のトークンや、エージェントが使うサービスのトークンを収めており、エージェントがその値を読むことはありません。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">モデルを選ぶ</h3>
+            
+            <p>エンドポイントのモデルはチップです：ほしいものをクリックします。パネルはエンドポイントに一覧を求めるので、選ぶ前に選べるものが見えます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              クリックしたチップが印され、モデルの名前がモデルの欄に書かれます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              サービスがモデルについてエラーを返します：そのエンドポイントはそのモデルを提供していません。別のチップを選んでください。
+            </p>
+            
+          </article>
           
-          <li>モデルのキー：エージェントのパネルで入力し、オーバーライドのファイルに保管します。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">設定を保存して誰のためのものかを書く</h3>
+            
+            <p>Save を押します。パネルの上のチェック欄が設定の対象を示します：Apply this setup to every agent にチェックを入れると、サービスとモデルとキーが一度にすべての人のために書かれます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-every-agent.png" alt="プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。" loading="lazy">
+              
+              <figcaption>プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              パネルが閉じ、設定はプロジェクトの外、あなたのマシンのオーバーライドのファイルに書かれます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              最初の保存のあと、チェック欄は自動的に外れます：次の変更は表示中のロールだけのためのものです。全員に届けたいときは、もう一度チェックします。
+            </p>
+            
+          </article>
           
-          <li>アプリケーションのキー：「menu Tools」から「Secret keys」で入力し、暗号化された保管庫に保管します。</li>
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              ステップ 7 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">それを使って最初の依頼をする</h3>
+            
+            <p>チャットに戻って、小さいことを一つ書きます。そのロールのエージェントが、選んだサービスを呼び出します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              答えが返り、エージェントが呼んだツールが上に書かれています。もう一方のドア——ウィンドウかブラウザーか——は同じ選択を示しています。
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="what-it-costs" class="blog-section">
-        <h2>このサービスが無料で用意するもの</h2>
-        
-        <p>選んだサービスによって、キーにかかる費用が変わります。無料枠がそのまま使えるサービスもあります。アカウント作成時に一度だけクレジットがもらえるサービスもあります。キーを出す前に支払い方法を求めるサービスもあります。</p>
-        
-        <p>金額はここでは書いていません。金額は変わり、またほとんどのサービスは公開していないからです。サイト上のキーのガイドは、表示中のサービスについて同じことを語るので、登録前に読めます。</p>
-        
-        
-        <ul role="list">
           
-          <li>Gemini（Google）、Groq、Mistral には無料枠があります。キーは無料です。無料の上限は小さく（毎分数リクエスト）、エージェントを試すには十分です。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-          <li>Claude、MiniMax、Qwen、StepFun はアカウント作成時に無料クレジットを配布します。クレジットは一度切れるとチャージが必要です。無料クレジットには通常、携帯電話番号かメールの認証が必要で、アカウントの地域に限られます。</li>
+          <p>そのロールのエージェントは、選んだモデルをあなたのキーで呼び出します。次に価値があるのは別のサービスのキーとブラウザーの中のエージェントです。</p>
           
-          <li>DeepSeek は新しいアカウントにトークンを配りますが、配られる量は約束されていません。依存する前にサービスのページを確認してください。</li>
           
-          <li>ChatGPT（OpenAI）と Kimi（Moonshot）には無料パッケージがありません。キーには支払い方法が必要です。</li>
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/gui-mode/">自分のマシンでエージェントを開いて、最初の依頼を出す</a>
+              <span class="guide-related-summary">自分のパソコンでエージェントを開き、最初の依頼を伝え、ウィンドウの使い方を覚えます。左がチャット、上がメニュー、右がパネルです。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/web-mode/">ブラウザーの中でエージェントを動かし、どこからでも接続する</a>
+              <span class="guide-related-summary">エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。</span>
+            </li>
+            
+          </ul>
           
-          <li>Ollama は自分のマシンで動きます：無料で、自分のもので、キーはまったく不要です。</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-roles" class="blog-section">
-        <h2>ロールとそのエンドポイント</h2>
-        
-        <p>エージェントはロールで動きます。開発者、テスト担当者、プランナー、アシスタント、そしてフルスタックのロールです。各ロールは自分のサービスと自分のモデルを指せるので、安いモデルが答えを書き、強いモデルがコードを書きます。</p>
-        
-        <p>自分の選択を持たないロールは層に従います。まず環境変数、次に設定ドキュメント、次にコードの定数です。値を与えた層の名が記録されるので、ロールのエンドポイントがどこから来たかいつも分かります。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>うまく動かないとき</h2>
-        
-        
-        <ul role="list">
+          <section id="where-the-choice-lives" class="blog-section">
+            <h3>選択が保存される場所</h3>
+            
+
+
+<p>ロールのエンドポイントとキーは、4つの層から探されます。環境変数はデプロイメントが決めたものを持ち、設定ドキュメントはプロジェクトが宣言したものを持ち、コードの定数は誰も選ばなかったものを持ちます。その上に、画面の前にいる人の選択が乗っています。</p>
+
+<p>あなたの選択は一番上の層です。ウィンドウの設定とブラウザのパネルが書き込む場所です。プロジェクトではなく、あなたのマシンにあるオーバーライドのファイルに存在します。コードと一緒に旅するものは何もありません。</p>
+
+
+<ul role="list">
+  
+  <li>環境変数：デプロイメントがみんなのために固定したエンドポイントと認証情報。</li>
+  
+  <li>設定ドキュメント：プロジェクトが自分のロールについて宣言した内容。</li>
+  
+  <li>あなたの選択：設定が書き込んだ、マシンのオーバーライドのファイル。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>モデルの一覧が空のままです。エンドポイントが応答しないか、キーが間違っています。アドレスとキーを確認してください。</li>
+          <section id="in-the-window" class="blog-section">
+            <h3>エージェントのウィンドウで</h3>
+            
+
+
+<p>ウィンドウの設定は「menu File」から「Settings」で開きます。エージェントのタブにはエージェントのロールが収まっており、ロールのプロバイダもそこにあります。ロールはすでにそこで設定されています。</p>
+
+<p>パネルは意図的にコンパクトです。サービスは1行で、一覧にはアドレスとプロトコルが付いてきます。カタログにないサービスの場合だけ、その人のアドレスが表示されます。モデルはクリックするチップです。キーには専用のフィールドがあります。</p>
+
+<p>パネルはエンドポイントにどのモデルが提供されているか問い合わせるので、選ぶ前に選択肢が見えます。この呼び出しはネットワークに出るためスレッドで実行され、ウィンドウが固まることはありません。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>ロールがサービスのエラーを返しました。そのエンドポイントではモデルが提供されていません。チップから別のモデルを選んでください。</li>
+          <section id="in-the-browser" class="blog-section">
+            <h3>ブラウザで</h3>
+            
+
+
+<p>ブラウザのクライアントにも同じパネルがあり、エージェントのタブに置かれています。同じモジュールを通して同じ層に書き込むので、両方の入口がずれることはありません。どちらから使っても、同じロールは同じエンドポイントに到達します。</p>
+
+<p>文言はブラウザ側の持ち物です。パネルはデータとテキストのキーで応答するので、ページは読者の言語で表示できます。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>変更がもう一方の入口から見えていません。ウィンドウもブラウザもファイルを読み直すので、パネルを閉じて開き直してください。</li>
+          <section id="the-key" class="blog-section">
+            <h3>サービスのキー</h3>
+            
+
+
+<p>AI サービスを使ったことがない人は、キーがどこから来るのかわかりません。プロバイダーのパネルにあるキーのガイドのリンクは、表示中のサービスについて手順を追って説明し、キーが作られるページも示します。</p>
+
+<p>モデルのキーは保管庫の秘密鍵ではありません。あなたが入力する値で、マシンのオーバーライドのファイルに残ります。アプリケーションのキーの保管庫は別のものです。Telegram のトークンや、エージェントが使うサービスのトークンを収めており、エージェントがその値を読むことはありません。</p>
+
+
+<ul role="list">
+  
+  <li>モデルのキー：エージェントのパネルで入力し、オーバーライドのファイルに保管します。</li>
+  
+  <li>アプリケーションのキー：「menu Tools」から「Secret keys」で入力し、暗号化された保管庫に保管します。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="what-it-costs" class="blog-section">
+            <h3>このサービスが無料で用意するもの</h3>
+            
+
+
+<p>選んだサービスによって、キーにかかる費用が変わります。無料枠がそのまま使えるサービスもあります。アカウント作成時に一度だけクレジットがもらえるサービスもあります。キーを出す前に支払い方法を求めるサービスもあります。</p>
+
+<p>金額はここでは書いていません。金額は変わり、またほとんどのサービスは公開していないからです。サイト上のキーのガイドは、表示中のサービスについて同じことを語るので、登録前に読めます。</p>
+
+
+<ul role="list">
+  
+  <li>Gemini（Google）、Groq、Mistral には無料枠があります。キーは無料です。無料の上限は小さく（毎分数リクエスト）、エージェントを試すには十分です。</li>
+  
+  <li>Claude、MiniMax、Qwen、StepFun はアカウント作成時に無料クレジットを配布します。クレジットは一度切れるとチャージが必要です。無料クレジットには通常、携帯電話番号かメールの認証が必要で、アカウントの地域に限られます。</li>
+  
+  <li>DeepSeek は新しいアカウントにトークンを配りますが、配られる量は約束されていません。依存する前にサービスのページを確認してください。</li>
+  
+  <li>ChatGPT（OpenAI）と Kimi（Moonshot）には無料パッケージがありません。キーには支払い方法が必要です。</li>
+  
+  <li>Ollama は自分のマシンで動きます：無料で、自分のもので、キーはまったく不要です。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-roles" class="blog-section">
+            <h3>ロールとそのエンドポイント</h3>
+            
+
+
+<p>エージェントはロールで動きます。開発者、テスト担当者、プランナー、アシスタント、そしてフルスタックのロールです。各ロールは自分のサービスと自分のモデルを指せるので、安いモデルが答えを書き、強いモデルがコードを書きます。</p>
+
+<p>自分の選択を持たないロールは層に従います。まず環境変数、次に設定ドキュメント、次にコードの定数です。値を与えた層の名が記録されるので、ロールのエンドポイントがどこから来たかいつも分かります。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>うまく動かないとき</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>モデルの一覧が空のままです。エンドポイントが応答しないか、キーが間違っています。アドレスとキーを確認してください。</li>
+  
+  <li>ロールがサービスのエラーを返しました。そのエンドポイントではモデルが提供されていません。チップから別のモデルを選んでください。</li>
+  
+  <li>変更がもう一方の入口から見えていません。ウィンドウもブラウザもファイルを読み直すので、パネルを閉じて開き直してください。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/gui-mode/">エージェントのウィンドウ：デスクトップモード</a>
-          <span class="guide-related-summary">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/web-mode/">ブラウザの中のエージェント：Web モード</a>
-          <span class="guide-related-summary">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

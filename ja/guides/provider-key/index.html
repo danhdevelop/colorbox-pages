@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>サービスのキーを一歩ずつ取得する - Colorbox ガイド</title>
-  <meta name="description" content="どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。">
+  <meta name="description" content="各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="サービスのキーを一歩ずつ取得する - Colorbox ガイド">
-  <meta property="og:description" content="どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。">
+  <meta property="og:description" content="各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/provider-key/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="サービスのキーを一歩ずつ取得する - Colorbox ガイド">
-  <meta name="twitter:description" content="どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。">
+  <meta name="twitter:description" content="各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key/", "name": "サービスのキーを一歩ずつ取得する - Colorbox ガイド", "description": "どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key/", "name": "サービスのキーを一歩ずつ取得する - Colorbox ガイド", "description": "各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,117 +177,356 @@
         <a href="/ja/guides/">ガイド</a>
       </p>
       <h1>サービスのキーを一歩ずつ取得する</h1>
-      <p class="blog-intro">どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。</p>
+      <p class="blog-intro">各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">セットアップ</span>
         <span class="blog-reading">
-          4分で読めます
+          
+            およそ 15 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#before-you-start">始める前に</a></li>
-          
-            <li><a href="#the-page-of-every-service">各サービスのページ</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">サービスのページを開く</a></li>
+            
+              <li><a href="#guide-step-2">アカウントを作ってサインインする</a></li>
+            
+              <li><a href="#guide-step-3">サービスの手順をたどる</a></li>
+            
+              <li><a href="#guide-step-4">キーをコピーする</a></li>
+            
+              <li><a href="#guide-step-5">キーをウィンドウに貼り付ける</a></li>
+            
+              <li><a href="#guide-step-6">モデルを書いて保存する</a></li>
+            
+              <li><a href="#guide-step-7">最初の依頼をする</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="before-you-start" class="blog-section">
-        <h2>始める前に</h2>
+
         
-        <p>キーは、そのサービスのアカウントのパスワードです。agent は呼び出しごとにそれを送り、サービスが答えるのはキーが正しいときだけです。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>サービスのキーがあなたの手の中にあり、エージェントのウィンドウに貼られ、エージェントは今からそのサービスを呼び出します。</p>
+        </section>
         
-        <p>必要なのは三つです。サービス上のアカウント、そのアカウントで作ったキー、そして agent のウィンドウに貼り付けたキーです。ここではサービスごとにページがあり、そのページがこの三つを一通りたどります。</p>
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>そのサービスのアカウント</strong>
+              <span>サービス上のアカウント。たいていは無料で作れますがメールアドレスを要求され、電話番号を要求されるものもあります。</span>
+            </li>
+            
+            <li>
+              <strong>エージェントのウィンドウ</strong>
+              <span>agent のウィンドウ。キーはそこに貼り付けられ、自分のマシンに留まります。私たちに届くことはありません。</span>
+            </li>
+            
+            <li>
+              <strong>呼び出すモデル</strong>
+              <span>サービスが提供するモデルの名前です。エンドポイントのモデルはプロバイダーのパネルに並びます。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>サービス上のアカウント。たいていは無料で作れますがメールアドレスを要求され、電話番号を要求されるものもあります。</li>
           
-          <li>キー。サービスのコンソールで作り、一度しか表示されません。すぐにコピーするか、もう一つ新しく作り直してください。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">サービスのページを開く</h3>
+            
+            <p>すべてのサービスのページはこのページの末尾に並んでいます。使っているサービスのページを開いてください：そのサービスの手順、アカウントの規則、キーが作られるページが書かれています。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-guide.png" alt="プロバイダーのパネルにあるキーのガイドのリンク。サービスのページをブラウザで開きます。" loading="lazy">
+              
+              <figcaption>プロバイダーのパネルにあるキーのガイドのリンク。サービスのページをブラウザで開きます。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              サービスのページが開き、そのページの手順と、キーが作られるページへのリンクが見えます。
+            </p>
+            
+            
+          </article>
           
-          <li>agent のウィンドウ。キーはそこに貼り付けられ、自分のマシンに留まります。私たちに届くことはありません。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">アカウントを作ってサインインする</h3>
+            
+            <p>サービスのページを開き、メールアドレスでアカウントを作ります。入る前に、電話番号やメールで送られるコードを要求するサービスもあります。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              サービスのコンソールにサインインしました。キーはこのコンソールで作られます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              サービスはキーを出す前に支払い方法を求めます：いまアカウントに入れておかないと、キーは効きません。
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">サービスの手順をたどる</h3>
+            
+            <p>サービスのページの手順をたどります：そのサービスのコンソールのメニューが、クリックする順に並べられています。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              サービスのコンソールがキーのページを開き、新しいキーを作るボタンがあります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              キーは一度しか表示されません。すぐにコピーするか、もう一つ新しく作り直してください。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーをコピーする</h3>
+            
+            <p>コンソールが表示したキーをコピーします。キーはあなたのアカウントのパスワードです：あなたのマシンに留まり、エージェントのコードと一緒に旅することはありません。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              キーはクリップボードにあります：サービスの文字で始まる長い文字の列です。
+            </p>
+            
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーをウィンドウに貼り付ける</h3>
+            
+            <p>エージェントのウィンドウで File メニューを選び、Settings を開き、Agents &amp; AI Provider のタブを開きます。エージェントが何か足りないと、ウィンドウはこのフォームを自分で開きます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。" loading="lazy">
+              
+              <figcaption>AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              短い設定フォームがあなたの前にあります：サービス、アドレス、キー、モデル。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              フォームは四つを尋ねます：サービス、アドレス、キー、モデル。一行目でサービスを選んでください。アドレスは一緒に付いてきます。次にキーを貼り付けます。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">モデルを書いて保存する</h3>
+            
+            <p>モデルの欄にモデルの名前を書いて Save を押します。パネルの上のチェック欄が設定の対象を示します：Apply this setup to every agent にチェックを入れると、全員のために一度に書かれます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ウィンドウのエージェントはもうそのサービスを呼び出し、エージェントのブラウザーが同じサービスを示します。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              ステップ 7 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">最初の依頼をする</h3>
+            
+            <p>ウィンドウのチャットに小さいことを一つ書きます。返ってきた答えは、キーが正しい証拠です。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              答えはサービスのエラーなしで返り、エージェントが呼んだツールが上に書かれています。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              サービスがアカウントについてのエラーを返します。キーに支払い方法か補充か、まだ通していない確認が必要です。
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>完了です</h2>
+          
+          <p>サービスのキーはエージェントのウィンドウにあり、エージェントは今からそれを呼び出します。次に価値があるのは別のサービスのキーと欲しいモデルです。</p>
+          
+          
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/ai-provider/">エージェントに欲しいモデルを与える</a>
+              <span class="guide-related-summary">エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/gui-mode/">自分のマシンでエージェントを開いて、最初の依頼を出す</a>
+              <span class="guide-related-summary">自分のパソコンでエージェントを開き、最初の依頼を伝え、ウィンドウの使い方を覚えます。左がチャット、上がメニュー、右がパネルです。</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
+          
+          <section id="what-a-key-is" class="blog-section">
+            <h3>キーとは何か</h3>
+            
+
+
+<p>キーは、そのサービスのアカウントのパスワードです。agent は呼び出しごとにそれを送り、サービスが答えるのはキーが正しいときだけです。</p>
+
+<p>必要なのは三つです。サービス上のアカウント、そのアカウントで作ったキー、そして agent のウィンドウに貼り付けたキーです。ここではサービスごとにページがあり、そのページがこの三つを一通りたどります。</p>
+
+
+<ul role="list">
+  
+  <li>サービス上のアカウント。たいていは無料で作れますがメールアドレスを要求され、電話番号を要求されるものもあります。</li>
+  
+  <li>キー。サービスのコンソールで作り、一度しか表示されません。すぐにコピーするか、もう一つ新しく作り直してください。</li>
+  
+  <li>agent のウィンドウ。キーはそこに貼り付けられ、自分のマシンに留まります。私たちに届くことはありません。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-page-of-every-service" class="blog-section">
+            <h3>各サービスのページ</h3>
+            
+
+
+<p>使っているサービスのページを開いてください。そこに、そのサービスの手順、そのアカウントの規則、キーを作るときのページが書いてあります。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/ja/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 無料プランなし</a></li>
+  
+  <li><a href="/ja/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 無料プランなし</a></li>
+  
+  <li><a href="/ja/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 自分のマシンで動きます</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-guide.png" alt="プロバイダーのパネルにあるキーのガイドのリンク。サービスのページをブラウザで開きます。" loading="lazy">
-          
-          <figcaption>プロバイダーのパネルにあるキーのガイドのリンク。サービスのページをブラウザで開きます。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="the-page-of-every-service" class="blog-section">
-        <h2>各サービスのページ</h2>
-        
-        <p>使っているサービスのページを開いてください。そこに、そのサービスの手順、そのアカウントの規則、キーを作るときのページが書いてあります。</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/ja/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 無料プランなし</a></li>
-          
-          <li><a href="/ja/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 無料プランなし</a></li>
-          
-          <li><a href="/ja/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 自分のマシンで動きます</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
-          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/gui-mode/">エージェントのウィンドウ：デスクトップモード</a>
-          <span class="guide-related-summary">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

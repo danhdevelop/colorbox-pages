@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>一步步获取 StepFun 的密钥 - Colorbox 指南</title>
-  <meta name="description" content="生成 StepFun 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="description" content="创建 StepFun 的账号，在该服务的控制台里做出它的密钥，再把它粘贴进智能体的窗口。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="一步步获取 StepFun 的密钥 - Colorbox 指南">
-  <meta property="og:description" content="生成 StepFun 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta property="og:description" content="创建 StepFun 的账号，在该服务的控制台里做出它的密钥，再把它粘贴进智能体的窗口。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/provider-key-stepfun/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="一步步获取 StepFun 的密钥 - Colorbox 指南">
-  <meta name="twitter:description" content="生成 StepFun 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="twitter:description" content="创建 StepFun 的账号，在该服务的控制台里做出它的密钥，再把它粘贴进智能体的窗口。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-stepfun/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-stepfun/", "name": "一步步获取 StepFun 的密钥 - Colorbox 指南", "description": "生成 StepFun 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-stepfun/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-stepfun/", "name": "一步步获取 StepFun 的密钥 - Colorbox 指南", "description": "创建 StepFun 的账号，在该服务的控制台里做出它的密钥，再把它粘贴进智能体的窗口。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,224 +177,443 @@
         <a href="/zh-hans/guides/">指南</a>
       </p>
       <h1>一步步获取 StepFun 的密钥</h1>
-      <p class="blog-intro">生成 StepFun 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+      <p class="blog-intro">创建 StepFun 的账号，在该服务的控制台里做出它的密钥，再把它粘贴进智能体的窗口。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">服务商</span>
         <span class="blog-reading">
-          阅读需 5 分钟
+          
+            大约 15 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#stepfun">StepFun</a></li>
-          
-            <li><a href="#the-key-in-the-window">密钥在窗口里放在哪里</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">一套配置给所有 agent，还是每个 agent 各一套</a></li>
-          
-            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
-          
-            <li><a href="#the-other-services">其他服务</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">打开 StepFun 的控制台</a></li>
+            
+              <li><a href="#guide-step-2">走到密钥的页面</a></li>
+            
+              <li><a href="#guide-step-3">创建密钥</a></li>
+            
+              <li><a href="#guide-step-4">复制密钥</a></li>
+            
+              <li><a href="#guide-step-5">把密钥粘贴进窗口</a></li>
+            
+              <li><a href="#guide-step-6">写上模型并保存</a></li>
+            
+              <li><a href="#guide-step-7">发出你的第一个请求</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="stepfun" class="blog-section">
-        <h2>StepFun</h2>
+
         
-        <p>这个服务在创建账户时赠送一次额度。额度用完后需要充值。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>你手里有了 StepFun 的密钥，已经粘贴在智能体的窗口里，智能体从现在起就调用那个服务。</p>
+        </section>
         
-        <p>密钥属于你账户所在的区域：一个区域的密钥在另一个区域不可用。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>StepFun 上的账号</strong>
+              <span>服务上的账户。多数可以免费注册，但会要你的邮箱地址，有些还要手机号码。</span>
+            </li>
+            
+            <li>
+              <strong>智能体的窗口</strong>
+              <span>密钥粘贴在那里，留在你自己的机器上；它永远不会传给我们。</span>
+            </li>
+            
+            <li>
+              <strong>要调用的模型</strong>
+              <span>服务提供的某个模型的名字。接入地址的模型列在服务提供者的面板里。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>打开下面的服务页面，注册账户并登录。</li>
           
-          <li>在控制台中，进入 Interface Keys。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">打开 StepFun 的控制台</h3>
+            
+            <p>打开该服务的页面，用你的邮箱地址创建账号，然后登录。服务的控制台就是做出密钥的地方。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              你已经登录 StepFun 的控制台，控制台的菜单就在你面前。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              给账户充值：调用费用从余额里扣除。
+            </p>
+            
+          </article>
           
-          <li>点击 Create API Key。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">走到密钥的页面</h3>
+            
+            <p>在 StepFun 的控制台里，打开 Interface Keys。每个服务的控制台菜单都不一样，而密钥的页面总是排在最后。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              StepFun 的密钥页面就在你面前，上面有创建新密钥的按钮。
+            </p>
+            
+            
+          </article>
           
-          <li>给账户充值：调用费用从余额里扣除。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">创建密钥</h3>
+            
+            <p>在服务的控制台里按 Create API Key。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              控制台显示新的密钥，以及你给它起的名字。密钥是一长串字符：它就是你账号的密码。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              密钥属于你账户所在的区域：一个区域的密钥在另一个区域不可用。
+            </p>
+            
+          </article>
           
-          <li>复制密钥，粘贴到设置简表中的密钥字段里。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">复制密钥</h3>
+            
+            <p>把密钥的整行复制下来。密钥留在你的机器上，它永远不会跟着智能体的代码走。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              密钥已经在你的剪贴板里，可以粘贴进智能体的窗口了。
+            </p>
+            
+            
+          </article>
           
-          <li>填写模型名称，点击保存，agent 从此就调用该服务。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">把密钥粘贴进窗口</h3>
+            
+            <p>在智能体的窗口里，选择 File 菜单，然后 Settings，打开 Agents &amp; AI Provider 标签页。把密钥粘贴到密钥字段里。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
+              
+              <figcaption>AI 服务商设置简表：服务、地址、密钥和模型。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              简短的设置表单就在你面前：服务、地址、密钥和模型。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              在第一行选择 StepFun：服务的地址会跟着出来。
+            </p>
+            
+          </article>
           
-        </ol>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">写上模型并保存</h3>
+            
+            <p>在模型字段里写下模型的名字，然后按 Save。面板顶部的方框说明这份设置给谁用：勾上 Apply this setup to every agent，就一次写给所有人。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口的智能体从现在起调用 StepFun，智能体的浏览器显示的是同一个服务。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              第 7 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">发出你的第一个请求</h3>
+            
+            <p>在窗口的聊天里写一件小事。回来的回答就是密钥正确的证明。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              回答回来了，没有服务的错误，智能体调用过的工具写在它上面。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
-        
-        <ul class="guide-links" role="list">
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-          <li><a href="https://platform.stepfun.ai/interface-key" rel="noopener" target="_blank">创建密钥的页面</a></li>
+          <p>StepFun 的密钥就在智能体的窗口里，智能体从现在起调用它。接下来值得做的事是你选择的模型，以及另一个服务的密钥。</p>
           
-          <li><a href="https://platform.stepfun.ai/docs/en/quickstart/overview" rel="noopener" target="_blank">API 文档</a></li>
           
-          <li><a href="https://platform.stepfun.ai/docs/en/guides/pricing/intro" rel="noopener" target="_blank">套餐与价格</a></li>
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
+              <span class="guide-related-summary">每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/ai-provider/">给智能体换上你选择的模型</a>
+              <span class="guide-related-summary">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>密钥在窗口里放在哪里</h2>
-        
-        <p>当窗口中的 agent 缺少地址、密钥或模型时，窗口会自动打开这张简表。你也可以从 File 菜单的“Settings”里的“Agents &amp; AI Provider”标签页打开它。</p>
-        
-        <p>这张表单要填四样东西：服务、地址、密钥和模型。先在第一行选择服务——地址会一起带来——然后粘贴密钥、填写模型名称，点击保存。</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+        <section class="guide-further">
+          <h2>想了解更多</h2>
           
-          <li>打开 File 菜单，选择“Settings”中的“Agents &amp; AI Provider”标签页。当 agent 缺少所需的东西时，窗口会自动打开这张表单。</li>
+          <section id="stepfun" class="blog-section">
+            <h3>StepFun</h3>
+            
+
+
+<p>这个服务在创建账户时赠送一次额度。额度用完后需要充值。</p>
+
+<p>密钥属于你账户所在的区域：一个区域的密钥在另一个区域不可用。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.stepfun.ai/interface-key" rel="noopener" target="_blank">创建密钥的页面</a></li>
+  
+  <li><a href="https://platform.stepfun.ai/docs/en/quickstart/overview" rel="noopener" target="_blank">API 文档</a></li>
+  
+  <li><a href="https://platform.stepfun.ai/docs/en/guides/pricing/intro" rel="noopener" target="_blank">套餐与价格</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>在第一行选择服务：服务的地址会一起带来。</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>密钥在窗口里放在哪里</h3>
+            
+
+
+<p>当窗口中的 agent 缺少地址、密钥或模型时，窗口会自动打开这张简表。你也可以从 File 菜单的“Settings”里的“Agents &amp; AI Provider”标签页打开它。</p>
+
+<p>这张表单要填四样东西：服务、地址、密钥和模型。先在第一行选择服务——地址会一起带来——然后粘贴密钥、填写模型名称，点击保存。</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>打开 File 菜单，选择“Settings”中的“Agents &amp; AI Provider”标签页。当 agent 缺少所需的东西时，窗口会自动打开这张表单。</li>
+  
+  <li>在第一行选择服务：服务的地址会一起带来。</li>
+  
+  <li>把密钥粘贴到密钥字段里。</li>
+  
+  <li>把模型名称写进模型字段里。</li>
+  
+  <li>点击保存。窗口中的 agent 从此就调用该服务。</li>
+  
+  <li>表单下面的链接打开该服务的指南：它一步一步说明密钥在哪里办理。</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>把密钥粘贴到密钥字段里。</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>一套配置给所有 agent，还是每个 agent 各一套</h3>
+            
+
+
+<p>设置简表和服务商面板里都有一个选项：Apply this setup to every agent。勾选后，服务、模型和密钥只写入一次，机器上的每个智能体都会使用它们。</p>
+
+<p>不勾时，只有你在标签页顶部选中的 agent 会改变，其他 agent 保持原样。</p>
+
+<p>第一次保存后这个方框会自己取消勾选：接下来的改动只属于当前这个 agent。要让改动传遍所有 agent 时，再把它勾上。</p>
+
+
+<ul role="list">
+  
+  <li>勾上：开发者、测试者、规划者和助手调用的是同一个服务、同一个模型和同一把密钥。</li>
+  
+  <li>不勾：只有左上角那个 agent 改变，其他每个 agent 保留自己的端点。</li>
+  
+  <li>在还没有任何配置的机器上，这个方框是勾上的：第一套配置写入一次，给所有人共用。</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="服务面板最上面的方框：它说明当前这套配置是给谁的。" loading="lazy">
+  
+  <figcaption>服务面板最上面的方框：它说明当前这套配置是给谁的。</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>把模型名称写进模型字段里。</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>不工作的时候</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>模型列表始终是空的：密钥或地址不对。请检查第一行的服务和密钥。</li>
+  
+  <li>服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。</li>
+  
+  <li>密钥被拒绝，并提示区域问题：账户和密钥必须属于同一个区域。请在你账户所在区域打开密钥页面。</li>
+  
+  <li>该模型没有提供：请在模型小卡里换一个。</li>
+  
+  <li>其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>点击保存。窗口中的 agent 从此就调用该服务。</li>
+          <section id="the-other-services" class="blog-section">
+            <h3>其他服务</h3>
+            
+
+
+<p>这里每个服务都有自己的页面，带着它自己的步骤和它自己账户的规则。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 没有免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 运行在你自己的机器上</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>表单下面的链接打开该服务的指南：它一步一步说明密钥在哪里办理。</li>
-          
-        </ol>
+        </section>
         
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
-          
-          <figcaption>AI 服务商设置简表：服务、地址、密钥和模型。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>一套配置给所有 agent，还是每个 agent 各一套</h2>
-        
-        <p>设置简表和服务商面板里都有一个选项：Apply this setup to every agent。勾选后，服务、模型和密钥只写入一次，机器上的每个智能体都会使用它们。</p>
-        
-        <p>不勾时，只有你在标签页顶部选中的 agent 会改变，其他 agent 保持原样。</p>
-        
-        <p>第一次保存后这个方框会自己取消勾选：接下来的改动只属于当前这个 agent。要让改动传遍所有 agent 时，再把它勾上。</p>
-        
-        
-        <ul role="list">
-          
-          <li>勾上：开发者、测试者、规划者和助手调用的是同一个服务、同一个模型和同一把密钥。</li>
-          
-          <li>不勾：只有左上角那个 agent 改变，其他每个 agent 保留自己的端点。</li>
-          
-          <li>在还没有任何配置的机器上，这个方框是勾上的：第一套配置写入一次，给所有人共用。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="服务面板最上面的方框：它说明当前这套配置是给谁的。" loading="lazy">
-          
-          <figcaption>服务面板最上面的方框：它说明当前这套配置是给谁的。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>不工作的时候</h2>
-        
-        
-        <ul role="list">
-          
-          <li>模型列表始终是空的：密钥或地址不对。请检查第一行的服务和密钥。</li>
-          
-          <li>服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。</li>
-          
-          <li>密钥被拒绝，并提示区域问题：账户和密钥必须属于同一个区域。请在你账户所在区域打开密钥页面。</li>
-          
-          <li>该模型没有提供：请在模型小卡里换一个。</li>
-          
-          <li>其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>其他服务</h2>
-        
-        <p>这里每个服务都有自己的页面，带着它自己的步骤和它自己账户的规则。</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 没有免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 运行在你自己的机器上</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
-          <span class="guide-related-summary">每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
-          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Hẹn giờ cho agent: lịch - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Agent hẹn giờ công việc cho sau này và lịch hiển thị điều đó: một tháng công việc, các việc của ngày được chọn, và mọi việc agent đang chờ. Luật lặp lại nằm ở một chỗ, nên cửa sổ và trình duyệt luôn hiện cùng một thứ.">
+  <title>Hẹn một việc và theo dõi nó trong lịch - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Hẹn giờ cho agent: lịch - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Agent hẹn giờ công việc cho sau này và lịch hiển thị điều đó: một tháng công việc, các việc của ngày được chọn, và mọi việc agent đang chờ. Luật lặp lại nằm ở một chỗ, nên cửa sổ và trình duyệt luôn hiện cùng một thứ.">
+  <meta property="og:title" content="Hẹn một việc và theo dõi nó trong lịch - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/calendar/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hẹn giờ cho agent: lịch - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Agent hẹn giờ công việc cho sau này và lịch hiển thị điều đó: một tháng công việc, các việc của ngày được chọn, và mọi việc agent đang chờ. Luật lặp lại nằm ở một chỗ, nên cửa sổ và trình duyệt luôn hiện cùng một thứ.">
+  <meta name="twitter:title" content="Hẹn một việc và theo dõi nó trong lịch - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/calendar/#webpage", "url": "https://colorbox.dev/vi/guides/calendar/", "name": "Hẹn giờ cho agent: lịch - Hướng dẫn Colorbox", "description": "Agent hẹn giờ công việc cho sau này và lịch hiển thị điều đó: một tháng công việc, các việc của ngày được chọn, và mọi việc agent đang chờ. Luật lặp lại nằm ở một chỗ, nên cửa sổ và trình duyệt luôn hiện cùng một thứ.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/calendar/#webpage", "url": "https://colorbox.dev/vi/guides/calendar/", "name": "Hẹn một việc và theo dõi nó trong lịch - Hướng dẫn Colorbox", "description": "Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,169 +176,392 @@
       <p class="blog-kicker">
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
-      <h1>Hẹn giờ cho agent: lịch</h1>
-      <p class="blog-intro">Agent hẹn giờ công việc cho sau này và lịch hiển thị điều đó: một tháng công việc, các việc của ngày được chọn, và mọi việc agent đang chờ. Luật lặp lại nằm ở một chỗ, nên cửa sổ và trình duyệt luôn hiện cùng một thứ.</p>
+      <h1>Hẹn một việc và theo dõi nó trong lịch</h1>
+      <p class="blog-intro">Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Cài đặt</span>
         <span class="blog-reading">
-          Đọc 5 phút
+          
+            khoảng 8 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-calendar-is">Lịch là gì</a></li>
-          
-            <li><a href="#how-a-task-is-made">Một việc được tạo ra thế nào</a></li>
-          
-            <li><a href="#the-states">Các trạng thái của một việc</a></li>
-          
-            <li><a href="#where-to-see-it">Xem ở đâu</a></li>
-          
-            <li><a href="#the-report-of-the-morning">Báo cáo buổi sáng</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Hỏi agent một việc</a></li>
+            
+              <li><a href="#guide-step-2">Mở lịch</a></li>
+            
+              <li><a href="#guide-step-3">Đọc các việc của ngày</a></li>
+            
+              <li><a href="#guide-step-4">Theo dõi một việc lặp lại</a></li>
+            
+              <li><a href="#guide-step-5">Hủy một việc</a></li>
+            
+              <li><a href="#guide-step-6">Thêm một việc từ lịch</a></li>
+            
+              <li><a href="#guide-step-7">Đọc báo cáo buổi sáng</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-calendar-is" class="blog-section">
-        <h2>Lịch là gì</h2>
+
         
-        <p>Lịch là một cái nhìn theo tháng về công việc agent đã hẹn. Đó là một cái nhìn, không phải nơi giữ công việc: các việc nằm trong kho của bộ hẹn giờ, và lịch đọc chúng rồi trải ra thành những ngày của tháng đang hiện.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Công việc của bạn đã được hẹn và lịch hiện tháng của nó: các việc của từng ngày, trạng thái của chúng, và những việc đang chờ đến thời điểm của mình.</p>
+        </section>
         
-        <p>Cửa sổ của agent và khung của trình duyệt hiện cùng một tháng, vì cả hai dùng chung mô hình của agent. Một việc lặp lại chỉ được ghi một lần, và mỗi ngày nó rơi vào được cùng một đoạn mã tính ra.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Agent đang chạy</strong>
+              <span>Cửa sổ của agent, hoặc trình duyệt. Lịch là một cái nhìn vào kho của bộ hẹn giờ, và bộ hẹn giờ chạy cùng agent.</span>
+            </li>
+            
+            <li>
+              <strong>Một thư mục chứa dự án của bạn</strong>
+              <span>Nơi các tệp của bạn nằm. Một việc được hẹn chạy ở đó, với quyền của bạn, giống những việc bạn nhờ trong hộp thoại.</span>
+            </li>
+            
+            <li>
+              <strong>Một việc cần hẹn</strong>
+              <span>Công việc bạn muốn làm sau này, và thời điểm bạn muốn nó được làm. Agent ghi cả hai vào kho của bộ hẹn giờ.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/calendar.png" alt="Lịch của các việc đã hẹn: tháng, các việc của ngày được chọn, và mọi việc agent đang chờ." loading="lazy">
+
+        <section class="guide-path">
           
-          <figcaption>Lịch của các việc đã hẹn: tháng, các việc của ngày được chọn, và mọi việc agent đang chờ.</figcaption>
           
-        </figure>
-        
-      </section>
-      
-      <section id="how-a-task-is-made" class="blog-section">
-        <h2>Một việc được tạo ra thế nào</h2>
-        
-        <p>Bạn không điền biểu mẫu để tạo một việc: bạn nhờ agent làm việc đó. Agent gọi bộ hẹn giờ, và bộ hẹn giờ ghi việc vào kho cùng thời điểm chạy, chỉ dẫn nó mang theo và cách nó lặp lại.</p>
-        
-        <p>Một việc lặp lại theo một trong năm luật: chạy một lần, lặp mỗi giờ, mỗi ngày, mỗi tuần, hoặc mỗi vài phút. Một việc xong vĩnh viễn giữ lần chạy cuối cùng, còn một việc hỏng giữ lại lỗi, nên lịch hiện đúng sự thật về điều đã xảy ra.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 7
+            </p>
+            <h3 class="guide-step-title">Hỏi agent một việc</h3>
+            
+            <p>Viết trong hộp thoại điều agent phải làm, và khi nào nó phải làm: mỗi ngày trong tuần lúc tám giờ, đọc tin của dự án. Agent gọi bộ hẹn giờ, và bộ hẹn giờ ghi việc kèm thời điểm chạy, chỉ dẫn nó mang theo và cách nó lặp lại.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Agent trả lời rằng việc đã được hẹn, và những công cụ nó đã gọi được viết ở trên câu trả lời.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Kho của bộ hẹn giờ thuộc về máy này: cửa sổ và trình duyệt đọc cùng một danh sách việc, và các việc đợi bạn ngay cả khi agent đã đóng.
+            </p>
+            
+          </article>
           
-          <li>Một lần: việc chạy đúng thời điểm của nó, rồi xong.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 7
+            </p>
+            <h3 class="guide-step-title">Mở lịch</h3>
+            
+            <p>Nhấn nút lịch bên cạnh hộp thoại. Tháng của các việc mở ra, với các ngày trong tháng và bảng của ngày đang được chọn.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/calendar.png" alt="Lịch của các việc đã hẹn: tháng, các việc của ngày được chọn, và mọi việc agent đang chờ." loading="lazy">
+              
+              <figcaption>Lịch của các việc đã hẹn: tháng, các việc của ngày được chọn, và mọi việc agent đang chờ.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Tháng mở ra: mỗi ngày mang số việc nó chứa, và bảng bên phải hiện ngày đang được chọn.
+            </p>
+            
+            
+          </article>
           
-          <li>Mỗi giờ: việc chạy lại mỗi giờ một lần.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 7
+            </p>
+            <h3 class="guide-step-title">Đọc các việc của ngày</h3>
+            
+            <p>Bấm một ngày trong tháng để chọn nó. Danh sách của ngày ấy chứa các việc trong ngày đó, kèm trạng thái của mỗi việc.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Các việc của ngày được liệt kê, kèm trạng thái: đang chờ, đang chạy, đã xong, thất bại, hoặc đã hủy.
+            </p>
+            
+            
+          </article>
           
-          <li>Mỗi ngày: việc chạy lại mỗi ngày một lần.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 7
+            </p>
+            <h3 class="guide-step-title">Theo dõi một việc lặp lại</h3>
+            
+            <p>Một việc lặp lại chỉ được ghi một lần, và mỗi ngày nó rơi vào được tính bởi cùng một đoạn mã. Duyệt các tuần trong tháng và tìm việc của từng ngày.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Việc ấy xuất hiện vào mọi ngày theo quy tắc của nó: một lần, mỗi giờ, mỗi ngày, mỗi tuần, hoặc vài phút một lần.
+            </p>
+            
+            
+          </article>
           
-          <li>Mỗi tuần: việc chạy lại mỗi tuần một lần.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 7
+            </p>
+            <h3 class="guide-step-title">Hủy một việc</h3>
+            
+            <p>Chọn việc ấy trong danh sách của ngày, hoặc trong danh sách mọi việc, rồi nhấn nút hủy nó. Agent không cần được hỏi: việc bị hủy ngay lập tức.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Việc ấy mang trạng thái đã hủy, và sẽ không chạy nữa.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Một việc đang chạy không bị hủy: hãy đợi câu trả lời của nó trước khi hủy.
+            </p>
+            
+          </article>
           
-          <li>Chu kỳ: việc chạy lại mỗi vài phút một lần.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 7
+            </p>
+            <h3 class="guide-step-title">Thêm một việc từ lịch</h3>
+            
+            <p>Nhấn nút thêm việc và chọn ngày. Cửa sổ viết yêu cầu vào ô tin nhắn: điền cho đủ và gửi đi, rồi agent sẽ hẹn việc đó.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Hộp thoại của cửa sổ chứa yêu cầu, sẵn sàng để gửi.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Không có gì được hẹn khi yêu cầu chưa được gửi: lịch không bao giờ tự tạo việc.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-states" class="blog-section">
-        <h2>Các trạng thái của một việc</h2>
-        
-        <p>Một việc luôn ở một trong năm trạng thái, và lịch ghi trạng thái ngay bên cạnh việc, nên bạn thấy ngay cái gì còn đến và cái gì đã xong.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Bước 7 trên 7
+            </p>
+            <h3 class="guide-step-title">Đọc báo cáo buổi sáng</h3>
+            
+            <p>Khi máy đang tắt, có vài việc đang chờ. Agent không chạy ồ một loạt ngay lúc khởi động: nó viết một bản tóm tắt các việc đã bỏ lỡ, và bạn quyết định làm gì với nó.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Bản tóm tắt là một việc riêng trong kho, và nó xuất hiện trong lịch như những việc khác.
+            </p>
+            
+            
+          </article>
           
-          <li>Đang chờ: việc chờ thời điểm của nó.</li>
           
-          <li>Đang chạy: việc đã được giao cho agent và đang chờ câu trả lời.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
           
-          <li>Đã xong: việc đã hoàn thành, hoặc lần chạy cuối của nó đã hoàn thành.</li>
+          <p>Agent làm việc theo lịch của bạn và lịch hiện tháng đó. Những việc đáng làm tiếp theo là hộp thoại trên Telegram và khóa của một dịch vụ.</p>
           
-          <li>Thất bại: lần chuyển giao cuối cùng của việc đã không thành công.</li>
           
-          <li>Đã hủy: việc bị gọi dừng, bởi bạn hoặc bởi agent.</li>
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+              <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
+              <span class="guide-related-summary">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/telegram/">Trò chuyện với agent của bạn qua Telegram</a>
+              <span class="guide-related-summary">Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-        
-        
-      </section>
-      
-      <section id="where-to-see-it" class="blog-section">
-        <h2>Xem ở đâu</h2>
-        
-        
-        <ul role="list">
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
           
-          <li>Trong cửa sổ của agent: nút lịch cạnh hộp thoại mở ra tháng công việc.</li>
+          <section id="what-the-calendar-is" class="blog-section">
+            <h3>Lịch là gì</h3>
+            
+
+
+<p>Lịch là một cái nhìn theo tháng về công việc agent đã hẹn. Đó là một cái nhìn, không phải nơi giữ công việc: các việc nằm trong kho của bộ hẹn giờ, và lịch đọc chúng rồi trải ra thành những ngày của tháng đang hiện.</p>
+
+<p>Cửa sổ của agent và khung của trình duyệt hiện cùng một tháng, vì cả hai dùng chung mô hình của agent. Một việc lặp lại chỉ được ghi một lần, và mỗi ngày nó rơi vào được cùng một đoạn mã tính ra.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Trong trình duyệt: lịch là một trong các ứng dụng của bàn làm việc Live Mode, và nó hiện cùng tháng đó.</li>
+          <section id="how-a-task-is-made" class="blog-section">
+            <h3>Một việc được tạo ra thế nào</h3>
+            
+
+
+<p>Bạn không điền biểu mẫu để tạo một việc: bạn nhờ agent làm việc đó. Agent gọi bộ hẹn giờ, và bộ hẹn giờ ghi việc vào kho cùng thời điểm chạy, chỉ dẫn nó mang theo và cách nó lặp lại.</p>
+
+<p>Một việc lặp lại theo một trong năm luật: chạy một lần, lặp mỗi giờ, mỗi ngày, mỗi tuần, hoặc mỗi vài phút. Một việc xong vĩnh viễn giữ lần chạy cuối cùng, còn một việc hỏng giữ lại lỗi, nên lịch hiện đúng sự thật về điều đã xảy ra.</p>
+
+
+<ul role="list">
+  
+  <li>Một lần: việc chạy đúng thời điểm của nó, rồi xong.</li>
+  
+  <li>Mỗi giờ: việc chạy lại mỗi giờ một lần.</li>
+  
+  <li>Mỗi ngày: việc chạy lại mỗi ngày một lần.</li>
+  
+  <li>Mỗi tuần: việc chạy lại mỗi tuần một lần.</li>
+  
+  <li>Chu kỳ: việc chạy lại mỗi vài phút một lần.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>Một việc của ngày được chọn có thể bị gọi dừng ngay trong danh sách của ngày, mà không cần nhờ agent.</li>
+          <section id="the-states" class="blog-section">
+            <h3>Các trạng thái của một việc</h3>
+            
+
+
+<p>Một việc luôn ở một trong năm trạng thái, và lịch ghi trạng thái ngay bên cạnh việc, nên bạn thấy ngay cái gì còn đến và cái gì đã xong.</p>
+
+
+<ul role="list">
+  
+  <li>Đang chờ: việc chờ thời điểm của nó.</li>
+  
+  <li>Đang chạy: việc đã được giao cho agent và đang chờ câu trả lời.</li>
+  
+  <li>Đã xong: việc đã hoàn thành, hoặc lần chạy cuối của nó đã hoàn thành.</li>
+  
+  <li>Thất bại: lần chuyển giao cuối cùng của việc đã không thành công.</li>
+  
+  <li>Đã hủy: việc bị gọi dừng, bởi bạn hoặc bởi agent.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="where-to-see-it" class="blog-section">
+            <h3>Xem ở đâu</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Trong cửa sổ của agent: nút lịch cạnh hộp thoại mở ra tháng công việc.</li>
+  
+  <li>Trong trình duyệt: lịch là một trong các ứng dụng của bàn làm việc Live Mode, và nó hiện cùng tháng đó.</li>
+  
+  <li>Một việc của ngày được chọn có thể bị gọi dừng ngay trong danh sách của ngày, mà không cần nhờ agent.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-report-of-the-morning" class="blog-section">
+            <h3>Báo cáo buổi sáng</h3>
+            
+
+
+<p>Bản tóm tắt đó là một việc riêng, nằm trong kho, và nó hiện trong lịch như mọi việc khác.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-report-of-the-morning" class="blog-section">
-        <h2>Báo cáo buổi sáng</h2>
-        
-        <p>Khi máy đang tắt, có vài việc đang chờ. Agent không chạy ồ một loạt ngay lúc khởi động: nó viết một bản tóm tắt các việc đã bỏ lỡ, và bạn quyết định làm gì với nó.</p>
-        
-        <p>Bản tóm tắt đó là một việc riêng, nằm trong kho, và nó hiện trong lịch như mọi việc khác.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/gui-mode/">Cửa sổ của agent: chế độ bàn làm việc</a>
-          <span class="guide-related-summary">Cửa sổ chính là agent: hộp thoại ở bên trái, các khung ở bên phải, menu ở trên. Nó chạy trên máy bạn, làm việc trên tệp của bạn, và mọi công cụ nó gọi đều hiện ra trước mắt bạn ngay lúc chạy.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/web-mode/">Agent trong trình duyệt: chế độ web</a>
-          <span class="guide-related-summary">Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/telegram/">Trò chuyện với agent của bạn qua Telegram</a>
-          <span class="guide-related-summary">Một bot trên Telegram trở thành trợ lý của máy bạn. Agent báo cáo ở đó khi cửa sổ đã đóng, và bạn trả lời nó từ điện thoại. Việc cài đặt gồm ba bước, và làm một lần là xong.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

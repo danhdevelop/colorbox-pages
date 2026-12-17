@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Obtenir la clé de votre service, étape par étape - Guides Colorbox</title>
-  <meta name="description" content="Chaque service cache sa clé dans sa propre console, derrière son propre menu, sous ses propres règles. Chaque service a sa propre page ici : quoi cliquer, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.">
+  <meta name="description" content="Chaque service cache sa clé dans sa propre console : ouvrez la page de votre service, faites la clé là-bas, et collez-la dans la fenêtre de l&#x27;agent.">
   <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Obtenir la clé de votre service, étape par étape - Guides Colorbox">
-  <meta property="og:description" content="Chaque service cache sa clé dans sa propre console, derrière son propre menu, sous ses propres règles. Chaque service a sa propre page ici : quoi cliquer, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.">
+  <meta property="og:description" content="Chaque service cache sa clé dans sa propre console : ouvrez la page de votre service, faites la clé là-bas, et collez-la dans la fenêtre de l&#x27;agent.">
   <meta property="og:url" content="https://colorbox.dev/fr/guides/provider-key/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Obtenir la clé de votre service, étape par étape - Guides Colorbox">
-  <meta name="twitter:description" content="Chaque service cache sa clé dans sa propre console, derrière son propre menu, sous ses propres règles. Chaque service a sa propre page ici : quoi cliquer, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.">
+  <meta name="twitter:description" content="Chaque service cache sa clé dans sa propre console : ouvrez la page de votre service, faites la clé là-bas, et collez-la dans la fenêtre de l&#x27;agent.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/provider-key/#webpage", "url": "https://colorbox.dev/fr/guides/provider-key/", "name": "Obtenir la clé de votre service, étape par étape - Guides Colorbox", "description": "Chaque service cache sa clé dans sa propre console, derrière son propre menu, sous ses propres règles. Chaque service a sa propre page ici : quoi cliquer, ce que le compte exige, et où coller la clé dans la fenêtre de l'agent.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/provider-key/#webpage", "url": "https://colorbox.dev/fr/guides/provider-key/", "name": "Obtenir la clé de votre service, étape par étape - Guides Colorbox", "description": "Chaque service cache sa clé dans sa propre console : ouvrez la page de votre service, faites la clé là-bas, et collez-la dans la fenêtre de l'agent.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,117 +177,356 @@
         <a href="/fr/guides/">Guides</a>
       </p>
       <h1>Obtenir la clé de votre service, étape par étape</h1>
-      <p class="blog-intro">Chaque service cache sa clé dans sa propre console, derrière son propre menu, sous ses propres règles. Chaque service a sa propre page ici : quoi cliquer, ce que le compte exige, et où coller la clé dans la fenêtre de l&#x27;agent.</p>
+      <p class="blog-intro">Chaque service cache sa clé dans sa propre console : ouvrez la page de votre service, faites la clé là-bas, et collez-la dans la fenêtre de l&#x27;agent.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Configuration</span>
         <span class="blog-reading">
-          4 min de lecture
+          
+            environ 15 min pour finir
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Sur cette page">
-        <h2>Sur cette page</h2>
-        <ol role="list">
-          
-            <li><a href="#before-you-start">Avant de commencer</a></li>
-          
-            <li><a href="#the-page-of-every-service">La page de chaque service</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Les étapes">
+        
+          <h2>Les étapes</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Ouvrez la page de votre service</a></li>
+            
+              <li><a href="#guide-step-2">Créez votre compte et connectez-vous</a></li>
+            
+              <li><a href="#guide-step-3">Suivez les étapes du service</a></li>
+            
+              <li><a href="#guide-step-4">Copiez la clé</a></li>
+            
+              <li><a href="#guide-step-5">Collez la clé dans la fenêtre</a></li>
+            
+              <li><a href="#guide-step-6">Écrivez le modèle et enregistrez</a></li>
+            
+              <li><a href="#guide-step-7">Faites votre première demande</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="before-you-start" class="blog-section">
-        <h2>Avant de commencer</h2>
+
         
-        <p>La clé est le mot de passe de votre compte sur le service. L&#x27;agent l&#x27;envoie à chaque appel, et le service ne répond que si elle est juste.</p>
+        <section class="guide-outcome">
+          <h2>Ce que vous allez faire</h2>
+          <p>Vous tenez la clé de votre service, collée dans la fenêtre de l&#x27;agent, et l&#x27;agent appelle ce service à partir de maintenant.</p>
+        </section>
         
-        <p>Il vous faut trois choses : un compte sur le service, une clé créée dans ce compte, et la clé collée dans la fenêtre de l&#x27;agent. Chaque service a sa propre page ici, et chaque page parcourt les trois.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Avant de commencer</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Un compte chez le service</strong>
+              <span>Un compte sur le service. La plupart s&#x27;ouvrent gratuitement, mais ils demandent une adresse e-mail, et certains demandent un numéro de téléphone.</span>
+            </li>
+            
+            <li>
+              <strong>La fenêtre de l&#x27;agent</strong>
+              <span>La fenêtre de l&#x27;agent. La clé y est collée et reste sur votre machine ; elle ne voyage jamais jusqu&#x27;à nous.</span>
+            </li>
+            
+            <li>
+              <strong>Un modèle à appeler</strong>
+              <span>Le nom d&#x27;un modèle que le service sert. Les modèles du point de terminaison sont listés dans le panneau du fournisseur.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Un compte sur le service. La plupart s&#x27;ouvrent gratuitement, mais ils demandent une adresse e-mail, et certains demandent un numéro de téléphone.</li>
           
-          <li>Une clé. Elle est créée dans la console du service, et elle n&#x27;est affichée qu&#x27;une fois : copiez-la tout de suite, ou faites-en une autre.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Étape 1 sur 7
+            </p>
+            <h3 class="guide-step-title">Ouvrez la page de votre service</h3>
+            
+            <p>La page de chaque service est listée à la fin de cette page. Ouvrez celle du service que vous utilisez : elle contient les étapes de ce service, les règles de son compte, et les pages où sa clé est faite.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-guide.png" alt="Le lien du guide de la clé, dans le panneau du fournisseur : il ouvre la page du service dans votre navigateur." loading="lazy">
+              
+              <figcaption>Le lien du guide de la clé, dans le panneau du fournisseur : il ouvre la page du service dans votre navigateur.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La page de votre service s&#x27;ouvre, avec ses propres étapes et le lien de la page où la clé est faite.
+            </p>
+            
+            
+          </article>
           
-          <li>La fenêtre de l&#x27;agent. La clé y est collée et reste sur votre machine ; elle ne voyage jamais jusqu&#x27;à nous.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Étape 2 sur 7
+            </p>
+            <h3 class="guide-step-title">Créez votre compte et connectez-vous</h3>
+            
+            <p>Ouvrez la page du service et créez votre compte avec votre adresse e-mail. Certains services demandent un numéro de téléphone, ou un code envoyé par e-mail, avant de vous laisser entrer.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Vous êtes connecté à la console du service. C&#x27;est dans la console que la clé est faite.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le service demande un moyen de paiement avant de donner une clé : ajoutez-le au compte maintenant, sinon la clé ne répondra pas.
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Étape 3 sur 7
+            </p>
+            <h3 class="guide-step-title">Suivez les étapes du service</h3>
+            
+            <p>Suivez les étapes de la page du service : elles nomment les menus de la console de ce service, dans l&#x27;ordre où on les clique.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La console du service ouvre la page des clés, où se trouve le bouton qui fabrique une nouvelle clé.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              La clé n&#x27;est affichée qu&#x27;une fois : copiez-la tout de suite, ou faites-en une autre.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Étape 4 sur 7
+            </p>
+            <h3 class="guide-step-title">Copiez la clé</h3>
+            
+            <p>Copiez la clé que la console vous montre. La clé est le mot de passe de votre compte : elle reste sur votre machine, et elle ne voyage jamais avec le code de l&#x27;agent.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La clé est dans votre presse-papiers : une longue ligne de caractères qui commence par les lettres du service.
+            </p>
+            
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Étape 5 sur 7
+            </p>
+            <h3 class="guide-step-title">Collez la clé dans la fenêtre</h3>
+            
+            <p>Dans la fenêtre de l&#x27;agent, prenez le menu File, puis Settings, et ouvrez l&#x27;onglet Agents &amp; AI Provider. La fenêtre ouvre ce formulaire toute seule quand l&#x27;agent manque de quelque chose.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="La forme courte de la configuration du fournisseur d&#x27;IA : le service, l&#x27;adresse, la clé et le modèle." loading="lazy">
+              
+              <figcaption>La forme courte de la configuration du fournisseur d&#x27;IA : le service, l&#x27;adresse, la clé et le modèle.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le formulaire court de la configuration est devant vous : le service, l&#x27;adresse, la clé et le modèle.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le formulaire demande quatre choses : le service, l&#x27;adresse, la clé et le modèle. Choisissez le service dans la première ligne - l&#x27;adresse vient avec - puis collez la clé.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Étape 6 sur 7
+            </p>
+            <h3 class="guide-step-title">Écrivez le modèle et enregistrez</h3>
+            
+            <p>Écrivez le nom du modèle dans le champ du modèle et appuyez sur Save. La case en haut du panneau dit à qui le réglage s&#x27;applique : cochez Apply this setup to every agent pour l&#x27;écrire une fois pour tout le monde.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              L&#x27;agent de la fenêtre appelle ce service à partir de maintenant, et le navigateur de l&#x27;agent montre le même service.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Rien n&#x27;a changé pour les autres agents : la case « tous les agents » n&#x27;était pas cochée, ou le panneau doit être rouvert pour relire le fichier.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Étape 7 sur 7
+            </p>
+            <h3 class="guide-step-title">Faites votre première demande</h3>
+            
+            <p>Écrivez quelque chose de petit dans le chat de la fenêtre. La réponse qui arrive est la preuve que la clé est bonne.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La réponse arrive sans erreur du service, et les outils que l&#x27;agent a appelés sont écrits au-dessus.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le service répond par une erreur sur le compte : la clé a besoin d&#x27;un moyen de paiement, d&#x27;un rechargement ou d&#x27;une vérification que vous n&#x27;avez pas passée.
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>C'est fait</h2>
+          
+          <p>La clé de votre service est dans la fenêtre de l&#x27;agent, et l&#x27;agent l&#x27;appelle à partir de maintenant. Les prochaines choses qui valent la peine sont la clé d&#x27;un autre service et le modèle de votre choix.</p>
+          
+          
+          <p class="guide-done-next">Où aller ensuite</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
+              <span class="guide-related-summary">Ouvrez les réglages des agents, choisissez le service et le modèle d&#x27;un rôle, collez votre clé et voyez l&#x27;agent y répondre.</span>
+            </li>
+            
+            <li>
+              <a href="/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
+              <span class="guide-related-summary">Ouvrez l&#x27;agent sur votre ordinateur, demandez-lui votre première chose, et faites le tour de la fenêtre : le chat à gauche, les menus en haut, les panneaux à droite.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Pour aller plus loin</h2>
+          
+          <section id="what-a-key-is" class="blog-section">
+            <h3>Ce qu&#x27;est une clé</h3>
+            
+
+
+<p>La clé est le mot de passe de votre compte sur le service. L&#x27;agent l&#x27;envoie à chaque appel, et le service ne répond que si elle est juste.</p>
+
+<p>Il vous faut trois choses : un compte sur le service, une clé créée dans ce compte, et la clé collée dans la fenêtre de l&#x27;agent. Chaque service a sa propre page ici, et chaque page parcourt les trois.</p>
+
+
+<ul role="list">
+  
+  <li>Un compte sur le service. La plupart s&#x27;ouvrent gratuitement, mais ils demandent une adresse e-mail, et certains demandent un numéro de téléphone.</li>
+  
+  <li>Une clé. Elle est créée dans la console du service, et elle n&#x27;est affichée qu&#x27;une fois : copiez-la tout de suite, ou faites-en une autre.</li>
+  
+  <li>La fenêtre de l&#x27;agent. La clé y est collée et reste sur votre machine ; elle ne voyage jamais jusqu&#x27;à nous.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-page-of-every-service" class="blog-section">
+            <h3>La page de chaque service</h3>
+            
+
+
+<p>Ouvrez la page du service que vous utilisez : elle porte les étapes de ce service, les règles de son compte, et les pages où sa clé est créée.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/fr/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - pas de formule gratuite</a></li>
+  
+  <li><a href="/fr/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - crédits gratuits</a></li>
+  
+  <li><a href="/fr/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - formule gratuite</a></li>
+  
+  <li><a href="/fr/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - crédits gratuits</a></li>
+  
+  <li><a href="/fr/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - crédits gratuits</a></li>
+  
+  <li><a href="/fr/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - crédits gratuits</a></li>
+  
+  <li><a href="/fr/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - pas de formule gratuite</a></li>
+  
+  <li><a href="/fr/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - formule gratuite</a></li>
+  
+  <li><a href="/fr/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - crédits gratuits</a></li>
+  
+  <li><a href="/fr/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - formule gratuite</a></li>
+  
+  <li><a href="/fr/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - tourne sur votre machine</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-guide.png" alt="Le lien du guide de la clé, dans le panneau du fournisseur : il ouvre la page du service dans votre navigateur." loading="lazy">
-          
-          <figcaption>Le lien du guide de la clé, dans le panneau du fournisseur : il ouvre la page du service dans votre navigateur.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="the-page-of-every-service" class="blog-section">
-        <h2>La page de chaque service</h2>
-        
-        <p>Ouvrez la page du service que vous utilisez : elle porte les étapes de ce service, les règles de son compte, et les pages où sa clé est créée.</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/fr/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - pas de formule gratuite</a></li>
-          
-          <li><a href="/fr/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - crédits gratuits</a></li>
-          
-          <li><a href="/fr/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - formule gratuite</a></li>
-          
-          <li><a href="/fr/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - crédits gratuits</a></li>
-          
-          <li><a href="/fr/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - crédits gratuits</a></li>
-          
-          <li><a href="/fr/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - crédits gratuits</a></li>
-          
-          <li><a href="/fr/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - pas de formule gratuite</a></li>
-          
-          <li><a href="/fr/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - formule gratuite</a></li>
-          
-          <li><a href="/fr/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - crédits gratuits</a></li>
-          
-          <li><a href="/fr/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - formule gratuite</a></li>
-          
-          <li><a href="/fr/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - tourne sur votre machine</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Les autres guides du même sujet</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/fr/guides/ai-provider/">Choisir le modèle : les réglages des agents</a>
-          <span class="guide-related-summary">Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</span>
-        </li>
-        
-        <li>
-          <a href="/fr/guides/gui-mode/">La fenêtre de l&#x27;agent : le mode bureau</a>
-          <span class="guide-related-summary">La fenêtre est l&#x27;agent lui-même : le chat à gauche, les panneaux à droite, les menus en haut. Il tourne sur votre machine, il travaille sur vos fichiers, et chaque outil qu&#x27;il appelle vous est montré au moment où il l&#x27;appelle.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

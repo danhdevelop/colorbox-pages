@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Claude (Anthropic) のキーを一歩ずつ取得する - Colorbox ガイド</title>
-  <meta name="description" content="Claude (Anthropic) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。">
+  <meta name="description" content="Claude (Anthropic) のアカウントを作り、サービスのコンソールでキーを作り、エージェントのウィンドウに貼り付けます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Claude (Anthropic) のキーを一歩ずつ取得する - Colorbox ガイド">
-  <meta property="og:description" content="Claude (Anthropic) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。">
+  <meta property="og:description" content="Claude (Anthropic) のアカウントを作り、サービスのコンソールでキーを作り、エージェントのウィンドウに貼り付けます。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/provider-key-claude-anthropic/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Claude (Anthropic) のキーを一歩ずつ取得する - Colorbox ガイド">
-  <meta name="twitter:description" content="Claude (Anthropic) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。">
+  <meta name="twitter:description" content="Claude (Anthropic) のアカウントを作り、サービスのコンソールでキーを作り、エージェントのウィンドウに貼り付けます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key-claude-anthropic/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key-claude-anthropic/", "name": "Claude (Anthropic) のキーを一歩ずつ取得する - Colorbox ガイド", "description": "Claude (Anthropic) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key-claude-anthropic/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key-claude-anthropic/", "name": "Claude (Anthropic) のキーを一歩ずつ取得する - Colorbox ガイド", "description": "Claude (Anthropic) のアカウントを作り、サービスのコンソールでキーを作り、エージェントのウィンドウに貼り付けます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,226 +177,445 @@
         <a href="/ja/guides/">ガイド</a>
       </p>
       <h1>Claude (Anthropic) のキーを一歩ずつ取得する</h1>
-      <p class="blog-intro">Claude (Anthropic) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+      <p class="blog-intro">Claude (Anthropic) のアカウントを作り、サービスのコンソールでキーを作り、エージェントのウィンドウに貼り付けます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">プロバイダー</span>
         <span class="blog-reading">
-          5分で読めます
+          
+            およそ 15 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#claude-anthropic">Claude (Anthropic)</a></li>
-          
-            <li><a href="#the-key-in-the-window">キーをウィンドウのどこに入れるか</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">すべての agent に一つの設定か、agent ごとの設定か</a></li>
-          
-            <li><a href="#when-it-does-not-work">うまく動かないとき</a></li>
-          
-            <li><a href="#the-other-services">ほかのサービス</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Claude (Anthropic) のコンソールを開く</a></li>
+            
+              <li><a href="#guide-step-2">キーのページまで行く</a></li>
+            
+              <li><a href="#guide-step-3">キーを作る</a></li>
+            
+              <li><a href="#guide-step-4">キーをコピーする</a></li>
+            
+              <li><a href="#guide-step-5">キーをウィンドウに貼り付ける</a></li>
+            
+              <li><a href="#guide-step-6">モデルを書いて保存する</a></li>
+            
+              <li><a href="#guide-step-7">最初の依頼をする</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="claude-anthropic" class="blog-section">
-        <h2>Claude (Anthropic)</h2>
+
         
-        <p>このサービスはアカウント作成時に一度だけクレジットを配ります。使い切ったら残高を補充してください。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>Claude (Anthropic) のキーはあなたの手にあり、エージェントのウィンドウに貼り付けられ、エージェントは今からそのサービスを呼びます。</p>
+        </section>
         
-        <p>キーは一度しか表示されません。すぐにコピーするか、もう一つ新しく作り直してください。</p>
+
         
-        <p>キーはあなたのものではなく、プロジェクトものです。キーのプロジェクト名と一緒に保管してください。</p>
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Claude (Anthropic) のアカウント</strong>
+              <span>サービス上のアカウント。たいていは無料で作れますがメールアドレスを要求され、電話番号を要求されるものもあります。</span>
+            </li>
+            
+            <li>
+              <strong>エージェントのウィンドウ</strong>
+              <span>キーはそこに貼り付けられ、自分のマシンに留まります。私たちに届くことはありません。</span>
+            </li>
+            
+            <li>
+              <strong>呼び出すモデル</strong>
+              <span>サービスが提供するモデルの名前です。エンドポイントのモデルはプロバイダーのパネルに並びます。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>下のサービスのページを開き、アカウントを作ってサインインします。</li>
           
-          <li>コンソールで、API keys を開きます。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">Claude (Anthropic) のコンソールを開く</h3>
+            
+            <p>サービスのページを開き、メールアドレスでアカウントを作り、サインインします。サービスのコンソールがキーを作るところです。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              Claude (Anthropic) のコンソールにサインインしていて、コンソールのメニューが前にあります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              アカウントの残高を補充してください。API の呼び出しはその残高から支払われます。
+            </p>
+            
+          </article>
           
-          <li>Create key をクリックします。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーのページまで行く</h3>
+            
+            <p>Claude (Anthropic) のコンソールで API keys を開きます。サービスごとにコンソールのメニューは異なり、キーのページはいつもその最後にあります。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              Claude (Anthropic) のキーのページが前にあり、新しいキーを作るボタンがあります。
+            </p>
+            
+            
+          </article>
           
-          <li>アカウントの残高を補充してください。API の呼び出しはその残高から支払われます。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーを作る</h3>
+            
+            <p>サービスのコンソールで Create key を押します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              コンソールが新しいキーとあなたが付けた名前を見せます。キーは長い文字の列です：それがあなたのアカウントのパスワードです。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              キーは一度しか表示されません。すぐにコピーするか、もう一つ新しく作り直してください。 キーはあなたのものではなく、プロジェクトものです。キーのプロジェクト名と一緒に保管してください。
+            </p>
+            
+          </article>
           
-          <li>キーをコピーして、セットアップの簡易フォームのキーの欄に貼り付けます。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーをコピーする</h3>
+            
+            <p>キーの行をすべてコピーします。キーはマシンに留まり、エージェントのコードと共に旅することはありません。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              キーはクリップボードの中にあって、エージェントのウィンドウに貼り付けられる準備ができています。
+            </p>
+            
+            
+          </article>
           
-          <li>モデル名を入力し、保存を押すと、以降そのエージェントがそのサービスを呼びます。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">キーをウィンドウに貼り付ける</h3>
+            
+            <p>エージェントのウィンドウで File メニューを選び、Settings を開き、Agents &amp; AI Provider のタブを開きます。キーの欄にキーを貼り付けます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。" loading="lazy">
+              
+              <figcaption>AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              短い設定フォームがあなたの前にあります：サービス、アドレス、キー、モデル。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              一行目に Claude (Anthropic) を選びます：サービスのアドレスは一緒に付いてきます。
+            </p>
+            
+          </article>
           
-        </ol>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">モデルを書いて保存する</h3>
+            
+            <p>モデルの欄にモデルの名前を書いて Save を押します。パネルの上のチェック欄が設定の対象を示します：Apply this setup to every agent にチェックを入れると、全員のために一度に書かれます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ウィンドウのエージェントは今から Claude (Anthropic) を呼び、エージェントのブラウザも同じサービスを見せます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              ステップ 7 / 全 7 ステップ
+            </p>
+            <h3 class="guide-step-title">最初の依頼をする</h3>
+            
+            <p>ウィンドウのチャットに小さいことを一つ書きます。返ってきた答えは、キーが正しい証拠です。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              答えはサービスのエラーなしで返り、エージェントが呼んだツールが上に書かれています。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              サービスがアカウントについてのエラーを返します。キーに支払い方法か補充か、まだ通していない確認が必要です。
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
-        
-        <ul class="guide-links" role="list">
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-          <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">キーを作るときのページ</a></li>
+          <p>Claude (Anthropic) のキーはエージェントのウィンドウにあり、エージェントは今からそれを呼びます。次に価値があるのは欲しいモデルと、別のサービスのキーです。</p>
           
-          <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">API のドキュメント</a></li>
           
-          <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">プランと価格</a></li>
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/provider-key/">サービスのキーを一歩ずつ取得する</a>
+              <span class="guide-related-summary">各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/ai-provider/">エージェントに欲しいモデルを与える</a>
+              <span class="guide-related-summary">エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>キーをウィンドウのどこに入れるか</h2>
-        
-        <p>ウィンドウのエージェントにエンドポイント、キー、モデルのいずれかが欠けているとき、ウィンドウは自動的にこの簡易フォームを開きます。File メニューの「Settings」の「Agents &amp; AI Provider」タブからも開けます。</p>
-        
-        <p>このフォームは四つのことを尋ねます：サービス、アドレス、キー、モデル。一行目でサービスを選ぶとアドレスも一緒に表示されます。キーを貼り付け、モデル名を入力して保存を押します。</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
           
-          <li>File メニューを開き、「Settings」の「Agents &amp; AI Provider」タブを選びます。エージェントに足りないものがあると、ウィンドウはこのフォームを自動的に開きます。</li>
+          <section id="claude-anthropic" class="blog-section">
+            <h3>Claude (Anthropic)</h3>
+            
+
+
+<p>このサービスはアカウント作成時に一度だけクレジットを配ります。使い切ったら残高を補充してください。</p>
+
+<p>キーは一度しか表示されません。すぐにコピーするか、もう一つ新しく作り直してください。</p>
+
+<p>キーはあなたのものではなく、プロジェクトものです。キーのプロジェクト名と一緒に保管してください。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">キーを作るときのページ</a></li>
+  
+  <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">API のドキュメント</a></li>
+  
+  <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">プランと価格</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>一行目でサービスを選びます：サービスのアドレスも一緒に表示されます。</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>キーをウィンドウのどこに入れるか</h3>
+            
+
+
+<p>ウィンドウのエージェントにエンドポイント、キー、モデルのいずれかが欠けているとき、ウィンドウは自動的にこの簡易フォームを開きます。File メニューの「Settings」の「Agents &amp; AI Provider」タブからも開けます。</p>
+
+<p>このフォームは四つのことを尋ねます：サービス、アドレス、キー、モデル。一行目でサービスを選ぶとアドレスも一緒に表示されます。キーを貼り付け、モデル名を入力して保存を押します。</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>File メニューを開き、「Settings」の「Agents &amp; AI Provider」タブを選びます。エージェントに足りないものがあると、ウィンドウはこのフォームを自動的に開きます。</li>
+  
+  <li>一行目でサービスを選びます：サービスのアドレスも一緒に表示されます。</li>
+  
+  <li>キーをキーの欄に貼り付けます。</li>
+  
+  <li>モデル名をモデルの欄に記入します。</li>
+  
+  <li>保存を押します。ウィンドウのエージェントは以降そのサービスを呼びます。</li>
+  
+  <li>フォームの下のリンクはそのサービスのガイドを開きます。ガイドは、キーが作られる場所を手順ごとに説明しています。</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>キーをキーの欄に貼り付けます。</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>すべての agent に一つの設定か、agent ごとの設定か</h3>
+            
+
+
+<p>簡易セットアップフォームとプロバイダーのパネルには、同じチェックボックスがあります：Apply this setup to every agent。チェックすると、サービス、モデル、キーは一度だけ書かれ、このマシン上のすべてのエージェントがそれを使います。</p>
+
+<p>オフのときは、タブの上で選んだ agent だけが変わり、他の agent はそのままです。</p>
+
+<p>最初の保存のあと、このチェックは自動的にオフになります。次の変更は、いま見ている agent だけのものです。みんなに届けたいときは、もう一度オンにします。</p>
+
+
+<ul role="list">
+  
+  <li>オンのとき：開発者、テスト担当、計画担当、アシスタントが、すべて同じサービス、同じモデル、同じキーで呼びます。</li>
+  
+  <li>オフのとき：左上にある agent だけが変わり、他の agent は自分のエンドポイントを保ちます。</li>
+  
+  <li>まだ何も設定していないマシンでは、このチェックはオンです。最初の設定は一度だけ書かれ、全部の agent がそれを使います。</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。" loading="lazy">
+  
+  <figcaption>プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>モデル名をモデルの欄に記入します。</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>うまく動かないとき</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>モデルの一覧が空白のままです。キーかアドレスが違います。一行目のサービスとキーを確かめてください。</li>
+  
+  <li>サービスがアカウントについてのエラーを返します。キーに支払い方法か補充か、まだ通していない確認が必要です。</li>
+  
+  <li>地域についてのお知らせとともにキーが拒否されました。アカウントとキーは同じ地域になければなりません。アカウントのある地域のキーのページを開いてください。</li>
+  
+  <li>そのモデルは提供されていません。モデルのチップから別のものを選んでください。</li>
+  
+  <li>他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>保存を押します。ウィンドウのエージェントは以降そのサービスを呼びます。</li>
+          <section id="the-other-services" class="blog-section">
+            <h3>ほかのサービス</h3>
+            
+
+
+<p>ここではサービスごとにページがあり、そのページにはそのサービス自身の手順とアカウントの規則が書いてあります。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/ja/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 無料プランなし</a></li>
+  
+  <li><a href="/ja/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 無料プランなし</a></li>
+  
+  <li><a href="/ja/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 自分のマシンで動きます</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>フォームの下のリンクはそのサービスのガイドを開きます。ガイドは、キーが作られる場所を手順ごとに説明しています。</li>
-          
-        </ol>
+        </section>
         
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。" loading="lazy">
-          
-          <figcaption>AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>すべての agent に一つの設定か、agent ごとの設定か</h2>
-        
-        <p>簡易セットアップフォームとプロバイダーのパネルには、同じチェックボックスがあります：Apply this setup to every agent。チェックすると、サービス、モデル、キーは一度だけ書かれ、このマシン上のすべてのエージェントがそれを使います。</p>
-        
-        <p>オフのときは、タブの上で選んだ agent だけが変わり、他の agent はそのままです。</p>
-        
-        <p>最初の保存のあと、このチェックは自動的にオフになります。次の変更は、いま見ている agent だけのものです。みんなに届けたいときは、もう一度オンにします。</p>
-        
-        
-        <ul role="list">
-          
-          <li>オンのとき：開発者、テスト担当、計画担当、アシスタントが、すべて同じサービス、同じモデル、同じキーで呼びます。</li>
-          
-          <li>オフのとき：左上にある agent だけが変わり、他の agent は自分のエンドポイントを保ちます。</li>
-          
-          <li>まだ何も設定していないマシンでは、このチェックはオンです。最初の設定は一度だけ書かれ、全部の agent がそれを使います。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。" loading="lazy">
-          
-          <figcaption>プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>うまく動かないとき</h2>
-        
-        
-        <ul role="list">
-          
-          <li>モデルの一覧が空白のままです。キーかアドレスが違います。一行目のサービスとキーを確かめてください。</li>
-          
-          <li>サービスがアカウントについてのエラーを返します。キーに支払い方法か補充か、まだ通していない確認が必要です。</li>
-          
-          <li>地域についてのお知らせとともにキーが拒否されました。アカウントとキーは同じ地域になければなりません。アカウントのある地域のキーのページを開いてください。</li>
-          
-          <li>そのモデルは提供されていません。モデルのチップから別のものを選んでください。</li>
-          
-          <li>他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>ほかのサービス</h2>
-        
-        <p>ここではサービスごとにページがあり、そのページにはそのサービス自身の手順とアカウントの規則が書いてあります。</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/ja/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 無料プランなし</a></li>
-          
-          <li><a href="/ja/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 無料プランなし</a></li>
-          
-          <li><a href="/ja/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 自分のマシンで動きます</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/provider-key/">サービスのキーを一歩ずつ取得する</a>
-          <span class="guide-related-summary">どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
-          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

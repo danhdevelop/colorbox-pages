@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Menjadwalkan agen: kalender - Panduan Colorbox</title>
-  <meta name="description" content="Agen menjadwalkan pekerjaan untuk nanti dan kalender menampilkannya: sebulan penuh tugas, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen. Aturan pengulangan hidup di satu tempat, sehingga jendela dan browser selalu menampilkan hal yang sama.">
+  <title>Jadwalkan satu tugas dan ikuti di kalender - Panduan Colorbox</title>
+  <meta name="description" content="Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Menjadwalkan agen: kalender - Panduan Colorbox">
-  <meta property="og:description" content="Agen menjadwalkan pekerjaan untuk nanti dan kalender menampilkannya: sebulan penuh tugas, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen. Aturan pengulangan hidup di satu tempat, sehingga jendela dan browser selalu menampilkan hal yang sama.">
+  <meta property="og:title" content="Jadwalkan satu tugas dan ikuti di kalender - Panduan Colorbox">
+  <meta property="og:description" content="Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang.">
   <meta property="og:url" content="https://colorbox.dev/id/guides/calendar/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Menjadwalkan agen: kalender - Panduan Colorbox">
-  <meta name="twitter:description" content="Agen menjadwalkan pekerjaan untuk nanti dan kalender menampilkannya: sebulan penuh tugas, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen. Aturan pengulangan hidup di satu tempat, sehingga jendela dan browser selalu menampilkan hal yang sama.">
+  <meta name="twitter:title" content="Jadwalkan satu tugas dan ikuti di kalender - Panduan Colorbox">
+  <meta name="twitter:description" content="Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/calendar/#webpage", "url": "https://colorbox.dev/id/guides/calendar/", "name": "Menjadwalkan agen: kalender - Panduan Colorbox", "description": "Agen menjadwalkan pekerjaan untuk nanti dan kalender menampilkannya: sebulan penuh tugas, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen. Aturan pengulangan hidup di satu tempat, sehingga jendela dan browser selalu menampilkan hal yang sama.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/calendar/#webpage", "url": "https://colorbox.dev/id/guides/calendar/", "name": "Jadwalkan satu tugas dan ikuti di kalender - Panduan Colorbox", "description": "Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,169 +176,392 @@
       <p class="blog-kicker">
         <a href="/id/guides/">Panduan</a>
       </p>
-      <h1>Menjadwalkan agen: kalender</h1>
-      <p class="blog-intro">Agen menjadwalkan pekerjaan untuk nanti dan kalender menampilkannya: sebulan penuh tugas, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen. Aturan pengulangan hidup di satu tempat, sehingga jendela dan browser selalu menampilkan hal yang sama.</p>
+      <h1>Jadwalkan satu tugas dan ikuti di kalender</h1>
+      <p class="blog-intro">Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Setup</span>
         <span class="blog-reading">
-          Baca 5 menit
+          
+            sekitar 8 menit untuk selesai
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Di halaman ini">
-        <h2>Di halaman ini</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-calendar-is">Apa itu kalender</a></li>
-          
-            <li><a href="#how-a-task-is-made">Cara sebuah tugas dibuat</a></li>
-          
-            <li><a href="#the-states">Status-status sebuah tugas</a></li>
-          
-            <li><a href="#where-to-see-it">Di mana melihatnya</a></li>
-          
-            <li><a href="#the-report-of-the-morning">Rekap pagi hari</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Minta satu tugas dari agent</a></li>
+            
+              <li><a href="#guide-step-2">Buka kalender</a></li>
+            
+              <li><a href="#guide-step-3">Baca tugas-tugas hari itu</a></li>
+            
+              <li><a href="#guide-step-4">Ikuti tugas yang berulang</a></li>
+            
+              <li><a href="#guide-step-5">Batalkan satu tugas</a></li>
+            
+              <li><a href="#guide-step-6">Tambahkan tugas dari kalender</a></li>
+            
+              <li><a href="#guide-step-7">Baca laporan pagi hari</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-calendar-is" class="blog-section">
-        <h2>Apa itu kalender</h2>
+
         
-        <p>Kalender adalah tampilan bulanan dari pekerjaan yang dijadwalkan agen. Itu sebuah tampilan, bukan tempat pekerjaan disimpan: tugas-tugas hidup di penyimpanan scheduler, dan kalender membacanya lalu mengembangkannya menjadi hari-hari pada bulan yang ditampilkan.</p>
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Pekerjaan Anda dijadwalkan dan kalender menampilkan bulannya: tugas setiap hari, keadaannya, dan tugas yang sedang menunggu waktunya.</p>
+        </section>
         
-        <p>Jendela agen dan panel browser menampilkan bulan yang sama, karena keduanya memakai model agen yang sama. Tugas yang berulang ditulis sekali, dan setiap hari yang whereaboutsnya dihitung oleh kode yang sama.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Agent yang sedang berjalan</strong>
+              <span>Jendela agent, atau perambannya. Kalender adalah tampilan dari gudang penjadwal, dan penjadwal berjalan bersama agent.</span>
+            </li>
+            
+            <li>
+              <strong>Satu folder berisi proyek Anda</strong>
+              <span>Tempat berkas-berkas Anda hidup. Tugas yang dijadwalkan berjalan di sana, dengan hak akses Anda, seperti tugas-tugas yang Anda minta di obrolan.</span>
+            </li>
+            
+            <li>
+              <strong>Sesuatu untuk dijadwalkan</strong>
+              <span>Pekerjaan yang ingin Anda kerjakan nanti, dan waktu ketika Anda ingin itu dikerjakan. Agent menulis keduanya di gudang penjadwal.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/calendar.png" alt="Kalender tugas terjadwal: bulan berjalan, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen." loading="lazy">
+
+        <section class="guide-path">
           
-          <figcaption>Kalender tugas terjadwal: bulan berjalan, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen.</figcaption>
           
-        </figure>
-        
-      </section>
-      
-      <section id="how-a-task-is-made" class="blog-section">
-        <h2>Cara sebuah tugas dibuat</h2>
-        
-        <p>Anda tidak mengisi formulir untuk membuat tugas: Anda memintanya dari agen. Agen memanggil scheduler, yang menulis tugas itu di penyimpanan beserta waktu menjalannya, instruksi yang dibawanya, dan cara pengulangannya.</p>
-        
-        <p>Tugas yang berulang mengikuti salah satu dari lima aturan: ia berjalan sekali, berulang setiap jam, setiap hari, setiap minggu, atau setiap beberapa menit. Tugas yang sudah selesai selamanya menyimpan eksekusi terakhirnya, dan tugas yang gagal menyimpan kegagalannya, sehingga kalender menunjukkan kenyataan apa yang terjadi.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 7
+            </p>
+            <h3 class="guide-step-title">Minta satu tugas dari agent</h3>
+            
+            <p>Tulis di obrolan apa yang harus dikerjakan agent, dan kapan: setiap hari kerja pukul delapan, baca berita proyek itu. Agent memanggil penjadwal, yang menulis tugas beserta waktu berjalan, perintah yang dibawanya, dan cara tugas itu berulang.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Agent menjawab bahwa tugas itu sudah dijadwalkan, dan alat yang dipanggilnya tertulis di atas jawaban itu.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Gudang penjadwal milik mesin itu: jendela dan peramban membaca tugas yang sama, dan tugas menunggu Anda bahkan ketika agent sempat tertutup.
+            </p>
+            
+          </article>
           
-          <li>Sekali: tugas berjalan pada waktunya, dan itulah saja.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 7
+            </p>
+            <h3 class="guide-step-title">Buka kalender</h3>
+            
+            <p>Tekan tombol kalender di samping obrolan. Bulan tugas terbuka, dengan hari-hari dalam bulan itu dan panel hari yang dipilih.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/calendar.png" alt="Kalender tugas terjadwal: bulan berjalan, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen." loading="lazy">
+              
+              <figcaption>Kalender tugas terjadwal: bulan berjalan, tugas-tugas pada hari yang dipilih, dan setiap tugas yang sedang ditunggu agen.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Bulan terbuka: setiap hari membawa jumlah tugas yang ada di dalamnya, dan panel di kanan menampilkan hari yang dipilih.
+            </p>
+            
+            
+          </article>
           
-          <li>Per jam: tugas berjalan lagi setiap jam.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 7
+            </p>
+            <h3 class="guide-step-title">Baca tugas-tugas hari itu</h3>
+            
+            <p>Klik satu hari dalam bulan itu untuk memilihnya. Daftar hari itu memuat tugas-tugas pada hari tersebut, dengan keadaan masing-masing.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Tugas-tugas hari itu terdaftar, dengan keadaannya: menunggu, berjalan, selesai, gagal, atau dibatalkan.
+            </p>
+            
+            
+          </article>
           
-          <li>Harian: tugas berjalan lagi setiap hari.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 7
+            </p>
+            <h3 class="guide-step-title">Ikuti tugas yang berulang</h3>
+            
+            <p>Tugas yang berulang ditulis sekali, dan setiap hari yang dipicunya dihitung oleh kode yang sama. Telusuri minggu-minggu dalam bulan itu dan cari tugas setiap hari.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Tugas itu muncul pada setiap hari aturannya: sekali, setiap jam, setiap hari, setiap minggu, atau setiap beberapa menit.
+            </p>
+            
+            
+          </article>
           
-          <li>Mingguan: tugas berjalan lagi setiap minggu.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 7
+            </p>
+            <h3 class="guide-step-title">Batalkan satu tugas</h3>
+            
+            <p>Pilih tugas itu dalam daftar hari, atau dalam daftar semua tugas, lalu tekan tombol pembatalnya. Agent tidak dimintai: tugas langsung dibatalkan.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Tugas itu berkeadaan dibatalkan, dan tidak akan berjalan lagi.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tugas yang sedang berjalan tidak dibatalkan: tunggu jawabannya sebelum Anda membatalkannya.
+            </p>
+            
+          </article>
           
-          <li>Interval: tugas berjalan lagi setiap beberapa menit.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Langkah 6 dari 7
+            </p>
+            <h3 class="guide-step-title">Tambahkan tugas dari kalender</h3>
+            
+            <p>Tekan tombol yang menambahkan tugas dan pilih harinya. Jendela menulis permintaan itu di kotak pesan: lengkapi dan kirimkan, lalu agent menjadwalkan tugasnya.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Obrolan jendela memuat permintaan itu, siap dikirim.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tidak ada yang dijadwalkan ketika permintaannya tidak dikirim: kalender tidak pernah membuat tugasnya sendiri.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-states" class="blog-section">
-        <h2>Status-status sebuah tugas</h2>
-        
-        <p>Sebuah tugas selalu berada dalam salah satu dari lima status, dan kalender menulis statusnya di sebelah tugas, sehingga Anda langsung melihat apa yang masih akan datang dan apa yang sudah selesai.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Langkah 7 dari 7
+            </p>
+            <h3 class="guide-step-title">Baca laporan pagi hari</h3>
+            
+            <p>Ketika mesin sedang mati, sebagian tugas masih menunggu. Agen tidak menjalankannya sekaligus begitu ia mulai: ia menulis rekap tugas yang terlewat, dan Anda yang memutuskan apa yang harus dilakukan dengannya.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Ringkasan itu adalah sebuah tugas tersendiri di gudang, dan ia muncul di kalender seperti yang lain.
+            </p>
+            
+            
+          </article>
           
-          <li>Menunggu: tugas menunggu waktunya.</li>
           
-          <li>Berjalan: tugas sudah diberikan ke agen dan menunggu jawabannya.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Selesai</h2>
           
-          <li>Selesai: tugas sudah selesai, atau eksekusi terakhirnya selesai.</li>
+          <p>Agent bekerja mengikuti jadwal Anda dan kalender menampilkan bulannya. Hal berikutnya yang layak dilakukan adalah obrolan di Telegram dan kunci sebuah layanan.</p>
           
-          <li>Gagal: pengiriman terakhir tugas tidak berhasil.</li>
           
-          <li>Dibatalkan: tugas dibatalkan, oleh Anda atau oleh agen.</li>
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/id/guides/gui-mode/">Buka agen di mesin Anda dan kirim permintaan pertama</a>
+              <span class="guide-related-summary">Buka agen di komputer Anda, tanyakan hal pertama Anda kepadanya, dan kenali jendela ini: obrolan di kiri, menu di atas, panel di kanan.</span>
+            </li>
+            
+            <li>
+              <a href="/id/guides/web-mode/">Jalankan agen di peramban dan jangkau dari mana saja</a>
+              <span class="guide-related-summary">Jalankan server agen, buka desktopnya di peramban, dan jangkau dari komputer lain dengan alamat dan token yang diberikannya.</span>
+            </li>
+            
+            <li>
+              <a href="/id/guides/telegram/">Bicara dengan agen Anda dari Telegram</a>
+              <span class="guide-related-summary">Buat bot, tempel tokennya, dan buka obrolannya: agent Anda menjawab di telepon Anda, dan memberi laporan di sana ketika jendela tertutup.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-        
-        
-      </section>
-      
-      <section id="where-to-see-it" class="blog-section">
-        <h2>Di mana melihatnya</h2>
-        
-        
-        <ul role="list">
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
           
-          <li>Di jendela agen: tombol kalender di samping obrolan membuka bulan berisi tugas-tugas.</li>
+          <section id="what-the-calendar-is" class="blog-section">
+            <h3>Apa itu kalender</h3>
+            
+
+
+<p>Kalender adalah tampilan bulanan dari pekerjaan yang dijadwalkan agen. Itu sebuah tampilan, bukan tempat pekerjaan disimpan: tugas-tugas hidup di penyimpanan scheduler, dan kalender membacanya lalu mengembangkannya menjadi hari-hari pada bulan yang ditampilkan.</p>
+
+<p>Jendela agen dan panel browser menampilkan bulan yang sama, karena keduanya memakai model agen yang sama. Tugas yang berulang ditulis sekali, dan setiap hari yang whereaboutsnya dihitung oleh kode yang sama.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Di browser: kalender adalah salah satu aplikasi desktop Live Mode, dan menampilkan bulan yang sama.</li>
+          <section id="how-a-task-is-made" class="blog-section">
+            <h3>Cara sebuah tugas dibuat</h3>
+            
+
+
+<p>Anda tidak mengisi formulir untuk membuat tugas: Anda memintanya dari agen. Agen memanggil scheduler, yang menulis tugas itu di penyimpanan beserta waktu menjalannya, instruksi yang dibawanya, dan cara pengulangannya.</p>
+
+<p>Tugas yang berulang mengikuti salah satu dari lima aturan: ia berjalan sekali, berulang setiap jam, setiap hari, setiap minggu, atau setiap beberapa menit. Tugas yang sudah selesai selamanya menyimpan eksekusi terakhirnya, dan tugas yang gagal menyimpan kegagalannya, sehingga kalender menunjukkan kenyataan apa yang terjadi.</p>
+
+
+<ul role="list">
+  
+  <li>Sekali: tugas berjalan pada waktunya, dan itulah saja.</li>
+  
+  <li>Per jam: tugas berjalan lagi setiap jam.</li>
+  
+  <li>Harian: tugas berjalan lagi setiap hari.</li>
+  
+  <li>Mingguan: tugas berjalan lagi setiap minggu.</li>
+  
+  <li>Interval: tugas berjalan lagi setiap beberapa menit.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>Tugas pada hari yang dipilih bisa dibatalkan dari daftar hari itu, tanpa bertanya kepada agen.</li>
+          <section id="the-states" class="blog-section">
+            <h3>Status-status sebuah tugas</h3>
+            
+
+
+<p>Sebuah tugas selalu berada dalam salah satu dari lima status, dan kalender menulis statusnya di sebelah tugas, sehingga Anda langsung melihat apa yang masih akan datang dan apa yang sudah selesai.</p>
+
+
+<ul role="list">
+  
+  <li>Menunggu: tugas menunggu waktunya.</li>
+  
+  <li>Berjalan: tugas sudah diberikan ke agen dan menunggu jawabannya.</li>
+  
+  <li>Selesai: tugas sudah selesai, atau eksekusi terakhirnya selesai.</li>
+  
+  <li>Gagal: pengiriman terakhir tugas tidak berhasil.</li>
+  
+  <li>Dibatalkan: tugas dibatalkan, oleh Anda atau oleh agen.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="where-to-see-it" class="blog-section">
+            <h3>Di mana melihatnya</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Di jendela agen: tombol kalender di samping obrolan membuka bulan berisi tugas-tugas.</li>
+  
+  <li>Di browser: kalender adalah salah satu aplikasi desktop Live Mode, dan menampilkan bulan yang sama.</li>
+  
+  <li>Tugas pada hari yang dipilih bisa dibatalkan dari daftar hari itu, tanpa bertanya kepada agen.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-report-of-the-morning" class="blog-section">
+            <h3>Rekap pagi hari</h3>
+            
+
+
+<p>Rekap itu adalah sebuah tugas tersendiri, di dalam penyimpanan, dan muncul di kalender seperti tugas-tugas lainnya.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-report-of-the-morning" class="blog-section">
-        <h2>Rekap pagi hari</h2>
-        
-        <p>Ketika mesin sedang mati, sebagian tugas masih menunggu. Agen tidak menjalankannya sekaligus begitu ia mulai: ia menulis rekap tugas yang terlewat, dan Anda yang memutuskan apa yang harus dilakukan dengannya.</p>
-        
-        <p>Rekap itu adalah sebuah tugas tersendiri, di dalam penyimpanan, dan muncul di kalender seperti tugas-tugas lainnya.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Panduan lain dengan topik yang sama</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/id/guides/gui-mode/">Jendela agen: mode desktop</a>
-          <span class="guide-related-summary">Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.</span>
-        </li>
-        
-        <li>
-          <a href="/id/guides/web-mode/">Agen di browser: mode web</a>
-          <span class="guide-related-summary">Mode web menyajikan agen di browser: satu port membawa halaman dan percakapan, setiap browser yang terhubung mendapat obrolannya sendiri, dan server tidak butuh layar sama sekali.</span>
-        </li>
-        
-        <li>
-          <a href="/id/guides/telegram/">Bicara dengan agen Anda dari Telegram</a>
-          <span class="guide-related-summary">Sebuah bot di Telegram menjadi asisten mesin Anda. Agen melapor ke sana saat jendela ditutup, dan Anda menjawabnya dari ponsel. Pemasangannya tiga langkah, dan cukup dilakukan sekali.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

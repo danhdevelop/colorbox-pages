@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Parlez à votre agent depuis Telegram - Guides Colorbox</title>
-  <meta name="description" content="Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.">
+  <meta name="description" content="Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.">
   <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Parlez à votre agent depuis Telegram - Guides Colorbox">
-  <meta property="og:description" content="Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.">
+  <meta property="og:description" content="Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.">
   <meta property="og:url" content="https://colorbox.dev/fr/guides/telegram/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Parlez à votre agent depuis Telegram - Guides Colorbox">
-  <meta name="twitter:description" content="Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.">
+  <meta name="twitter:description" content="Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/telegram/#webpage", "url": "https://colorbox.dev/fr/guides/telegram/", "name": "Parlez à votre agent depuis Telegram - Guides Colorbox", "description": "Un bot sur Telegram devient l'assistant de votre machine. L'agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/telegram/#webpage", "url": "https://colorbox.dev/fr/guides/telegram/", "name": "Parlez à votre agent depuis Telegram - Guides Colorbox", "description": "Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,160 +177,364 @@
         <a href="/fr/guides/">Guides</a>
       </p>
       <h1>Parlez à votre agent depuis Telegram</h1>
-      <p class="blog-intro">Un bot sur Telegram devient l&#x27;assistant de votre machine. L&#x27;agent y fait ses rapports quand la fenêtre est fermée, et vous lui répondez depuis votre téléphone. La configuration tient en trois étapes, et elle se fait une fois pour toutes.</p>
+      <p class="blog-intro">Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Configuration</span>
         <span class="blog-reading">
-          6 min de lecture
+          
+            environ 10 min pour finir
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Sur cette page">
-        <h2>Sur cette page</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-channel-is">Ce qu&#x27;est le canal</a></li>
-          
-            <li><a href="#the-three-steps">Les trois étapes de la configuration</a></li>
-          
-            <li><a href="#why-the-code">Pourquoi le code et pas le numéro de chat</a></li>
-          
-            <li><a href="#the-token">Le token du bot</a></li>
-          
-            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Les étapes">
+        
+          <h2>Les étapes</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Créez votre bot avec BotFather</a></li>
+            
+              <li><a href="#guide-step-2">Ouvrez la configuration du chat</a></li>
+            
+              <li><a href="#guide-step-3">Collez le jeton</a></li>
+            
+              <li><a href="#guide-step-4">Ouvrez le chat et appuyez sur Start</a></li>
+            
+              <li><a href="#guide-step-5">Écrivez à votre assistant depuis le téléphone</a></li>
+            
+              <li><a href="#guide-step-6">Laissez l&#x27;agent vous faire un rapport</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-channel-is" class="blog-section">
-        <h2>Ce qu&#x27;est le canal</h2>
+
         
-        <p>Le serveur de Live Mode est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait ses rapports, et vous lui répondez depuis votre téléphone.</p>
+        <section class="guide-outcome">
+          <h2>Ce que vous allez faire</h2>
+          <p>Votre assistant répond dans un chat de Telegram, sur votre téléphone, et l&#x27;agent vous y fait un rapport quand la fenêtre est fermée.</p>
+        </section>
         
-        <p>Le bureau est le premier canal. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait ses rapports. Quand le bureau a disparu, l&#x27;agent bascule sur Telegram. Et un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, on vous répond sur votre téléphone.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Avant de commencer</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Telegram sur votre téléphone</strong>
+              <span>L&#x27;application Telegram, sur le téléphone depuis lequel vous répondez. Elle est gratuite, et le compte du téléphone est celui du chat.</span>
+            </li>
+            
+            <li>
+              <strong>La fenêtre de l&#x27;agent</strong>
+              <span>La configuration se fait dans la fenêtre de l&#x27;agent, et le jeton du bot reste sur votre machine : rien ne nous est envoyé.</span>
+            </li>
+            
+            <li>
+              <strong>L&#x27;agent qui tourne</strong>
+              <span>Le serveur de Live Mode est un processus de longue durée. Le canal Telegram lui appartient : lancez-le avant la configuration, sinon les réponses ne reviennent jamais.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-three-steps" class="blog-section">
-        <h2>Les trois étapes de la configuration</h2>
-        
-        <p>La configuration se lance depuis le bouton du panneau de chat - celui qui porte le nom du chat Telegram qui pilote la session. La fenêtre de l&#x27;agent et le panneau du navigateur montrent les mêmes étapes avec les mêmes mots.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Étape une : créez votre bot et collez son token. Ouvrez @BotFather, envoyez-lui /newbot, donnez-lui un nom d&#x27;affichage et un nom d&#x27;utilisateur qui se termine par bot, et collez le token qu&#x27;il vous rend.</li>
           
-          <li>Étape deux : ouvrez le chat et appuyez sur Start. La fenêtre affiche un code à scanner avec Telegram, ou un bouton qui ouvre directement le chat.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Étape 1 sur 6
+            </p>
+            <h3 class="guide-step-title">Créez votre bot avec BotFather</h3>
+            
+            <p>Ouvrez @BotFather dans Telegram et envoyez-lui /newbot. Donnez-lui un nom d&#x27;affichage - My Assistant, par exemple - et un nom d&#x27;utilisateur qui finit par bot. BotFather répond avec le jeton du bot : une longue ligne de caractères.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              BotFather répond avec le jeton de votre nouveau bot. C&#x27;est la seule fois que vous le voyez.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le nom d&#x27;utilisateur est déjà pris : choisissez-en un autre, ou ouvrez le bot que vous aviez fait avant et reprenez son jeton.
+            </p>
+            
+          </article>
           
-          <li>Étape trois : vous êtes connecté. Votre assistant est l&#x27;un de vos chats Telegram, et la fenêtre dit lequel.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Étape 2 sur 6
+            </p>
+            <h3 class="guide-step-title">Ouvrez la configuration du chat</h3>
+            
+            <p>Dans la fenêtre de l&#x27;agent, ouvrez le panneau du chat et appuyez sur le bouton du chat Telegram - celui qui porte le nom du chat qui pilote la session.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-setup.png" alt="La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration." loading="lazy">
+              
+              <figcaption>La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La configuration s&#x27;ouvre sur sa première étape : le jeton du bot, et les trois étapes de l&#x27;assistant.
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-setup.png" alt="La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration." loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Étape 3 sur 6
+            </p>
+            <h3 class="guide-step-title">Collez le jeton</h3>
+            
+            <p>Collez le jeton que BotFather vous a donné dans le champ du jeton de la configuration, et appuyez sur Continue.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La configuration demande la suite : le code qui relie votre chat à cet assistant.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le token est refusé : il a été copié avec une espace dedans, ou il appartient à un autre bot. Recopiez la ligne entière.
+            </p>
+            
+          </article>
           
-          <figcaption>La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration.</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Étape 4 sur 6
+            </p>
+            <h3 class="guide-step-title">Ouvrez le chat et appuyez sur Start</h3>
+            
+            <p>Scannez le code avec Telegram, ou appuyez sur le bouton qui ouvre le chat. Appuyez ensuite sur Start dans la conversation avec votre bot : c&#x27;est ce qui relie votre chat à cet assistant.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-qr.png" alt="La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant." loading="lazy">
+              
+              <figcaption>La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le chat avec votre bot s&#x27;ouvre, et la configuration passe à sa dernière étape : vous êtes connecté.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le code est un lien profond qui contient un secret : vous ne tapez jamais un numéro de chat, et vous ne tapez jamais un code que quelqu&#x27;un d&#x27;autre pourrait lire.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="why-the-code" class="blog-section">
-        <h2>Pourquoi le code et pas le numéro de chat</h2>
-        
-        <p>Le code contient un lien profond vers le bot avec une valeur unique. Le scanner ouvre le chat avec le bot et envoie cette valeur : le serveur apprend ainsi quel chat est le vôtre. Vous ne tapez jamais de numéro de chat, et vous ne tapez jamais un code que quelqu&#x27;un d&#x27;autre pourrait lire.</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-qr.png" alt="La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant." loading="lazy">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Étape 5 sur 6
+            </p>
+            <h3 class="guide-step-title">Écrivez à votre assistant depuis le téléphone</h3>
+            
+            <p>Écrivez un petit message dans le chat de Telegram et envoyez-le. Votre message atteint l&#x27;agent de votre machine, et sa réponse revient dans le même chat.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La réponse apparaît dans le chat de Telegram, sur votre téléphone.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Rien ne revient : le serveur de Live Mode ne tourne pas. Le canal appartient au serveur, pas à la fenêtre seule.
+            </p>
+            
+          </article>
           
-          <figcaption>La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant.</figcaption>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Étape 6 sur 6
+            </p>
+            <h3 class="guide-step-title">Laissez l&#x27;agent vous faire un rapport</h3>
+            
+            <p>Fermez la fenêtre de l&#x27;agent, ou laissez-la comme elle est, et laissez l&#x27;agent travailler. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait son rapport ; quand le bureau est parti, l&#x27;agent passe sur Telegram.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le message de l&#x27;agent arrive dans le chat de Telegram, sur votre téléphone.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, vous êtes répondu sur votre téléphone.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>Le token du bot</h2>
-        
-        <p>Le token du bot est un secret : il n&#x27;est jamais journalisé et jamais renvoyé au client. Il reste sur la machine, et il sert uniquement à laisser l&#x27;application parler à votre propre bot.</p>
-        
-        <p>Telegram n&#x27;autorise qu&#x27;un seul lecteur des messages d&#x27;un bot. Un second lecteur du même token mène à un conflit et casse les deux côtés. L&#x27;application note qui détient le token, et un signal de présence indique quand le détenteur a disparu.</p>
-        
-        
-        <ul role="list">
           
-          <li>Le token reste sur cette machine : rien ne nous est envoyé.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>C'est fait</h2>
           
-          <li>Un seul lecteur par token : ne lancez pas deux instances avec le même bot.</li>
+          <p>Votre agent vous répond sur votre téléphone et vous y fait un rapport quand la fenêtre est fermée. Les prochaines choses qui valent la peine sont l&#x27;agent dans un navigateur et le calendrier des tâches.</p>
           
-          <li>Un message est coupé à 4096 caractères, et un fichier est lu jusqu&#x27;à 20 mégaoctets.</li>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Quand ça ne marche pas</h2>
-        
-        
-        <ul role="list">
+          <p class="guide-done-next">Où aller ensuite</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
+              <span class="guide-related-summary">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</span>
+            </li>
+            
+            <li>
+              <a href="/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
+              <span class="guide-related-summary">Ouvrez les réglages des agents, choisissez le service et le modèle d&#x27;un rôle, collez votre clé et voyez l&#x27;agent y répondre.</span>
+            </li>
+            
+          </ul>
           
-          <li>Le token est refusé : il a été copié avec une espace dedans, ou il appartient à un autre bot. Recopiez la ligne entière.</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Pour aller plus loin</h2>
           
-          <li>La machine ne parvient pas à joindre l&#x27;API de Telegram : le réseau de cet ordinateur n&#x27;y arrive pas. Le token est très probablement correct.</li>
+          <section id="what-the-channel-is" class="blog-section">
+            <h3>Ce qu&#x27;est le canal</h3>
+            
+
+
+<p>Le serveur de Live Mode est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait ses rapports, et vous lui répondez depuis votre téléphone.</p>
+
+<p>Le bureau est le premier canal. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait ses rapports. Quand le bureau a disparu, l&#x27;agent bascule sur Telegram. Et un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, on vous répond sur votre téléphone.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Le chat est connecté mais l&#x27;agent ne répond pas : le serveur de Live Mode n&#x27;est pas démarré. Le canal appartient au serveur, pas à la seule fenêtre.</li>
+          <section id="the-three-steps" class="blog-section">
+            <h3>Les trois étapes de la configuration</h3>
+            
+
+
+<p>La configuration se lance depuis le bouton du panneau de chat - celui qui porte le nom du chat Telegram qui pilote la session. La fenêtre de l&#x27;agent et le panneau du navigateur montrent les mêmes étapes avec les mêmes mots.</p>
+
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="why-the-code" class="blog-section">
+            <h3>Pourquoi le code et pas le numéro de chat</h3>
+            
+
+
+<p>Le code contient un lien profond vers le bot avec une valeur unique. Le scanner ouvre le chat avec le bot et envoie cette valeur : le serveur apprend ainsi quel chat est le vôtre. Vous ne tapez jamais de numéro de chat, et vous ne tapez jamais un code que quelqu&#x27;un d&#x27;autre pourrait lire.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>Le token du bot</h3>
+            
+
+
+<p>Le token du bot est un secret : il n&#x27;est jamais journalisé et jamais renvoyé au client. Il reste sur la machine, et il sert uniquement à laisser l&#x27;application parler à votre propre bot.</p>
+
+<p>Telegram n&#x27;autorise qu&#x27;un seul lecteur des messages d&#x27;un bot. Un second lecteur du même token mène à un conflit et casse les deux côtés. L&#x27;application note qui détient le token, et un signal de présence indique quand le détenteur a disparu.</p>
+
+
+<ul role="list">
+  
+  <li>Le token reste sur cette machine : rien ne nous est envoyé.</li>
+  
+  <li>Un seul lecteur par token : ne lancez pas deux instances avec le même bot.</li>
+  
+  <li>Un message est coupé à 4096 caractères, et un fichier est lu jusqu&#x27;à 20 mégaoctets.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Quand ça ne marche pas</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Le token est refusé : il a été copié avec une espace dedans, ou il appartient à un autre bot. Recopiez la ligne entière.</li>
+  
+  <li>La machine ne parvient pas à joindre l&#x27;API de Telegram : le réseau de cet ordinateur n&#x27;y arrive pas. Le token est très probablement correct.</li>
+  
+  <li>Le chat est connecté mais l&#x27;agent ne répond pas : le serveur de Live Mode n&#x27;est pas démarré. Le canal appartient au serveur, pas à la seule fenêtre.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Les autres guides du même sujet</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/fr/guides/web-mode/">L&#x27;agent dans un navigateur : le mode web</a>
-          <span class="guide-related-summary">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</span>
-        </li>
-        
-        <li>
-          <a href="/fr/guides/ai-provider/">Choisir le modèle : les réglages des agents</a>
-          <span class="guide-related-summary">Chaque rôle de l&#x27;agent - le développeur, le testeur, le planificateur - pointe vers le service de votre choix. Les réglages de la fenêtre et le panneau du navigateur écrivent au même endroit : un rôle aboutit donc toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox</title>
-  <meta name="description" content="Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.">
+  <meta name="description" content="Tambahkan menu ke jendela agent dan alat milik Anda sendiri: tulis berkas JSON menunya, tulis python untuk entrinya, tulis tool-nya, lalu indekskan supaya agent menemukannya.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox">
-  <meta property="og:description" content="Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.">
+  <meta property="og:description" content="Tambahkan menu ke jendela agent dan alat milik Anda sendiri: tulis berkas JSON menunya, tulis python untuk entrinya, tulis tool-nya, lalu indekskan supaya agent menemukannya.">
   <meta property="og:url" content="https://colorbox.dev/id/guides/extra-menus-and-tools/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox">
-  <meta name="twitter:description" content="Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.">
+  <meta name="twitter:description" content="Tambahkan menu ke jendela agent dan alat milik Anda sendiri: tulis berkas JSON menunya, tulis python untuk entrinya, tulis tool-nya, lalu indekskan supaya agent menemukannya.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/id/guides/extra-menus-and-tools/", "name": "Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox", "description": "Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/id/guides/extra-menus-and-tools/", "name": "Tambahkan menu dan tool milik Anda sendiri - Panduan Colorbox", "description": "Tambahkan menu ke jendela agent dan alat milik Anda sendiri: tulis berkas JSON menunya, tulis python untuk entrinya, tulis tool-nya, lalu indekskan supaya agent menemukannya.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,83 +177,86 @@
         <a href="/id/guides/">Panduan</a>
       </p>
       <h1>Tambahkan menu dan tool milik Anda sendiri</h1>
-      <p class="blog-intro">Dua folder proyek mengubah aplikasi: menu-menu di kelompok kanan menu bar dideklarasikan dalam berkas JSON, dan tool yang tidak disediakan oleh tool bawaan ditulis dengan python. Keduanya milik proyek, bukan milik agen.</p>
+      <p class="blog-intro">Tambahkan menu ke jendela agent dan alat milik Anda sendiri: tulis berkas JSON menunya, tulis python untuk entrinya, tulis tool-nya, lalu indekskan supaya agent menemukannya.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Memperluas</span>
         <span class="blog-reading">
-          Baca 8 menit
+          
+            sekitar 30 menit untuk selesai
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Di halaman ini">
-        <h2>Di halaman ini</h2>
-        <ol role="list">
-          
-            <li><a href="#the-two-places">Dua tempat itu</a></li>
-          
-            <li><a href="#a-menu">Menulis sebuah menu</a></li>
-          
-            <li><a href="#a-tool">Menulis sebuah tool</a></li>
-          
-            <li><a href="#the-order-of-the-work">Urutan pengerjaan</a></li>
-          
-            <li><a href="#a-menu-is-never-half-done">Sebuah menu tidak pernah setengah jadi</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Tulis berkas JSON menunya</a></li>
+            
+              <li><a href="#guide-step-2">Tulis python untuk entrinya</a></li>
+            
+              <li><a href="#guide-step-3">Lihat menunya di dalam jendela</a></li>
+            
+              <li><a href="#guide-step-4">Tulis tool dari proyek</a></li>
+            
+              <li><a href="#guide-step-5">Indekskan tool itu dan temukan lagi</a></li>
+            
+              <li><a href="#guide-step-6">Jalankan tool itu</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-two-places" class="blog-section">
-        <h2>Dua tempat itu</h2>
+
         
-        <p>Menu di kanan garis pembagi menu bar adalah data, bukan kode: sebuah berkas JSON mendeklarasikannya dan kode entri-nya berdiri di sebelahnya. Sebuah tool yang tidak disediakan tool bawaan agen adalah berkas python milik proyek, dan agen menemukannya kembali lewat tool extra tools.</p>
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Jendela agent memuat menu dari proyek Anda, dan agent menemukan tool dari proyek Anda ketika membutuhkannya.</p>
+        </section>
         
-        <p>Kedua tempat itu milik proyek yang menjalankan agen. Roda (wheel) agen tidak membawa satupun dari keduanya: tidak ada yang disalin saat agen dipasang di tempat lain, dan rilis aplikasi tidak membawa menu milik Anda sendiri.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Proyek milik Anda sendiri</strong>
+              <span>Folder extra_menus/ dan extra_tools/ berada di akar proyek. Keduanya milik proyek: roda agent tidak memuat satu pun, dan rilis aplikasi tidak memuat menu milik Anda.</span>
+            </li>
+            
+            <li>
+              <strong>Python yang menjalankan proyek</strong>
+              <span>Kode yang Anda tulis adalah python, dan agent dijalankan dengan python yang sama. Versinya penting ketika sebuah pustaka proyek menuntutnya.</span>
+            </li>
+            
+            <li>
+              <strong>Jendela agent, sedang berjalan</strong>
+              <span>Jendela membaca ulang berkas-berkas di folder itu, jadi menu muncul tanpa perlu mulai ulang. Sebuah tool muncul ketika indeksnya ditulis.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>extra_menus/*.json: deklarasi sebuah menu, satu berkas per menu.</li>
           
-          <li>extra_menus/*_handlers.py: kode entri-entri menu, di sebelah berkas menunya.</li>
-          
-          <li>extra_tools/*.py: kode extra tool, satu berkas per tool.</li>
-          
-          <li>extra_tools/.extra_tools.db: indeks pencarian tool.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="a-menu" class="blog-section">
-        <h2>Menulis sebuah menu</h2>
-        
-        <p>Berkas JSON memuat nama menunya, tempatnya berdiri di dalam kelompok, dan entri-entri yang dimuatnya. Sebuah entri punya judul dan satu handler atau satu script, tidak keduanya: berkas yang menyebut keduanya akan ditolak.</p>
-        
-        <p>Kode entri-entri tinggal di modul di sebelah berkas menunya. Modul itu memuat satu kelas yang menerima window, dan satu metode per entri. Kelas itu tidak dicampur ke dalam window: pembangun menu membuatnya bersama window lalu memanggilnya.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Window membaca ulang berkasnya setiap kali berubah: sebuah menu muncul tanpa perlu restart.</li>
-          
-          <li>Berkas dengan id menu yang sudah ada menggantikan menu itu, dan mempertahankan tempatnya kecuali meminta tempat sendiri.</li>
-          
-          <li>Script yang ditunjuk JSON harus ada. Entri yang menyebut script yang tidak ada akan ditolak.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>{
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 6
+            </p>
+            <h3 class="guide-step-title">Tulis berkas JSON menunya</h3>
+            
+            <p>Setiap menu di kelompok kanan bilah menu adalah berkas dari proyek: extra_menus/my_tools.json. Berkas itu memuat nama menunya, tempatnya berdiri di dalam kelompok, dan entri yang dimilikinya. Sebuah entri punya judul, dan boleh handler atau script - tidak keduanya sekaligus. Pemisah ditulis {&quot;separator&quot;: true}. Judul menu bisa memuat kunci dari katalog bahasa, lalu menunya bicara dalam bahasa pembaca.</p>
+            
+            
+            <pre class="guide-commands"><code>{
   &quot;id&quot;: &quot;my_tools&quot;,
   &quot;title&quot;: &quot;My Tools&quot;,
   &quot;position&quot;: 3,
@@ -264,100 +267,316 @@
   ]
 }
 </code></pre>
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/menu-bar.png" alt="Menu bar: menu-menu di kanan garis pembagi adalah menu yang dideklarasikan proyek Anda." loading="lazy">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Berkasnya adalah JSON yang sah, dan jendela tidak menulis keluhan apa pun tentangnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Entri yang menyebut handler dan script sekaligus ditolak, dan entri yang menyebut script yang tidak ada juga ditolak.
+            </p>
+            
+          </article>
           
-          <figcaption>Menu bar: menu-menu di kanan garis pembagi adalah menu yang dideklarasikan proyek Anda.</figcaption>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 6
+            </p>
+            <h3 class="guide-step-title">Tulis python untuk entrinya</h3>
+            
+            <p>Kode entri-entri itu tinggal di modul di sebelah berkas menunya: extra_menus/my_tools_handlers.py. Modul itu memuat satu kelas yang menerima jendela, dan satu metode untuk tiap entri yang memanggil sebuah handler. Kelasnya tidak dicampur ke dalam jendela: pembuat menu membuatnya bersama jendela lalu memanggilnya.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Modulnya diimpor tanpa galat, dan jendela tidak menulis keluhan apa pun tentangnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Modulnya adalah berkas menu itu dengan _handlers di akhir, kecuali berkas JSON menunjuk modul lain dengan kunci handlers.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="a-tool" class="blog-section">
-        <h2>Menulis sebuah tool</h2>
-        
-        <p>Sebuah tool adalah satu berkas: ia menyebut dirinya sendiri, menyatakan dalam satu kalimat apa yang dikerjakannya, dan mendeklarasikan operasinya. Setiap operasi punya deskripsi, parameter yang dibutuhkannya, dan properti yang diambil parameter itu.</p>
-        
-        <p>Basis extra tool mengubah operasi-operasi menjadi bentuk yang dibaca agen, memeriksa parameter yang masuk, dan menangkap kegagalan bodinya alih-alih menjatuhkan seluruh putaran.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 6
+            </p>
+            <h3 class="guide-step-title">Lihat menunya di dalam jendela</h3>
+            
+            <p>Jendela membaca ulang berkas-berkas folder itu setiap kali berubah, jadi menu muncul tanpa mulai ulang. Menu itu berdiri di kanan garis pemisah bilah menu, di samping menu lain milik proyek.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/menu-bar.png" alt="Menu bar: menu-menu di kanan garis pembagi adalah menu yang dideklarasikan proyek Anda." loading="lazy">
+              
+              <figcaption>Menu bar: menu-menu di kanan garis pembagi adalah menu yang dideklarasikan proyek Anda.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Nama menunya ada di bilah menu, dan entri-entrinya ada di dalamnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Menu yang tidak muncul berarti berkasnya rusak: jendela menulis alasannya di lognya. Berkas dengan id menu yang sudah ada menggantikan menu itu.
+            </p>
+            
+          </article>
           
-          <li>Nama tool itu, dan kalimat yang menyatakan apa yang dikerjakannya.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 6
+            </p>
+            <h3 class="guide-step-title">Tulis tool dari proyek</h3>
+            
+            <p>Kemampuan yang tidak diberikan oleh tool bawaan mana pun milik agent adalah berkas dari proyek: extra_tools/my_tool.py. Berkas itu memperluas ExtraTool, menamai tool-nya, mengatakan dalam satu kalimat apa yang dilakukannya, dan mendeklarasikan operasinya. Setiap operasi punya deskripsi, parameter yang dibutuhkannya, dan sifat yang diambil parameter itu. Basisnya mengubah operasi menjadi bentuk yang dibaca agent, memeriksa parameter yang masuk, dan menangkap kegagalan badan fungsi alih-alih menjatuhkan seluruh giliran.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Berkasnya adalah modul python yang sah, dan kelas tool itu mewarisi ExtraTool.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tool bawaan agent tidak ditulis begini: petunjuknya sudah ada di system prompt agent.
+            </p>
+            
+          </article>
           
-          <li>Operasi-operasinya, beserta parameter yang dibutuhkannya.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 6
+            </p>
+            <h3 class="guide-step-title">Indekskan tool itu dan temukan lagi</h3>
+            
+            <p>Pencarian tool tambahan membaca folder proyek dan menulis indeksnya: nama, deskripsi, dan vektor setiap tool. Panggil operasi index tepat setelah kode tool itu ditulis, lalu cari tool itu, lalu minta deskripsinya.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Tool itu kembali dari pencarian, yang paling cocok lebih dulu, dan describe memberi tahu operasi-operasinya beserta parameternya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tool yang tidak ada di dalam indeks tidak ditemukan: indeks ditulis oleh operasi index, bukan oleh penulisan berkasnya.
+            </p>
+            
+          </article>
           
-          <li>Badan setiap operasi: pekerjaannya itu sendiri.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Langkah 6 dari 6
+            </p>
+            <h3 class="guide-step-title">Jalankan tool itu</h3>
+            
+            <p>Operasi execute menjalankan satu operasi tool dengan parameter yang diberikan agent. Badan tool itu mengerjakan pekerjaannya, dan jawabannya kembali ke agent, yang memakainya di giliran yang sedang berjalan.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jawaban tool itu kembali, dan agent memakainya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Badan yang gagal tidak menjatuhkan giliran: kegagalan itu ditangkap dan kembali sebagai jawaban pemanggilan.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-order-of-the-work" class="blog-section">
-        <h2>Urutan pengerjaan</h2>
-        
-        <p>Tool yang tidak ada di indeks tidak akan ditemukan. Indeks ditulis oleh operasi index(), jadi ia dipanggil tepat setelah kode tool itu ditulis.</p>
-        
-        <p>Tool bawaan agen tidak ada di indeks itu: instruksinya sudah ada di system prompt agen, dan pencarian hanya melihat ke dalam folder proyek.</p>
-        
-        
-        <ul role="list">
           
-          <li>Tulis tool itu di extra_tools/, lalu panggil index(): tool itu masuk ke indeks pencarian.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Selesai</h2>
           
-          <li>Cari tool itu: tool itu kembali, yang paling cocok lebih dulu.</li>
+          <p>Proyek Anda sekarang memuat menu dan tool milik sendiri. Berikutnya yang layak dilakukan adalah memberi tool itu kuncinya: kunci pengguna hidup di brankas, tidak pernah di dalam kode.</p>
           
-          <li>Minta deskripsinya: operasi dan parameter-parameternya sudah diketahui.</li>
           
-          <li>Jalankan: tool itu mengerjakan pekerjaannya.</li>
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/id/guides/gui-mode/">Buka agen di mesin Anda dan kirim permintaan pertama</a>
+              <span class="guide-related-summary">Buka agen di komputer Anda, tanyakan hal pertama Anda kepadanya, dan kenali jendela ini: obrolan di kiri, menu di atas, panel di kanan.</span>
+            </li>
+            
+            <li>
+              <a href="/id/guides/web-mode/">Jalankan agen di peramban dan jangkau dari mana saja</a>
+              <span class="guide-related-summary">Jalankan server agen, buka desktopnya di peramban, dan jangkau dari komputer lain dengan alamat dan token yang diberikannya.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
+          
+          <section id="the-two-places" class="blog-section">
+            <h3>Dua tempat itu</h3>
+            
+
+
+<p>Menu di kanan garis pembagi menu bar adalah data, bukan kode: sebuah berkas JSON mendeklarasikannya dan kode entri-nya berdiri di sebelahnya. Sebuah tool yang tidak disediakan tool bawaan agen adalah berkas python milik proyek, dan agen menemukannya kembali lewat tool extra tools.</p>
+
+<p>Kedua tempat itu milik proyek yang menjalankan agen. Roda (wheel) agen tidak membawa satupun dari keduanya: tidak ada yang disalin saat agen dipasang di tempat lain, dan rilis aplikasi tidak membawa menu milik Anda sendiri.</p>
+
+
+<ul role="list">
+  
+  <li>extra_menus/*.json: deklarasi sebuah menu, satu berkas per menu.</li>
+  
+  <li>extra_menus/*_handlers.py: kode entri-entri menu, di sebelah berkas menunya.</li>
+  
+  <li>extra_tools/*.py: kode extra tool, satu berkas per tool.</li>
+  
+  <li>extra_tools/.extra_tools.db: indeks pencarian tool.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu" class="blog-section">
+            <h3>Menulis sebuah menu</h3>
+            
+
+
+<p>Berkas JSON memuat nama menunya, tempatnya berdiri di dalam kelompok, dan entri-entri yang dimuatnya. Sebuah entri punya judul dan satu handler atau satu script, tidak keduanya: berkas yang menyebut keduanya akan ditolak.</p>
+
+<p>Kode entri-entri tinggal di modul di sebelah berkas menunya. Modul itu memuat satu kelas yang menerima window, dan satu metode per entri. Kelas itu tidak dicampur ke dalam window: pembangun menu membuatnya bersama window lalu memanggilnya.</p>
+
+
+<ul role="list">
+  
+  <li>Window membaca ulang berkasnya setiap kali berubah: sebuah menu muncul tanpa perlu restart.</li>
+  
+  <li>Berkas dengan id menu yang sudah ada menggantikan menu itu, dan mempertahankan tempatnya kecuali meminta tempat sendiri.</li>
+  
+  <li>Script yang ditunjuk JSON harus ada. Entri yang menyebut script yang tidak ada akan ditolak.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-tool" class="blog-section">
+            <h3>Menulis sebuah tool</h3>
+            
+
+
+<p>Sebuah tool adalah satu berkas: ia menyebut dirinya sendiri, menyatakan dalam satu kalimat apa yang dikerjakannya, dan mendeklarasikan operasinya. Setiap operasi punya deskripsi, parameter yang dibutuhkannya, dan properti yang diambil parameter itu.</p>
+
+<p>Basis extra tool mengubah operasi-operasi menjadi bentuk yang dibaca agen, memeriksa parameter yang masuk, dan menangkap kegagalan bodinya alih-alih menjatuhkan seluruh putaran.</p>
+
+
+<ul role="list">
+  
+  <li>Nama tool itu, dan kalimat yang menyatakan apa yang dikerjakannya.</li>
+  
+  <li>Operasi-operasinya, beserta parameter yang dibutuhkannya.</li>
+  
+  <li>Badan setiap operasi: pekerjaannya itu sendiri.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-order-of-the-work" class="blog-section">
+            <h3>Urutan pengerjaan</h3>
+            
+
+
+<p>Tool yang tidak ada di indeks tidak akan ditemukan. Indeks ditulis oleh operasi index(), jadi ia dipanggil tepat setelah kode tool itu ditulis.</p>
+
+<p>Tool bawaan agen tidak ada di indeks itu: instruksinya sudah ada di system prompt agen, dan pencarian hanya melihat ke dalam folder proyek.</p>
+
+
+<ul role="list">
+  
+  <li>Tulis tool itu di extra_tools/, lalu panggil index(): tool itu masuk ke indeks pencarian.</li>
+  
+  <li>Cari tool itu: tool itu kembali, yang paling cocok lebih dulu.</li>
+  
+  <li>Minta deskripsinya: operasi dan parameter-parameternya sudah diketahui.</li>
+  
+  <li>Jalankan: tool itu mengerjakan pekerjaannya.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu-is-never-half-done" class="blog-section">
+            <h3>Sebuah menu tidak pernah setengah jadi</h3>
+            
+
+
+<p>Berkas JSON adalah deklarasinya: tanpanya entri itu tidak ada, dan orang tidak melihat menu maupun entri. Berkas python hanyalah badan dari sebuah entri yang dideklarasikan JSON.</p>
+
+<p>Menulis berkasnya lalu melupakan deklarasinya membuat orang tidak punya apa pun. Dua berkas ditulis bersama, dalam satu perubahan.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-      </section>
-      
-      <section id="a-menu-is-never-half-done" class="blog-section">
-        <h2>Sebuah menu tidak pernah setengah jadi</h2>
-        
-        <p>Berkas JSON adalah deklarasinya: tanpanya entri itu tidak ada, dan orang tidak melihat menu maupun entri. Berkas python hanyalah badan dari sebuah entri yang dideklarasikan JSON.</p>
-        
-        <p>Menulis berkasnya lalu melupakan deklarasinya membuat orang tidak punya apa pun. Dua berkas ditulis bersama, dalam satu perubahan.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Panduan lain dengan topik yang sama</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/id/guides/gui-mode/">Jendela agen: mode desktop</a>
-          <span class="guide-related-summary">Jendela itu adalah agen itu sendiri: obrolan di kiri, panel di kanan, menu di atas. Ia berjalan di mesin Anda, bekerja pada berkas-berkas Anda, dan setiap tool yang ia panggil ditampilkan kepada Anda selagi berlangsung.</span>
-        </li>
-        
-        <li>
-          <a href="/id/guides/web-mode/">Agen di browser: mode web</a>
-          <span class="guide-related-summary">Mode web menyajikan agen di browser: satu port membawa halaman dan percakapan, setiap browser yang terhubung mendapat obrolannya sendiri, dan server tidak butuh layar sama sekali.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

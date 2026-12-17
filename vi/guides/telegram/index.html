@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Trò chuyện với agent của bạn qua Telegram - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Một bot trên Telegram trở thành trợ lý của máy bạn. Agent báo cáo ở đó khi cửa sổ đã đóng, và bạn trả lời nó từ điện thoại. Việc cài đặt gồm ba bước, và làm một lần là xong.">
+  <meta name="description" content="Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Trò chuyện với agent của bạn qua Telegram - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Một bot trên Telegram trở thành trợ lý của máy bạn. Agent báo cáo ở đó khi cửa sổ đã đóng, và bạn trả lời nó từ điện thoại. Việc cài đặt gồm ba bước, và làm một lần là xong.">
+  <meta property="og:description" content="Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/telegram/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Trò chuyện với agent của bạn qua Telegram - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Một bot trên Telegram trở thành trợ lý của máy bạn. Agent báo cáo ở đó khi cửa sổ đã đóng, và bạn trả lời nó từ điện thoại. Việc cài đặt gồm ba bước, và làm một lần là xong.">
+  <meta name="twitter:description" content="Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/telegram/#webpage", "url": "https://colorbox.dev/vi/guides/telegram/", "name": "Trò chuyện với agent của bạn qua Telegram - Hướng dẫn Colorbox", "description": "Một bot trên Telegram trở thành trợ lý của máy bạn. Agent báo cáo ở đó khi cửa sổ đã đóng, và bạn trả lời nó từ điện thoại. Việc cài đặt gồm ba bước, và làm một lần là xong.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/telegram/#webpage", "url": "https://colorbox.dev/vi/guides/telegram/", "name": "Trò chuyện với agent của bạn qua Telegram - Hướng dẫn Colorbox", "description": "Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,160 +177,364 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Trò chuyện với agent của bạn qua Telegram</h1>
-      <p class="blog-intro">Một bot trên Telegram trở thành trợ lý của máy bạn. Agent báo cáo ở đó khi cửa sổ đã đóng, và bạn trả lời nó từ điện thoại. Việc cài đặt gồm ba bước, và làm một lần là xong.</p>
+      <p class="blog-intro">Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Cài đặt</span>
         <span class="blog-reading">
-          Đọc 6 phút
+          
+            khoảng 10 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-channel-is">Kênh này là gì</a></li>
-          
-            <li><a href="#the-three-steps">Ba bước của việc cài đặt</a></li>
-          
-            <li><a href="#why-the-code">Vì sao dùng mã chứ không dùng số của hộp thoại</a></li>
-          
-            <li><a href="#the-token">Token của bot</a></li>
-          
-            <li><a href="#when-it-does-not-work">Khi không hoạt động</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Tạo bot của bạn với BotFather</a></li>
+            
+              <li><a href="#guide-step-2">Mở thiết lập của hộp thoại</a></li>
+            
+              <li><a href="#guide-step-3">Dán token</a></li>
+            
+              <li><a href="#guide-step-4">Mở hộp thoại và nhấn Start</a></li>
+            
+              <li><a href="#guide-step-5">Viết cho trợ lý của bạn từ điện thoại</a></li>
+            
+              <li><a href="#guide-step-6">Để agent báo cáo với bạn</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-channel-is" class="blog-section">
-        <h2>Kênh này là gì</h2>
+
         
-        <p>Máy chủ Live Mode là một tiến trình chạy lâu. Khi cửa sổ của agent đã đóng, nó không có cách nào tới được bạn. Kênh Telegram là con đường đó: agent báo cáo với bạn ở đó, và bạn trả lời nó từ điện thoại.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Trợ lý của bạn trả lời trong một hộp thoại Telegram, trên điện thoại của bạn, và agent báo cáo với bạn ở đó khi cửa sổ đã đóng.</p>
+        </section>
         
-        <p>Bàn làm việc là kênh thứ nhất. Khi còn một bàn làm việc kết nối, agent báo cáo ở đó. Khi bàn làm việc biến mất, agent chuyển sang Telegram. Và một tin nhắn đến qua Telegram luôn được trả lời qua Telegram, kể cả khi vẫn còn bàn làm việc kết nối: bạn hỏi từ điện thoại, bạn được trả lời trên điện thoại.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Telegram trên điện thoại của bạn</strong>
+              <span>Ứng dụng Telegram, trên chiếc điện thoại bạn trả lời. Nó miễn phí, và tài khoản của chiếc điện thoại ấy là tài khoản của hộp thoại.</span>
+            </li>
+            
+            <li>
+              <strong>Cửa sổ của trợ lý</strong>
+              <span>Thiết lập được làm trong cửa sổ của agent, và token của bot nằm lại trên máy bạn: không có gì được gửi cho chúng tôi.</span>
+            </li>
+            
+            <li>
+              <strong>Agent đang chạy</strong>
+              <span>Máy chủ Live Mode là một tiến trình chạy lâu. Kênh Telegram thuộc về nó: hãy chạy nó trước khi thiết lập, nếu không các câu trả lời sẽ không bao giờ quay lại.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-three-steps" class="blog-section">
-        <h2>Ba bước của việc cài đặt</h2>
-        
-        <p>Việc cài đặt được bắt đầu từ nút của khung hộp thoại - nút mang tên của hộp thoại Telegram điều khiển phiên làm việc. Cửa sổ của agent và khung của trình duyệt hiện cùng các bước với cùng cách nói.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Bước một: tạo bot của bạn và dán token của nó. Mở @BotFather, gửi lệnh /newbot, đặt cho nó một tên hiển thị và một tên đăng nhập kết thúc bằng bot, rồi dán token mà nó trả lời.</li>
           
-          <li>Bước hai: mở hộp thoại và bấm Start. Cửa sổ hiện một mã để quét bằng Telegram, hoặc một nút mở thẳng hộp thoại.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 6
+            </p>
+            <h3 class="guide-step-title">Tạo bot của bạn với BotFather</h3>
+            
+            <p>Mở @BotFather trong Telegram và gửi cho nó /newbot. Đặt cho nó một tên hiển thị - My Assistant, chẳng hạn - và một tên người dùng kết thúc bằng bot. BotFather trả lời bằng token của bot: một dòng ký tự dài.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              BotFather trả lời bằng token của bot mới của bạn. Đây là lần duy nhất bạn nhìn thấy nó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Tên người dùng ấy đã có người dùng: hãy chọn tên khác, hoặc mở bot bạn đã tạo trước đó và lấy lại token của nó.
+            </p>
+            
+          </article>
           
-          <li>Bước ba: bạn đã kết nối. Trợ lý của bạn là một trong các hộp thoại Telegram của bạn, và cửa sổ nói rõ là hộp thoại nào.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 6
+            </p>
+            <h3 class="guide-step-title">Mở thiết lập của hộp thoại</h3>
+            
+            <p>Trong cửa sổ của agent, mở bảng của hộp thoại và nhấn nút của hộp thoại Telegram - nút mang tên của hộp thoại điều khiển phiên làm việc.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-setup.png" alt="Bước đầu tiên của trình hướng dẫn: token của bot, dán vào khung cài đặt." loading="lazy">
+              
+              <figcaption>Bước đầu tiên của trình hướng dẫn: token của bot, dán vào khung cài đặt.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Thiết lập mở ra ở bước đầu tiên: token của bot, và ba bước của trình hướng dẫn.
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-setup.png" alt="Bước đầu tiên của trình hướng dẫn: token của bot, dán vào khung cài đặt." loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 6
+            </p>
+            <h3 class="guide-step-title">Dán token</h3>
+            
+            <p>Dán token mà BotFather đưa cho bạn vào ô token của thiết lập, rồi nhấn Continue.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Thiết lập hỏi tiếp thứ: mã nối hộp thoại của bạn với trợ lý này.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Token bị từ chối: nó được sao chép kèm một khoảng trắng, hoặc nó thuộc về một bot khác. Hãy sao chép lại cả dòng.
+            </p>
+            
+          </article>
           
-          <figcaption>Bước đầu tiên của trình hướng dẫn: token của bot, dán vào khung cài đặt.</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 6
+            </p>
+            <h3 class="guide-step-title">Mở hộp thoại và nhấn Start</h3>
+            
+            <p>Quét mã bằng Telegram, hoặc nhấn nút mở hộp thoại. Rồi nhấn Start trong hộp thoại với bot của bạn: đó là thứ nối hộp thoại của bạn với trợ lý này.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-qr.png" alt="Bước thứ hai của trình hướng dẫn: mã gắn hộp thoại của bạn với trợ lý này." loading="lazy">
+              
+              <figcaption>Bước thứ hai của trình hướng dẫn: mã gắn hộp thoại của bạn với trợ lý này.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Hộp thoại với bot của bạn mở ra, và thiết lập chuyển tới bước cuối cùng: bạn đã kết nối.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Mã ấy là một liên kết sâu có chứa bí mật: bạn không bao giờ gõ số của hộp thoại, và không bao giờ gõ một mã mà người khác có thể đọc.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="why-the-code" class="blog-section">
-        <h2>Vì sao dùng mã chứ không dùng số của hộp thoại</h2>
-        
-        <p>Mã đó chứa một liên kết sâu tới bot kèm một số ngẫu nhiên. Quét nó mở hộp thoại với bot và gửi số ngẫu nhiên ấy, nên máy chủ biết hộp thoại nào là của bạn. Bạn không bao giờ phải gõ số của hộp thoại, và không bao giờ phải gõ một mã mà người khác có thể đọc.</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-qr.png" alt="Bước thứ hai của trình hướng dẫn: mã gắn hộp thoại của bạn với trợ lý này." loading="lazy">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 6
+            </p>
+            <h3 class="guide-step-title">Viết cho trợ lý của bạn từ điện thoại</h3>
+            
+            <p>Viết một tin nhắn ngắn trong hộp thoại Telegram và gửi đi. Tin nhắn của bạn tới được agent trên máy của bạn, và câu trả lời của nó quay lại trong cùng hộp thoại.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Câu trả lời xuất hiện trong hộp thoại Telegram, trên điện thoại của bạn.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Không có gì quay lại: máy chủ Live Mode không chạy. Kênh thuộc về máy chủ, không thuộc riêng cửa sổ.
+            </p>
+            
+          </article>
           
-          <figcaption>Bước thứ hai của trình hướng dẫn: mã gắn hộp thoại của bạn với trợ lý này.</figcaption>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 6
+            </p>
+            <h3 class="guide-step-title">Để agent báo cáo với bạn</h3>
+            
+            <p>Đóng cửa sổ của agent, hoặc để y như nó đang là, và để agent làm việc. Khi còn một desktop kết nối, agent báo cáo ở đó; khi desktop biến mất, agent chuyển sang Telegram.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Tin nhắn của agent tới trong hộp thoại Telegram, trên điện thoại của bạn.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Một tin nhắn tới qua Telegram luôn được trả lời trên Telegram, ngay cả khi còn desktop kết nối: bạn hỏi từ điện thoại, bạn được trả lời trên điện thoại.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>Token của bot</h2>
-        
-        <p>Token của bot là một bí mật: nó không bao giờ được ghi log và không bao giờ được gửi ngược lại phía trình duyệt. Nó nằm lại trên máy, và nó chỉ cho phép ứng dụng nói chuyện với bot của chính bạn.</p>
-        
-        <p>Telegram chỉ cho phép một người đọc tin nhắn của một bot. Người đọc thứ hai với cùng token đó sẽ đụng độ và làm hỏng cả hai bên. Ứng dụng ghi lại ai đang giữ token, và một nhịp đập báo cho biết khi người giữ đã biến mất.</p>
-        
-        
-        <ul role="list">
           
-          <li>Token nằm lại trên máy này: không có gì được gửi cho chúng tôi.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
           
-          <li>Chỉ một người đọc cho mỗi token: đừng chạy hai bản sao với cùng một bot.</li>
+          <p>Agent của bạn trả lời bạn trên điện thoại và báo cáo với bạn ở đó khi cửa sổ đã đóng. Những việc đáng làm tiếp theo là agent trong trình duyệt và lịch của các việc.</p>
           
-          <li>Một tin nhắn bị cắt ở 4096 ký tự, và một tệp được đọc tối đa 20 megabyte.</li>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Khi không hoạt động</h2>
-        
-        
-        <ul role="list">
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
+              <span class="guide-related-summary">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
+              <span class="guide-related-summary">Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.</span>
+            </li>
+            
+          </ul>
           
-          <li>Token bị từ chối: nó được sao chép kèm một khoảng trắng, hoặc nó thuộc về một bot khác. Hãy sao chép lại cả dòng.</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
           
-          <li>Máy không tới được API của Telegram: mạng của chiếc máy tính này không đi tới được đó. Token hầu như chắc chắn là đúng.</li>
+          <section id="what-the-channel-is" class="blog-section">
+            <h3>Kênh này là gì</h3>
+            
+
+
+<p>Máy chủ Live Mode là một tiến trình chạy lâu. Khi cửa sổ của agent đã đóng, nó không có cách nào tới được bạn. Kênh Telegram là con đường đó: agent báo cáo với bạn ở đó, và bạn trả lời nó từ điện thoại.</p>
+
+<p>Bàn làm việc là kênh thứ nhất. Khi còn một bàn làm việc kết nối, agent báo cáo ở đó. Khi bàn làm việc biến mất, agent chuyển sang Telegram. Và một tin nhắn đến qua Telegram luôn được trả lời qua Telegram, kể cả khi vẫn còn bàn làm việc kết nối: bạn hỏi từ điện thoại, bạn được trả lời trên điện thoại.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Hộp thoại đã kết nối nhưng agent không trả lời: máy chủ Live Mode chưa chạy. Kênh thuộc về máy chủ, không thuộc riêng cửa sổ.</li>
+          <section id="the-three-steps" class="blog-section">
+            <h3>Ba bước của việc cài đặt</h3>
+            
+
+
+<p>Việc cài đặt được bắt đầu từ nút của khung hộp thoại - nút mang tên của hộp thoại Telegram điều khiển phiên làm việc. Cửa sổ của agent và khung của trình duyệt hiện cùng các bước với cùng cách nói.</p>
+
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="why-the-code" class="blog-section">
+            <h3>Vì sao dùng mã chứ không dùng số của hộp thoại</h3>
+            
+
+
+<p>Mã đó chứa một liên kết sâu tới bot kèm một số ngẫu nhiên. Quét nó mở hộp thoại với bot và gửi số ngẫu nhiên ấy, nên máy chủ biết hộp thoại nào là của bạn. Bạn không bao giờ phải gõ số của hộp thoại, và không bao giờ phải gõ một mã mà người khác có thể đọc.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>Token của bot</h3>
+            
+
+
+<p>Token của bot là một bí mật: nó không bao giờ được ghi log và không bao giờ được gửi ngược lại phía trình duyệt. Nó nằm lại trên máy, và nó chỉ cho phép ứng dụng nói chuyện với bot của chính bạn.</p>
+
+<p>Telegram chỉ cho phép một người đọc tin nhắn của một bot. Người đọc thứ hai với cùng token đó sẽ đụng độ và làm hỏng cả hai bên. Ứng dụng ghi lại ai đang giữ token, và một nhịp đập báo cho biết khi người giữ đã biến mất.</p>
+
+
+<ul role="list">
+  
+  <li>Token nằm lại trên máy này: không có gì được gửi cho chúng tôi.</li>
+  
+  <li>Chỉ một người đọc cho mỗi token: đừng chạy hai bản sao với cùng một bot.</li>
+  
+  <li>Một tin nhắn bị cắt ở 4096 ký tự, và một tệp được đọc tối đa 20 megabyte.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Khi không hoạt động</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Token bị từ chối: nó được sao chép kèm một khoảng trắng, hoặc nó thuộc về một bot khác. Hãy sao chép lại cả dòng.</li>
+  
+  <li>Máy không tới được API của Telegram: mạng của chiếc máy tính này không đi tới được đó. Token hầu như chắc chắn là đúng.</li>
+  
+  <li>Hộp thoại đã kết nối nhưng agent không trả lời: máy chủ Live Mode chưa chạy. Kênh thuộc về máy chủ, không thuộc riêng cửa sổ.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/web-mode/">Agent trong trình duyệt: chế độ web</a>
-          <span class="guide-related-summary">Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/ai-provider/">Chọn mô hình: cài đặt của các agent</a>
-          <span class="guide-related-summary">Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>用 Cloudflare 隧道发布 Web 桌面 - Colorbox 指南</title>
-  <meta name="description" content="Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。">
+  <meta name="description" content="用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="用 Cloudflare 隧道发布 Web 桌面 - Colorbox 指南">
-  <meta property="og:description" content="Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。">
+  <meta property="og:description" content="用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="用 Cloudflare 隧道发布 Web 桌面 - Colorbox 指南">
-  <meta name="twitter:description" content="Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。">
+  <meta name="twitter:description" content="用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/", "name": "用 Cloudflare 隧道发布 Web 桌面 - Colorbox 指南", "description": "Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/", "name": "用 Cloudflare 隧道发布 Web 桌面 - Colorbox 指南", "description": "用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,163 +177,378 @@
         <a href="/zh-hans/guides/">指南</a>
       </p>
       <h1>用 Cloudflare 隧道发布 Web 桌面</h1>
-      <p class="blog-intro">Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。</p>
+      <p class="blog-intro">用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          阅读需 6 分钟
+          
+            大约 10 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#the-chain">各个环节的串联</a></li>
-          
-            <li><a href="#the-quick-tunnel">快速隧道</a></li>
-          
-            <li><a href="#the-named-tunnel">命名隧道</a></li>
-          
-            <li><a href="#the-port">服务的端口</a></li>
-          
-            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">启动桌面的服务器</a></li>
+            
+              <li><a href="#guide-step-2">在设置里选择快速隧道</a></li>
+            
+              <li><a href="#guide-step-3">发布桌面</a></li>
+            
+              <li><a href="#guide-step-4">拿到地址和令牌</a></li>
+            
+              <li><a href="#guide-step-5">在浏览器里打开已发布的地址</a></li>
+            
+              <li><a href="#guide-step-6">把地址交给需要它的人</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-chain" class="blog-section">
-        <h2>各个环节的串联</h2>
+
         
-        <p>有四个环节让 Live Mode 的桌面可以被从任何地方访问：提供页面和对话的服务器、把它发布出去的隧道、隧道应答的地址，以及打开桌面所需的 token。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>Live Mode 的桌面发布到了互联网上：它在一个 Cloudflare 的地址上作答，一个人用这个地址和令牌就能从任何浏览器打开它。</p>
+        </section>
         
-        <p>服务器在您的机器上，监听一个端口。隧道是您机器与互联网之间的道路：它从隧道那头带着一个 Cloudflare 的地址出来，再从您机器的服务端口进去。token 是那扇门的钥匙：没有它，地址什么也打不开。</p>
+
         
-        <p>这一切都不需要您自己的域名。快速隧道免费给出一个 Cloudflare 地址，把桌面展示给别人已经足够了。</p>
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>智能体的窗口</strong>
+              <span>桌面是从窗口的 Web desktop 菜单发布的。隧道管理器是应用程序的一部分：没有什么要安装。</span>
+            </li>
+            
+            <li>
+              <strong>正在运行的 Live Mode 服务器</strong>
+              <span>隧道发布的是服务器的桌面。在发布桌面前先启动服务器，否则隧道没有可指的目标。</span>
+            </li>
+            
+            <li>
+              <strong>一条互联网连接</strong>
+              <span>隧道走到互联网上，再回到你的机器。没有任何东西被发送给我们：地址属于 Cloudflare，令牌留在你自己的机器上。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>服务器：您机器监听的端口。</li>
           
-          <li>隧道：从互联网通到那个端口的道路。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">启动桌面的服务器</h3>
+            
+            <p>打开 agent 的窗口，取 Web desktop 菜单，然后 Start Live Mode Server。服务器在一个端口上提供桌面的页面和其中流动的对话 —— 通常是 8765。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              菜单项变成 Stop Live Mode Server，菜单显示服务器应答的地址，带着端口。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              端口已经被别的程序占用了：换个端口启动服务器，--port 8780，地址也跟着变。
+            </p>
+            
+          </article>
           
-          <li>地址：隧道应答所用的名字。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">在设置里选择快速隧道</h3>
+            
+            <p>取 Web desktop 菜单，然后 Tunnel，然后 Tunnel Settings。在对话框里，在说桌面如何发布的字段中选择快速隧道，然后保存。快速隧道不需要账户、不需要域名、不需要秘密。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="Tunnel Settings 对话框：隧道的种类、桌面的地址和隧道的密钥。" loading="lazy">
+              
+              <figcaption>Tunnel Settings 对话框：隧道的种类、桌面的地址和隧道的密钥。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              对话框关闭，窗口说桌面的隧道已经设置好了。地址字段保持空白：地址是在发布桌面时才给的。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              那里具名隧道会问你要秘密。这份指南请选快速隧道：秘密属于你自己域名的那份指南。
+            </p>
+            
+          </article>
           
-          <li>token：打开桌面的钥匙。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">发布桌面</h3>
+            
+            <p>取 Web desktop 菜单，然后 Tunnel，然后 Publish Live Mode。隧道启动了，把服务器的桌面发布到互联网上。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口把隧道的地址写进连接信息里。地址看起来像 something.trycloudflare.com。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              机器上不了互联网，或者 Cloudflare 不应答时，隧道不会启动。再试一次，并先检查机器的连接。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-quick-tunnel" class="blog-section">
-        <h2>快速隧道</h2>
-        
-        <p>快速隧道是发布桌面最短的路。menu Web desktop，然后 Tunnel，然后 Publish the desktop 就能启动它，窗口会把拿到的地址写进连接信息里。</p>
-        
-        <p>地址长得像 something.trycloudflare.com。它由 Cloudflare 给出，不需要账号，也不需要域名。它唯一的弱点是：每次都是一条新隧道，所以每次发布桌面地址都会变。</p>
-        
-        <p>隧道管理器是应用的一部分：它自带 Cloudflare 的工具，所以没有什么要安装。它从环境变量读取服务端口，因此隧道总是指向桌面真正监听的端口。</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="Tunnel Settings 对话框：隧道的种类、桌面的地址和隧道的密钥。" loading="lazy">
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">拿到地址和令牌</h3>
+            
+            <p>取 Web desktop 菜单，然后 Connection，然后 Connection Info。面板显示隧道的地址和打开桌面的令牌。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              显示两样东西：隧道的公共地址和访问令牌，各有一个复制的按钮。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              快速隧道的地址每次发布桌面都会变：新的隧道就是新的地址。每次发布之后都要重新取地址。
+            </p>
+            
+          </article>
           
-          <figcaption>Tunnel Settings 对话框：隧道的种类、桌面的地址和隧道的密钥。</figcaption>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">在浏览器里打开已发布的地址</h3>
+            
+            <p>把地址粘进浏览器的地址栏并打开。页面会问令牌：把连接信息里的令牌粘进去，桌面就打开了。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              agent 的页面打开了：左边是聊天，右边是面板，上面是菜单。那就是 agent 的窗口，画在浏览器里。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              页面一遍又一遍地问令牌：你粘的令牌是另一个实例的。取这个实例的连接信息里的令牌。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-named-tunnel" class="blog-section">
-        <h2>命名隧道</h2>
-        
-        <p>命名隧道属于您的 Cloudflare 账号。它用一个密钥来运行——一个 token，或者隧道的凭据文件——并且可以带上您自己的域名。</p>
-        
-        <p>在自有域名上配置命名隧道是另一篇指南，里面有 Cloudflare 仪表盘的步骤，也有命令行的步骤。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">把地址交给需要它的人</h3>
+            
+            <p>桌面现在在互联网上了。把地址和令牌发给需要它的人，或者自己留着：地址打开桌面，令牌是门的钥匙。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              对方在自己的浏览器里打开同一个页面，有自己的聊天框，在自己的对话里工作。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              光有地址什么也打不开：来的人也需要令牌。页面会一直问到他们给出令牌为止。
+            </p>
+            
+          </article>
           
-          <li>快速隧道：免费给出 Cloudflare 地址，每次都是新地址。</li>
           
-          <li>命名隧道：您自己的地址，每次都一样，还能带上自己的域名。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-port" class="blog-section">
-        <h2>服务的端口</h2>
-        
-        <p>隧道的发布应用必须指向桌面的本地地址，而这个地址里带着端口。这个端口就是 Live Mode 面板显示的那个，通常是 8765。</p>
-        
-        <p>端口填错是页面返回服务端错误最常见的原因：隧道起来了，路也通，但它通向的那扇门不是桌面的那扇。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>不工作的时候</h2>
-        
-        
-        <ul role="list">
+          <p>Live Mode 的桌面已经发布，并在一个 Cloudflare 的地址上作答。接下来值得做的是你自己的域名，它在机器重启之后保留同一个地址。</p>
           
-          <li>地址完全没有回应：隧道没有在运行，或者 Cloudflare 仪表盘上缺少这个域名的记录。</li>
           
-          <li>隧道启动不了：token 不对或已过期。请重新复制一次，或者改用凭据文件。</li>
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/custom-domain-cloudflare-tunnel/">把你的 Live Mode 桌面发布到自己的域名上</a>
+              <span class="guide-related-summary">把 Live Mode 的桌面发布到你自己的地址上：把你的域名指向 Cloudflare，创建一个具名隧道，把地址交给隧道，然后在浏览器里打开你的域名。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/web-mode/">在浏览器里运行智能体，从任何地方连上它</a>
+              <span class="guide-related-summary">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</span>
+            </li>
+            
+          </ul>
           
-          <li>地址返回服务端错误：发布应用里的端口不是桌面监听的端口。</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>想了解更多</h2>
           
-          <li>桌面打开了却要求 token：打开它的那个 token 不是这个实例的 token。</li>
+          <section id="the-chain" class="blog-section">
+            <h3>各个环节的串联</h3>
+            
+
+
+<p>有四个环节让 Live Mode 的桌面可以被从任何地方访问：提供页面和对话的服务器、把它发布出去的隧道、隧道应答的地址，以及打开桌面所需的 token。</p>
+
+<p>服务器在您的机器上，监听一个端口。隧道是您机器与互联网之间的道路：它从隧道那头带着一个 Cloudflare 的地址出来，再从您机器的服务端口进去。token 是那扇门的钥匙：没有它，地址什么也打不开。</p>
+
+
+<ul role="list">
+  
+  <li>服务器：您机器监听的端口。</li>
+  
+  <li>隧道：从互联网通到那个端口的道路。</li>
+  
+  <li>地址：隧道应答所用的名字。</li>
+  
+  <li>token：打开桌面的钥匙。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="the-quick-tunnel" class="blog-section">
+            <h3>快速隧道</h3>
+            
+
+
+<p>快速隧道是发布桌面最短的路。它什么都不需要：没有账户，没有域名，没有秘密。它唯一的弱点是每次都是一个新隧道，所以每次发布桌面地址都会变。</p>
+
+<p>隧道管理器是应用的一部分：它自带 Cloudflare 的工具，所以没有什么要安装。它从环境变量读取服务端口，因此隧道总是指向桌面真正监听的端口。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-named-tunnel" class="blog-section">
+            <h3>命名隧道</h3>
+            
+
+
+<p>命名隧道属于您的 Cloudflare 账号。它用一个密钥来运行——一个 token，或者隧道的凭据文件——并且可以带上您自己的域名。</p>
+
+<p>在自有域名上配置命名隧道是另一篇指南，里面有 Cloudflare 仪表盘的步骤，也有命令行的步骤。</p>
+
+
+<ul role="list">
+  
+  <li>快速隧道：免费给出 Cloudflare 地址，每次都是新地址。</li>
+  
+  <li>命名隧道：您自己的地址，每次都一样，还能带上自己的域名。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-port" class="blog-section">
+            <h3>服务的端口</h3>
+            
+
+
+<p>隧道的发布应用必须指向桌面的本地地址，而这个地址里带着端口。这个端口就是 Live Mode 面板显示的那个，通常是 8765。</p>
+
+<p>端口填错是页面返回服务端错误最常见的原因：隧道起来了，路也通，但它通向的那扇门不是桌面的那扇。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>不工作的时候</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>地址完全没有回应：隧道没有在运行，或者 Cloudflare 仪表盘上缺少这个域名的记录。</li>
+  
+  <li>隧道启动不了：token 不对或已过期。请重新复制一次，或者改用凭据文件。</li>
+  
+  <li>地址返回服务端错误：发布应用里的端口不是桌面监听的端口。</li>
+  
+  <li>桌面打开了却要求 token：打开它的那个 token 不是这个实例的 token。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/custom-domain-cloudflare-tunnel/">把你的 Live Mode 桌面发布到自己的域名上</a>
-          <span class="guide-related-summary">Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。快速隧道给你一个随机地址，而这个地址会随隧道一起消失。这份指南告诉你怎样给桌面一个自己的地址，一个机器重启之后还在的地址。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
-          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

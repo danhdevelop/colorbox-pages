@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Add your own menus and your own tools - Colorbox Guides</title>
-  <meta name="description" content="Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.">
+  <meta name="description" content="Add a menu to the window of the agent and a tool of your own: write the JSON file of the menu, write the python of its entries, write the tool, and index it so the agent finds it.">
   <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Add your own menus and your own tools - Colorbox Guides">
-  <meta property="og:description" content="Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.">
+  <meta property="og:description" content="Add a menu to the window of the agent and a tool of your own: write the JSON file of the menu, write the python of its entries, write the tool, and index it so the agent finds it.">
   <meta property="og:url" content="https://colorbox.dev/en/guides/extra-menus-and-tools/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Add your own menus and your own tools - Colorbox Guides">
-  <meta name="twitter:description" content="Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.">
+  <meta name="twitter:description" content="Add a menu to the window of the agent and a tool of your own: write the JSON file of the menu, write the python of its entries, write the tool, and index it so the agent finds it.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/en/guides/extra-menus-and-tools/", "name": "Add your own menus and your own tools - Colorbox Guides", "description": "Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/en/guides/extra-menus-and-tools/", "name": "Add your own menus and your own tools - Colorbox Guides", "description": "Add a menu to the window of the agent and a tool of your own: write the JSON file of the menu, write the python of its entries, write the tool, and index it so the agent finds it.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,83 +177,86 @@
         <a href="/en/guides/">Guides</a>
       </p>
       <h1>Add your own menus and your own tools</h1>
-      <p class="blog-intro">Two folders of the project change the application: the menus of the right group of the menu bar are declared in a JSON file, and the tools that no built-in tool provides are written in python. Both belong to the project, not to the agent.</p>
+      <p class="blog-intro">Add a menu to the window of the agent and a tool of your own: write the JSON file of the menu, write the python of its entries, write the tool, and index it so the agent finds it.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Extending</span>
         <span class="blog-reading">
-          8 min read
+          
+            about 30 min to finish
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="On this page">
-        <h2>On this page</h2>
-        <ol role="list">
-          
-            <li><a href="#the-two-places">The two places</a></li>
-          
-            <li><a href="#a-menu">Write a menu</a></li>
-          
-            <li><a href="#a-tool">Write a tool</a></li>
-          
-            <li><a href="#the-order-of-the-work">The order of the work</a></li>
-          
-            <li><a href="#a-menu-is-never-half-done">A menu is never half done</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="The steps">
+        
+          <h2>The steps</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Write the JSON file of the menu</a></li>
+            
+              <li><a href="#guide-step-2">Write the python of the entries</a></li>
+            
+              <li><a href="#guide-step-3">See the menu in the window</a></li>
+            
+              <li><a href="#guide-step-4">Write the tool of the project</a></li>
+            
+              <li><a href="#guide-step-5">Index the tool and find it again</a></li>
+            
+              <li><a href="#guide-step-6">Run the tool</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-two-places" class="blog-section">
-        <h2>The two places</h2>
+
         
-        <p>A menu on the right of the divider of the menu bar is data, not code: a JSON file declares it and the code of its entries stands next to it. A tool that no built-in tool of the agent provides is a python file of the project, and the agent finds it again with the tool of the extra tools.</p>
+        <section class="guide-outcome">
+          <h2>What you will do</h2>
+          <p>The window of the agent carries a menu of your project, and the agent finds a tool of your project when it needs one.</p>
+        </section>
         
-        <p>Both places belong to the project that runs the agent. The wheel of the agent carries none of them: nothing is copied when the agent is installed somewhere else, and a release of the application carries no menu of your own.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Before you start</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>A project of your own</strong>
+              <span>The folders extra_menus/ and extra_tools/ live in the root of the project. They belong to the project: the wheel of the agent carries none of them, and a release of the application carries no menu of your own.</span>
+            </li>
+            
+            <li>
+              <strong>The python that runs the project</strong>
+              <span>The code you write is python, and the agent is started with that same python. The version matters when a library of the project needs one.</span>
+            </li>
+            
+            <li>
+              <strong>The window of the agent, running</strong>
+              <span>The window reads the files of the folders again, so a menu shows up without a restart. A tool shows up when the index is written.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>extra_menus/*.json: the declaration of a menu, one file per menu.</li>
           
-          <li>extra_menus/*_handlers.py: the code of the entries of the menu, next to the file of the menu.</li>
-          
-          <li>extra_tools/*.py: the code of the extra tools, one file per tool.</li>
-          
-          <li>extra_tools/.extra_tools.db: the index of the search of the tools.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="a-menu" class="blog-section">
-        <h2>Write a menu</h2>
-        
-        <p>The JSON file holds the name of the menu, the place it stands in the group and the entries it holds. An entry has a title and either a handler or a script, never both: a file that says both is refused.</p>
-        
-        <p>The code of the entries lives in the module next to the file of the menu. The module holds one class that takes the window, and one method per entry. The class is not mixed into the window: the builder of the menus makes it with the window and calls it.</p>
-        
-        
-        <ul role="list">
-          
-          <li>The window reads the files again whenever they change: a menu shows up without a restart.</li>
-          
-          <li>A file with the id of a menu that already exists replaces that menu, and keeps its place unless it asks for a place of its own.</li>
-          
-          <li>A script the JSON points at has to exist. An entry that names a script that is not there is refused.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>{
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Step 1 of 6
+            </p>
+            <h3 class="guide-step-title">Write the JSON file of the menu</h3>
+            
+            <p>Every menu of the right group of the menu bar is a file of the project: extra_menus/my_tools.json. The file carries the name of the menu, the place it stands in the group and the entries it holds. An entry has a title, and either a handler or a script - never the two of them at the same time. A separator is written {&quot;separator&quot;: true}. The title of a menu can carry a key of the catalogue of the languages, and the menu then speaks the language of the reader.</p>
+            
+            
+            <pre class="guide-commands"><code>{
   &quot;id&quot;: &quot;my_tools&quot;,
   &quot;title&quot;: &quot;My Tools&quot;,
   &quot;position&quot;: 3,
@@ -264,100 +267,316 @@
   ]
 }
 </code></pre>
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/menu-bar.png" alt="The menu bar: the menus on the right of the divider are the ones your project declares." loading="lazy">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The file is valid JSON, and the window writes no complaint about it.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              An entry that names both a handler and a script is refused, and an entry that names a script that is not there is refused too.
+            </p>
+            
+          </article>
           
-          <figcaption>The menu bar: the menus on the right of the divider are the ones your project declares.</figcaption>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Step 2 of 6
+            </p>
+            <h3 class="guide-step-title">Write the python of the entries</h3>
+            
+            <p>The code of the entries lives in the module next to the file of the menu: extra_menus/my_tools_handlers.py. The module holds one class that takes the window, and one method per entry that calls a handler. The class is not mixed into the window: the builder of the menus makes it with the window and calls it.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The module is imported without an error, and the window writes no complaint about it.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The module is the file of the menu with _handlers at the end, unless the JSON file names another one with the key handlers.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="a-tool" class="blog-section">
-        <h2>Write a tool</h2>
-        
-        <p>A tool is one file: it names itself, says in one sentence what it does, and declares its operations. Each operation has a description, the parameters it needs and the properties those parameters take.</p>
-        
-        <p>The base of the extra tools turns the operations into the shape the agent reads, checks the parameters that arrive, and catches the failure of the body instead of taking the whole turn down.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Step 3 of 6
+            </p>
+            <h3 class="guide-step-title">See the menu in the window</h3>
+            
+            <p>The window reads the files of the folder again whenever they change, so the menu shows up without a restart. It stands on the right of the divider of the menu bar, beside the other menus of the project.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/menu-bar.png" alt="The menu bar: the menus on the right of the divider are the ones your project declares." loading="lazy">
+              
+              <figcaption>The menu bar: the menus on the right of the divider are the ones your project declares.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The name of your menu is in the menu bar, and its entries are in it.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              A menu that does not show up is a broken file: the window writes the reason in its log. A file with the id of a menu that already exists replaces that menu.
+            </p>
+            
+          </article>
           
-          <li>The name of the tool, and the sentence that says what it does.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Step 4 of 6
+            </p>
+            <h3 class="guide-step-title">Write the tool of the project</h3>
+            
+            <p>A capability that no built-in tool of the agent provides is a file of the project: extra_tools/my_tool.py. The file extends ExtraTool, names the tool, says in one sentence what it does, and declares its operations. Each operation has a description, the parameters it needs and the properties those parameters take. The base turns the operations into the shape the agent reads, checks the parameters that arrive, and catches the failure of the body instead of taking the whole turn down.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The file is a valid python module, and the class of the tool inherits from ExtraTool.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The built-in tools of the agent are not written this way: their instructions are already in the system prompt of the agent.
+            </p>
+            
+          </article>
           
-          <li>The operations, with the parameters they need.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Step 5 of 6
+            </p>
+            <h3 class="guide-step-title">Index the tool and find it again</h3>
+            
+            <p>The search of the extra tools reads the folder of the project and writes an index of it: the name, the description and the vector of every tool. Call the index operation right after the code of the tool is written, then search for it, then ask for its description.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The tool comes back from the search, the best one first, and describe tells you the operations and their parameters.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              A tool that is not in the index is not found: the index is written by the index operation, not by the writing of the file.
+            </p>
+            
+          </article>
           
-          <li>The body of each operation: the work itself.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Step 6 of 6
+            </p>
+            <h3 class="guide-step-title">Run the tool</h3>
+            
+            <p>The execute operation runs one operation of the tool with the parameters the agent gives it. The body of the tool does the work, and the answer comes back to the agent, which uses it in the turn it is in.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The answer of the tool comes back, and the agent uses it.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              A body that fails does not take the turn down: the failure is caught and comes back as the answer of the call.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-order-of-the-work" class="blog-section">
-        <h2>The order of the work</h2>
-        
-        <p>A tool that is not in the index is not found. The index is written by the index operation, so it is called right after the code of the tool is written.</p>
-        
-        <p>The built-in tools of the agent are not in that index: their instructions are already in the system prompt of the agent, and the search only looks inside the folder of the project.</p>
-        
-        
-        <ul role="list">
           
-          <li>Write the tool in extra_tools/, then call index(): the tool enters the index of the search.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>You are done</h2>
           
-          <li>Search for it: the tool comes back, the best one first.</li>
+          <p>Your project now carries a menu and a tool of its own. The next thing worth doing is to give the tool its key: the keys of the user live in the vault, never in the code.</p>
           
-          <li>Ask for its description: the operations and their parameters are known.</li>
           
-          <li>Run it: the tool does the work.</li>
+          <p class="guide-done-next">Where to go next</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/en/guides/gui-mode/">Open the agent on your machine and make your first request</a>
+              <span class="guide-related-summary">Open the agent on your computer, ask it your first thing, and find your way around the window: the chat on the left, the menus on top, the panels on the right.</span>
+            </li>
+            
+            <li>
+              <a href="/en/guides/web-mode/">Run the agent in a browser and reach it from anywhere</a>
+              <span class="guide-related-summary">Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Going further</h2>
+          
+          <section id="the-two-places" class="blog-section">
+            <h3>The two places</h3>
+            
+
+
+<p>A menu on the right of the divider of the menu bar is data, not code: a JSON file declares it and the code of its entries stands next to it. A tool that no built-in tool of the agent provides is a python file of the project, and the agent finds it again with the tool of the extra tools.</p>
+
+<p>Both places belong to the project that runs the agent. The wheel of the agent carries none of them: nothing is copied when the agent is installed somewhere else, and a release of the application carries no menu of your own.</p>
+
+
+<ul role="list">
+  
+  <li>extra_menus/*.json: the declaration of a menu, one file per menu.</li>
+  
+  <li>extra_menus/*_handlers.py: the code of the entries of the menu, next to the file of the menu.</li>
+  
+  <li>extra_tools/*.py: the code of the extra tools, one file per tool.</li>
+  
+  <li>extra_tools/.extra_tools.db: the index of the search of the tools.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu" class="blog-section">
+            <h3>Write a menu</h3>
+            
+
+
+<p>The JSON file holds the name of the menu, the place it stands in the group and the entries it holds. An entry has a title and either a handler or a script, never both: a file that says both is refused.</p>
+
+<p>The code of the entries lives in the module next to the file of the menu. The module holds one class that takes the window, and one method per entry. The class is not mixed into the window: the builder of the menus makes it with the window and calls it.</p>
+
+
+<ul role="list">
+  
+  <li>The window reads the files again whenever they change: a menu shows up without a restart.</li>
+  
+  <li>A file with the id of a menu that already exists replaces that menu, and keeps its place unless it asks for a place of its own.</li>
+  
+  <li>A script the JSON points at has to exist. An entry that names a script that is not there is refused.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-tool" class="blog-section">
+            <h3>Write a tool</h3>
+            
+
+
+<p>A tool is one file: it names itself, says in one sentence what it does, and declares its operations. Each operation has a description, the parameters it needs and the properties those parameters take.</p>
+
+<p>The base of the extra tools turns the operations into the shape the agent reads, checks the parameters that arrive, and catches the failure of the body instead of taking the whole turn down.</p>
+
+
+<ul role="list">
+  
+  <li>The name of the tool, and the sentence that says what it does.</li>
+  
+  <li>The operations, with the parameters they need.</li>
+  
+  <li>The body of each operation: the work itself.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-order-of-the-work" class="blog-section">
+            <h3>The order of the work</h3>
+            
+
+
+<p>A tool that is not in the index is not found. The index is written by the index operation, so it is called right after the code of the tool is written.</p>
+
+<p>The built-in tools of the agent are not in that index: their instructions are already in the system prompt of the agent, and the search only looks inside the folder of the project.</p>
+
+
+<ul role="list">
+  
+  <li>Write the tool in extra_tools/, then call index(): the tool enters the index of the search.</li>
+  
+  <li>Search for it: the tool comes back, the best one first.</li>
+  
+  <li>Ask for its description: the operations and their parameters are known.</li>
+  
+  <li>Run it: the tool does the work.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu-is-never-half-done" class="blog-section">
+            <h3>A menu is never half done</h3>
+            
+
+
+<p>The JSON file is the declaration: without it the entry does not exist, and the person sees no menu and no entry. The python file is only the body of an entry that the JSON declares.</p>
+
+<p>Writing the file and forgetting the declaration leaves the person with nothing. The two files are written together, in the same change.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-      </section>
-      
-      <section id="a-menu-is-never-half-done" class="blog-section">
-        <h2>A menu is never half done</h2>
-        
-        <p>The JSON file is the declaration: without it the entry does not exist, and the person sees no menu and no entry. The python file is only the body of an entry that the JSON declares.</p>
-        
-        <p>Writing the file and forgetting the declaration leaves the person with nothing. The two files are written together, in the same change.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>The other guides of the same subject</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/en/guides/gui-mode/">The window of the agent: the desktop mode</a>
-          <span class="guide-related-summary">The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.</span>
-        </li>
-        
-        <li>
-          <a href="/en/guides/web-mode/">The agent in a browser: the web mode</a>
-          <span class="guide-related-summary">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Lấy khóa của ChatGPT (OpenAI), từng bước - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Các bước tạo ra khóa của ChatGPT (OpenAI), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta name="description" content="Tạo tài khoản ChatGPT (OpenAI), tạo khóa của nó trong trung tâm quản trị của dịch vụ, rồi dán vào cửa sổ của agent.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Lấy khóa của ChatGPT (OpenAI), từng bước - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Các bước tạo ra khóa của ChatGPT (OpenAI), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta property="og:description" content="Tạo tài khoản ChatGPT (OpenAI), tạo khóa của nó trong trung tâm quản trị của dịch vụ, rồi dán vào cửa sổ của agent.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/provider-key-chatgpt-openai/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lấy khóa của ChatGPT (OpenAI), từng bước - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Các bước tạo ra khóa của ChatGPT (OpenAI), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta name="twitter:description" content="Tạo tài khoản ChatGPT (OpenAI), tạo khóa của nó trong trung tâm quản trị của dịch vụ, rồi dán vào cửa sổ của agent.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key-chatgpt-openai/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key-chatgpt-openai/", "name": "Lấy khóa của ChatGPT (OpenAI), từng bước - Hướng dẫn Colorbox", "description": "Các bước tạo ra khóa của ChatGPT (OpenAI), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key-chatgpt-openai/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key-chatgpt-openai/", "name": "Lấy khóa của ChatGPT (OpenAI), từng bước - Hướng dẫn Colorbox", "description": "Tạo tài khoản ChatGPT (OpenAI), tạo khóa của nó trong trung tâm quản trị của dịch vụ, rồi dán vào cửa sổ của agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,226 +177,445 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Lấy khóa của ChatGPT (OpenAI), từng bước</h1>
-      <p class="blog-intro">Các bước tạo ra khóa của ChatGPT (OpenAI), điều tài khoản đòi hỏi, và dán khóa vào đâu trong cửa sổ của agent.</p>
+      <p class="blog-intro">Tạo tài khoản ChatGPT (OpenAI), tạo khóa của nó trong trung tâm quản trị của dịch vụ, rồi dán vào cửa sổ của agent.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Nhà cung cấp</span>
         <span class="blog-reading">
-          Đọc 5 phút
+          
+            khoảng 15 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#chatgpt-openai">ChatGPT (OpenAI)</a></li>
-          
-            <li><a href="#the-key-in-the-window">Khóa dán vào đâu trong cửa sổ</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</a></li>
-          
-            <li><a href="#when-it-does-not-work">Khi không hoạt động</a></li>
-          
-            <li><a href="#the-other-services">Các dịch vụ khác</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Mở trung tâm quản trị của ChatGPT (OpenAI)</a></li>
+            
+              <li><a href="#guide-step-2">Đến trang của các khóa</a></li>
+            
+              <li><a href="#guide-step-3">Tạo khóa</a></li>
+            
+              <li><a href="#guide-step-4">Chép khoá</a></li>
+            
+              <li><a href="#guide-step-5">Dán khoá vào cửa sổ</a></li>
+            
+              <li><a href="#guide-step-6">Viết mô hình và lưu</a></li>
+            
+              <li><a href="#guide-step-7">Gửi yêu cầu đầu tiên của bạn</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="chatgpt-openai" class="blog-section">
-        <h2>ChatGPT (OpenAI)</h2>
+
         
-        <p>Dịch vụ này không có gói miễn phí: khóa cần một phương thức thanh toán trước khi dùng được.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Bạn đang cầm khóa của ChatGPT (OpenAI), đã dán trong cửa sổ của agent, và agent gọi dịch vụ đó từ giờ trở đi.</p>
+        </section>
         
-        <p>Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</p>
+
         
-        <p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Một tài khoản ở ChatGPT (OpenAI)</strong>
+              <span>Một tài khoản ở dịch vụ. Phần lớn mở miễn phí, nhưng chúng hỏi địa chỉ email, và số chúng còn hỏi số điện thoại.</span>
+            </li>
+            
+            <li>
+              <strong>Cửa sổ của trợ lý</strong>
+              <span>Khóa được dán ở đó và nằm lại trên máy bạn; nó không bao giờ đi đến chỗ chúng tôi.</span>
+            </li>
+            
+            <li>
+              <strong>Một mô hình để gọi</strong>
+              <span>Tên của một mô hình mà dịch vụ phục vụ. Những mô hình của điểm cuối được liệt kê trong bảng của nhà cung cấp.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
           
-          <li>Trong trung tâm quản trị, đi tới Settings &gt; API keys.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 7
+            </p>
+            <h3 class="guide-step-title">Mở trung tâm quản trị của ChatGPT (OpenAI)</h3>
+            
+            <p>Mở trang của dịch vụ và tạo tài khoản bằng địa chỉ thư điện của bạn, rồi đăng nhập. Trung tâm quản trị của dịch vụ là nơi khóa được tạo.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Bạn đã đăng nhập vào trung tâm quản trị của ChatGPT (OpenAI), và các menu của trung tâm ấy nằm trước mặt bạn.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Thêm một phương thức thanh toán vào tài khoản: không có nó, khóa sẽ không dùng được.
+            </p>
+            
+          </article>
           
-          <li>Bấm Create new secret key.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 7
+            </p>
+            <h3 class="guide-step-title">Đến trang của các khóa</h3>
+            
+            <p>Trong trung tâm quản trị của ChatGPT (OpenAI), mở Settings &gt; API keys. Menu của trung tâm quản trị mỗi dịch vụ không giống nhau, và trang của các khóa luôn nằm ở cuối.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trang của các khóa của ChatGPT (OpenAI) nằm trước mặt bạn, cùng nút tạo khóa mới.
+            </p>
+            
+            
+          </article>
           
-          <li>Thêm một phương thức thanh toán vào tài khoản: không có nó, khóa sẽ không dùng được.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 7
+            </p>
+            <h3 class="guide-step-title">Tạo khóa</h3>
+            
+            <p>Nhấn Create new secret key trong trung tâm quản trị của dịch vụ.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trung tâm quản trị hiện khóa mới, và cái tên bạn đã đặt cho nó. Khóa là một dòng ký tự dài: đó là mật khẩu của tài khoản của bạn.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới. Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.
+            </p>
+            
+          </article>
           
-          <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 7
+            </p>
+            <h3 class="guide-step-title">Chép khoá</h3>
+            
+            <p>Sao chép cả dòng khóa. Khóa nằm lại trên máy bạn, và nó không bao giờ đi cùng mã của agent.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Khóa nằm trong bảng nhớ tạm của bạn, sẵn sàng để dán vào cửa sổ của agent.
+            </p>
+            
+            
+          </article>
           
-          <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 7
+            </p>
+            <h3 class="guide-step-title">Dán khoá vào cửa sổ</h3>
+            
+            <p>Trong cửa sổ của agent, chọn menu File, rồi Settings, và mở tab Agents &amp; AI Provider. Dán khóa vào ô khóa.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình." loading="lazy">
+              
+              <figcaption>Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Biểu mẫu ngắn của phần thiết lập nằm trước mặt bạn: dịch vụ, địa chỉ, khoá và mô hình.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Chọn ChatGPT (OpenAI) ở dòng đầu tiên: địa chỉ của dịch vụ đi kèm theo.
+            </p>
+            
+          </article>
           
-        </ol>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 7
+            </p>
+            <h3 class="guide-step-title">Viết mô hình và lưu</h3>
+            
+            <p>Viết tên của mô hình vào ô mô hình và nhấn Save. Ô vuông ở đầu bảng cho biết thiết lập này dành cho ai: chọn Apply this setup to every agent để viết một lần cho tất cả.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Agent của cửa sổ gọi ChatGPT (OpenAI) từ giờ trở đi, và trình duyệt của agent hiện cùng dịch vụ đó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Bước 7 trên 7
+            </p>
+            <h3 class="guide-step-title">Gửi yêu cầu đầu tiên của bạn</h3>
+            
+            <p>Viết một câu ngắn trong khung trò chuyện của cửa sổ. Câu trả lời tới là bằng chứng khoá của bạn đúng.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Câu trả lời tới mà không có lỗi nào của dịch vụ, và những công cụ trợ lý đã gọi được viết ở trên nó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Dịch vụ trả lời bằng lỗi về tài khoản: khóa cần một phương thức thanh toán, một lần nạp tiền, hoặc một bước kiểm tra bạn chưa hoàn thành.
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
-        
-        <ul class="guide-links" role="list">
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
           
-          <li><a href="https://platform.openai.com/api-keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+          <p>Khóa của ChatGPT (OpenAI) nằm trong cửa sổ của agent, và agent gọi nó từ giờ trở đi. Những việc đáng làm tiếp theo là mô hình bạn chọn và khóa của một dịch vụ khác.</p>
           
-          <li><a href="https://developers.openai.com/api/docs" rel="noopener" target="_blank">Tài liệu của API</a></li>
           
-          <li><a href="https://platform.openai.com/api/docs/pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
+              <span class="guide-related-summary">Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
+              <span class="guide-related-summary">Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>Khóa dán vào đâu trong cửa sổ</h2>
-        
-        <p>Cửa sổ tự mở biểu mẫu ngắn này khi agent của cửa sổ còn thiếu endpoint, khóa hoặc mô hình. Bạn cũng có thể mở nó từ menu File, rồi Settings, ở tab Agents &amp; AI Provider.</p>
-        
-        <p>Biểu mẫu hỏi bốn thứ: dịch vụ, địa chỉ, khóa và mô hình. Chọn dịch vụ ở dòng đầu tiên - địa chỉ đi kèm với nó - rồi dán khóa, viết tên mô hình và bấm Lưu.</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
           
-          <li>Mở menu File, rồi Settings, ở tab Agents &amp; AI Provider. Cửa sổ tự mở biểu mẫu này khi agent còn thiếu những gì nó cần.</li>
+          <section id="chatgpt-openai" class="blog-section">
+            <h3>ChatGPT (OpenAI)</h3>
+            
+
+
+<p>Dịch vụ này không có gói miễn phí: khóa cần một phương thức thanh toán trước khi dùng được.</p>
+
+<p>Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.openai.com/api-keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://developers.openai.com/api/docs" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://platform.openai.com/api/docs/pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>Chọn dịch vụ ở dòng đầu tiên: địa chỉ của dịch vụ đi kèm với nó.</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>Khóa dán vào đâu trong cửa sổ</h3>
+            
+
+
+<p>Cửa sổ tự mở biểu mẫu ngắn này khi agent của cửa sổ còn thiếu endpoint, khóa hoặc mô hình. Bạn cũng có thể mở nó từ menu File, rồi Settings, ở tab Agents &amp; AI Provider.</p>
+
+<p>Biểu mẫu hỏi bốn thứ: dịch vụ, địa chỉ, khóa và mô hình. Chọn dịch vụ ở dòng đầu tiên - địa chỉ đi kèm với nó - rồi dán khóa, viết tên mô hình và bấm Lưu.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở menu File, rồi Settings, ở tab Agents &amp; AI Provider. Cửa sổ tự mở biểu mẫu này khi agent còn thiếu những gì nó cần.</li>
+  
+  <li>Chọn dịch vụ ở dòng đầu tiên: địa chỉ của dịch vụ đi kèm với nó.</li>
+  
+  <li>Dán khóa vào ô khóa.</li>
+  
+  <li>Viết tên mô hình vào ô mô hình.</li>
+  
+  <li>Bấm Lưu. Agent của cửa sổ sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+  <li>Liên kết dưới biểu mẫu mở hướng dẫn của dịch vụ: hướng dẫn nói khóa được tạo ở đâu, từng bước một.</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>Dán khóa vào ô khóa.</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</h3>
+            
+
+
+<p>Biểu mẫu ngắn của thiết lập và bảng nhà cung cấp có cùng một ô: Áp dụng thiết lập này cho mọi agent. Khi được chọn, dịch vụ, mô hình và khóa được ghi MỘT LẦN, và mọi agent của máy đều dùng chúng.</p>
+
+<p>Khi ô không được chọn, chỉ agent bạn chọn ở trên tab thay đổi. Các agent khác giữ nguyên điều đã có.</p>
+
+<p>Ô này tự tắt sau lần lưu đầu tiên: thay đổi tiếp theo chỉ thuộc về agent đang xem. Hãy chọn lại khi bạn muốn thay đổi đó đến với tất cả.</p>
+
+
+<ul role="list">
+  
+  <li>Đang chọn: nhà phát triển, người kiểm thử, người lập kế hoạch và trợ lý đều gọi cùng dịch vụ, cùng mô hình và cùng khóa.</li>
+  
+  <li>Không chọn: chỉ agent ở góc trên bên trái thay đổi; mọi agent khác giữ điểm cuối riêng.</li>
+  
+  <li>Ô này được chọn trên máy chưa cài đặt gì: cấu hình đầu tiên được ghi một lần, cho tất cả.</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai." loading="lazy">
+  
+  <figcaption>Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai.</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>Viết tên mô hình vào ô mô hình.</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Khi không hoạt động</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Danh sách mô hình vẫn trống: khóa sai, hoặc địa chỉ sai. Hãy kiểm tra dịch vụ ở dòng đầu tiên và khóa.</li>
+  
+  <li>Dịch vụ trả lời bằng lỗi về tài khoản: khóa cần một phương thức thanh toán, một lần nạp tiền, hoặc một bước kiểm tra bạn chưa hoàn thành.</li>
+  
+  <li>Khóa bị từ chối kèm thông báo về khu vực: tài khoản và khóa phải cùng khu vực. Hãy mở trang khóa ở khu vực của tài khoản của bạn.</li>
+  
+  <li>Mô hình đó không được phục vụ: hãy chọn mô hình khác trong các thẻ nhỏ.</li>
+  
+  <li>Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>Bấm Lưu. Agent của cửa sổ sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+          <section id="the-other-services" class="blog-section">
+            <h3>Các dịch vụ khác</h3>
+            
+
+
+<p>Mỗi dịch vụ có trang riêng ở đây, với các bước riêng và luật riêng của tài khoản đó.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/vi/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - chạy trên máy của bạn</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>Liên kết dưới biểu mẫu mở hướng dẫn của dịch vụ: hướng dẫn nói khóa được tạo ở đâu, từng bước một.</li>
-          
-        </ol>
+        </section>
         
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình." loading="lazy">
-          
-          <figcaption>Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</h2>
-        
-        <p>Biểu mẫu ngắn của thiết lập và bảng nhà cung cấp có cùng một ô: Áp dụng thiết lập này cho mọi agent. Khi được chọn, dịch vụ, mô hình và khóa được ghi MỘT LẦN, và mọi agent của máy đều dùng chúng.</p>
-        
-        <p>Khi ô không được chọn, chỉ agent bạn chọn ở trên tab thay đổi. Các agent khác giữ nguyên điều đã có.</p>
-        
-        <p>Ô này tự tắt sau lần lưu đầu tiên: thay đổi tiếp theo chỉ thuộc về agent đang xem. Hãy chọn lại khi bạn muốn thay đổi đó đến với tất cả.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Đang chọn: nhà phát triển, người kiểm thử, người lập kế hoạch và trợ lý đều gọi cùng dịch vụ, cùng mô hình và cùng khóa.</li>
-          
-          <li>Không chọn: chỉ agent ở góc trên bên trái thay đổi; mọi agent khác giữ điểm cuối riêng.</li>
-          
-          <li>Ô này được chọn trên máy chưa cài đặt gì: cấu hình đầu tiên được ghi một lần, cho tất cả.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai." loading="lazy">
-          
-          <figcaption>Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Khi không hoạt động</h2>
-        
-        
-        <ul role="list">
-          
-          <li>Danh sách mô hình vẫn trống: khóa sai, hoặc địa chỉ sai. Hãy kiểm tra dịch vụ ở dòng đầu tiên và khóa.</li>
-          
-          <li>Dịch vụ trả lời bằng lỗi về tài khoản: khóa cần một phương thức thanh toán, một lần nạp tiền, hoặc một bước kiểm tra bạn chưa hoàn thành.</li>
-          
-          <li>Khóa bị từ chối kèm thông báo về khu vực: tài khoản và khóa phải cùng khu vực. Hãy mở trang khóa ở khu vực của tài khoản của bạn.</li>
-          
-          <li>Mô hình đó không được phục vụ: hãy chọn mô hình khác trong các thẻ nhỏ.</li>
-          
-          <li>Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>Các dịch vụ khác</h2>
-        
-        <p>Mỗi dịch vụ có trang riêng ở đây, với các bước riêng và luật riêng của tài khoản đó.</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/vi/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - chạy trên máy của bạn</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
-          <span class="guide-related-summary">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/ai-provider/">Chọn mô hình: cài đặt của các agent</a>
-          <span class="guide-related-summary">Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

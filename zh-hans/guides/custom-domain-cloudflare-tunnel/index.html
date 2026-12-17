@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>把你的 Live Mode 桌面发布到自己的域名上 - Colorbox 指南</title>
-  <meta name="description" content="Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。快速隧道给你一个随机地址，而这个地址会随隧道一起消失。这份指南告诉你怎样给桌面一个自己的地址，一个机器重启之后还在的地址。">
+  <meta name="description" content="把 Live Mode 的桌面发布到你自己的地址上：把你的域名指向 Cloudflare，创建一个具名隧道，把地址交给隧道，然后在浏览器里打开你的域名。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="把你的 Live Mode 桌面发布到自己的域名上 - Colorbox 指南">
-  <meta property="og:description" content="Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。快速隧道给你一个随机地址，而这个地址会随隧道一起消失。这份指南告诉你怎样给桌面一个自己的地址，一个机器重启之后还在的地址。">
+  <meta property="og:description" content="把 Live Mode 的桌面发布到你自己的地址上：把你的域名指向 Cloudflare，创建一个具名隧道，把地址交给隧道，然后在浏览器里打开你的域名。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="把你的 Live Mode 桌面发布到自己的域名上 - Colorbox 指南">
-  <meta name="twitter:description" content="Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。快速隧道给你一个随机地址，而这个地址会随隧道一起消失。这份指南告诉你怎样给桌面一个自己的地址，一个机器重启之后还在的地址。">
+  <meta name="twitter:description" content="把 Live Mode 的桌面发布到你自己的地址上：把你的域名指向 Cloudflare，创建一个具名隧道，把地址交给隧道，然后在浏览器里打开你的域名。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/", "name": "把你的 Live Mode 桌面发布到自己的域名上 - Colorbox 指南", "description": "Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。快速隧道给你一个随机地址，而这个地址会随隧道一起消失。这份指南告诉你怎样给桌面一个自己的地址，一个机器重启之后还在的地址。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/", "name": "把你的 Live Mode 桌面发布到自己的域名上 - Colorbox 指南", "description": "把 Live Mode 的桌面发布到你自己的地址上：把你的域名指向 Cloudflare，创建一个具名隧道，把地址交给隧道，然后在浏览器里打开你的域名。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,219 +177,467 @@
         <a href="/zh-hans/guides/">指南</a>
       </p>
       <h1>把你的 Live Mode 桌面发布到自己的域名上</h1>
-      <p class="blog-intro">Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。快速隧道给你一个随机地址，而这个地址会随隧道一起消失。这份指南告诉你怎样给桌面一个自己的地址，一个机器重启之后还在的地址。</p>
+      <p class="blog-intro">把 Live Mode 的桌面发布到你自己的地址上：把你的域名指向 Cloudflare，创建一个具名隧道，把地址交给隧道，然后在浏览器里打开你的域名。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          阅读需 8 分钟
+          
+            大约 25 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-a-custom-domain-gives-you">自定义域名给你什么</a></li>
-          
-            <li><a href="#before-you-start">开始之前</a></li>
-          
-            <li><a href="#the-two-ways">创建隧道的两种办法</a></li>
-          
-            <li><a href="#with-the-dashboard">用 Cloudflare 的仪表盘</a></li>
-          
-            <li><a href="#with-the-command-line">用命令行</a></li>
-          
-            <li><a href="#fill-the-dialog">填写 Tunnel Settings 对话框</a></li>
-          
-            <li><a href="#publish-and-check">发布桌面并检查</a></li>
-          
-            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">把你的域名指向 Cloudflare</a></li>
+            
+              <li><a href="#guide-step-2">在仪表盘上创建隧道</a></li>
+            
+              <li><a href="#guide-step-3">复制隧道的令牌</a></li>
+            
+              <li><a href="#guide-step-4">把地址交给隧道</a></li>
+            
+              <li><a href="#guide-step-5">填写 Tunnel Settings 对话框</a></li>
+            
+              <li><a href="#guide-step-6">用你的地址发布桌面</a></li>
+            
+              <li><a href="#guide-step-7">在浏览器里打开你的域名</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-a-custom-domain-gives-you" class="blog-section">
-        <h2>自定义域名给你什么</h2>
+
         
-        <p>Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。最快的办法是快速隧道：它给桌面一个像 something.trycloudflare.com 这样的地址，什么都不用你给。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>Live Mode 的桌面在你的域名上应答，重启机器之后仍然保留这个地址。</p>
+        </section>
         
-        <p>那个地址足够让别人看一个下午的桌面。但它有两个限制：隧道每次启动它都会变，因为每次都是一条新隧道；而且它完全看不出你是谁：这个地址属于 Cloudflare，不属于你。</p>
+
         
-        <p>带着你自己的域名的具名隧道，会给桌面一个像 ws.example.com 这样的地址。这个地址属于你，机器重启之后它也不变，你可以把它存成书签，或者写进给别人的消息里。</p>
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>你自己的域名</strong>
+              <span>你想用来访问桌面的名字，在某处买下的。它就是那个名字服务器将变成 Cloudflare 的域名。</span>
+            </li>
+            
+            <li>
+              <strong>一个 Cloudflare 账户</strong>
+              <span>承载隧道和你域名的免费账户。Cloudflare 的仪表盘就是创建隧道的地方。</span>
+            </li>
+            
+            <li>
+              <strong>正在运行的 Live Mode 桌面</strong>
+              <span>桌面的服务器运行在将承载隧道的机器上。它从窗口的 Web desktop 菜单启动。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="before-you-start" class="blog-section">
-        <h2>开始之前</h2>
-        
-        <p>自定义域名需要三样东西：一个你自己拥有、并且使用了 Cloudflare 的域名服务器的域名（否则 Cloudflare 无法为你转发这个地址）；一台运行着 Live Mode 桌面、将要承载这个隧道的机器；还有应用里的 Tunnel Settings 对话框，地址和隧道的密钥都写在那里。</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>使用 Cloudflare 域名服务器的域名。区域显示在 Cloudflare 的仪表盘里，在它所管理的域名下面。</li>
           
-          <li>运行在将要发布它的那台机器上的 Live Mode 桌面。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">把你的域名指向 Cloudflare</h3>
+            
+            <p>在 Cloudflare 的仪表盘上，把你的域名添加为一个站点。仪表盘给你两个名字服务器。到你购买域名的地方，把它的名字服务器换成这两个。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              你域名的区域显示状态 Active，注册商的名字服务器就是 Cloudflare 的那两个。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              Active 状态可能要几分钟，若是刚买的域名，甚至可能要一天。指南的其余部分可以在等待的时候准备。
+            </p>
+            
+          </article>
           
-          <li>应用里的 Tunnel Settings 对话框，在 Live Mode 面板中。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">在仪表盘上创建隧道</h3>
+            
+            <p>在 Cloudflare 的仪表盘上，打开 Networks，然后 Tunnels，创建一个隧道。给它起一个你以后想看到的名字 —— 这只是个标签，但更容易认出来。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              隧道的页面打开了，显示一条长命令，它在一台机器上安装 Cloudflare 的工具并给出隧道的令牌。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              你不必在这里输入那条命令：命令末尾的令牌是你唯一需要的东西，应用程序自带那个工具。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-two-ways" class="blog-section">
-        <h2>创建隧道的两种办法</h2>
-        
-        <p>具名隧道靠一个密钥运行：Cloudflare 仪表盘发出的令牌，或者随隧道一起给出的凭据文件。两种办法的终点是同一个地方：同一个对话框，同一个地址，区别只在于隧道是在哪里创建的。</p>
-        
-        <p>仪表盘的办法更短，如果你从没建过隧道，就用这个。命令行的办法适合已经在机器上跑 cloudflared 的人，因为它把账号下的所有隧道收在一处。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-dashboard" class="blog-section">
-        <h2>用 Cloudflare 的仪表盘</h2>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">复制隧道的令牌</h3>
+            
+            <p>在隧道的页面上，取命令末尾的那段长文本并复制它。这是运行隧道的秘密。令牌是秘密：它留在你自己的机器上，永远不会被写进某个项目的代码里。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              令牌已经在剪贴板里。应用程序的对话框会在接下来的步骤里问你要它。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              你复制的令牌不是隧道的令牌：命令里的那个以一段长文本结尾，就在 --token 之后。
+            </p>
+            
+          </article>
           
-          <li>在 Cloudflare 的仪表盘里打开 Networks &gt; Tunnels，新建一个隧道。给它起一个你希望在对话框里看到的名字。名字只是个标签，但以后认起来方便。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">把地址交给隧道</h3>
+            
+            <p>在隧道的页面上，添加一个公共主机名：主机名是你选的地址 —— example.com 或 ws.example.com —— 而服务是桌面的本地地址，http://localhost:8765。端口就是 Live Mode 面板显示的那个。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              主机名列在隧道的页面上，带着它所指向的服务。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              端口不对的服务会给出一个以服务错误作答的页面。从 Live Mode 面板取端口。
+            </p>
+            
+          </article>
           
-          <li>接着 Cloudflare 会问这台机器是什么系统，并给出一条很长的命令。那条命令末尾的长字符串就是隧道的令牌。把它复制下来：它是运行隧道的密钥，对话框会向你要它。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">填写 Tunnel Settings 对话框</h3>
+            
+            <p>取 Web desktop 菜单，然后 Tunnel，然后 Tunnel Settings。在说桌面如何发布的那个字段里选择具名隧道，写下桌面的地址、隧道的名字，把令牌粘到秘密那一栏。然后保存对话框。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="窗口里的 Tunnel Settings 对话框，选中的是具名隧道。" loading="lazy">
+              
+              <figcaption>窗口里的 Tunnel Settings 对话框，选中的是具名隧道。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口说桌面的隧道已经设置好了。这个改动在下次发布桌面时生效。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              没有秘密时对话框不肯保存：隧道的令牌，或者它的凭据 JSON 文件。输入的令牌被保存在只有你能读的文件里，对话框不会再显示它。
+            </p>
+            
+          </article>
           
-          <li>在隧道页面上添加一个 published application。hostname 是你选的桌面地址，example.com 或者 ws.example.com；service 是桌面的本地地址，比如 http://localhost:8765。端口以 Live Mode 面板上显示的为准。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">用你的地址发布桌面</h3>
+            
+            <p>取 Web desktop 菜单，然后 Tunnel，然后 Publish Live Mode。你域名的隧道启动了，把桌面发布在你的地址上。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口把你的域名地址写进连接信息里。正在运行的地址不会变：新地址在下一次发布桌面时使用。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              令牌不对或过期时隧道不会启动。从仪表盘再复制一次，或者改选凭据文件。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-command-line" class="blog-section">
-        <h2>用命令行</h2>
-        
-        <p>在已经装有 cloudflared 的机器上，只需要登录一次。它会给出 cert.pem 证书，命令行靠它管理这个账号下的隧道。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              第 7 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">在浏览器里打开你的域名</h3>
+            
+            <p>在浏览器里打开你域名的地址。页面会问连接信息里的令牌，桌面就出现在它后面。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              agent 的页面在你自己的地址上打开：左边是聊天，右边是面板，上面是菜单。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              地址说没有人在监听：路由缺失。在仪表盘上添加公共主机名，或者运行命令行里的 route dns 命令。
+            </p>
+            
+          </article>
           
-          <li>凭据文件写在你家目录下的 .cloudflared 文件夹里。选凭据这种方式时，对话框要的就是这个文件。</li>
           
-          <li>route dns 命令就是把账号的域名指向隧道的命令。它用的地址，和你在对话框里填的 hostname 是同一个。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-        </ul>
+          <p>Live Mode 的桌面在你的域名上应答，重启机器之后仍然保留这个地址。接下来值得做的是不带域名的隧道，它什么都不需要。</p>
+          
+          
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/web-desktop-cloudflare/">用 Cloudflare 隧道发布 Web 桌面</a>
+              <span class="guide-related-summary">用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
-        
-        
-        <pre class="guide-commands"><code>cloudflared tunnel login
+        <section class="guide-further">
+          <h2>想了解更多</h2>
+          
+          <section id="what-a-custom-domain-gives-you" class="blog-section">
+            <h3>自定义域名给你什么</h3>
+            
+
+
+<p>Live Mode 桌面由一条 Cloudflare 的隧道发布到互联网上。最快的办法是快速隧道：它给桌面一个像 something.trycloudflare.com 这样的地址，什么都不用你给。</p>
+
+<p>那个地址足够让别人看一个下午的桌面。但它有两个限制：隧道每次启动它都会变，因为每次都是一条新隧道；而且它完全看不出你是谁：这个地址属于 Cloudflare，不属于你。</p>
+
+<p>带着你自己的域名的具名隧道，会给桌面一个像 ws.example.com 这样的地址。这个地址属于你，机器重启之后它也不变，你可以把它存成书签，或者写进给别人的消息里。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="before-you-start" class="blog-section">
+            <h3>开始之前</h3>
+            
+
+
+<p>开始前的三样东西写在上面，写在“开始之前”的那一块里。下面是每一件东西的来处。</p>
+
+
+<ul role="list">
+  
+  <li>使用 Cloudflare 域名服务器的域名。区域显示在 Cloudflare 的仪表盘里，在它所管理的域名下面。</li>
+  
+  <li>运行在将要发布它的那台机器上的 Live Mode 桌面。</li>
+  
+  <li>应用里的 Tunnel Settings 对话框，在 Live Mode 面板中。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-two-ways" class="blog-section">
+            <h3>创建隧道的两种办法</h3>
+            
+
+
+<p>具名隧道靠一个密钥运行：Cloudflare 仪表盘发出的令牌，或者随隧道一起给出的凭据文件。两种办法的终点是同一个地方：同一个对话框，同一个地址，区别只在于隧道是在哪里创建的。</p>
+
+<p>仪表盘的办法更短，如果你从没建过隧道，就用这个。命令行的办法适合已经在机器上跑 cloudflared 的人，因为它把账号下的所有隧道收在一处。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-dashboard" class="blog-section">
+            <h3>用 Cloudflare 的仪表盘</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>在 Cloudflare 的仪表盘里打开 Networks &gt; Tunnels，新建一个隧道。给它起一个你希望在对话框里看到的名字。名字只是个标签，但以后认起来方便。</li>
+  
+  <li>接着 Cloudflare 会问这台机器是什么系统，并给出一条很长的命令。那条命令末尾的长字符串就是隧道的令牌。把它复制下来：它是运行隧道的密钥，对话框会向你要它。</li>
+  
+  <li>在隧道页面上添加一个 published application。hostname 是你选的桌面地址，example.com 或者 ws.example.com；service 是桌面的本地地址，比如 http://localhost:8765。端口以 Live Mode 面板上显示的为准。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-command-line" class="blog-section">
+            <h3>用命令行</h3>
+            
+
+
+<p>在已经装有 cloudflared 的机器上，只需要登录一次。它会给出 cert.pem 证书，命令行靠它管理这个账号下的隧道。</p>
+
+
+<ul role="list">
+  
+  <li>凭据文件写在你家目录下的 .cloudflared 文件夹里。选凭据这种方式时，对话框要的就是这个文件。</li>
+  
+  <li>route dns 命令就是把账号的域名指向隧道的命令。它用的地址，和你在对话框里填的 hostname 是同一个。</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>cloudflared tunnel login
 cloudflared tunnel create ai-agent
 cloudflared tunnel route dns ai-agent ws.example.com
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="fill-the-dialog" class="blog-section">
-        <h2>填写 Tunnel Settings 对话框</h2>
-        
-        <p>在 Tunnel Settings 对话框里，选择自定义域名，在地址栏里写下桌面的地址：example.com 是你域名的根，ws.example.com 是前面加的一个名字。隧道的名字，就是你在仪表盘上或命令行里给它的那个名字。</p>
-        
-        <p>然后把密钥交给对话框：你复制来的令牌，或者凭据文件。输入的令牌会保存进一个只有你能读的文件，对话框以后不会再显示它。</p>
-        
-        
-        <ul role="list">
+
+
+
+          </section>
           
-          <li>桌面的地址：example.com 是你域名的根，ws.example.com 是前面加的一个名字。</li>
+          <section id="fill-the-dialog" class="blog-section">
+            <h3>填写 Tunnel Settings 对话框</h3>
+            
+
+
+<p>在 Tunnel Settings 对话框里，选择自定义域名，在地址栏里写下桌面的地址：example.com 是你域名的根，ws.example.com 是前面加的一个名字。隧道的名字，就是你在仪表盘上或命令行里给它的那个名字。</p>
+
+<p>然后把密钥交给对话框：你复制来的令牌，或者凭据文件。输入的令牌会保存进一个只有你能读的文件，对话框以后不会再显示它。</p>
+
+
+<ul role="list">
+  
+  <li>桌面的地址：example.com 是你域名的根，ws.example.com 是前面加的一个名字。</li>
+  
+  <li>隧道的名字，例如 ai-agent。</li>
+  
+  <li>令牌，或者隧道的凭据文件。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>隧道的名字，例如 ai-agent。</li>
+          <section id="publish-and-check" class="blog-section">
+            <h3>发布桌面并检查</h3>
+            
+
+
+<p>保存对话框，然后重新发布桌面。正在运行的地址不会变：已经在跑的隧道会保留它拿到的地址。新地址会在下一次发布桌面时生效。</p>
+
+<p>然后在浏览器里打开你域名的那个地址。桌面在那里回应了，隧道就是对的。地址说没有人在听，那就是路由不见了：仪表盘上的 published application，或者 route dns 命令。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>令牌，或者隧道的凭据文件。</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>不工作的时候</h3>
+            
+
+
+<p>大多数时候地址没有回应，是因为三样东西里少了样。路由不在仪表盘上，所以没有任何东西指向隧道。密钥不对，所以隧道根本没启动。或者 service 的端口不是桌面监听的端口。</p>
+
+
+<ul role="list">
+  
+  <li>地址一直是空的：路由不见了。在仪表盘上加上 published application，或者再跑一次 route dns 命令。</li>
+  
+  <li>隧道起不来：令牌错了或者过期了。从仪表盘上再复制一次，或者改用凭据文件。</li>
+  
+  <li>页面回了一个 service 的错误：端口不是桌面的那个端口。从 Live Mode 面板上取端口。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="窗口中的 Tunnel Settings 对话框，已选择自定义域名。" loading="lazy">
-          
-          <figcaption>窗口中的 Tunnel Settings 对话框，已选择自定义域名。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="publish-and-check" class="blog-section">
-        <h2>发布桌面并检查</h2>
-        
-        <p>保存对话框，然后重新发布桌面。正在运行的地址不会变：已经在跑的隧道会保留它拿到的地址。新地址会在下一次发布桌面时生效。</p>
-        
-        <p>然后在浏览器里打开你域名的那个地址。桌面在那里回应了，隧道就是对的。地址说没有人在听，那就是路由不见了：仪表盘上的 published application，或者 route dns 命令。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>不工作的时候</h2>
-        
-        <p>大多数时候地址没有回应，是因为三样东西里少了样。路由不在仪表盘上，所以没有任何东西指向隧道。密钥不对，所以隧道根本没启动。或者 service 的端口不是桌面监听的端口。</p>
-        
-        
-        <ul role="list">
-          
-          <li>地址一直是空的：路由不见了。在仪表盘上加上 published application，或者再跑一次 route dns 命令。</li>
-          
-          <li>隧道起不来：令牌错了或者过期了。从仪表盘上再复制一次，或者改用凭据文件。</li>
-          
-          <li>页面回了一个 service 的错误：端口不是桌面的那个端口。从 Live Mode 面板上取端口。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/web-desktop-cloudflare/">用 Cloudflare 隧道发布 Web 桌面</a>
-          <span class="guide-related-summary">Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

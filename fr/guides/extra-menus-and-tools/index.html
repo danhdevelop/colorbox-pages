@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Ajoutez vos propres menus et vos propres outils - Guides Colorbox</title>
-  <meta name="description" content="Deux dossiers du projet modifient l&#x27;application : les menus du groupe de droite de la barre de menus sont déclarés dans un fichier JSON, et les outils qu&#x27;aucun outil intégré ne fournit s&#x27;écrivent en python. Les deux appartiennent au projet, pas à l&#x27;agent.">
+  <meta name="description" content="Ajoutez un menu à la fenêtre de l&#x27;agent et un outil de votre propre main : écrivez le fichier JSON du menu, écrivez le python de ses entrées, écrivez l&#x27;outil, et indexez-le pour que l&#x27;agent le trouve.">
   <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Ajoutez vos propres menus et vos propres outils - Guides Colorbox">
-  <meta property="og:description" content="Deux dossiers du projet modifient l&#x27;application : les menus du groupe de droite de la barre de menus sont déclarés dans un fichier JSON, et les outils qu&#x27;aucun outil intégré ne fournit s&#x27;écrivent en python. Les deux appartiennent au projet, pas à l&#x27;agent.">
+  <meta property="og:description" content="Ajoutez un menu à la fenêtre de l&#x27;agent et un outil de votre propre main : écrivez le fichier JSON du menu, écrivez le python de ses entrées, écrivez l&#x27;outil, et indexez-le pour que l&#x27;agent le trouve.">
   <meta property="og:url" content="https://colorbox.dev/fr/guides/extra-menus-and-tools/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ajoutez vos propres menus et vos propres outils - Guides Colorbox">
-  <meta name="twitter:description" content="Deux dossiers du projet modifient l&#x27;application : les menus du groupe de droite de la barre de menus sont déclarés dans un fichier JSON, et les outils qu&#x27;aucun outil intégré ne fournit s&#x27;écrivent en python. Les deux appartiennent au projet, pas à l&#x27;agent.">
+  <meta name="twitter:description" content="Ajoutez un menu à la fenêtre de l&#x27;agent et un outil de votre propre main : écrivez le fichier JSON du menu, écrivez le python de ses entrées, écrivez l&#x27;outil, et indexez-le pour que l&#x27;agent le trouve.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/fr/guides/extra-menus-and-tools/", "name": "Ajoutez vos propres menus et vos propres outils - Guides Colorbox", "description": "Deux dossiers du projet modifient l'application : les menus du groupe de droite de la barre de menus sont déclarés dans un fichier JSON, et les outils qu'aucun outil intégré ne fournit s'écrivent en python. Les deux appartiennent au projet, pas à l'agent.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/fr/guides/extra-menus-and-tools/", "name": "Ajoutez vos propres menus et vos propres outils - Guides Colorbox", "description": "Ajoutez un menu à la fenêtre de l'agent et un outil de votre propre main : écrivez le fichier JSON du menu, écrivez le python de ses entrées, écrivez l'outil, et indexez-le pour que l'agent le trouve.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,83 +177,86 @@
         <a href="/fr/guides/">Guides</a>
       </p>
       <h1>Ajoutez vos propres menus et vos propres outils</h1>
-      <p class="blog-intro">Deux dossiers du projet modifient l&#x27;application : les menus du groupe de droite de la barre de menus sont déclarés dans un fichier JSON, et les outils qu&#x27;aucun outil intégré ne fournit s&#x27;écrivent en python. Les deux appartiennent au projet, pas à l&#x27;agent.</p>
+      <p class="blog-intro">Ajoutez un menu à la fenêtre de l&#x27;agent et un outil de votre propre main : écrivez le fichier JSON du menu, écrivez le python de ses entrées, écrivez l&#x27;outil, et indexez-le pour que l&#x27;agent le trouve.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Étendre</span>
         <span class="blog-reading">
-          8 min de lecture
+          
+            environ 30 min pour finir
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Sur cette page">
-        <h2>Sur cette page</h2>
-        <ol role="list">
-          
-            <li><a href="#the-two-places">Les deux endroits</a></li>
-          
-            <li><a href="#a-menu">Écrire un menu</a></li>
-          
-            <li><a href="#a-tool">Écrire un outil</a></li>
-          
-            <li><a href="#the-order-of-the-work">L&#x27;ordre du travail</a></li>
-          
-            <li><a href="#a-menu-is-never-half-done">Un menu n&#x27;est jamais à moitié fait</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Les étapes">
+        
+          <h2>Les étapes</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Écrivez le fichier JSON du menu</a></li>
+            
+              <li><a href="#guide-step-2">Écrivez le python des entrées</a></li>
+            
+              <li><a href="#guide-step-3">Voyez le menu dans la fenêtre</a></li>
+            
+              <li><a href="#guide-step-4">Écrivez l&#x27;outil du projet</a></li>
+            
+              <li><a href="#guide-step-5">Indexez l&#x27;outil et retrouvez-le</a></li>
+            
+              <li><a href="#guide-step-6">Exécutez l&#x27;outil</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-two-places" class="blog-section">
-        <h2>Les deux endroits</h2>
+
         
-        <p>Un menu à droite du séparateur de la barre de menus est une donnée, pas du code : un fichier JSON le déclare et le code de ses entrées se tient à côté. Un outil qu&#x27;aucun outil intégré de l&#x27;agent ne fournit est un fichier python du projet, et l&#x27;agent le retrouve avec l&#x27;outil des outils supplémentaires.</p>
+        <section class="guide-outcome">
+          <h2>Ce que vous allez faire</h2>
+          <p>La fenêtre de l&#x27;agent porte un menu de votre projet, et l&#x27;agent trouve un outil de votre projet quand il en a besoin.</p>
+        </section>
         
-        <p>Les deux endroits appartiennent au projet qui fait tourner l&#x27;agent. La roue de l&#x27;agent n&#x27;en porte aucun : rien n&#x27;est copié quand l&#x27;agent est installé ailleurs, et une version de l&#x27;application n embarque aucun menu de votre part.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Avant de commencer</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Un projet qui vous appartient</strong>
+              <span>Les dossiers extra_menus/ et extra_tools/ vivent dans la racine du projet. Ils appartiennent au projet : la roue de l&#x27;agent n&#x27;en porte aucun, et une version de l&#x27;application ne porte aucun menu de votre propre main.</span>
+            </li>
+            
+            <li>
+              <strong>Le python qui fait tourner le projet</strong>
+              <span>Le code que vous écrivez est du python, et l&#x27;agent est démarré avec ce même python. La version compte quand une bibliothèque du projet en demande une.</span>
+            </li>
+            
+            <li>
+              <strong>La fenêtre de l&#x27;agent, en marche</strong>
+              <span>La fenêtre relit les fichiers des dossiers, donc un menu apparaît sans redémarrage. Un outil apparaît quand l&#x27;index est écrit.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>extra_menus/*.json : la déclaration d&#x27;un menu, un fichier par menu.</li>
           
-          <li>extra_menus/*_handlers.py : le code des entrées du menu, à côté du fichier du menu.</li>
-          
-          <li>extra_tools/*.py : le code des outils supplémentaires, un fichier par outil.</li>
-          
-          <li>extra_tools/.extra_tools.db : l&#x27;index de recherche des outils.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="a-menu" class="blog-section">
-        <h2>Écrire un menu</h2>
-        
-        <p>Le fichier JSON porte le nom du menu, la place qu&#x27;il occupe dans le groupe et les entrées qu&#x27;il contient. Une entrée a un titre et soit un handler, soit un script, jamais les deux : un fichier qui dit les deux est refusé.</p>
-        
-        <p>Le code des entrées vit dans le module situé à côté du fichier du menu. Le module contient une classe qui prend la fenêtre, et une méthode par entrée. La classe n&#x27;est pas mixée dans la fenêtre : le constructeur de menus l&#x27;instancie avec la fenêtre et l&#x27;appelle.</p>
-        
-        
-        <ul role="list">
-          
-          <li>La fenêtre relit les fichiers à chaque changement : un menu apparaît sans redémarrage.</li>
-          
-          <li>Un fichier qui porte l&#x27;id d&#x27;un menu existant remplace ce menu et conserve sa place, sauf s&#x27;il réclame une place à lui.</li>
-          
-          <li>Un script visé par le JSON doit exister. Une entrée qui nomme un script absent est refusée.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>{
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Étape 1 sur 6
+            </p>
+            <h3 class="guide-step-title">Écrivez le fichier JSON du menu</h3>
+            
+            <p>Chaque menu du groupe de droite de la barre de menus est un fichier du projet : extra_menus/my_tools.json. Le fichier porte le nom du menu, la place qu&#x27;il tient dans le groupe et les entrées qu&#x27;il contient. Une entrée a un titre, et soit un handler, soit un script - jamais les deux à la fois. Un séparateur s&#x27;écrit {&quot;separator&quot;: true}. Le titre d&#x27;un menu peut porter une clé du catalogue des langues, et le menu parle alors la langue du lecteur.</p>
+            
+            
+            <pre class="guide-commands"><code>{
   &quot;id&quot;: &quot;my_tools&quot;,
   &quot;title&quot;: &quot;My Tools&quot;,
   &quot;position&quot;: 3,
@@ -264,100 +267,316 @@
   ]
 }
 </code></pre>
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/menu-bar.png" alt="La barre de menus : les menus à droite du séparateur sont ceux que déclare votre projet." loading="lazy">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le fichier est du JSON valide, et la fenêtre n&#x27;écrit aucune plainte à son sujet.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Une entrée qui nomme à la fois un handler et un script est refusée, et une entrée qui nomme un script qui n&#x27;est pas là est refusée aussi.
+            </p>
+            
+          </article>
           
-          <figcaption>La barre de menus : les menus à droite du séparateur sont ceux que déclare votre projet.</figcaption>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Étape 2 sur 6
+            </p>
+            <h3 class="guide-step-title">Écrivez le python des entrées</h3>
+            
+            <p>Le code des entrées vit dans le module à côté du fichier du menu : extra_menus/my_tools_handlers.py. Le module tient une classe qui prend la fenêtre, et une méthode par entrée qui appelle un handler. La classe n&#x27;est pas mélangée à la fenêtre : le constructeur des menus la fabrique avec la fenêtre et l&#x27;appelle.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le module est importé sans erreur, et la fenêtre n&#x27;écrit aucune plainte à son sujet.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le module est le fichier du menu avec _handlers à la fin, sauf si le fichier JSON en nomme un autre avec la clé handlers.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="a-tool" class="blog-section">
-        <h2>Écrire un outil</h2>
-        
-        <p>Un outil tient dans un fichier : il se nomme, dit en une phrase ce qu&#x27;il fait, et déclare ses opérations. Chaque opération a une description, les paramètres dont elle a besoin et les propriétés que ces paramètres prennent.</p>
-        
-        <p>La base des outils supplémentaires transforme les opérations en la forme que l&#x27;agent lit, vérifie les paramètres qui arrivent, et intercepte l&#x27;échec du corps au lieu de faire tomber tout le tour.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Étape 3 sur 6
+            </p>
+            <h3 class="guide-step-title">Voyez le menu dans la fenêtre</h3>
+            
+            <p>La fenêtre relit les fichiers du dossier chaque fois qu&#x27;ils changent, donc le menu apparaît sans redémarrage. Il se tient à droite du trait de séparation de la barre de menus, à côté des autres menus du projet.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/menu-bar.png" alt="La barre de menus : les menus à droite du séparateur sont ceux que déclare votre projet." loading="lazy">
+              
+              <figcaption>La barre de menus : les menus à droite du séparateur sont ceux que déclare votre projet.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le nom de votre menu est dans la barre de menus, et ses entrées y sont.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Un menu qui n&#x27;apparaît pas est un fichier cassé : la fenêtre écrit la raison dans son journal. Un fichier qui porte l&#x27;id d&#x27;un menu qui existe déjà remplace ce menu.
+            </p>
+            
+          </article>
           
-          <li>Le nom de l&#x27;outil, et la phrase qui dit ce qu&#x27;il fait.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Étape 4 sur 6
+            </p>
+            <h3 class="guide-step-title">Écrivez l&#x27;outil du projet</h3>
+            
+            <p>Une capacité qu&#x27;aucun outil intégré de l&#x27;agent ne fournit est un fichier du projet : extra_tools/my_tool.py. Le fichier étend ExtraTool, nomme l&#x27;outil, dit en une phrase ce qu&#x27;il fait, et déclare ses opérations. Chaque opération a une description, les paramètres dont elle a besoin et les propriétés que ces paramètres prennent. La base transforme les opérations dans la forme que l&#x27;agent lit, vérifie les paramètres qui arrivent, et attrape l&#x27;échec du corps au lieu de faire tomber tout le tour.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le fichier est un module python valide, et la classe de l&#x27;outil hérite de ExtraTool.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Les outils intégrés de l&#x27;agent ne s&#x27;écrivent pas ainsi : leurs instructions sont déjà dans le prompt système de l&#x27;agent.
+            </p>
+            
+          </article>
           
-          <li>Les opérations, avec les paramètres dont elles ont besoin.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Étape 5 sur 6
+            </p>
+            <h3 class="guide-step-title">Indexez l&#x27;outil et retrouvez-le</h3>
+            
+            <p>La recherche des outils supplémentaires lit le dossier du projet et en écrit un index : le nom, la description et le vecteur de chaque outil. Appelez l&#x27;opération d&#x27;indexation juste après avoir écrit le code de l&#x27;outil, puis cherchez-le, puis demandez sa description.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              L&#x27;outil revient de la recherche, le meilleur d&#x27;abord, et describe vous dit les opérations et leurs paramètres.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Un outil qui n&#x27;est pas dans l&#x27;index n&#x27;est pas trouvé : l&#x27;index est écrit par l&#x27;opération d&#x27;indexation, pas par l&#x27;écriture du fichier.
+            </p>
+            
+          </article>
           
-          <li>Le corps de chaque opération : le travail lui-même.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Étape 6 sur 6
+            </p>
+            <h3 class="guide-step-title">Exécutez l&#x27;outil</h3>
+            
+            <p>L&#x27;opération d&#x27;exécution lance une opération de l&#x27;outil avec les paramètres que l&#x27;agent lui donne. Le corps de l&#x27;outil fait le travail, et la réponse revient à l&#x27;agent, qui s&#x27;en sert dans le tour où il se trouve.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La réponse de l&#x27;outil revient, et l&#x27;agent s&#x27;en sert.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Un corps qui échoue ne fait pas tomber le tour : l&#x27;échec est attrapé et revient comme réponse de l&#x27;appel.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-order-of-the-work" class="blog-section">
-        <h2>L&#x27;ordre du travail</h2>
-        
-        <p>Un outil qui n&#x27;est pas dans l&#x27;index est introuvable. L&#x27;index est écrit par l&#x27;opération index : elle est donc appelée juste après l&#x27;écriture du code de l&#x27;outil.</p>
-        
-        <p>Les outils intégrés de l&#x27;agent ne sont pas dans cet index : leurs instructions sont déjà dans le prompt système de l&#x27;agent, et la recherche ne regarde qu&#x27;à l&#x27;intérieur du dossier du projet.</p>
-        
-        
-        <ul role="list">
           
-          <li>Écrivez l&#x27;outil dans extra_tools/, puis appelez index() : l&#x27;outil entre dans l&#x27;index de recherche.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>C'est fait</h2>
           
-          <li>Cherchez-le : l&#x27;outil revient, le meilleur en premier.</li>
+          <p>Votre projet porte maintenant un menu et un outil de lui-même. La prochaine chose utile à faire est de donner sa clé à l&#x27;outil : les clés de l&#x27;utilisateur vivent dans le coffre, jamais dans le code.</p>
           
-          <li>Demandez sa description : les opérations et leurs paramètres sont connus.</li>
           
-          <li>Exécutez-le : l&#x27;outil fait le travail.</li>
+          <p class="guide-done-next">Où aller ensuite</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
+              <span class="guide-related-summary">Ouvrez l&#x27;agent sur votre ordinateur, demandez-lui votre première chose, et faites le tour de la fenêtre : le chat à gauche, les menus en haut, les panneaux à droite.</span>
+            </li>
+            
+            <li>
+              <a href="/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
+              <span class="guide-related-summary">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Pour aller plus loin</h2>
+          
+          <section id="the-two-places" class="blog-section">
+            <h3>Les deux endroits</h3>
+            
+
+
+<p>Un menu à droite du séparateur de la barre de menus est une donnée, pas du code : un fichier JSON le déclare et le code de ses entrées se tient à côté. Un outil qu&#x27;aucun outil intégré de l&#x27;agent ne fournit est un fichier python du projet, et l&#x27;agent le retrouve avec l&#x27;outil des outils supplémentaires.</p>
+
+<p>Les deux endroits appartiennent au projet qui fait tourner l&#x27;agent. La roue de l&#x27;agent n&#x27;en porte aucun : rien n&#x27;est copié quand l&#x27;agent est installé ailleurs, et une version de l&#x27;application n embarque aucun menu de votre part.</p>
+
+
+<ul role="list">
+  
+  <li>extra_menus/*.json : la déclaration d&#x27;un menu, un fichier par menu.</li>
+  
+  <li>extra_menus/*_handlers.py : le code des entrées du menu, à côté du fichier du menu.</li>
+  
+  <li>extra_tools/*.py : le code des outils supplémentaires, un fichier par outil.</li>
+  
+  <li>extra_tools/.extra_tools.db : l&#x27;index de recherche des outils.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu" class="blog-section">
+            <h3>Écrire un menu</h3>
+            
+
+
+<p>Le fichier JSON porte le nom du menu, la place qu&#x27;il occupe dans le groupe et les entrées qu&#x27;il contient. Une entrée a un titre et soit un handler, soit un script, jamais les deux : un fichier qui dit les deux est refusé.</p>
+
+<p>Le code des entrées vit dans le module situé à côté du fichier du menu. Le module contient une classe qui prend la fenêtre, et une méthode par entrée. La classe n&#x27;est pas mixée dans la fenêtre : le constructeur de menus l&#x27;instancie avec la fenêtre et l&#x27;appelle.</p>
+
+
+<ul role="list">
+  
+  <li>La fenêtre relit les fichiers à chaque changement : un menu apparaît sans redémarrage.</li>
+  
+  <li>Un fichier qui porte l&#x27;id d&#x27;un menu existant remplace ce menu et conserve sa place, sauf s&#x27;il réclame une place à lui.</li>
+  
+  <li>Un script visé par le JSON doit exister. Une entrée qui nomme un script absent est refusée.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-tool" class="blog-section">
+            <h3>Écrire un outil</h3>
+            
+
+
+<p>Un outil tient dans un fichier : il se nomme, dit en une phrase ce qu&#x27;il fait, et déclare ses opérations. Chaque opération a une description, les paramètres dont elle a besoin et les propriétés que ces paramètres prennent.</p>
+
+<p>La base des outils supplémentaires transforme les opérations en la forme que l&#x27;agent lit, vérifie les paramètres qui arrivent, et intercepte l&#x27;échec du corps au lieu de faire tomber tout le tour.</p>
+
+
+<ul role="list">
+  
+  <li>Le nom de l&#x27;outil, et la phrase qui dit ce qu&#x27;il fait.</li>
+  
+  <li>Les opérations, avec les paramètres dont elles ont besoin.</li>
+  
+  <li>Le corps de chaque opération : le travail lui-même.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-order-of-the-work" class="blog-section">
+            <h3>L&#x27;ordre du travail</h3>
+            
+
+
+<p>Un outil qui n&#x27;est pas dans l&#x27;index est introuvable. L&#x27;index est écrit par l&#x27;opération index : elle est donc appelée juste après l&#x27;écriture du code de l&#x27;outil.</p>
+
+<p>Les outils intégrés de l&#x27;agent ne sont pas dans cet index : leurs instructions sont déjà dans le prompt système de l&#x27;agent, et la recherche ne regarde qu&#x27;à l&#x27;intérieur du dossier du projet.</p>
+
+
+<ul role="list">
+  
+  <li>Écrivez l&#x27;outil dans extra_tools/, puis appelez index() : l&#x27;outil entre dans l&#x27;index de recherche.</li>
+  
+  <li>Cherchez-le : l&#x27;outil revient, le meilleur en premier.</li>
+  
+  <li>Demandez sa description : les opérations et leurs paramètres sont connus.</li>
+  
+  <li>Exécutez-le : l&#x27;outil fait le travail.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu-is-never-half-done" class="blog-section">
+            <h3>Un menu n&#x27;est jamais à moitié fait</h3>
+            
+
+
+<p>Le fichier JSON est la déclaration : sans lui l&#x27;entrée n&#x27;existe pas, et la personne ne voit ni menu ni entrée. Le fichier python n&#x27;est que le corps d&#x27;une entrée que le JSON déclare.</p>
+
+<p>Écrire le fichier et oublier la déclaration laisse la personne sans rien. Les deux fichiers s&#x27;écrivent ensemble, dans le même changement.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-      </section>
-      
-      <section id="a-menu-is-never-half-done" class="blog-section">
-        <h2>Un menu n&#x27;est jamais à moitié fait</h2>
-        
-        <p>Le fichier JSON est la déclaration : sans lui l&#x27;entrée n&#x27;existe pas, et la personne ne voit ni menu ni entrée. Le fichier python n&#x27;est que le corps d&#x27;une entrée que le JSON déclare.</p>
-        
-        <p>Écrire le fichier et oublier la déclaration laisse la personne sans rien. Les deux fichiers s&#x27;écrivent ensemble, dans le même changement.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Les autres guides du même sujet</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/fr/guides/gui-mode/">La fenêtre de l&#x27;agent : le mode bureau</a>
-          <span class="guide-related-summary">La fenêtre est l&#x27;agent lui-même : le chat à gauche, les panneaux à droite, les menus en haut. Il tourne sur votre machine, il travaille sur vos fichiers, et chaque outil qu&#x27;il appelle vous est montré au moment où il l&#x27;appelle.</span>
-        </li>
-        
-        <li>
-          <a href="/fr/guides/web-mode/">L&#x27;agent dans un navigateur : le mode web</a>
-          <span class="guide-related-summary">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

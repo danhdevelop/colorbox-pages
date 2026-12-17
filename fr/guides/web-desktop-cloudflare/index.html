@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox</title>
-  <meta name="description" content="Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.">
+  <meta name="description" content="Publiez le desktop de Live Mode avec un tunnel de Cloudflare, et joignez-le depuis n&#x27;importe où : démarrez le serveur, publiez le desktop, prenez l&#x27;adresse et le token, et ouvrez la page.">
   <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox">
-  <meta property="og:description" content="Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.">
+  <meta property="og:description" content="Publiez le desktop de Live Mode avec un tunnel de Cloudflare, et joignez-le depuis n&#x27;importe où : démarrez le serveur, publiez le desktop, prenez l&#x27;adresse et le token, et ouvrez la page.">
   <meta property="og:url" content="https://colorbox.dev/fr/guides/web-desktop-cloudflare/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox">
-  <meta name="twitter:description" content="Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.">
+  <meta name="twitter:description" content="Publiez le desktop de Live Mode avec un tunnel de Cloudflare, et joignez-le depuis n&#x27;importe où : démarrez le serveur, publiez le desktop, prenez l&#x27;adresse et le token, et ouvrez la page.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/fr/guides/web-desktop-cloudflare/", "name": "Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox", "description": "Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l'adresse et le token - et les deux types de tunnel que vous pouvez utiliser.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/fr/guides/web-desktop-cloudflare/", "name": "Publiez le bureau web avec un tunnel Cloudflare - Guides Colorbox", "description": "Publiez le desktop de Live Mode avec un tunnel de Cloudflare, et joignez-le depuis n'importe où : démarrez le serveur, publiez le desktop, prenez l'adresse et le token, et ouvrez la page.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,163 +177,378 @@
         <a href="/fr/guides/">Guides</a>
       </p>
       <h1>Publiez le bureau web avec un tunnel Cloudflare</h1>
-      <p class="blog-intro">Le bureau de Live Mode est servi sur votre machine et publié par un tunnel Cloudflare. Ce guide explique la chaîne des pièces - le serveur, le tunnel, l&#x27;adresse et le token - et les deux types de tunnel que vous pouvez utiliser.</p>
+      <p class="blog-intro">Publiez le desktop de Live Mode avec un tunnel de Cloudflare, et joignez-le depuis n&#x27;importe où : démarrez le serveur, publiez le desktop, prenez l&#x27;adresse et le token, et ouvrez la page.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          6 min de lecture
+          
+            environ 10 min pour finir
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Sur cette page">
-        <h2>Sur cette page</h2>
-        <ol role="list">
-          
-            <li><a href="#the-chain">La chaîne des pièces</a></li>
-          
-            <li><a href="#the-quick-tunnel">Le tunnel rapide</a></li>
-          
-            <li><a href="#the-named-tunnel">Le tunnel nommé</a></li>
-          
-            <li><a href="#the-port">Le port du service</a></li>
-          
-            <li><a href="#when-it-does-not-work">Quand ça ne marche pas</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Les étapes">
+        
+          <h2>Les étapes</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Démarrez le serveur du desktop</a></li>
+            
+              <li><a href="#guide-step-2">Choisissez le tunnel rapide dans les réglages</a></li>
+            
+              <li><a href="#guide-step-3">Publiez le desktop</a></li>
+            
+              <li><a href="#guide-step-4">Prenez l&#x27;adresse et le jeton</a></li>
+            
+              <li><a href="#guide-step-5">Ouvrez l&#x27;adresse publiée dans un navigateur</a></li>
+            
+              <li><a href="#guide-step-6">Donnez l&#x27;adresse aux personnes qui en ont besoin</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-chain" class="blog-section">
-        <h2>La chaîne des pièces</h2>
+
         
-        <p>Quatre pièces rendent le bureau de Live Mode accessible depuis n&#x27;importe où : le serveur qui sert la page et la conversation, le tunnel qui le publie, l&#x27;adresse sur laquelle le tunnel répond, et le token qui ouvre le bureau.</p>
+        <section class="guide-outcome">
+          <h2>Ce que vous allez faire</h2>
+          <p>Le desktop de Live Mode est publié sur internet : il répond sur une adresse de Cloudflare, et une personne l&#x27;ouvre depuis n&#x27;importe quel navigateur avec cette adresse et le token.</p>
+        </section>
         
-        <p>Le serveur est sur votre machine et écoute sur un port. Le tunnel est la route entre votre machine et internet : il sort du tunnel avec une adresse Cloudflare et entre dans votre machine au port du service. Le token est la clé de la porte : sans lui, l&#x27;adresse ne montre rien.</p>
+
         
-        <p>Rien de tout cela n&#x27;exige un domaine à vous. Un tunnel rapide donne gratuitement une adresse Cloudflare, et c&#x27;est suffisant pour montrer le bureau à quelqu&#x27;un.</p>
+        <section class="guide-requirements">
+          <h2>Avant de commencer</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>La fenêtre de l&#x27;agent</strong>
+              <span>Le desktop est publié depuis le menu Web desktop de la fenêtre. Le gestionnaire de tunnel fait partie de l&#x27;application : il n&#x27;y a rien à installer.</span>
+            </li>
+            
+            <li>
+              <strong>Le serveur de Live Mode, en marche</strong>
+              <span>Le tunnel publie le desktop du serveur. Démarrez le serveur avant de publier le desktop, ou le tunnel n&#x27;a rien où pointer.</span>
+            </li>
+            
+            <li>
+              <strong>Une connexion internet</strong>
+              <span>Le tunnel sort sur internet et revient sur votre machine. Rien ne nous est envoyé : l&#x27;adresse appartient à Cloudflare et le token reste sur votre machine.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Le serveur : le port sur lequel votre machine écoute.</li>
           
-          <li>Le tunnel : la route d&#x27;internet vers ce port.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Étape 1 sur 6
+            </p>
+            <h3 class="guide-step-title">Démarrez le serveur du desktop</h3>
+            
+            <p>Ouvrez la fenêtre de l&#x27;agent et prenez le menu Web desktop, puis Start Live Mode Server. Le serveur sert la page du desktop et la conversation qui y passe, sur un port - d&#x27;habitude 8765.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              L&#x27;entrée devient Stop Live Mode Server, et le menu montre l&#x27;adresse sur laquelle le serveur répond, avec le port.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le port est déjà pris par un autre programme : démarrez le serveur avec un autre port, --port 8780, et l&#x27;adresse change avec lui.
+            </p>
+            
+          </article>
           
-          <li>L&#x27;adresse : le nom sur lequel le tunnel répond.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Étape 2 sur 6
+            </p>
+            <h3 class="guide-step-title">Choisissez le tunnel rapide dans les réglages</h3>
+            
+            <p>Prenez le menu Web desktop, puis Tunnel, puis Tunnel Settings. Dans la boîte de dialogue, choisissez le tunnel rapide dans le champ qui dit comment le desktop est publié, et enregistrez. Un tunnel rapide ne demande ni compte, ni domaine, ni secret.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="La boîte de dialogue Tunnel Settings : le type de tunnel, l&#x27;adresse du bureau et le secret du tunnel." loading="lazy">
+              
+              <figcaption>La boîte de dialogue Tunnel Settings : le type de tunnel, l&#x27;adresse du bureau et le secret du tunnel.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La boîte de dialogue se ferme et la fenêtre dit que le tunnel du desktop est réglé. Le champ de l&#x27;adresse reste vide : l&#x27;adresse est donnée quand le desktop est publié.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Un tunnel nommé demande un secret là. Prenez le tunnel rapide pour ce guide : le secret appartient au guide du domaine qui vous est propre.
+            </p>
+            
+          </article>
           
-          <li>Le token : la clé qui ouvre le bureau.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Étape 3 sur 6
+            </p>
+            <h3 class="guide-step-title">Publiez le desktop</h3>
+            
+            <p>Prenez le menu Web desktop, puis Tunnel, puis Publish Live Mode. Le tunnel démarre et publie le desktop du serveur sur internet.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La fenêtre écrit l&#x27;adresse du tunnel dans l&#x27;information de la connexion. L&#x27;adresse ressemble à quelque.trycloudflare.com.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le tunnel ne démarre pas quand la machine n&#x27;a pas accès à internet, ou quand Cloudflare ne répond pas. Recommencez, et vérifiez d&#x27;abord la connexion de la machine.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-quick-tunnel" class="blog-section">
-        <h2>Le tunnel rapide</h2>
-        
-        <p>Le tunnel rapide est le moyen le plus court de publier le bureau. Le menu Web desktop, puis Tunnel, puis Publish the desktop le lance, et la fenêtre écrit l&#x27;adresse obtenue dans les informations de connexion.</p>
-        
-        <p>L&#x27;adresse ressemble à quelquechose.trycloudflare.com. C&#x27;est Cloudflare qui la donne, elle ne demande ni compte ni domaine. Sa seule faiblesse : c&#x27;est un nouveau tunnel à chaque fois, donc l&#x27;adresse change à chaque publication du bureau.</p>
-        
-        <p>Le gestionnaire de tunnels fait partie de l&#x27;application : il embarque l&#x27;outil de Cloudflare, il n&#x27;y a donc rien à installer. Il lit le port du service dans l&#x27;environnement : le tunnel pointe ainsi toujours sur le port où le bureau écoute réellement.</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="La boîte de dialogue Tunnel Settings : le type de tunnel, l&#x27;adresse du bureau et le secret du tunnel." loading="lazy">
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Étape 4 sur 6
+            </p>
+            <h3 class="guide-step-title">Prenez l&#x27;adresse et le jeton</h3>
+            
+            <p>Prenez le menu Web desktop, puis Connection, puis Connection Info. Le panneau montre l&#x27;adresse du tunnel et le token qui ouvre le desktop.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Deux choses sont montrées : l&#x27;adresse publique du tunnel et le token d&#x27;accès, avec un bouton pour copier chacune d&#x27;elles.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              L&#x27;adresse d&#x27;un tunnel rapide change chaque fois que le desktop est publié : un nouveau tunnel est une nouvelle adresse. Reprenez l&#x27;adresse après chaque publication.
+            </p>
+            
+          </article>
           
-          <figcaption>La boîte de dialogue Tunnel Settings : le type de tunnel, l&#x27;adresse du bureau et le secret du tunnel.</figcaption>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Étape 5 sur 6
+            </p>
+            <h3 class="guide-step-title">Ouvrez l&#x27;adresse publiée dans un navigateur</h3>
+            
+            <p>Collez l&#x27;adresse dans la barre d&#x27;un navigateur et ouvrez-la. La page demande le token : collez le token de l&#x27;information de connexion, et le desktop s&#x27;ouvre.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              La page de l&#x27;agent s&#x27;ouvre : le chat à gauche, les panneaux à droite, et les menus en haut. C&#x27;est la fenêtre de l&#x27;agent, dessinée dans le navigateur.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              La page redemande le token encore et encore : le token que vous avez collé est celui d&#x27;une autre instance. Prenez le token de l&#x27;information de connexion de cette instance.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-named-tunnel" class="blog-section">
-        <h2>Le tunnel nommé</h2>
-        
-        <p>Un tunnel nommé appartient à votre compte Cloudflare. Il est lancé avec un secret - un token, ou le fichier des identifiants du tunnel - et il peut porter un domaine qui vous appartient.</p>
-        
-        <p>La configuration d&#x27;un tunnel nommé sur un domaine qui vous appartient fait l&#x27;objet d&#x27;un guide à part entière, avec les étapes du tableau de bord de Cloudflare et celles de la ligne de commande.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Étape 6 sur 6
+            </p>
+            <h3 class="guide-step-title">Donnez l&#x27;adresse aux personnes qui en ont besoin</h3>
+            
+            <p>Le desktop est maintenant sur internet. Envoyez l&#x27;adresse et le token à la personne qui en a besoin, ou gardez-les pour vous : l&#x27;adresse ouvre le desktop et le token est la clé de la porte.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              L&#x27;autre personne ouvre la même page dans son propre navigateur, avec sa propre boîte de chat, et elle travaille dans sa propre conversation.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              L&#x27;adresse seule n&#x27;ouvre rien : la personne qui vient a besoin du token aussi. La page le demande jusqu&#x27;à ce qu&#x27;elle le donne.
+            </p>
+            
+          </article>
           
-          <li>Le tunnel rapide : une adresse Cloudflare, gratuite, et une nouvelle adresse à chaque fois.</li>
           
-          <li>Le tunnel nommé : votre adresse, toujours la même, et un domaine qui vous appartient.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>C'est fait</h2>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-port" class="blog-section">
-        <h2>Le port du service</h2>
-        
-        <p>L&#x27;application publiée par le tunnel doit pointer vers l&#x27;adresse locale du bureau, et cette adresse porte un port. C&#x27;est le port que montre le panneau de Live Mode, et c&#x27;est généralement 8765.</p>
-        
-        <p>Un port erroné est la raison la plus fréquente d&#x27;une page qui répond avec une erreur du service : le tunnel est debout, la route est ouverte, et la porte qu&#x27;elle mène n&#x27;est pas celle du bureau.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Quand ça ne marche pas</h2>
-        
-        
-        <ul role="list">
+          <p>Le desktop de Live Mode est publié et répond sur une adresse de Cloudflare. Les prochaines choses utiles à faire sont un domaine qui vous est propre, qui garde la même adresse après un redémarrage de la machine.</p>
           
-          <li>L&#x27;adresse ne répond pas du tout : le tunnel ne tourne pas, ou la route du domaine manque sur le tableau de bord de Cloudflare.</li>
           
-          <li>Le tunnel ne démarre pas : le token est mauvais ou a expiré. Recopiez-le, ou choisissez plutôt le fichier des identifiants.</li>
+          <p class="guide-done-next">Où aller ensuite</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/fr/guides/custom-domain-cloudflare-tunnel/">Publier le bureau de Live Mode sur votre propre domaine</a>
+              <span class="guide-related-summary">Publiez le desktop de Live Mode sur une adresse qui vous appartient : faites pointer votre domaine vers Cloudflare, créez un tunnel nommé, donnez l&#x27;adresse au tunnel, et ouvrez votre domaine dans un navigateur.</span>
+            </li>
+            
+            <li>
+              <a href="/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
+              <span class="guide-related-summary">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</span>
+            </li>
+            
+          </ul>
           
-          <li>L&#x27;adresse répond avec une erreur du service : le port de l&#x27;application publiée n&#x27;est pas le port du bureau.</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Pour aller plus loin</h2>
           
-          <li>Le bureau s&#x27;ouvre mais demande un token : le token qui l&#x27;a ouvert n&#x27;était pas le token de cette instance.</li>
+          <section id="the-chain" class="blog-section">
+            <h3>La chaîne des pièces</h3>
+            
+
+
+<p>Quatre pièces rendent le bureau de Live Mode accessible depuis n&#x27;importe où : le serveur qui sert la page et la conversation, le tunnel qui le publie, l&#x27;adresse sur laquelle le tunnel répond, et le token qui ouvre le bureau.</p>
+
+<p>Le serveur est sur votre machine et écoute sur un port. Le tunnel est la route entre votre machine et internet : il sort du tunnel avec une adresse Cloudflare et entre dans votre machine au port du service. Le token est la clé de la porte : sans lui, l&#x27;adresse ne montre rien.</p>
+
+
+<ul role="list">
+  
+  <li>Le serveur : le port sur lequel votre machine écoute.</li>
+  
+  <li>Le tunnel : la route d&#x27;internet vers ce port.</li>
+  
+  <li>L&#x27;adresse : le nom sur lequel le tunnel répond.</li>
+  
+  <li>Le token : la clé qui ouvre le bureau.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="the-quick-tunnel" class="blog-section">
+            <h3>Le tunnel rapide</h3>
+            
+
+
+<p>Le tunnel rapide est le moyen le plus court de publier le desktop. Il ne demande rien du tout : ni compte, ni domaine, ni secret. Sa seule faiblesse est d&#x27;être un nouveau tunnel chaque fois, donc l&#x27;adresse change chaque fois que le desktop est publié.</p>
+
+<p>Le gestionnaire de tunnels fait partie de l&#x27;application : il embarque l&#x27;outil de Cloudflare, il n&#x27;y a donc rien à installer. Il lit le port du service dans l&#x27;environnement : le tunnel pointe ainsi toujours sur le port où le bureau écoute réellement.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-named-tunnel" class="blog-section">
+            <h3>Le tunnel nommé</h3>
+            
+
+
+<p>Un tunnel nommé appartient à votre compte Cloudflare. Il est lancé avec un secret - un token, ou le fichier des identifiants du tunnel - et il peut porter un domaine qui vous appartient.</p>
+
+<p>La configuration d&#x27;un tunnel nommé sur un domaine qui vous appartient fait l&#x27;objet d&#x27;un guide à part entière, avec les étapes du tableau de bord de Cloudflare et celles de la ligne de commande.</p>
+
+
+<ul role="list">
+  
+  <li>Le tunnel rapide : une adresse Cloudflare, gratuite, et une nouvelle adresse à chaque fois.</li>
+  
+  <li>Le tunnel nommé : votre adresse, toujours la même, et un domaine qui vous appartient.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-port" class="blog-section">
+            <h3>Le port du service</h3>
+            
+
+
+<p>L&#x27;application publiée par le tunnel doit pointer vers l&#x27;adresse locale du bureau, et cette adresse porte un port. C&#x27;est le port que montre le panneau de Live Mode, et c&#x27;est généralement 8765.</p>
+
+<p>Un port erroné est la raison la plus fréquente d&#x27;une page qui répond avec une erreur du service : le tunnel est debout, la route est ouverte, et la porte qu&#x27;elle mène n&#x27;est pas celle du bureau.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Quand ça ne marche pas</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>L&#x27;adresse ne répond pas du tout : le tunnel ne tourne pas, ou la route du domaine manque sur le tableau de bord de Cloudflare.</li>
+  
+  <li>Le tunnel ne démarre pas : le token est mauvais ou a expiré. Recopiez-le, ou choisissez plutôt le fichier des identifiants.</li>
+  
+  <li>L&#x27;adresse répond avec une erreur du service : le port de l&#x27;application publiée n&#x27;est pas le port du bureau.</li>
+  
+  <li>Le bureau s&#x27;ouvre mais demande un token : le token qui l&#x27;a ouvert n&#x27;était pas le token de cette instance.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Les autres guides du même sujet</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/fr/guides/custom-domain-cloudflare-tunnel/">Publier le bureau de Live Mode sur votre propre domaine</a>
-          <span class="guide-related-summary">Le bureau de Live Mode est publié par un tunnel de Cloudflare. Un tunnel rapide donne une adresse au hasard, qui meurt avec le tunnel. Ce guide montre comment donner au bureau une adresse qui lui soit propre - une adresse qui survit au redémarrage de la machine.</span>
-        </li>
-        
-        <li>
-          <a href="/fr/guides/web-mode/">L&#x27;agent dans un navigateur : le mode web</a>
-          <span class="guide-related-summary">Le mode web sert l&#x27;agent dans un navigateur : un port porte la page et la conversation, chaque navigateur qui se connecte obtient son propre chat, et le serveur n&#x27;a besoin d&#x27;aucun écran.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

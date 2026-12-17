@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta name="description" content="Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta property="og:description" content="Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/provider-key/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.">
+  <meta name="twitter:description" content="Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key/", "name": "Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox", "description": "Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key/", "name": "Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox", "description": "Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,117 +177,356 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Lấy khóa của dịch vụ, từng bước</h1>
-      <p class="blog-intro">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng, sau những trình đơn riêng, theo những luật riêng. Mỗi dịch vụ có một trang riêng ở đây: cần bấm gì, tài khoản đòi hỏi điều gì, và dán khóa vào đâu trong cửa sổ của agent.</p>
+      <p class="blog-intro">Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Cài đặt</span>
         <span class="blog-reading">
-          Đọc 4 phút
+          
+            khoảng 15 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#before-you-start">Trước khi bắt đầu</a></li>
-          
-            <li><a href="#the-page-of-every-service">Trang của từng dịch vụ</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Mở trang của dịch vụ bạn dùng</a></li>
+            
+              <li><a href="#guide-step-2">Tạo tài khoản và đăng nhập</a></li>
+            
+              <li><a href="#guide-step-3">Làm theo các bước của dịch vụ</a></li>
+            
+              <li><a href="#guide-step-4">Chép khoá</a></li>
+            
+              <li><a href="#guide-step-5">Dán khoá vào cửa sổ</a></li>
+            
+              <li><a href="#guide-step-6">Viết mô hình và lưu</a></li>
+            
+              <li><a href="#guide-step-7">Gửi yêu cầu đầu tiên của bạn</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="before-you-start" class="blog-section">
-        <h2>Trước khi bắt đầu</h2>
+
         
-        <p>Khóa là mật khẩu của tài khoản của bạn ở dịch vụ đó. Agent gửi kèm nó trong mỗi lượt gọi, và dịch vụ chỉ trả lời khi nó đúng.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Bạn đang cầm khoá của dịch vụ, đã dán trong cửa sổ của trợ lý, và trợ lý gọi dịch vụ đó từ giờ trở đi.</p>
+        </section>
         
-        <p>Bạn cần ba thứ: một tài khoản ở dịch vụ, một khóa được tạo trong tài khoản đó, và khóa được dán vào cửa sổ của agent. Mỗi dịch vụ có trang riêng ở đây, và mỗi trang đi qua cả ba.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Một tài khoản ở dịch vụ đó</strong>
+              <span>Một tài khoản ở dịch vụ. Phần lớn mở miễn phí, nhưng chúng hỏi địa chỉ email, và số chúng còn hỏi số điện thoại.</span>
+            </li>
+            
+            <li>
+              <strong>Cửa sổ của trợ lý</strong>
+              <span>Cửa sổ của agent. Khóa được dán ở đó và giữ trên máy của bạn; nó không bao giờ đi đến với chúng tôi.</span>
+            </li>
+            
+            <li>
+              <strong>Một mô hình để gọi</strong>
+              <span>Tên của một mô hình mà dịch vụ phục vụ. Những mô hình của điểm cuối được liệt kê trong bảng của nhà cung cấp.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Một tài khoản ở dịch vụ. Phần lớn mở miễn phí, nhưng chúng hỏi địa chỉ email, và số chúng còn hỏi số điện thoại.</li>
           
-          <li>Một khóa. Nó được tạo trong trung tâm quản trị của dịch vụ, và chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 7
+            </p>
+            <h3 class="guide-step-title">Mở trang của dịch vụ bạn dùng</h3>
+            
+            <p>Trang của mọi dịch vụ được liệt kê ở cuối trang này. Hãy mở trang của dịch vụ bạn dùng: trang đó có các bước của dịch vụ đó, các quy tắc của tài khoản, và những trang nơi khoá của nó được tạo.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-guide.png" alt="Liên kết hướng dẫn về khóa, trong khung của nhà cung cấp: nó mở trang của dịch vụ trong trình duyệt của bạn." loading="lazy">
+              
+              <figcaption>Liên kết hướng dẫn về khóa, trong khung của nhà cung cấp: nó mở trang của dịch vụ trong trình duyệt của bạn.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trang của dịch vụ bạn dùng mở ra, với các bước riêng và liên kết tới trang nơi khoá được tạo.
+            </p>
+            
+            
+          </article>
           
-          <li>Cửa sổ của agent. Khóa được dán ở đó và giữ trên máy của bạn; nó không bao giờ đi đến với chúng tôi.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 7
+            </p>
+            <h3 class="guide-step-title">Tạo tài khoản và đăng nhập</h3>
+            
+            <p>Mở trang của dịch vụ và tạo tài khoản bằng địa chỉ thư điện của bạn. Một số dịch vụ hỏi số điện thoại, hoặc một mã gửi qua thư điện, trước khi cho bạn vào.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Bạn đã đăng nhập vào trung tâm quản trị của dịch vụ. Chính ở đó khoá được tạo.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Dịch vụ đòi một phương thức thanh toán trước khi đưa khoá: hãy thêm vào tài khoản ngay bây giờ, nếu không khoá sẽ không dùng được.
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 7
+            </p>
+            <h3 class="guide-step-title">Làm theo các bước của dịch vụ</h3>
+            
+            <p>Đi theo các bước trên trang của dịch vụ: chúng nêu tên những menu trong trung tâm quản trị của dịch vụ đó, theo thứ tự được bấm.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trung tâm quản trị mở trang các khoá, nơi có nút tạo một khoá mới.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 7
+            </p>
+            <h3 class="guide-step-title">Chép khoá</h3>
+            
+            <p>Chép khoá mà trung tâm quản trị hiện ra. Khoá là mật khẩu của tài khoản của bạn: nó nằm ở máy bạn, và không bao giờ đi cùng mã nguồn của trợ lý.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Khoá đã nằm trong bảng nhớ tạm của bạn: một dãy ký tự dài bắt đầu bằng chữ cái của dịch vụ.
+            </p>
+            
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 7
+            </p>
+            <h3 class="guide-step-title">Dán khoá vào cửa sổ</h3>
+            
+            <p>Trong cửa sổ của trợ lý, chọn menu File, rồi Settings, và mở tab Agents &amp; AI Provider. Cửa sổ tự mở biểu mẫu này khi trợ lý thiếu thứ gì.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình." loading="lazy">
+              
+              <figcaption>Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Biểu mẫu ngắn của phần thiết lập nằm trước mặt bạn: dịch vụ, địa chỉ, khoá và mô hình.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Biểu mẫu hỏi bốn thứ: dịch vụ, địa chỉ, khoá và mô hình. Hãy chọn dịch vụ ở dòng đầu - địa chỉ đi kèm - rồi dán khoá.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 7
+            </p>
+            <h3 class="guide-step-title">Viết mô hình và lưu</h3>
+            
+            <p>Viết tên của mô hình vào ô mô hình và nhấn Save. Ô vuông ở đầu bảng cho biết thiết lập này dành cho ai: chọn Apply this setup to every agent để viết một lần cho tất cả.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trợ lý trong cửa sổ gọi dịch vụ đó từ giờ trở đi, và trình duyệt của trợ lý hiện cùng dịch vụ đó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Bước 7 trên 7
+            </p>
+            <h3 class="guide-step-title">Gửi yêu cầu đầu tiên của bạn</h3>
+            
+            <p>Viết một câu ngắn trong khung trò chuyện của cửa sổ. Câu trả lời tới là bằng chứng khoá của bạn đúng.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Câu trả lời tới mà không có lỗi nào của dịch vụ, và những công cụ trợ lý đã gọi được viết ở trên nó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Dịch vụ trả lời bằng lỗi về tài khoản: khóa cần một phương thức thanh toán, một lần nạp tiền, hoặc một bước kiểm tra bạn chưa hoàn thành.
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
+          
+          <p>Khoá của dịch vụ nằm trong cửa sổ của trợ lý, và trợ lý gọi nó từ giờ trở đi. Những việc đáng làm tiếp theo là khoá của một dịch vụ khác và mô hình bạn chọn.</p>
+          
+          
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
+              <span class="guide-related-summary">Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+              <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
+          
+          <section id="what-a-key-is" class="blog-section">
+            <h3>Khoá là gì</h3>
+            
+
+
+<p>Khóa là mật khẩu của tài khoản của bạn ở dịch vụ đó. Agent gửi kèm nó trong mỗi lượt gọi, và dịch vụ chỉ trả lời khi nó đúng.</p>
+
+<p>Bạn cần ba thứ: một tài khoản ở dịch vụ, một khóa được tạo trong tài khoản đó, và khóa được dán vào cửa sổ của agent. Mỗi dịch vụ có trang riêng ở đây, và mỗi trang đi qua cả ba.</p>
+
+
+<ul role="list">
+  
+  <li>Một tài khoản ở dịch vụ. Phần lớn mở miễn phí, nhưng chúng hỏi địa chỉ email, và số chúng còn hỏi số điện thoại.</li>
+  
+  <li>Một khóa. Nó được tạo trong trung tâm quản trị của dịch vụ, và chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</li>
+  
+  <li>Cửa sổ của agent. Khóa được dán ở đó và giữ trên máy của bạn; nó không bao giờ đi đến với chúng tôi.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-page-of-every-service" class="blog-section">
+            <h3>Trang của từng dịch vụ</h3>
+            
+
+
+<p>Mở trang của dịch vụ bạn dùng: trang đó có các bước của dịch vụ đó, luật của tài khoản đó, và những trang nơi khóa được tạo ra.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/vi/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - không có gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
+  
+  <li><a href="/vi/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - chạy trên máy của bạn</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-guide.png" alt="Liên kết hướng dẫn về khóa, trong khung của nhà cung cấp: nó mở trang của dịch vụ trong trình duyệt của bạn." loading="lazy">
-          
-          <figcaption>Liên kết hướng dẫn về khóa, trong khung của nhà cung cấp: nó mở trang của dịch vụ trong trình duyệt của bạn.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="the-page-of-every-service" class="blog-section">
-        <h2>Trang của từng dịch vụ</h2>
-        
-        <p>Mở trang của dịch vụ bạn dùng: trang đó có các bước của dịch vụ đó, luật của tài khoản đó, và những trang nơi khóa được tạo ra.</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/vi/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - không có gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
-          
-          <li><a href="/vi/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - chạy trên máy của bạn</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/ai-provider/">Chọn mô hình: cài đặt của các agent</a>
-          <span class="guide-related-summary">Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/gui-mode/">Cửa sổ của agent: chế độ bàn làm việc</a>
-          <span class="guide-related-summary">Cửa sổ chính là agent: hộp thoại ở bên trái, các khung ở bên phải, menu ở trên. Nó chạy trên máy bạn, làm việc trên tệp của bạn, và mọi công cụ nó gọi đều hiện ra trước mắt bạn ngay lúc chạy.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

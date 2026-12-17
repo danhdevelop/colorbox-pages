@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Publish the desktop of Live Mode on your own domain - Colorbox Guides</title>
-  <meta name="description" content="The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.">
+  <meta name="description" content="Publish the desktop of Live Mode on an address that is yours: point your domain at Cloudflare, make a named tunnel, give the address to the tunnel, and open your domain in a browser.">
   <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Publish the desktop of Live Mode on your own domain - Colorbox Guides">
-  <meta property="og:description" content="The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.">
+  <meta property="og:description" content="Publish the desktop of Live Mode on an address that is yours: point your domain at Cloudflare, make a named tunnel, give the address to the tunnel, and open your domain in a browser.">
   <meta property="og:url" content="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Publish the desktop of Live Mode on your own domain - Colorbox Guides">
-  <meta name="twitter:description" content="The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.">
+  <meta name="twitter:description" content="Publish the desktop of Live Mode on an address that is yours: point your domain at Cloudflare, make a named tunnel, give the address to the tunnel, and open your domain in a browser.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/", "name": "Publish the desktop of Live Mode on your own domain - Colorbox Guides", "description": "The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/", "name": "Publish the desktop of Live Mode on your own domain - Colorbox Guides", "description": "Publish the desktop of Live Mode on an address that is yours: point your domain at Cloudflare, make a named tunnel, give the address to the tunnel, and open your domain in a browser.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,219 +177,467 @@
         <a href="/en/guides/">Guides</a>
       </p>
       <h1>Publish the desktop of Live Mode on your own domain</h1>
-      <p class="blog-intro">The desktop of Live Mode is published by a tunnel of Cloudflare. A quick tunnel gives you a random address that dies with the tunnel. This guide shows how to give the desktop an address of your own - one that survives a restart of the machine.</p>
+      <p class="blog-intro">Publish the desktop of Live Mode on an address that is yours: point your domain at Cloudflare, make a named tunnel, give the address to the tunnel, and open your domain in a browser.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          8 min read
+          
+            about 25 min to finish
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="On this page">
-        <h2>On this page</h2>
-        <ol role="list">
-          
-            <li><a href="#what-a-custom-domain-gives-you">What a custom domain gives you</a></li>
-          
-            <li><a href="#before-you-start">Before you start</a></li>
-          
-            <li><a href="#the-two-ways">Two ways to make the tunnel</a></li>
-          
-            <li><a href="#with-the-dashboard">With the dashboard of Cloudflare</a></li>
-          
-            <li><a href="#with-the-command-line">With the command line</a></li>
-          
-            <li><a href="#fill-the-dialog">Fill the Tunnel Settings dialog</a></li>
-          
-            <li><a href="#publish-and-check">Publish the desktop and check it</a></li>
-          
-            <li><a href="#when-it-does-not-work">When it does not work</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="The steps">
+        
+          <h2>The steps</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Point your domain at Cloudflare</a></li>
+            
+              <li><a href="#guide-step-2">Create the tunnel on the dashboard</a></li>
+            
+              <li><a href="#guide-step-3">Copy the token of the tunnel</a></li>
+            
+              <li><a href="#guide-step-4">Give the address to the tunnel</a></li>
+            
+              <li><a href="#guide-step-5">Fill the Tunnel Settings dialog</a></li>
+            
+              <li><a href="#guide-step-6">Publish the desktop with your address</a></li>
+            
+              <li><a href="#guide-step-7">Open your domain in a browser</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-a-custom-domain-gives-you" class="blog-section">
-        <h2>What a custom domain gives you</h2>
+
         
-        <p>The desktop of Live Mode is published on the internet by a tunnel of Cloudflare. The quickest way to do it is a quick tunnel: it gives the desktop an address like something.trycloudflare.com, and it asks for nothing at all.</p>
+        <section class="guide-outcome">
+          <h2>What you will do</h2>
+          <p>The desktop of Live Mode answers on a domain of your own, and keeps that address when the machine is restarted.</p>
+        </section>
         
-        <p>That address is good enough to show the desktop to somebody for an afternoon. It has two limits. It changes every time the tunnel starts, because it is a new tunnel every time. And it says nothing about who you are: the address belongs to Cloudflare, not to you.</p>
+
         
-        <p>A named tunnel with a domain of your own gives the desktop an address like ws.example.com. That address is yours, it stays the same when the machine is restarted, and it is the one you can put in a bookmark or in a message to somebody.</p>
+        <section class="guide-requirements">
+          <h2>Before you start</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>A domain of your own</strong>
+              <span>The name you want to reach the desktop on, bought somewhere. It is the domain whose nameservers will be the ones of Cloudflare.</span>
+            </li>
+            
+            <li>
+              <strong>An account of Cloudflare</strong>
+              <span>The free account that holds the tunnel and the zone of your domain. The dashboard of Cloudflare is where the tunnel is made.</span>
+            </li>
+            
+            <li>
+              <strong>The desktop of Live Mode, running</strong>
+              <span>The server of the desktop runs on the machine that will carry the tunnel. It is started from the menu Web desktop of the window.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="before-you-start" class="blog-section">
-        <h2>Before you start</h2>
-        
-        <p>A custom domain needs three things. A domain you own, whose nameservers are the ones of Cloudflare - otherwise Cloudflare cannot route the address for you. The desktop of Live Mode, running on the machine that will carry the tunnel. And the Tunnel Settings dialog of the application, which is where the address and the secret of the tunnel are written down.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>A domain whose nameservers are the ones of Cloudflare. The zone is shown in the dashboard of Cloudflare, under the domain it holds.</li>
           
-          <li>The desktop of Live Mode, running on the machine that will publish it.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Step 1 of 7
+            </p>
+            <h3 class="guide-step-title">Point your domain at Cloudflare</h3>
+            
+            <p>On the dashboard of Cloudflare, add your domain as a site. The dashboard gives you two nameservers. Go to the place where you bought the domain and replace the nameservers of it by those two.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The zone of your domain shows the state Active, and the nameservers of the registrar are the ones of Cloudflare.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The state Active can take some minutes, and up to a day when the domain was bought recently. The rest of the guide can be prepared while you wait.
+            </p>
+            
+          </article>
           
-          <li>The Tunnel Settings dialog of the application, found in the Live Mode panel.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Step 2 of 7
+            </p>
+            <h3 class="guide-step-title">Create the tunnel on the dashboard</h3>
+            
+            <p>On the dashboard of Cloudflare, open Networks, then Tunnels, and create a tunnel. Give it the name you want to see later - the name is only a label, but it is easier to recognise.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The page of the tunnel opens, and it shows one long command that installs the tool of Cloudflare on a machine and gives the token of the tunnel.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              You do not have to type that command here: the token it ends with is the only thing you need, and the application carries the tool with it.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-two-ways" class="blog-section">
-        <h2>Two ways to make the tunnel</h2>
-        
-        <p>A named tunnel is run with a secret: a token that the dashboard of Cloudflare hands out, or the file of the credentials that comes with the tunnel. Both ways end at the same place - the same dialog, the same address - and they differ only in where the tunnel is made.</p>
-        
-        <p>The dashboard way is the shorter one, and it is the way to take if you have never made a tunnel before. The command line way is the one to take if you already run cloudflared on your machines, because it keeps every tunnel of your account in one place.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-dashboard" class="blog-section">
-        <h2>With the dashboard of Cloudflare</h2>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Step 3 of 7
+            </p>
+            <h3 class="guide-step-title">Copy the token of the tunnel</h3>
+            
+            <p>On the page of the tunnel, take the long text at the end of the command and copy it. This is the secret that runs the tunnel. A token is a secret: it stays on your own machine and it is never written in the code of a project.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The token is on the clipboard. The dialog of the application asks for it in the next steps.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The token you copied is not the token of the tunnel: the one of the command ends with a long text, after the word --token.
+            </p>
+            
+          </article>
           
-          <li>On the dashboard of Cloudflare, open Networks &gt; Tunnels and make a tunnel. Give it the name you want to see in the dialog - the name is only a label, but it is easier to recognise later.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Step 4 of 7
+            </p>
+            <h3 class="guide-step-title">Give the address to the tunnel</h3>
+            
+            <p>On the page of the tunnel, add a public hostname: the hostname is the address you have chosen - example.com or ws.example.com - and the service is the local address of the desktop, http://localhost:8765. The port is the one the Live Mode panel shows.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The hostname is listed on the page of the tunnel, with the service it points at.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              A service with the wrong port gives a page that answers with an error of the service. Take the port from the Live Mode panel.
+            </p>
+            
+          </article>
           
-          <li>Cloudflare then asks for the system of this machine and shows one long command. The long text at the end of that command is the token of the tunnel. Copy it: it is the secret that runs the tunnel, and the dialog asks for it.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Step 5 of 7
+            </p>
+            <h3 class="guide-step-title">Fill the Tunnel Settings dialog</h3>
+            
+            <p>Take the menu Web desktop, then Tunnel, then Tunnel Settings. Choose the named tunnel in the field that says how the desktop is published, write the address of the desktop, the name of the tunnel, and paste the token as the secret. Then save the dialog.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="The Tunnel Settings dialog of the window, with the named tunnel chosen." loading="lazy">
+              
+              <figcaption>The Tunnel Settings dialog of the window, with the named tunnel chosen.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The window says that the tunnel of the desktop is set up. The change is used the next time the desktop is published.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The dialog refuses to save without a secret: the token of the tunnel, or the JSON file of its credentials. A token that is typed is saved in a file only you can read, and the dialog never shows it again.
+            </p>
+            
+          </article>
           
-          <li>On the page of the tunnel, add a published application. The hostname is the address of the desktop you have chosen - example.com or ws.example.com - and the service is the local address of the desktop, for example http://localhost:8765. The port is the one that the Live Mode panel shows.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Step 6 of 7
+            </p>
+            <h3 class="guide-step-title">Publish the desktop with your address</h3>
+            
+            <p>Take the menu Web desktop, then Tunnel, then Publish Live Mode. The tunnel of your domain starts and publishes the desktop on your address.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The window writes the address of your domain in the information of the connection. The address that was running does not change: the new one is used the next time the desktop is published.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The tunnel does not start when the token is wrong or expired. Copy it again from the dashboard, or choose the file of the credentials instead.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-command-line" class="blog-section">
-        <h2>With the command line</h2>
-        
-        <p>On a machine that has cloudflared, the login is asked once. It gives the certificate cert.pem, which lets the command line manage the tunnels of the account.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Step 7 of 7
+            </p>
+            <h3 class="guide-step-title">Open your domain in a browser</h3>
+            
+            <p>Open the address of your domain in a browser. The page asks for the token of the connection information, and the desktop opens behind it.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The page of the agent opens on your own address: the chat on the left, the panels on the right, and the menus on top.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The address says that nothing is listening: the route is missing. Add the public hostname on the dashboard, or run the route dns command of the command line.
+            </p>
+            
+          </article>
           
-          <li>The file of the credentials is written in the folder .cloudflared of your home. It is the file the dialog asks for when you choose the way of the credentials.</li>
           
-          <li>The route dns command is what points the domain of your account at the tunnel. The address it takes is the same hostname that you give to the dialog.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>You are done</h2>
           
-        </ul>
+          <p>The desktop of Live Mode answers on a domain of your own, and keeps that address when the machine is restarted. The next thing worth doing is the tunnel without a domain, which asks for nothing.</p>
+          
+          
+          <p class="guide-done-next">Where to go next</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/en/guides/web-desktop-cloudflare/">Publish the web desktop with a tunnel of Cloudflare</a>
+              <span class="guide-related-summary">Publish the desktop of Live Mode with a tunnel of Cloudflare, and reach it from anywhere: start the server, publish the desktop, take the address and the token, and open the page.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
-        
-        
-        <pre class="guide-commands"><code>cloudflared tunnel login
+        <section class="guide-further">
+          <h2>Going further</h2>
+          
+          <section id="what-a-custom-domain-gives-you" class="blog-section">
+            <h3>What a custom domain gives you</h3>
+            
+
+
+<p>The desktop of Live Mode is published on the internet by a tunnel of Cloudflare. The quickest way to do it is a quick tunnel: it gives the desktop an address like something.trycloudflare.com, and it asks for nothing at all.</p>
+
+<p>That address is good enough to show the desktop to somebody for an afternoon. It has two limits. It changes every time the tunnel starts, because it is a new tunnel every time. And it says nothing about who you are: the address belongs to Cloudflare, not to you.</p>
+
+<p>A named tunnel with a domain of your own gives the desktop an address like ws.example.com. That address is yours, it stays the same when the machine is restarted, and it is the one you can put in a bookmark or in a message to somebody.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="before-you-start" class="blog-section">
+            <h3>Before you start</h3>
+            
+
+
+<p>The three things of the start are written above, in the block that says before you start. Here are the places where each of them comes from.</p>
+
+
+<ul role="list">
+  
+  <li>A domain whose nameservers are the ones of Cloudflare. The zone is shown in the dashboard of Cloudflare, under the domain it holds.</li>
+  
+  <li>The desktop of Live Mode, running on the machine that will publish it.</li>
+  
+  <li>The Tunnel Settings dialog of the application, found in the Live Mode panel.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-two-ways" class="blog-section">
+            <h3>Two ways to make the tunnel</h3>
+            
+
+
+<p>A named tunnel is run with a secret: a token that the dashboard of Cloudflare hands out, or the file of the credentials that comes with the tunnel. Both ways end at the same place - the same dialog, the same address - and they differ only in where the tunnel is made.</p>
+
+<p>The dashboard way is the shorter one, and it is the way to take if you have never made a tunnel before. The command line way is the one to take if you already run cloudflared on your machines, because it keeps every tunnel of your account in one place.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-dashboard" class="blog-section">
+            <h3>With the dashboard of Cloudflare</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>On the dashboard of Cloudflare, open Networks &gt; Tunnels and make a tunnel. Give it the name you want to see in the dialog - the name is only a label, but it is easier to recognise later.</li>
+  
+  <li>Cloudflare then asks for the system of this machine and shows one long command. The long text at the end of that command is the token of the tunnel. Copy it: it is the secret that runs the tunnel, and the dialog asks for it.</li>
+  
+  <li>On the page of the tunnel, add a published application. The hostname is the address of the desktop you have chosen - example.com or ws.example.com - and the service is the local address of the desktop, for example http://localhost:8765. The port is the one that the Live Mode panel shows.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-command-line" class="blog-section">
+            <h3>With the command line</h3>
+            
+
+
+<p>On a machine that has cloudflared, the login is asked once. It gives the certificate cert.pem, which lets the command line manage the tunnels of the account.</p>
+
+
+<ul role="list">
+  
+  <li>The file of the credentials is written in the folder .cloudflared of your home. It is the file the dialog asks for when you choose the way of the credentials.</li>
+  
+  <li>The route dns command is what points the domain of your account at the tunnel. The address it takes is the same hostname that you give to the dialog.</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>cloudflared tunnel login
 cloudflared tunnel create ai-agent
 cloudflared tunnel route dns ai-agent ws.example.com
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="fill-the-dialog" class="blog-section">
-        <h2>Fill the Tunnel Settings dialog</h2>
-        
-        <p>In the Tunnel Settings dialog, choose the custom domain and write the address of the desktop in the field of the address: example.com for the root of your domain, or ws.example.com for a name in front of it. The name of the tunnel is the one you gave it on the dashboard or in the command line.</p>
-        
-        <p>Then give the secret to the dialog: the token you copied, or the file of the credentials. A token that is typed is saved in a file that only you can read, and the dialog never shows it again.</p>
-        
-        
-        <ul role="list">
+
+
+
+          </section>
           
-          <li>The address of the desktop: example.com for the root of your domain, or ws.example.com for a name in front of it.</li>
+          <section id="fill-the-dialog" class="blog-section">
+            <h3>Fill the Tunnel Settings dialog</h3>
+            
+
+
+<p>In the Tunnel Settings dialog, choose the custom domain and write the address of the desktop in the field of the address: example.com for the root of your domain, or ws.example.com for a name in front of it. The name of the tunnel is the one you gave it on the dashboard or in the command line.</p>
+
+<p>Then give the secret to the dialog: the token you copied, or the file of the credentials. A token that is typed is saved in a file that only you can read, and the dialog never shows it again.</p>
+
+
+<ul role="list">
+  
+  <li>The address of the desktop: example.com for the root of your domain, or ws.example.com for a name in front of it.</li>
+  
+  <li>The name of the tunnel: ai-agent, for example.</li>
+  
+  <li>The token, or the file of the credentials of the tunnel.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>The name of the tunnel: ai-agent, for example.</li>
+          <section id="publish-and-check" class="blog-section">
+            <h3>Publish the desktop and check it</h3>
+            
+
+
+<p>Save the dialog and publish the desktop again. The address that was running does not change: a tunnel that is up keeps the address it was given. The new address is used the next time the desktop is published.</p>
+
+<p>Then open the address of your domain in a browser. If the desktop answers there, the tunnel is right. If the address says that nothing is listening, the route is missing: the published application of the dashboard, or the route dns command.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>The token, or the file of the credentials of the tunnel.</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>When it does not work</h3>
+            
+
+
+<p>Most of the time, the address does not answer because one of three things is missing. The route is not on the dashboard, so nothing points at the tunnel. The secret is wrong, so the tunnel never starts. Or the port of the service is not the port the desktop listens on.</p>
+
+
+<ul role="list">
+  
+  <li>The address stays empty: the route is missing. Add the published application on the dashboard, or run the route dns command again.</li>
+  
+  <li>The tunnel does not start: the token is wrong or expired. Copy it again from the dashboard, or choose the file of the credentials instead.</li>
+  
+  <li>The page answers with an error of the service: the port is not the one of the desktop. Take the port from the Live Mode panel.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="The Tunnel Settings dialog of the window, with the custom domain chosen." loading="lazy">
-          
-          <figcaption>The Tunnel Settings dialog of the window, with the custom domain chosen.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="publish-and-check" class="blog-section">
-        <h2>Publish the desktop and check it</h2>
-        
-        <p>Save the dialog and publish the desktop again. The address that was running does not change: a tunnel that is up keeps the address it was given. The new address is used the next time the desktop is published.</p>
-        
-        <p>Then open the address of your domain in a browser. If the desktop answers there, the tunnel is right. If the address says that nothing is listening, the route is missing: the published application of the dashboard, or the route dns command.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>When it does not work</h2>
-        
-        <p>Most of the time, the address does not answer because one of three things is missing. The route is not on the dashboard, so nothing points at the tunnel. The secret is wrong, so the tunnel never starts. Or the port of the service is not the port the desktop listens on.</p>
-        
-        
-        <ul role="list">
-          
-          <li>The address stays empty: the route is missing. Add the published application on the dashboard, or run the route dns command again.</li>
-          
-          <li>The tunnel does not start: the token is wrong or expired. Copy it again from the dashboard, or choose the file of the credentials instead.</li>
-          
-          <li>The page answers with an error of the service: the port is not the one of the desktop. Take the port from the Live Mode panel.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>The other guides of the same subject</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/en/guides/web-desktop-cloudflare/">Publish the web desktop with a tunnel of Cloudflare</a>
-          <span class="guide-related-summary">The desktop of Live Mode is served on your machine and published by a tunnel of Cloudflare. This guide explains the chain of the pieces - the server, the tunnel, the address and the token - and the two kinds of tunnel you can use.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

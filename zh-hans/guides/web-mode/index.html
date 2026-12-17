@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>浏览器里的智能体：Web 模式 - Colorbox 指南</title>
-  <meta name="description" content="Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。">
+  <title>在浏览器里运行智能体，从任何地方连上它 - Colorbox 指南</title>
+  <meta name="description" content="启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="浏览器里的智能体：Web 模式 - Colorbox 指南">
-  <meta property="og:description" content="Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。">
+  <meta property="og:title" content="在浏览器里运行智能体，从任何地方连上它 - Colorbox 指南">
+  <meta property="og:description" content="启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/web-mode/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="浏览器里的智能体：Web 模式 - Colorbox 指南">
-  <meta name="twitter:description" content="Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。">
+  <meta name="twitter:title" content="在浏览器里运行智能体，从任何地方连上它 - Colorbox 指南">
+  <meta name="twitter:description" content="启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/web-mode/#webpage", "url": "https://colorbox.dev/zh-hans/guides/web-mode/", "name": "浏览器里的智能体：Web 模式 - Colorbox 指南", "description": "Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/web-mode/#webpage", "url": "https://colorbox.dev/zh-hans/guides/web-mode/", "name": "在浏览器里运行智能体，从任何地方连上它 - Colorbox 指南", "description": "启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,168 +176,380 @@
       <p class="blog-kicker">
         <a href="/zh-hans/guides/">指南</a>
       </p>
-      <h1>浏览器里的智能体：Web 模式</h1>
-      <p class="blog-intro">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</p>
+      <h1>在浏览器里运行智能体，从任何地方连上它</h1>
+      <p class="blog-intro">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">开始使用</span>
         <span class="blog-reading">
-          阅读需 6 分钟
+          
+            大约 10 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-web-mode-is">Web 模式是什么</a></li>
-          
-            <li><a href="#start-the-server">启动服务器</a></li>
-          
-            <li><a href="#the-client">浏览器的客户端</a></li>
-          
-            <li><a href="#the-token">打开桌面的 token</a></li>
-          
-            <li><a href="#beside-the-window">窗口旁边的桌面</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">启动 web 模式的服务器</a></li>
+            
+              <li><a href="#guide-step-2">在浏览器里打开桌面</a></li>
+            
+              <li><a href="#guide-step-3">在浏览器里写下你的第一个请求</a></li>
+            
+              <li><a href="#guide-step-4">拿到地址和令牌</a></li>
+            
+              <li><a href="#guide-step-5">从另一台电脑连上智能体</a></li>
+            
+              <li><a href="#guide-step-6">做完了就把服务器停掉</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-web-mode-is" class="blog-section">
-        <h2>Web 模式是什么</h2>
+
         
-        <p>Web 模式就是给智能体装上一张 HTML 做成的脸。服务器在一个端口上应答：桌面的页面和其中流动的对话走的是同一个端口，所以一个地址就够了。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>智能体在浏览器里提供它的页面，你能用地址和令牌从另一台电脑连到那个页面。</p>
+        </section>
         
-        <p>服务器不需要屏幕。它可以跑在笔记本上、角落里的小机器上，或者您自己的服务器上，而用户从任何地方访问它。每个连上来的浏览器都有属于自己的聊天框，所以两个人可以同时使用同一个服务器而不会看到对方的消息。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>已安装 Colorbox</strong>
+              <span>你下载的应用，或者你机器上的项目源码。不用注册账号，也不用付费。</span>
+            </li>
+            
+            <li>
+              <strong>放着你的项目的文件夹</strong>
+              <span>你的文件所在的地方。智能体以你的权限在里面工作，窗口准备好以后它会替你打开这个文件夹。</span>
+            </li>
+            
+            <li>
+              <strong>一个会回答的模型</strong>
+              <span>应用自带的模型开箱即用。想用你自己的服务，请看模型的指南。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>一个端口，两件事：桌面的页面和对话的 WebSocket。</li>
           
-          <li>页面的地址和对话的地址是同一个。</li>
-          
-          <li>服务器启动时会写一个小文件：它应答的地址，以及打开它所需的 token。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/web-desktop-menu.png" alt="窗口里的 menu Web desktop：服务器、隧道和连接信息。" loading="lazy">
-          
-          <figcaption>窗口里的 menu Web desktop：服务器、隧道和连接信息。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="start-the-server" class="blog-section">
-        <h2>启动服务器</h2>
-        
-        <p>服务器从智能体的窗口启动；如果智能体跑在没有屏幕的机器上，就从终端启动。</p>
-        
-        
-        <ul role="list">
-          
-          <li>从窗口启动：menu Web desktop，然后 Start server。服务器没在运行时，需要它的那些条目会变灰。</li>
-          
-          <li>从终端启动：就是上面那条命令。端口通常用 8765；要用别的端口就加选项 --port。</li>
-          
-          <li>服务器启动时，会把自己的地址和 token 写进会话信息文件。</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>python main.py --live --port 8765
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">启动 web 模式的服务器</h3>
+            
+            <p>打开智能体窗口，选择 Web desktop 菜单，然后 Start server。在没有屏幕的机器上，服务器是用下面的命令在终端里启动的。</p>
+            
+            
+            <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="the-client" class="blog-section">
-        <h2>浏览器的客户端</h2>
-        
-        <p>浏览器的页面就是服务器的客户端。它承载对话和智能体的各个面板：模型设置、社交账号、任务日历，以及启动 Telegram 设置的按钮。</p>
-        
-        <p>浏览器的面板和窗口的面板写的是智能体机器上的同一批文件。在浏览器里改的角色 endpoint，窗口能看到，反过来也一样。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>打开桌面的 token</h2>
-        
-        <p>桌面不会对任何找到地址的人开放：需要 token 才能打开。token 由服务器启动时写入，窗口在 menu Web desktop 的 Connection information 里显示它。</p>
-        
-        <p>token 和公开地址可以从同一个菜单复制。把两者一起发给需要访问桌面的人：只有地址没有 token 是打不开的。</p>
-        
-        
-        <ul role="list">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              Start server 这一项变成 Stop server，菜单显示服务器应答的地址，带端口 8765。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              端口已经被别的程序占用了：换个端口启动服务器，--port 8780，地址也跟着变。
+            </p>
+            
+          </article>
           
-          <li>Web desktop，然后 Connection information：token 和地址。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">在浏览器里打开桌面</h3>
+            
+            <p>选择 Web desktop 菜单，然后 Open the desktop。浏览器在服务器的地址上打开智能体的页面。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/web-desktop-menu.png" alt="窗口里的 menu Web desktop：服务器、隧道和连接信息。" loading="lazy">
+              
+              <figcaption>窗口里的 menu Web desktop：服务器、隧道和连接信息。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              页面打开了：聊天在左边，面板在右边，菜单在顶上。那就是画在浏览器里的智能体窗口。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              服务器没启动时什么也打不开：需要它的菜单项会一直灰着，直到服务器回答。
+            </p>
+            
+          </article>
           
-          <li>Web desktop，然后 Copy token：只把 token 复制到剪贴板。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">在浏览器里写下你的第一个请求</h3>
+            
+            <p>聊天在页面底部等你。写下你要的东西然后发出去，就像在智能体窗口里那样。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              回答出现在聊天里，一行一行地写，智能体调用过的每个工具都写在回答上面。
+            </p>
+            
+            
+          </article>
           
-          <li>Web desktop，然后 Copy public URL：只复制公开地址。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">拿到地址和令牌</h3>
+            
+            <p>桌面不会对任何找到地址的人打开：打开它的是令牌。选择 Web desktop 菜单，然后 Connection information，复制公开地址和令牌。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              面板显示服务器的地址和令牌，各有一个按钮可以复制。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              Copy token 只复制令牌，Copy public URL 只复制地址。要来的人两个都需要。
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">从另一台电脑连上智能体</h3>
+            
+            <p>把地址和令牌粘贴到另一台电脑的浏览器地址栏里。只有地址打不开任何东西：打开桌面的是令牌。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              同一个页面在另一台电脑上打开，带着它自己的聊天框：每个连上来的浏览器都有自己的对话。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              另一台电脑必须能连到服务器的端口。路由器后面的服务器要靠隧道访问：隧道的指南就在这页末尾的指南里。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">做完了就把服务器停掉</h3>
+            
+            <p>选择 Web desktop 菜单，然后 Stop server。服务器启动时把自己的地址和令牌写进会话信息文件里，并留着它们给下一次启动。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              Start server 这一项回来了，端口又空出来了。
+            </p>
+            
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>完成了</h2>
+          
+          <p>智能体在浏览器里回答，你从任何地方都能连上它。接下来值得做的事是你选择的模型和某个服务的密钥。</p>
+          
+          
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/web-desktop-cloudflare/">用 Cloudflare 隧道发布 Web 桌面</a>
+              <span class="guide-related-summary">用 Cloudflare 的隧道发布 Live Mode 的桌面，从任何地方都能到达它：启动服务器，发布桌面，取地址和令牌，然后打开页面。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/gui-mode/">在自己的电脑上打开智能体，发出第一个请求</a>
+              <span class="guide-related-summary">在你的电脑上打开智能体，问它你要做的第一件事，并熟悉这个窗口：左边是聊天，上面是菜单，右边是面板。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/ai-provider/">给智能体换上你选择的模型</a>
+              <span class="guide-related-summary">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>想了解更多</h2>
+          
+          <section id="what-the-web-mode-is" class="blog-section">
+            <h3>Web 模式是什么</h3>
+            
+
+
+<p>Web 模式就是给智能体装上一张 HTML 做成的脸。服务器在一个端口上应答：桌面的页面和其中流动的对话走的是同一个端口，所以一个地址就够了。</p>
+
+<p>服务器不需要屏幕。它可以跑在笔记本上、角落里的小机器上，或者您自己的服务器上，而用户从任何地方访问它。每个连上来的浏览器都有属于自己的聊天框，所以两个人可以同时使用同一个服务器而不会看到对方的消息。</p>
+
+
+<ul role="list">
+  
+  <li>一个端口，两件事：桌面的页面和对话的 WebSocket。</li>
+  
+  <li>页面的地址和对话的地址是同一个。</li>
+  
+  <li>服务器启动时会写一个小文件：它应答的地址，以及打开它所需的 token。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="start-the-server" class="blog-section">
+            <h3>启动服务器</h3>
+            
+
+
+<p>服务器从智能体的窗口启动；如果智能体跑在没有屏幕的机器上，就从终端启动。</p>
+
+
+<ul role="list">
+  
+  <li>从窗口启动：menu Web desktop，然后 Start server。服务器没在运行时，需要它的那些条目会变灰。</li>
+  
+  <li>从终端启动：就是上面那条命令。端口通常用 8765；要用别的端口就加选项 --port。</li>
+  
+  <li>服务器启动时，会把自己的地址和 token 写进会话信息文件。</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+
+
+
+          </section>
+          
+          <section id="the-client" class="blog-section">
+            <h3>浏览器的客户端</h3>
+            
+
+
+<p>浏览器的页面就是服务器的客户端。它承载对话和智能体的各个面板：模型设置、社交账号、任务日历，以及启动 Telegram 设置的按钮。</p>
+
+<p>浏览器的面板和窗口的面板写的是智能体机器上的同一批文件。在浏览器里改的角色 endpoint，窗口能看到，反过来也一样。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>打开桌面的 token</h3>
+            
+
+
+<p>桌面不会对任何找到地址的人开放：需要 token 才能打开。token 由服务器启动时写入，窗口在 menu Web desktop 的 Connection information 里显示它。</p>
+
+<p>token 和公开地址可以从同一个菜单复制。把两者一起发给需要访问桌面的人：只有地址没有 token 是打不开的。</p>
+
+
+<ul role="list">
+  
+  <li>Web desktop，然后 Connection information：token 和地址。</li>
+  
+  <li>Web desktop，然后 Copy token：只把 token 复制到剪贴板。</li>
+  
+  <li>Web desktop，然后 Copy public URL：只复制公开地址。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="beside-the-window" class="blog-section">
+            <h3>窗口旁边的桌面</h3>
+            
+
+
+<p>menu Web desktop，然后 Open the desktop，会在智能体窗口旁边开一个浏览器页面窗口。桌面在旁边立着的时候，人的会话仍然在智能体窗口里运行：两边显示的是同一场对话。</p>
+
+<p>这是发布一台机器上的智能体而不用离开这台机器的最短路径：服务器就跑在它上面，浏览器就是那扇门。</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-      </section>
-      
-      <section id="beside-the-window" class="blog-section">
-        <h2>窗口旁边的桌面</h2>
-        
-        <p>menu Web desktop，然后 Open the desktop，会在智能体窗口旁边开一个浏览器页面窗口。桌面在旁边立着的时候，人的会话仍然在智能体窗口里运行：两边显示的是同一场对话。</p>
-        
-        <p>这是发布一台机器上的智能体而不用离开这台机器的最短路径：服务器就跑在它上面，浏览器就是那扇门。</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/web-desktop-cloudflare/">用 Cloudflare 隧道发布 Web 桌面</a>
-          <span class="guide-related-summary">Live Mode 的桌面在您机器上提供服务，并由一条 Cloudflare 隧道发布出去。本指南说明这条链路上的各个环节——服务器、隧道、地址和 token——以及您可以用的两种隧道。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
-          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
-          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

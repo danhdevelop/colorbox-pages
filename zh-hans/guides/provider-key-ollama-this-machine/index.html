@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>一步步获取 Ollama (this machine) 的密钥 - Colorbox 指南</title>
-  <meta name="description" content="生成 Ollama (this machine) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <title>在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南</title>
+  <meta name="description" content="在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="一步步获取 Ollama (this machine) 的密钥 - Colorbox 指南">
-  <meta property="og:description" content="生成 Ollama (this machine) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta property="og:title" content="在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南">
+  <meta property="og:description" content="在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="一步步获取 Ollama (this machine) 的密钥 - Colorbox 指南">
-  <meta name="twitter:description" content="生成 Ollama (this machine) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="twitter:title" content="在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南">
+  <meta name="twitter:description" content="在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/", "name": "一步步获取 Ollama (this machine) 的密钥 - Colorbox 指南", "description": "生成 Ollama (this machine) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/", "name": "在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南", "description": "在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,207 +176,381 @@
       <p class="blog-kicker">
         <a href="/zh-hans/guides/">指南</a>
       </p>
-      <h1>一步步获取 Ollama (this machine) 的密钥</h1>
-      <p class="blog-intro">生成 Ollama (this machine) 密钥的步骤、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+      <h1>在你自己的机器上用 Ollama 跑起智能体，一步一步来</h1>
+      <p class="blog-intro">在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">服务商</span>
         <span class="blog-reading">
-          阅读需 5 分钟
+          
+            大约 15 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#ollama-this-machine">Ollama (this machine)</a></li>
-          
-            <li><a href="#the-key-in-the-window">密钥在窗口里放在哪里</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">一套配置给所有 agent，还是每个 agent 各一套</a></li>
-          
-            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
-          
-            <li><a href="#the-other-services">其他服务</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">安装 Ollama 并启动它</a></li>
+            
+              <li><a href="#guide-step-2">拉一个模型</a></li>
+            
+              <li><a href="#guide-step-3">在窗口里选择服务</a></li>
+            
+              <li><a href="#guide-step-4">写上模型并保存</a></li>
+            
+              <li><a href="#guide-step-5">发出你的第一个请求</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="ollama-this-machine" class="blog-section">
-        <h2>Ollama (this machine)</h2>
+
         
-        <p>这个服务运行在你自己的机器上：免费、归你所有，而且完全不需要密钥。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>Ollama 跑在你的机器上，智能体调用它，完全不需要密钥。</p>
+        </section>
         
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Ollama，已安装</strong>
+              <span>在你自己的机器上提供模型的程序。它是免费的，它始终属于你，而且既不要账号也不要密钥。</span>
+            </li>
+            
+            <li>
+              <strong>智能体的窗口</strong>
+              <span>设置写在那里，留在你自己的机器上；没有任何东西传给我们。</span>
+            </li>
+            
+            <li>
+              <strong>你机器上的一个模型</strong>
+              <span>Ollama 的模型是一个一个拉下来的，留在你的磁盘上。向 Ollama 要那个你想用的模型。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>在你的机器上安装 Ollama 并启动它。</li>
           
-          <li>在服务那一行选择 Ollama (this machine)：地址会一并带出。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 5 步
+            </p>
+            <h3 class="guide-step-title">安装 Ollama 并启动它</h3>
+            
+            <p>在你的机器上安装 Ollama 并启动它。Ollama 提供那些跑在家里、用你自己处理器的模型。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              Ollama 在它自己的地址上回答，等待一个模型。不用创建账号，也不用付钱。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              模型列表一直是空的：Ollama 没有在运行。启动它，然后重新打开服务提供者的面板。
+            </p>
+            
+          </article>
           
-          <li>不需要密钥：你自己机器上的服务器不会索要。请选择模型并点击 Save the provider。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 5 步
+            </p>
+            <h3 class="guide-step-title">拉一个模型</h3>
+            
+            <p>向 Ollama 要那个你想用的模型，让它下载。模型留在你的磁盘上，也始终属于你。</p>
+            
+            
+            <pre class="guide-commands"><code>ollama pull llama3.2
+</code></pre>
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              模型在你的磁盘上，服务的模型列表里也显示着它。
+            </p>
+            
+            
+          </article>
           
-        </ol>
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>密钥在窗口里放在哪里</h2>
-        
-        <p>当窗口中的 agent 缺少地址、密钥或模型时，窗口会自动打开这张简表。你也可以从 File 菜单的“Settings”里的“Agents &amp; AI Provider”标签页打开它。</p>
-        
-        <p>这张表单要填四样东西：服务、地址、密钥和模型。先在第一行选择服务——地址会一起带来——然后粘贴密钥、填写模型名称，点击保存。</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 5 步
+            </p>
+            <h3 class="guide-step-title">在窗口里选择服务</h3>
+            
+            <p>在智能体的窗口里，选择 File 菜单，然后 Settings，打开 Agents &amp; AI Provider 标签页。在服务那一行选择 Ollama (this machine)：地址会跟着出来。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              表单显示 Ollama (this machine)、它的地址，和一个空的密钥字段。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              没有密钥：跑在你机器上的服务器不要密钥。密钥字段留着空。
+            </p>
+            
+          </article>
           
-          <li>打开 File 菜单，选择“Settings”中的“Agents &amp; AI Provider”标签页。当 agent 缺少所需的东西时，窗口会自动打开这张表单。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 5 步
+            </p>
+            <h3 class="guide-step-title">写上模型并保存</h3>
+            
+            <p>把你拉下来的模型名字写进模型字段，按 Save。勾上 Apply this setup to every agent，就能一次写给所有人。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口的设置保存好了，智能体从现在起调用你的模型。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。
+            </p>
+            
+          </article>
           
-          <li>在第一行选择服务：服务的地址会一起带来。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 5 步
+            </p>
+            <h3 class="guide-step-title">发出你的第一个请求</h3>
+            
+            <p>在窗口的聊天里写一件小事。回来的回答就是模型被提供的证明。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              回答回来了，智能体调用过的工具写在它上面。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              第一个回答很慢：模型正被加载进机器的内存。后面的回答就快了。
+            </p>
+            
+          </article>
           
-          <li>把密钥粘贴到密钥字段里。</li>
           
-          <li>把模型名称写进模型字段里。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-          <li>点击保存。窗口中的 agent 从此就调用该服务。</li>
+          <p>你的模型跑在你的机器上，智能体调用它。接下来值得做的事是云上的模型，以及浏览器里的智能体。</p>
           
-          <li>表单下面的链接打开该服务的指南：它一步一步说明密钥在哪里办理。</li>
           
-        </ol>
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
+              <span class="guide-related-summary">每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/ai-provider/">给智能体换上你选择的模型</a>
+              <span class="guide-related-summary">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</span>
+            </li>
+            
+          </ul>
           
-          <figcaption>AI 服务商设置简表：服务、地址、密钥和模型。</figcaption>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>想了解更多</h2>
           
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>一套配置给所有 agent，还是每个 agent 各一套</h2>
-        
-        <p>设置简表和服务商面板里都有一个选项：Apply this setup to every agent。勾选后，服务、模型和密钥只写入一次，机器上的每个智能体都会使用它们。</p>
-        
-        <p>不勾时，只有你在标签页顶部选中的 agent 会改变，其他 agent 保持原样。</p>
-        
-        <p>第一次保存后这个方框会自己取消勾选：接下来的改动只属于当前这个 agent。要让改动传遍所有 agent 时，再把它勾上。</p>
-        
-        
-        <ul role="list">
+          <section id="ollama-this-machine" class="blog-section">
+            <h3>Ollama (this machine)</h3>
+            
+
+
+<p>这个服务运行在你自己的机器上：免费、归你所有，而且完全不需要密钥。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>勾上：开发者、测试者、规划者和助手调用的是同一个服务、同一个模型和同一把密钥。</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>密钥在窗口里放在哪里</h3>
+            
+
+
+<p>当窗口中的 agent 缺少地址、密钥或模型时，窗口会自动打开这张简表。你也可以从 File 菜单的“Settings”里的“Agents &amp; AI Provider”标签页打开它。</p>
+
+<p>这张表单要填四样东西：服务、地址、密钥和模型。先在第一行选择服务——地址会一起带来——然后粘贴密钥、填写模型名称，点击保存。</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>打开 File 菜单，选择“Settings”中的“Agents &amp; AI Provider”标签页。当 agent 缺少所需的东西时，窗口会自动打开这张表单。</li>
+  
+  <li>在第一行选择服务：服务的地址会一起带来。</li>
+  
+  <li>把密钥粘贴到密钥字段里。</li>
+  
+  <li>把模型名称写进模型字段里。</li>
+  
+  <li>点击保存。窗口中的 agent 从此就调用该服务。</li>
+  
+  <li>表单下面的链接打开该服务的指南：它一步一步说明密钥在哪里办理。</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>不勾：只有左上角那个 agent 改变，其他每个 agent 保留自己的端点。</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>一套配置给所有 agent，还是每个 agent 各一套</h3>
+            
+
+
+<p>设置简表和服务商面板里都有一个选项：Apply this setup to every agent。勾选后，服务、模型和密钥只写入一次，机器上的每个智能体都会使用它们。</p>
+
+<p>不勾时，只有你在标签页顶部选中的 agent 会改变，其他 agent 保持原样。</p>
+
+<p>第一次保存后这个方框会自己取消勾选：接下来的改动只属于当前这个 agent。要让改动传遍所有 agent 时，再把它勾上。</p>
+
+
+<ul role="list">
+  
+  <li>勾上：开发者、测试者、规划者和助手调用的是同一个服务、同一个模型和同一把密钥。</li>
+  
+  <li>不勾：只有左上角那个 agent 改变，其他每个 agent 保留自己的端点。</li>
+  
+  <li>在还没有任何配置的机器上，这个方框是勾上的：第一套配置写入一次，给所有人共用。</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="服务面板最上面的方框：它说明当前这套配置是给谁的。" loading="lazy">
+  
+  <figcaption>服务面板最上面的方框：它说明当前这套配置是给谁的。</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>在还没有任何配置的机器上，这个方框是勾上的：第一套配置写入一次，给所有人共用。</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>不工作的时候</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>模型列表始终是空的：密钥或地址不对。请检查第一行的服务和密钥。</li>
+  
+  <li>服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。</li>
+  
+  <li>密钥被拒绝，并提示区域问题：账户和密钥必须属于同一个区域。请在你账户所在区域打开密钥页面。</li>
+  
+  <li>该模型没有提供：请在模型小卡里换一个。</li>
+  
+  <li>其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="the-other-services" class="blog-section">
+            <h3>其他服务</h3>
+            
+
+
+<p>这里每个服务都有自己的页面，带着它自己的步骤和它自己账户的规则。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 没有免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="服务面板最上面的方框：它说明当前这套配置是给谁的。" loading="lazy">
-          
-          <figcaption>服务面板最上面的方框：它说明当前这套配置是给谁的。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>不工作的时候</h2>
-        
-        
-        <ul role="list">
-          
-          <li>模型列表始终是空的：密钥或地址不对。请检查第一行的服务和密钥。</li>
-          
-          <li>服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。</li>
-          
-          <li>密钥被拒绝，并提示区域问题：账户和密钥必须属于同一个区域。请在你账户所在区域打开密钥页面。</li>
-          
-          <li>该模型没有提供：请在模型小卡里换一个。</li>
-          
-          <li>其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>其他服务</h2>
-        
-        <p>这里每个服务都有自己的页面，带着它自己的步骤和它自己账户的规则。</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 没有免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
-          <span class="guide-related-summary">每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
-          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

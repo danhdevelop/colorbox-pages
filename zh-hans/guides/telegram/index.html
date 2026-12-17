@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>在 Telegram 上和您的智能体对话 - Colorbox 指南</title>
-  <meta name="description" content="Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。">
+  <meta name="description" content="创建一个 bot，粘贴它的 token，打开聊天：你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="在 Telegram 上和您的智能体对话 - Colorbox 指南">
-  <meta property="og:description" content="Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。">
+  <meta property="og:description" content="创建一个 bot，粘贴它的 token，打开聊天：你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/telegram/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="在 Telegram 上和您的智能体对话 - Colorbox 指南">
-  <meta name="twitter:description" content="Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。">
+  <meta name="twitter:description" content="创建一个 bot，粘贴它的 token，打开聊天：你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/telegram/#webpage", "url": "https://colorbox.dev/zh-hans/guides/telegram/", "name": "在 Telegram 上和您的智能体对话 - Colorbox 指南", "description": "Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/telegram/#webpage", "url": "https://colorbox.dev/zh-hans/guides/telegram/", "name": "在 Telegram 上和您的智能体对话 - Colorbox 指南", "description": "创建一个 bot，粘贴它的 token，打开聊天：你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,160 +177,364 @@
         <a href="/zh-hans/guides/">指南</a>
       </p>
       <h1>在 Telegram 上和您的智能体对话</h1>
-      <p class="blog-intro">Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。</p>
+      <p class="blog-intro">创建一个 bot，粘贴它的 token，打开聊天：你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">设置</span>
         <span class="blog-reading">
-          阅读需 6 分钟
+          
+            大约 10 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-channel-is">这个通道是什么</a></li>
-          
-            <li><a href="#the-three-steps">设置的三步</a></li>
-          
-            <li><a href="#why-the-code">为什么用代码而不是聊天编号</a></li>
-          
-            <li><a href="#the-token">bot 的 token</a></li>
-          
-            <li><a href="#when-it-does-not-work">不工作的时候</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">用 BotFather 创建你的 bot</a></li>
+            
+              <li><a href="#guide-step-2">打开聊天的设置</a></li>
+            
+              <li><a href="#guide-step-3">粘贴 token</a></li>
+            
+              <li><a href="#guide-step-4">打开聊天并按 Start</a></li>
+            
+              <li><a href="#guide-step-5">在手机上给你的助手写消息</a></li>
+            
+              <li><a href="#guide-step-6">让智能体向你报告</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-channel-is" class="blog-section">
-        <h2>这个通道是什么</h2>
+
         
-        <p>Live Mode 服务器是一个长时间运行的进程。智能体的窗口一关闭，它就没有办法联系您。Telegram 通道就是那条路：智能体在那里向您汇报，您用手机回复它。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>你的助手在手机上的 Telegram 聊天里回答你，窗口关着的时候，智能体也在那里向你报告。</p>
+        </section>
         
-        <p>桌面是第一个通道。桌面连接着的时候，智能体在那里汇报。桌面不在了，智能体就切换到 Telegram。而且从 Telegram 收到的消息永远在 Telegram 上回复，哪怕桌面正连着：您用手机问，就在手机上收到答复。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>手机上的 Telegram</strong>
+              <span>Telegram 的应用，装在你用来回复的那部手机上。它是免费的，而且手机的账号就是聊天的账号。</span>
+            </li>
+            
+            <li>
+              <strong>智能体的窗口</strong>
+              <span>设置在智能体的窗口里完成，bot 的 token 留在你自己的机器上：没有任何东西被发送给我们。</span>
+            </li>
+            
+            <li>
+              <strong>正在运行的智能体</strong>
+              <span>Live Mode 的服务器是一个长时间运行的进程。Telegram 通道属于它：在做设置之前先把它启动，否则回答永远不会回来。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-three-steps" class="blog-section">
-        <h2>设置的三步</h2>
-        
-        <p>设置从聊天面板上的那个按钮开始——按钮上带着驱动当前会话的 Telegram 聊天名称。智能体的窗口和浏览器的面板用同样的文字显示同样的步骤。</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>第一步：创建您的 bot 并粘贴它的 token。打开 @BotFather，给它发送 /newbot，给它起一个显示名称和一个以 bot 结尾的用户名，然后粘贴它回复给你的 token。</li>
           
-          <li>第二步：打开聊天并点 Start。窗口会显示一段用 Telegram 扫的二维码，或者一个直接打开聊天的按钮。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">用 BotFather 创建你的 bot</h3>
+            
+            <p>在 Telegram 里打开 @BotFather，给它发 /newbot。给它起一个显示名——比如 My Assistant——再起一个以 bot 结尾的用户名。BotFather 会回答你 bot 的 token：一长串字符。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              BotFather 回答你新 bot 的 token。你只会看到它这一次。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              这个用户名已经被占用了：换一个，或者打开你之前做的那个 bot，再取一次它的 token。
+            </p>
+            
+          </article>
           
-          <li>第三步：连接成功。您的助手就是您 Telegram 里的某个聊天，窗口会告诉您是哪一个。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">打开聊天的设置</h3>
+            
+            <p>在智能体的窗口里，打开聊天面板，按 Telegram 聊天的那个按钮——按钮上带着驱动当前会话的聊天名称。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-setup.png" alt="向导第一步：把 bot 的 token 粘贴到设置面板里。" loading="lazy">
+              
+              <figcaption>向导第一步：把 bot 的 token 粘贴到设置面板里。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              设置打开时停在第一步：bot 的 token，以及向导的三个步骤。
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-setup.png" alt="向导第一步：把 bot 的 token 粘贴到设置面板里。" loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">粘贴 token</h3>
+            
+            <p>把 BotFather 给你的 token 粘贴到设置的 token 字段里，按 Continue。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              设置接着要下一件东西：把你的聊天和这个助手绑在一起的代码。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              token 被拒绝：复制时带上了空格，或者它属于另一个 bot。请把整行重新复制一次。
+            </p>
+            
+          </article>
           
-          <figcaption>向导第一步：把 bot 的 token 粘贴到设置面板里。</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">打开聊天并按 Start</h3>
+            
+            <p>用 Telegram 扫这个代码，或者按打开聊天的按钮。然后在与你的 bot 的聊天里按 Start：正是这一步把你的聊天和这个助手连在一起。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-qr.png" alt="向导第二步：用一段代码把您的聊天绑定到这个助手。" loading="lazy">
+              
+              <figcaption>向导第二步：用一段代码把您的聊天绑定到这个助手。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              与你的 bot 的聊天打开了，设置走到最后一步：你已经连上了。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              这个代码是一条带着秘密的深层链接：你从来不输入聊天编号，也从来不输入别人可能读到的代码。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="why-the-code" class="blog-section">
-        <h2>为什么用代码而不是聊天编号</h2>
-        
-        <p>这段代码里是一个指向该 bot 的深度链接，里面带有一个随机数。扫它会打开与 bot 的聊天并发送这个随机数，服务器因此知道哪个聊天是您的。您永远不需要输入聊天编号，也永远不需要输入可能被他人看到的验证码。</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-qr.png" alt="向导第二步：用一段代码把您的聊天绑定到这个助手。" loading="lazy">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">在手机上给你的助手写消息</h3>
+            
+            <p>在 Telegram 的聊天里写一条短消息并发出。你的消息会到达你机器上的智能体，它的回答回到同一个聊天里。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              回答出现在 Telegram 的聊天里，在你的手机上。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              什么也没有回来：Live Mode 的服务器没有在运行。这个通道属于服务器，不属于窗口自己。
+            </p>
+            
+          </article>
           
-          <figcaption>向导第二步：用一段代码把您的聊天绑定到这个助手。</figcaption>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">让智能体向你报告</h3>
+            
+            <p>关掉智能体的窗口，或者让它开着，然后让智能体去工作。有桌面连着的时候，智能体在那里报告；桌面不在了，智能体就转到 Telegram。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              智能体的消息到达 Telegram 的聊天里，在你的手机上。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              从 Telegram 到达的消息，总是在 Telegram 上被回答，哪怕有桌面连着：你从手机问，就在手机上被回答。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>bot 的 token</h2>
-        
-        <p>bot 的 token 是机密：它不会被记录，也不会回传给客户端。它留在本机，只用来让应用与您自己的 bot 对话。</p>
-        
-        <p>Telegram 只允许一个读者读取某个 bot 的消息。同一个 token 的第二个读者会引发冲突，双方都会坏掉。应用会记下谁持有这个 token，并通过心跳告知持有者是否已经不在。</p>
-        
-        
-        <ul role="list">
           
-          <li>token 留在这台机器上：不会有任何东西发给我们。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-          <li>每个 token 只能有一个读者：不要用同一个 bot 跑两个实例。</li>
+          <p>你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。接下来值得做的事是浏览器里的智能体，以及任务的日历。</p>
           
-          <li>消息在 4096 个字符处截断，文件最多读取 20 MB。</li>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>不工作的时候</h2>
-        
-        
-        <ul role="list">
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/web-mode/">在浏览器里运行智能体，从任何地方连上它</a>
+              <span class="guide-related-summary">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/ai-provider/">给智能体换上你选择的模型</a>
+              <span class="guide-related-summary">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</span>
+            </li>
+            
+          </ul>
           
-          <li>token 被拒绝：复制时带上了空格，或者它属于另一个 bot。请把整行重新复制一次。</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>想了解更多</h2>
           
-          <li>这台机器连不上 Telegram 的 API：这台电脑的网络到不了那里。token 多半是对的。</li>
+          <section id="what-the-channel-is" class="blog-section">
+            <h3>这个通道是什么</h3>
+            
+
+
+<p>Live Mode 服务器是一个长时间运行的进程。智能体的窗口一关闭，它就没有办法联系您。Telegram 通道就是那条路：智能体在那里向您汇报，您用手机回复它。</p>
+
+<p>桌面是第一个通道。桌面连接着的时候，智能体在那里汇报。桌面不在了，智能体就切换到 Telegram。而且从 Telegram 收到的消息永远在 Telegram 上回复，哪怕桌面正连着：您用手机问，就在手机上收到答复。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>聊天连上了但智能体不回答：Live Mode 服务器没有在运行。这个通道属于服务器，而不只属于窗口。</li>
+          <section id="the-three-steps" class="blog-section">
+            <h3>设置的三步</h3>
+            
+
+
+<p>设置从聊天面板上的那个按钮开始——按钮上带着驱动当前会话的 Telegram 聊天名称。智能体的窗口和浏览器的面板用同样的文字显示同样的步骤。</p>
+
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="why-the-code" class="blog-section">
+            <h3>为什么用代码而不是聊天编号</h3>
+            
+
+
+<p>这段代码里是一个指向该 bot 的深度链接，里面带有一个随机数。扫它会打开与 bot 的聊天并发送这个随机数，服务器因此知道哪个聊天是您的。您永远不需要输入聊天编号，也永远不需要输入可能被他人看到的验证码。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>bot 的 token</h3>
+            
+
+
+<p>bot 的 token 是机密：它不会被记录，也不会回传给客户端。它留在本机，只用来让应用与您自己的 bot 对话。</p>
+
+<p>Telegram 只允许一个读者读取某个 bot 的消息。同一个 token 的第二个读者会引发冲突，双方都会坏掉。应用会记下谁持有这个 token，并通过心跳告知持有者是否已经不在。</p>
+
+
+<ul role="list">
+  
+  <li>token 留在这台机器上：不会有任何东西发给我们。</li>
+  
+  <li>每个 token 只能有一个读者：不要用同一个 bot 跑两个实例。</li>
+  
+  <li>消息在 4096 个字符处截断，文件最多读取 20 MB。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>不工作的时候</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>token 被拒绝：复制时带上了空格，或者它属于另一个 bot。请把整行重新复制一次。</li>
+  
+  <li>这台机器连不上 Telegram 的 API：这台电脑的网络到不了那里。token 多半是对的。</li>
+  
+  <li>聊天连上了但智能体不回答：Live Mode 服务器没有在运行。这个通道属于服务器，而不只属于窗口。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
-          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
-          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

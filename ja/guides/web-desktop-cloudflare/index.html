@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Cloudflare のトンネルで Web デスクトップを公開する - Colorbox ガイド</title>
-  <meta name="description" content="Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。">
+  <meta name="description" content="Cloudflare のトンネルで Live Mode のデスクトップを公開し、どこからでも届くようにします：サーバーを起動し、デスクトップを公開し、アドレスとトークンを取り、ページを開きます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Cloudflare のトンネルで Web デスクトップを公開する - Colorbox ガイド">
-  <meta property="og:description" content="Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。">
+  <meta property="og:description" content="Cloudflare のトンネルで Live Mode のデスクトップを公開し、どこからでも届くようにします：サーバーを起動し、デスクトップを公開し、アドレスとトークンを取り、ページを開きます。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/web-desktop-cloudflare/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cloudflare のトンネルで Web デスクトップを公開する - Colorbox ガイド">
-  <meta name="twitter:description" content="Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。">
+  <meta name="twitter:description" content="Cloudflare のトンネルで Live Mode のデスクトップを公開し、どこからでも届くようにします：サーバーを起動し、デスクトップを公開し、アドレスとトークンを取り、ページを開きます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/ja/guides/web-desktop-cloudflare/", "name": "Cloudflare のトンネルで Web デスクトップを公開する - Colorbox ガイド", "description": "Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/web-desktop-cloudflare/#webpage", "url": "https://colorbox.dev/ja/guides/web-desktop-cloudflare/", "name": "Cloudflare のトンネルで Web デスクトップを公開する - Colorbox ガイド", "description": "Cloudflare のトンネルで Live Mode のデスクトップを公開し、どこからでも届くようにします：サーバーを起動し、デスクトップを公開し、アドレスとトークンを取り、ページを開きます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,163 +177,378 @@
         <a href="/ja/guides/">ガイド</a>
       </p>
       <h1>Cloudflare のトンネルで Web デスクトップを公開する</h1>
-      <p class="blog-intro">Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。</p>
+      <p class="blog-intro">Cloudflare のトンネルで Live Mode のデスクトップを公開し、どこからでも届くようにします：サーバーを起動し、デスクトップを公開し、アドレスとトークンを取り、ページを開きます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          6分で読めます
+          
+            およそ 10 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#the-chain">部品の連鎖</a></li>
-          
-            <li><a href="#the-quick-tunnel">クイックトンネル</a></li>
-          
-            <li><a href="#the-named-tunnel">名前の付いたトンネル</a></li>
-          
-            <li><a href="#the-port">サービスのポート</a></li>
-          
-            <li><a href="#when-it-does-not-work">うまく動かないとき</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">デスクトップのサーバーを起動する</a></li>
+            
+              <li><a href="#guide-step-2">設定でクイックトンネルを選ぶ</a></li>
+            
+              <li><a href="#guide-step-3">デスクトップを公開する</a></li>
+            
+              <li><a href="#guide-step-4">アドレスとトークンを受け取る</a></li>
+            
+              <li><a href="#guide-step-5">公開したアドレスをブラウザで開く</a></li>
+            
+              <li><a href="#guide-step-6">アドレスを必要な人たちに渡す</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-chain" class="blog-section">
-        <h2>部品の連鎖</h2>
+
         
-        <p>4 つの部品で Live Mode のデスクトップはどこからでも到達できます。ページと会話を提供するサーバー、それを公開するトンネル、トンネルが応答するアドレス、そしてデスクトップを開くトークン。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>Live Mode のデスクトップはインターネット上で公開されます：Cloudflare のアドレスで応答し、人はそのアドレスとトークンでどのブラウザーからでも開けます。</p>
+        </section>
         
-        <p>サーバーはあなたのマシンにあり、1 つのポートで待ち受けます。トンネルはあなたのマシンとインターネットの間の道です。Cloudflare のアドレスでトンネルから出て、サービスのポートであなたのマシンに入ります。トークンはドアの鍵です。なければアドレスは何も見せません。</p>
+
         
-        <p>このどれにも自分用のドメインは要りません。クイックトンネルは無料で Cloudflare のアドレスをくれて、誰かにデスクトップを見せるには十分です。</p>
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>エージェントのウィンドウ</strong>
+              <span>デスクトップはウィンドウの Web desktop メニューから公開されます。トンネルマネージャーはアプリケーションの一部です：インストールするものはありません。</span>
+            </li>
+            
+            <li>
+              <strong>動いている Live Mode のサーバー</strong>
+              <span>トンネルはサーバーのデスクトップを公開します。デスクトップを公開する前にサーバーを起動してください。さもないとトンネルは指す先がありません。</span>
+            </li>
+            
+            <li>
+              <strong>インターネットへの接続</strong>
+              <span>トンネルはインターネットへ出て、自分のマシンへ戻ります。当社が受け取るものはありません：アドレスは Cloudflare のもので、トークンは自分のマシンに留まります。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>サーバー：マシンが待ち受けるポート。</li>
           
-          <li>トンネル：インターネットからそのポートへ続く道。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">デスクトップのサーバーを起動する</h3>
+            
+            <p>エージェントのウィンドウを開いて、Web desktop メニュー、Start Live Mode Server と選びます。サーバーはデスクトップのページと、その中で流れる会話を、一つのポートで提供します（通常は 8765）。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              項目が Stop Live Mode Server に変わり、メニューはサーバーが応答するアドレスをポートとともに表示します。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              そのポートは別のプログラムが使用中です：別のポートでサーバーを起動してください。--port 8780 を使うとアドレスも変わります。
+            </p>
+            
+          </article>
           
-          <li>アドレス：トンネルが応答する名前。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">設定でクイックトンネルを選ぶ</h3>
+            
+            <p>Web desktop メニュー、Tunnel、Tunnel Settings と選びます。ダイアログで、デスクトップの公開しかたが書いてある欄にクイックトンネルを選んで保存します。クイックトンネルはアカウントもドメインも秘密も要りません。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="「Tunnel Settings」ダイアログ：トンネルの種類、デスクトップのアドレス、トンネルの秘密。" loading="lazy">
+              
+              <figcaption>「Tunnel Settings」ダイアログ：トンネルの種類、デスクトップのアドレス、トンネルの秘密。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ダイアログが閉じて、ウィンドウがデスクトップのトンネルを設定したと答えます。アドレスの欄は空のままです：アドレスはデスクトップを公開するときに配られます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              そこで名前付きトンネルは秘密を尋ねます。このガイドではクイックトンネルを選んでください：秘密は自分のドメインのガイドのものです。
+            </p>
+            
+          </article>
           
-          <li>トークン：デスクトップを開く鍵。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">デスクトップを公開する</h3>
+            
+            <p>Web desktop メニュー、Tunnel、Publish Live Mode と選びます。トンネルが始まり、サーバーのデスクトップをインターネットで公開します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ウィンドウがトンネルのアドレスを接続情報に書きます。アドレスは something.trycloudflare.com のようなものです。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              マシンがインターネットにアクセスできないとき、また Cloudflare が答えないときは、トンネルは始まりません。もう一度試して、まずマシンの接続を確認してください。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-quick-tunnel" class="blog-section">
-        <h2>クイックトンネル</h2>
-        
-        <p>クイックトンネルはデスクトップを公開する一番短い道です。「menu Web desktop」から「Tunnel」、そして「Publish the desktop」で開始し、ウィンドウは取得したアドレスを接続情報に書きます。</p>
-        
-        <p>アドレスは 何か.trycloudflare.com のような形です。Cloudflare が与えるもので、アカウントもドメインも要りません。唯一の弱点は、トンネルが毎回作り直されることです。つまり、デスクトップを公開するたびにアドレスが変わります。</p>
-        
-        <p>トンネルマネージャはアプリケーションの一部です。Cloudflare のツールを同梱するので、インストールするものはありません。サービスのポートを環境変数から読むので、トンネルは常にデスクトップが実際に待ち受けているポートを指します。</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="「Tunnel Settings」ダイアログ：トンネルの種類、デスクトップのアドレス、トンネルの秘密。" loading="lazy">
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">アドレスとトークンを受け取る</h3>
+            
+            <p>Web desktop メニュー、Connection、Connection Info と選びます。パネルがトンネルのアドレスと、デスクトップを開くトークンを表示します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              二つが表示されます：トンネルの公開アドレスとアクセストークンで、それぞれにコピーのボタンがあります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              クイックトンネルのアドレスはデスクトップを公開するたびに変わります：新しいトンネルは新しいアドレスです。公開のたびにアドレスを取り直してください。
+            </p>
+            
+          </article>
           
-          <figcaption>「Tunnel Settings」ダイアログ：トンネルの種類、デスクトップのアドレス、トンネルの秘密。</figcaption>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">公開したアドレスをブラウザで開く</h3>
+            
+            <p>アドレスをブラウザーのバーに貼り付けて開きます。ページがトークンを尋ねます：接続情報のトークンを貼り付けると、デスクトップが開きます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              エージェントのページが開きます：左がチャット、右がパネル、上がメニューです。エージェントのウィンドウをブラウザに描いたものです。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              ページが何度もトークンを尋ねます：貼り付けたのは別のインスタンスのトークンです。このインスタンスの接続情報のトークンを取ってください。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-named-tunnel" class="blog-section">
-        <h2>名前の付いたトンネル</h2>
-        
-        <p>名前の付いたトンネルはあなたの Cloudflare アカウントに属します。秘密 - トークンか、トンネルの認証情報のファイル - とともに実行され、自分用のドメインを運べます。</p>
-        
-        <p>自分用のドメインに名前の付いたトンネルをセットアップするのは独立したガイドで、Cloudflare のダッシュボードの手順とコマンドラインの手順が載っています。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">アドレスを必要な人たちに渡す</h3>
+            
+            <p>デスクトップはもうインターネット上です。アドレスとトークンを必要な人に送るか、自分用に持っておいてください：アドレスがデスクトップを開き、トークンがドアの鍵です。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              相手は自分のブラウザー、同じページを開き、自分だけのチャット欄で、自分だけの会話として働きます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              アドレスだけでは何も開けません：来た人はトークンも要ります。ページはそれを出するまで尋ね続けます。
+            </p>
+            
+          </article>
           
-          <li>クイックトンネル：Cloudflare のアドレス（無料）で、毎回新しいアドレス。</li>
           
-          <li>名前の付いたトンネル：自分用のアドレスで、いつも同じもの、自分のドメインも運べます。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-port" class="blog-section">
-        <h2>サービスのポート</h2>
-        
-        <p>トンネルが公開するアプリケーションは、デスクトップのローカルアドレスを指す必要があります。そのアドレスはポートを含みます。ポートは Live Mode のパネルが表示するもので、通常は 8765 です。</p>
-        
-        <p>ポートの誤りは、サービスのエラーで応答するページのいちばん多い原因です。トンネルは立ち、道は開いているのに、その先にあるドアがデスクトップのものではないのです。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>うまく動かないとき</h2>
-        
-        
-        <ul role="list">
+          <p>Live Mode のデスクトップは公開され、Cloudflare のアドレスで応答します。次に価値があるのは自分のドメインで、マシンを再起動しても同じアドレスを保ちます。</p>
           
-          <li>アドレスがまったく応答しません。トンネルが動いていないか、Cloudflare のダッシュボードにドメインのルートがありません。</li>
           
-          <li>トンネルが起動しません。トークンが違うか期限切れです。もう一度コピーするか、認証情報のファイルを選んでください。</li>
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/custom-domain-cloudflare-tunnel/">自分のドメインで Live Mode のデスクトップを公開する</a>
+              <span class="guide-related-summary">Live Mode のデスクトップを自分のアドレスで公開します：ドメインを Cloudflare に向けて、名前付きトンネルを作り、アドレスをトンネルに渡し、ブラウザで自分のドメインを開きます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/web-mode/">ブラウザーの中でエージェントを動かし、どこからでも接続する</a>
+              <span class="guide-related-summary">エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。</span>
+            </li>
+            
+          </ul>
           
-          <li>アドレスがサービスのエラーで応答します。公開アプリケーションのポートがデスクトップのポートと違います。</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
           
-          <li>デスクトップは開きますがトークンを求めます。開いたときのトークンが、このインスタンスのものではありません。</li>
+          <section id="the-chain" class="blog-section">
+            <h3>部品の連鎖</h3>
+            
+
+
+<p>4 つの部品で Live Mode のデスクトップはどこからでも到達できます。ページと会話を提供するサーバー、それを公開するトンネル、トンネルが応答するアドレス、そしてデスクトップを開くトークン。</p>
+
+<p>サーバーはあなたのマシンにあり、1 つのポートで待ち受けます。トンネルはあなたのマシンとインターネットの間の道です。Cloudflare のアドレスでトンネルから出て、サービスのポートであなたのマシンに入ります。トークンはドアの鍵です。なければアドレスは何も見せません。</p>
+
+
+<ul role="list">
+  
+  <li>サーバー：マシンが待ち受けるポート。</li>
+  
+  <li>トンネル：インターネットからそのポートへ続く道。</li>
+  
+  <li>アドレス：トンネルが応答する名前。</li>
+  
+  <li>トークン：デスクトップを開く鍵。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="the-quick-tunnel" class="blog-section">
+            <h3>クイックトンネル</h3>
+            
+
+
+<p>クイックトンネルはデスクトップを公開する一番の近道です。何も求めません：アカウントもドメインも秘密も要りません。弱点は一つだけで、毎回新しいトンネルになるため、デスクトップを公開するたびにアドレスが変わります。</p>
+
+<p>トンネルマネージャはアプリケーションの一部です。Cloudflare のツールを同梱するので、インストールするものはありません。サービスのポートを環境変数から読むので、トンネルは常にデスクトップが実際に待ち受けているポートを指します。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-named-tunnel" class="blog-section">
+            <h3>名前の付いたトンネル</h3>
+            
+
+
+<p>名前の付いたトンネルはあなたの Cloudflare アカウントに属します。秘密 - トークンか、トンネルの認証情報のファイル - とともに実行され、自分用のドメインを運べます。</p>
+
+<p>自分用のドメインに名前の付いたトンネルをセットアップするのは独立したガイドで、Cloudflare のダッシュボードの手順とコマンドラインの手順が載っています。</p>
+
+
+<ul role="list">
+  
+  <li>クイックトンネル：Cloudflare のアドレス（無料）で、毎回新しいアドレス。</li>
+  
+  <li>名前の付いたトンネル：自分用のアドレスで、いつも同じもの、自分のドメインも運べます。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-port" class="blog-section">
+            <h3>サービスのポート</h3>
+            
+
+
+<p>トンネルが公開するアプリケーションは、デスクトップのローカルアドレスを指す必要があります。そのアドレスはポートを含みます。ポートは Live Mode のパネルが表示するもので、通常は 8765 です。</p>
+
+<p>ポートの誤りは、サービスのエラーで応答するページのいちばん多い原因です。トンネルは立ち、道は開いているのに、その先にあるドアがデスクトップのものではないのです。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>うまく動かないとき</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>アドレスがまったく応答しません。トンネルが動いていないか、Cloudflare のダッシュボードにドメインのルートがありません。</li>
+  
+  <li>トンネルが起動しません。トークンが違うか期限切れです。もう一度コピーするか、認証情報のファイルを選んでください。</li>
+  
+  <li>アドレスがサービスのエラーで応答します。公開アプリケーションのポートがデスクトップのポートと違います。</li>
+  
+  <li>デスクトップは開きますがトークンを求めます。開いたときのトークンが、このインスタンスのものではありません。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/custom-domain-cloudflare-tunnel/">自分のドメインで Live Mode のデスクトップを公開する</a>
-          <span class="guide-related-summary">Live Mode のデスクトップは Cloudflare のトンネルでインターネットに公開されます。クイックトンネルはランダムなアドレスを与え、そのアドレスはトンネルと一緒に死にます。このガイドは、デスクトップに自分のアドレスを与える方法です。マシンを再起動しても生き残るアドレスです。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/web-mode/">ブラウザの中のエージェント：Web モード</a>
-          <span class="guide-related-summary">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

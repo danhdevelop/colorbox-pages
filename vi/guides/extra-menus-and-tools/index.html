@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Hai thư mục của dự án thay đổi ứng dụng: các menu của nhóm bên phải trên thanh menu được khai báo trong một tệp JSON, còn những công cụ mà không công cụ sẵn có nào cung cấp thì được viết bằng python. Cả hai thuộc về dự án, không thuộc về agent.">
+  <meta name="description" content="Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Hai thư mục của dự án thay đổi ứng dụng: các menu của nhóm bên phải trên thanh menu được khai báo trong một tệp JSON, còn những công cụ mà không công cụ sẵn có nào cung cấp thì được viết bằng python. Cả hai thuộc về dự án, không thuộc về agent.">
+  <meta property="og:description" content="Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/extra-menus-and-tools/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Hai thư mục của dự án thay đổi ứng dụng: các menu của nhóm bên phải trên thanh menu được khai báo trong một tệp JSON, còn những công cụ mà không công cụ sẵn có nào cung cấp thì được viết bằng python. Cả hai thuộc về dự án, không thuộc về agent.">
+  <meta name="twitter:description" content="Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/vi/guides/extra-menus-and-tools/", "name": "Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox", "description": "Hai thư mục của dự án thay đổi ứng dụng: các menu của nhóm bên phải trên thanh menu được khai báo trong một tệp JSON, còn những công cụ mà không công cụ sẵn có nào cung cấp thì được viết bằng python. Cả hai thuộc về dự án, không thuộc về agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/vi/guides/extra-menus-and-tools/", "name": "Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox", "description": "Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,83 +177,86 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Thêm menu riêng và công cụ riêng của bạn</h1>
-      <p class="blog-intro">Hai thư mục của dự án thay đổi ứng dụng: các menu của nhóm bên phải trên thanh menu được khai báo trong một tệp JSON, còn những công cụ mà không công cụ sẵn có nào cung cấp thì được viết bằng python. Cả hai thuộc về dự án, không thuộc về agent.</p>
+      <p class="blog-intro">Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Mở rộng</span>
         <span class="blog-reading">
-          Đọc 8 phút
+          
+            khoảng 30 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#the-two-places">Hai nơi</a></li>
-          
-            <li><a href="#a-menu">Viết một menu</a></li>
-          
-            <li><a href="#a-tool">Viết một công cụ</a></li>
-          
-            <li><a href="#the-order-of-the-work">Thứ tự công việc</a></li>
-          
-            <li><a href="#a-menu-is-never-half-done">Một menu không bao giờ làm được một nửa</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Viết tệp JSON của menu</a></li>
+            
+              <li><a href="#guide-step-2">Viết phần python của các mục</a></li>
+            
+              <li><a href="#guide-step-3">Nhìn menu trong cửa sổ</a></li>
+            
+              <li><a href="#guide-step-4">Viết công cụ của dự án</a></li>
+            
+              <li><a href="#guide-step-5">Lập chỉ mục công cụ và tìm lại nó</a></li>
+            
+              <li><a href="#guide-step-6">Chạy công cụ</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-two-places" class="blog-section">
-        <h2>Hai nơi</h2>
+
         
-        <p>Một menu ở bên phải của vạch chia trên thanh menu là dữ liệu, không phải mã: một tệp JSON khai báo nó, và mã của các mục của nó nằm ngay cạnh. Một công cụ mà không công cụ sẵn có nào của agent cung cấp là một tệp python của dự án, và agent tìm lại nó bằng công cụ của các công cụ bổ sung.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Cửa sổ của agent mang một menu của dự án bạn, và agent tìm thấy một công cụ của dự án bạn khi cần đến nó.</p>
+        </section>
         
-        <p>Cả hai nơi thuộc về dự án chạy agent. Gói cài của agent không mang theo thứ nào trong hai nơi đó: không có gì được sao chép khi agent được cài ở nơi khác, và một bản phát hành của ứng dụng không mang menu riêng của bạn.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Một dự án của riêng bạn</strong>
+              <span>Hai thư mục extra_menus/ và extra_tools/ nằm ở gốc dự án. Chúng thuộc về dự án: bánh xe của agent không mang chúng, và một bản phát hành của ứng dụng cũng không mang menu nào của bạn.</span>
+            </li>
+            
+            <li>
+              <strong>Python chạy dự án</strong>
+              <span>Mã bạn viết là python, và agent được khởi động bằng đúng python đó. Phiên bản quan trọng khi một thư viện của dự án đòi hỏi phiên bản riêng.</span>
+            </li>
+            
+            <li>
+              <strong>Cửa sổ của agent, đang chạy</strong>
+              <span>Cửa sổ đọc lại các tệp của những thư mục ấy, nên một menu xuất hiện mà không cần khởi động lại. Một công cụ xuất hiện khi chỉ mục được viết.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>extra_menus/*.json: phần khai báo của một menu, mỗi menu một tệp.</li>
           
-          <li>extra_menus/*_handlers.py: mã của các mục của menu, nằm cạnh tệp của menu.</li>
-          
-          <li>extra_tools/*.py: mã của các công cụ bổ sung, mỗi công cụ một tệp.</li>
-          
-          <li>extra_tools/.extra_tools.db: chỉ mục tìm kiếm các công cụ.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="a-menu" class="blog-section">
-        <h2>Viết một menu</h2>
-        
-        <p>Tệp JSON giữ tên của menu, vị trí nó đứng trong nhóm và các mục nó chứa. Một mục có tiêu đề và hoặc một trình xử lý hoặc một kịch bản, không bao giờ cả hai: tệp nào nói cả hai sẽ bị từ chối.</p>
-        
-        <p>Mã của các mục nằm trong mô đun cạnh tệp của menu. Mô đun chứa một lớp nhận cửa sổ, và mỗi mục một phương thức. Lớp đó không được trộn vào cửa sổ: trình dựng menu tạo nó với cửa sổ rồi gọi nó.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Cửa sổ đọc lại các tệc mỗi khi chúng thay đổi: một menu hiện ra mà không cần khởi động lại.</li>
-          
-          <li>Một tệp mang id của menu đã có sẽ thay thế menu đó, và giữ nguyên vị trí trừ khi nó xin một vị trí riêng.</li>
-          
-          <li>Kịch bản mà JSON trỏ tới phải tồn tại. Một mục gọi tên một kịch bản không có ở đó sẽ bị từ chối.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>{
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 6
+            </p>
+            <h3 class="guide-step-title">Viết tệp JSON của menu</h3>
+            
+            <p>Mọi menu thuộc nhóm bên phải của thanh menu đều là một tệp của dự án: extra_menus/my_tools.json. Tệp ấy mang tên của menu, vị trí của nó trong nhóm, và các mục mà nó chứa. Một mục có tiêu đề, và có hoặc một handler hoặc một script - không bao giờ cả hai cùng lúc. Một đường phân cách được viết {&quot;separator&quot;: true}. Tiêu đề của menu có thể mang một khóa của danh mục ngôn ngữ, và khi đó menu nói theo ngôn ngữ của người đọc.</p>
+            
+            
+            <pre class="guide-commands"><code>{
   &quot;id&quot;: &quot;my_tools&quot;,
   &quot;title&quot;: &quot;My Tools&quot;,
   &quot;position&quot;: 3,
@@ -264,100 +267,316 @@
   ]
 }
 </code></pre>
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/menu-bar.png" alt="Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo." loading="lazy">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Tệp là JSON hợp lệ, và cửa sổ không viết lời phàn nàn nào về nó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Một mục vừa nói handler vừa nói script sẽ bị từ chối, và một mục nói tới một script không có ở đó cũng bị từ chối.
+            </p>
+            
+          </article>
           
-          <figcaption>Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo.</figcaption>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 6
+            </p>
+            <h3 class="guide-step-title">Viết phần python của các mục</h3>
+            
+            <p>Mã của các mục nằm trong module đứng cạnh tệp của menu: extra_menus/my_tools_handlers.py. Module ấy chứa một lớp nhận cửa sổ, và mỗi mục một phương thức gọi một handler. Lớp đó không được trộn vào cửa sổ: bộ dựng menu tạo nó cùng cửa sổ rồi gọi nó.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Module được nhập mà không lỗi, và cửa sổ không viết lời phàn nàn nào về nó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Module chính là tệp của menu với _handlers nối vào cuối, trừ khi tệp JSON chỉ định module khác bằng khóa handlers.
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="a-tool" class="blog-section">
-        <h2>Viết một công cụ</h2>
-        
-        <p>Một công cụ là một tệp: nó tự đặt tên, nói trong một câu nó làm gì, và khai báo các thao tác của nó. Mỗi thao tác có mô tả, các tham số nó cần và những thuộc tính mà các tham số đó nhận.</p>
-        
-        <p>Lớp nền của các công cụ bổ sung biến các thao tác thành hình dạng mà agent đọc được, kiểm tra các tham số đến nơi, và bắt lỗi của phần thân thay vì để cả lượt làm việc sập.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 6
+            </p>
+            <h3 class="guide-step-title">Nhìn menu trong cửa sổ</h3>
+            
+            <p>Cửa sổ đọc lại các tệp của thư mục mỗi khi chúng thay đổi, nên menu xuất hiện mà không cần khởi động lại. Nó đứng bên phải đường phân cách của thanh menu, cạnh những menu khác của dự án.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/menu-bar.png" alt="Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo." loading="lazy">
+              
+              <figcaption>Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Tên menu của bạn nằm trong thanh menu, và các mục của nó cũng nằm trong đó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Một menu không xuất hiện nghĩa là tệp hỏng: cửa sổ ghi lý do vào nhật ký. Một tệp mang id của một menu đã có sẽ thay thế menu đó.
+            </p>
+            
+          </article>
           
-          <li>Tên của công cụ, và câu nói nó làm gì.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 6
+            </p>
+            <h3 class="guide-step-title">Viết công cụ của dự án</h3>
+            
+            <p>Một khả năng mà không công cụ tích hợp nào của agent cung cấp là một tệp của dự án: extra_tools/my_tool.py. Tệp ấy mở rộng ExtraTool, đặt tên cho công cụ, nói trong một câu nó làm gì, và khai báo các thao tác của nó. Mỗi thao tác có một phần mô tả, các tham số nó cần, và những thuộc tính mà các tham số ấy nhận. Lớp gốc biến các thao tác thành hình dạng agent đọc, kiểm tra các tham số đến nơi, và bắt lỗi của phần thân thay vì làm hỏng cả lượt.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Tệp là một module python hợp lệ, và lớp của công cụ kế thừa từ ExtraTool.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Các công cụ tích hợp của agent không được viết theo cách này: chỉ dẫn của chúng đã nằm sẵn trong system prompt của agent.
+            </p>
+            
+          </article>
           
-          <li>Các thao tác, kèm những tham số chúng cần.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 6
+            </p>
+            <h3 class="guide-step-title">Lập chỉ mục công cụ và tìm lại nó</h3>
+            
+            <p>Công cụ tìm kiếm các công cụ bổ sung đọc thư mục của dự án và viết một chỉ mục cho nó: tên, phần mô tả và vector của từng công cụ. Hãy gọi thao tác index ngay sau khi viết xong mã của công cụ, rồi tìm nó, rồi hỏi phần mô tả của nó.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Công cụ quay lại từ cuộc tìm kiếm, cái khớp nhất đứng đầu, và describe cho bạn biết các thao tác cùng tham số của chúng.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Công cụ không có trong chỉ mục thì không được tìm thấy: chỉ mục do thao tác index viết ra, không phải do việc viết tệp.
+            </p>
+            
+          </article>
           
-          <li>Phần thân của từng thao tác: công việc thật.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 6
+            </p>
+            <h3 class="guide-step-title">Chạy công cụ</h3>
+            
+            <p>Thao tác execute chạy một thao tác của công cụ với các tham số agent đưa cho nó. Phần thân của công cụ làm việc, và câu trả lời quay lại cho agent, vốn dùng nó ngay trong lượt đang diễn ra.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Câu trả lời của công cụ quay lại, và agent dùng nó.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Phần thân thất bại không làm hỏng cả lượt: lỗi được bắt lại và quay về như câu trả lời của lời gọi.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-order-of-the-work" class="blog-section">
-        <h2>Thứ tự công việc</h2>
-        
-        <p>Công cụ không có trong chỉ mục thì không tìm thấy. Chỉ mục do thao tác index viết ra, nên nó được gọi ngay sau khi mã của công cụ được viết xong.</p>
-        
-        <p>Các công cụ sẵn có của agent không nằm trong chỉ mục đó: hướng dẫn của chúng đã nằm trong lệnh hệ thống của agent, và tìm kiếm chỉ nhìn trong thư mục của dự án.</p>
-        
-        
-        <ul role="list">
           
-          <li>Viết công cụ vào extra_tools/, rồi gọi index(): công cụ được đưa vào chỉ mục tìm kiếm.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
           
-          <li>Tìm nó: công cụ quay lại, cái tốt nhất đứng đầu.</li>
+          <p>Dự án của bạn giờ đã mang một menu và một công cụ của riêng mình. Việc đáng làm tiếp theo là trao cho công cụ khóa của nó: khóa của người dùng nằm trong kho, không bao giờ nằm trong mã.</p>
           
-          <li>Xin mô tả của nó: các thao tác và tham số của chúng đã rõ.</li>
           
-          <li>Chạy nó: công cụ làm công việc.</li>
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+              <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
+              <span class="guide-related-summary">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
+          
+          <section id="the-two-places" class="blog-section">
+            <h3>Hai nơi</h3>
+            
+
+
+<p>Một menu ở bên phải của vạch chia trên thanh menu là dữ liệu, không phải mã: một tệp JSON khai báo nó, và mã của các mục của nó nằm ngay cạnh. Một công cụ mà không công cụ sẵn có nào của agent cung cấp là một tệp python của dự án, và agent tìm lại nó bằng công cụ của các công cụ bổ sung.</p>
+
+<p>Cả hai nơi thuộc về dự án chạy agent. Gói cài của agent không mang theo thứ nào trong hai nơi đó: không có gì được sao chép khi agent được cài ở nơi khác, và một bản phát hành của ứng dụng không mang menu riêng của bạn.</p>
+
+
+<ul role="list">
+  
+  <li>extra_menus/*.json: phần khai báo của một menu, mỗi menu một tệp.</li>
+  
+  <li>extra_menus/*_handlers.py: mã của các mục của menu, nằm cạnh tệp của menu.</li>
+  
+  <li>extra_tools/*.py: mã của các công cụ bổ sung, mỗi công cụ một tệp.</li>
+  
+  <li>extra_tools/.extra_tools.db: chỉ mục tìm kiếm các công cụ.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu" class="blog-section">
+            <h3>Viết một menu</h3>
+            
+
+
+<p>Tệp JSON giữ tên của menu, vị trí nó đứng trong nhóm và các mục nó chứa. Một mục có tiêu đề và hoặc một trình xử lý hoặc một kịch bản, không bao giờ cả hai: tệp nào nói cả hai sẽ bị từ chối.</p>
+
+<p>Mã của các mục nằm trong mô đun cạnh tệp của menu. Mô đun chứa một lớp nhận cửa sổ, và mỗi mục một phương thức. Lớp đó không được trộn vào cửa sổ: trình dựng menu tạo nó với cửa sổ rồi gọi nó.</p>
+
+
+<ul role="list">
+  
+  <li>Cửa sổ đọc lại các tệc mỗi khi chúng thay đổi: một menu hiện ra mà không cần khởi động lại.</li>
+  
+  <li>Một tệp mang id của menu đã có sẽ thay thế menu đó, và giữ nguyên vị trí trừ khi nó xin một vị trí riêng.</li>
+  
+  <li>Kịch bản mà JSON trỏ tới phải tồn tại. Một mục gọi tên một kịch bản không có ở đó sẽ bị từ chối.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-tool" class="blog-section">
+            <h3>Viết một công cụ</h3>
+            
+
+
+<p>Một công cụ là một tệp: nó tự đặt tên, nói trong một câu nó làm gì, và khai báo các thao tác của nó. Mỗi thao tác có mô tả, các tham số nó cần và những thuộc tính mà các tham số đó nhận.</p>
+
+<p>Lớp nền của các công cụ bổ sung biến các thao tác thành hình dạng mà agent đọc được, kiểm tra các tham số đến nơi, và bắt lỗi của phần thân thay vì để cả lượt làm việc sập.</p>
+
+
+<ul role="list">
+  
+  <li>Tên của công cụ, và câu nói nó làm gì.</li>
+  
+  <li>Các thao tác, kèm những tham số chúng cần.</li>
+  
+  <li>Phần thân của từng thao tác: công việc thật.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-order-of-the-work" class="blog-section">
+            <h3>Thứ tự công việc</h3>
+            
+
+
+<p>Công cụ không có trong chỉ mục thì không tìm thấy. Chỉ mục do thao tác index viết ra, nên nó được gọi ngay sau khi mã của công cụ được viết xong.</p>
+
+<p>Các công cụ sẵn có của agent không nằm trong chỉ mục đó: hướng dẫn của chúng đã nằm trong lệnh hệ thống của agent, và tìm kiếm chỉ nhìn trong thư mục của dự án.</p>
+
+
+<ul role="list">
+  
+  <li>Viết công cụ vào extra_tools/, rồi gọi index(): công cụ được đưa vào chỉ mục tìm kiếm.</li>
+  
+  <li>Tìm nó: công cụ quay lại, cái tốt nhất đứng đầu.</li>
+  
+  <li>Xin mô tả của nó: các thao tác và tham số của chúng đã rõ.</li>
+  
+  <li>Chạy nó: công cụ làm công việc.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu-is-never-half-done" class="blog-section">
+            <h3>Một menu không bao giờ làm được một nửa</h3>
+            
+
+
+<p>Tệp JSON là phần khai báo: không có nó thì mục đó không tồn tại, và người dùng không thấy menu cũng không thấy mục nào. Tệp python chỉ là phần thân của một mục mà JSON khai báo.</p>
+
+<p>Viết tệp rồi quên phần khai báo thì người dùng chẳng có gì cả. Hai tệp được viết cùng nhau, trong cùng một thay đổi.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-      </section>
-      
-      <section id="a-menu-is-never-half-done" class="blog-section">
-        <h2>Một menu không bao giờ làm được một nửa</h2>
-        
-        <p>Tệp JSON là phần khai báo: không có nó thì mục đó không tồn tại, và người dùng không thấy menu cũng không thấy mục nào. Tệp python chỉ là phần thân của một mục mà JSON khai báo.</p>
-        
-        <p>Viết tệp rồi quên phần khai báo thì người dùng chẳng có gì cả. Hai tệp được viết cùng nhau, trong cùng một thay đổi.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/gui-mode/">Cửa sổ của agent: chế độ bàn làm việc</a>
-          <span class="guide-related-summary">Cửa sổ chính là agent: hộp thoại ở bên trái, các khung ở bên phải, menu ở trên. Nó chạy trên máy bạn, làm việc trên tệp của bạn, và mọi công cụ nó gọi đều hiện ra trước mắt bạn ngay lúc chạy.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/web-mode/">Agent trong trình duyệt: chế độ web</a>
-          <span class="guide-related-summary">Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

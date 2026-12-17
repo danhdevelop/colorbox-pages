@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>一步步获取你所用服务的密钥 - Colorbox 指南</title>
-  <meta name="description" content="每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="description" content="每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="一步步获取你所用服务的密钥 - Colorbox 指南">
-  <meta property="og:description" content="每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta property="og:description" content="每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/provider-key/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="一步步获取你所用服务的密钥 - Colorbox 指南">
-  <meta name="twitter:description" content="每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。">
+  <meta name="twitter:description" content="每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key/", "name": "一步步获取你所用服务的密钥 - Colorbox 指南", "description": "每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key/", "name": "一步步获取你所用服务的密钥 - Colorbox 指南", "description": "每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,117 +177,356 @@
         <a href="/zh-hans/guides/">指南</a>
       </p>
       <h1>一步步获取你所用服务的密钥</h1>
-      <p class="blog-intro">每个服务都把密钥藏在它自己的控制台里，藏在它自己的菜单后面，还要遵守它自己的规则。这里每个服务都有自己的页面：要点哪个按钮、账户会要求什么，以及密钥要粘贴到 agent 窗口的哪里。</p>
+      <p class="blog-intro">每个服务都把密钥藏在自己的控制台里：打开你所用服务的页面，在那里生成密钥，再把它粘贴进智能体窗口。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">设置</span>
         <span class="blog-reading">
-          阅读需 4 分钟
+          
+            大约 15 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#before-you-start">开始之前</a></li>
-          
-            <li><a href="#the-page-of-every-service">每个服务的页面</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">打开你所用服务的页面</a></li>
+            
+              <li><a href="#guide-step-2">创建账号并登录</a></li>
+            
+              <li><a href="#guide-step-3">跟着服务的步骤走</a></li>
+            
+              <li><a href="#guide-step-4">复制密钥</a></li>
+            
+              <li><a href="#guide-step-5">把密钥粘贴进窗口</a></li>
+            
+              <li><a href="#guide-step-6">写上模型并保存</a></li>
+            
+              <li><a href="#guide-step-7">发出你的第一个请求</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="before-you-start" class="blog-section">
-        <h2>开始之前</h2>
+
         
-        <p>密钥就是你在这个服务上的账户密码。agent 每次调用都会带上它，只有密钥正确时服务才会回答。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>你手里有了服务的密钥，已经粘贴在智能体窗口里，智能体从现在起就调用那个服务。</p>
+        </section>
         
-        <p>你需要三样东西：服务上的账户、在该账户里生成的密钥，以及粘贴到 agent 窗口里的密钥。这里每个服务都有自己的页面，每个页面都把这三步走一遍。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>该服务上的账号</strong>
+              <span>服务上的账户。多数可以免费注册，但会要你的邮箱地址，有些还要手机号码。</span>
+            </li>
+            
+            <li>
+              <strong>智能体的窗口</strong>
+              <span>agent 的窗口。密钥粘贴在那里，保存在你自己的机器上，永远不会传到我们这里。</span>
+            </li>
+            
+            <li>
+              <strong>要调用的模型</strong>
+              <span>服务提供的某个模型的名字。接入地址的模型列在服务提供者的面板里。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>服务上的账户。多数可以免费注册，但会要你的邮箱地址，有些还要手机号码。</li>
           
-          <li>一个密钥。它在服务的控制台里生成，而且只显示一次：立刻复制，否则要重新生成。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">打开你所用服务的页面</h3>
+            
+            <p>每个服务的页面都列在这页的末尾。打开你所用服务的那一个：它写着那个服务的步骤、账号的规矩，以及密钥在哪里生成的页面。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-guide.png" alt="服务商面板里的密钥指南链接：它在你的浏览器里打开这个服务的页面。" loading="lazy">
+              
+              <figcaption>服务商面板里的密钥指南链接：它在你的浏览器里打开这个服务的页面。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              你所用服务的页面打开了，带着它自己的步骤和密钥生成页面的链接。
+            </p>
+            
+            
+          </article>
           
-          <li>agent 的窗口。密钥粘贴在那里，保存在你自己的机器上，永远不会传到我们这里。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">创建账号并登录</h3>
+            
+            <p>打开服务的页面，用你的邮箱地址创建账号。有些服务在你进去之前会要一个电话号码，或一封邮件发来的验证码。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              你登录了服务的控制台。密钥就是在控制台里生成的。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              服务在给出密钥之前会要一种付款方式：现在就把它加到账号上，否则密钥不会起作用。
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">跟着服务的步骤走</h3>
+            
+            <p>照着服务页面上的步骤走：它们写着那个服务控制台里的菜单，按点击的顺序排。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              服务的控制台打开了密钥页面，生成新密钥的按钮就在那里。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              密钥只显示一次：立刻复制，否则要重新创建一个。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">复制密钥</h3>
+            
+            <p>复制控制台给你的密钥。密钥是你账号的密码：它留在你的机器上，永远不会跟着智能体的代码走。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              密钥已经在你的剪贴板里：一长串字符，开头是服务的字母。
+            </p>
+            
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">把密钥粘贴进窗口</h3>
+            
+            <p>在智能体窗口里，选择 File 菜单，然后 Settings，打开 Agents &amp; AI Provider 标签页。智能体缺东西时，窗口会自己打开这个表单。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
+              
+              <figcaption>AI 服务商设置简表：服务、地址、密钥和模型。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              简短的设置表单就在你面前：服务、地址、密钥和模型。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              表单要四样东西：服务、地址、密钥和模型。在第一行选服务——地址会跟着来——然后粘贴密钥。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">写上模型并保存</h3>
+            
+            <p>在模型字段里写下模型的名字，然后按 Save。面板顶部的方框说明这份设置给谁用：勾上 Apply this setup to every agent，就一次写给所有人。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口里的智能体从现在起调用那个服务，智能体的浏览器显示的是同一个服务。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              第 7 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">发出你的第一个请求</h3>
+            
+            <p>在窗口的聊天里写一件小事。回来的回答就是密钥正确的证明。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              回答回来了，没有服务的错误，智能体调用过的工具写在它上面。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              服务返回关于账户的错误：密钥需要付款方式、需要充值，或有一项验证你没通过。
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>完成了</h2>
+          
+          <p>你服务的密钥就在智能体窗口里，智能体从现在起调用它。接下来值得做的事是另一个服务的密钥和你选择的模型。</p>
+          
+          
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/ai-provider/">给智能体换上你选择的模型</a>
+              <span class="guide-related-summary">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/gui-mode/">在自己的电脑上打开智能体，发出第一个请求</a>
+              <span class="guide-related-summary">在你的电脑上打开智能体，问它你要做的第一件事，并熟悉这个窗口：左边是聊天，上面是菜单，右边是面板。</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>想了解更多</h2>
+          
+          <section id="what-a-key-is" class="blog-section">
+            <h3>密钥是什么</h3>
+            
+
+
+<p>密钥就是你在这个服务上的账户密码。agent 每次调用都会带上它，只有密钥正确时服务才会回答。</p>
+
+<p>你需要三样东西：服务上的账户、在该账户里生成的密钥，以及粘贴到 agent 窗口里的密钥。这里每个服务都有自己的页面，每个页面都把这三步走一遍。</p>
+
+
+<ul role="list">
+  
+  <li>服务上的账户。多数可以免费注册，但会要你的邮箱地址，有些还要手机号码。</li>
+  
+  <li>一个密钥。它在服务的控制台里生成，而且只显示一次：立刻复制，否则要重新生成。</li>
+  
+  <li>agent 的窗口。密钥粘贴在那里，保存在你自己的机器上，永远不会传到我们这里。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-page-of-every-service" class="blog-section">
+            <h3>每个服务的页面</h3>
+            
+
+
+<p>打开你所用服务的页面：那里有该服务的步骤、该账户的规则，以及密钥创建所在的页面。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 没有免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 赠送额度</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
+  
+  <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 运行在你自己的机器上</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-guide.png" alt="服务商面板里的密钥指南链接：它在你的浏览器里打开这个服务的页面。" loading="lazy">
-          
-          <figcaption>服务商面板里的密钥指南链接：它在你的浏览器里打开这个服务的页面。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="the-page-of-every-service" class="blog-section">
-        <h2>每个服务的页面</h2>
-        
-        <p>打开你所用服务的页面：那里有该服务的步骤、该账户的规则，以及密钥创建所在的页面。</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/zh-hans/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 没有免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 没有免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 赠送额度</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 免费套餐</a></li>
-          
-          <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - 运行在你自己的机器上</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/ai-provider/">选择模型：智能体的设置</a>
-          <span class="guide-related-summary">智能体的每个角色——开发者、测试者、规划者——都可以指向您选择的服务。窗口的设置和浏览器的面板写的是同一个地方，所以无论您从哪个门进来，一个角色最终都落在同一个 endpoint 上。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
-          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

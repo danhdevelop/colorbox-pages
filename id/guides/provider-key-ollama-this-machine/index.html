@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Ambil kunci Ollama (this machine), langkah demi langkah - Panduan Colorbox</title>
-  <meta name="description" content="Langkah-langkah untuk membuat kunci Ollama (this machine), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <title>Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox</title>
+  <meta name="description" content="Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Ambil kunci Ollama (this machine), langkah demi langkah - Panduan Colorbox">
-  <meta property="og:description" content="Langkah-langkah untuk membuat kunci Ollama (this machine), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta property="og:title" content="Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox">
+  <meta property="og:description" content="Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
   <meta property="og:url" content="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ambil kunci Ollama (this machine), langkah demi langkah - Panduan Colorbox">
-  <meta name="twitter:description" content="Langkah-langkah untuk membuat kunci Ollama (this machine), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta name="twitter:title" content="Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox">
+  <meta name="twitter:description" content="Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-ollama-this-machine/", "name": "Ambil kunci Ollama (this machine), langkah demi langkah - Panduan Colorbox", "description": "Langkah-langkah untuk membuat kunci Ollama (this machine), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-ollama-this-machine/", "name": "Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox", "description": "Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,207 +176,381 @@
       <p class="blog-kicker">
         <a href="/id/guides/">Panduan</a>
       </p>
-      <h1>Ambil kunci Ollama (this machine), langkah demi langkah</h1>
-      <p class="blog-intro">Langkah-langkah untuk membuat kunci Ollama (this machine), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.</p>
+      <h1>Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah</h1>
+      <p class="blog-intro">Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Penyedia</span>
         <span class="blog-reading">
-          Baca 5 menit
+          
+            sekitar 15 menit untuk selesai
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Di halaman ini">
-        <h2>Di halaman ini</h2>
-        <ol role="list">
-          
-            <li><a href="#ollama-this-machine">Ollama (this machine)</a></li>
-          
-            <li><a href="#the-key-in-the-window">Ke mana kunci ditempel di jendela</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">Satu pengaturan untuk semua agent, atau satu untuk masing-masing</a></li>
-          
-            <li><a href="#when-it-does-not-work">Ketika tidak berhasil</a></li>
-          
-            <li><a href="#the-other-services">Layanan lainnya</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Pasang Ollama dan jalankan</a></li>
+            
+              <li><a href="#guide-step-2">Unduh sebuah model</a></li>
+            
+              <li><a href="#guide-step-3">Pilih layanannya di jendela</a></li>
+            
+              <li><a href="#guide-step-4">Tulis modelnya dan simpan</a></li>
+            
+              <li><a href="#guide-step-5">Buat permintaan pertama Anda</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="ollama-this-machine" class="blog-section">
-        <h2>Ollama (this machine)</h2>
+
         
-        <p>Layanan ini berjalan di mesin Anda sendiri: gratis, milik Anda, dan tidak butuh kunci sama sekali.</p>
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Ollama berjalan di mesin Anda, agent memanggilnya, dan tidak ada kunci yang dibutuhkan sama sekali.</p>
+        </section>
         
+
         
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Ollama, sudah dipasang</strong>
+              <span>Program yang menyajikan model-model di mesin Anda sendiri. Program ini gratis, tetap milik Anda, dan tidak butuh akun maupun kunci.</span>
+            </li>
+            
+            <li>
+              <strong>Jendela agen</strong>
+              <span>Pengaturan itu ditulis di sana dan tetap berada di mesin Anda sendiri; tidak ada yang sampai ke kami.</span>
+            </li>
+            
+            <li>
+              <strong>Sebuah model di mesin Anda</strong>
+              <span>Model Ollama diunduh satu per satu dan disimpan di disk Anda. Minta pada Ollama model yang ingin Anda pakai.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>Pasang Ollama di mesin Anda dan jalankan.</li>
           
-          <li>Pilih Ollama (this machine) di baris layanan: alamatnya ikut membawa.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 5
+            </p>
+            <h3 class="guide-step-title">Pasang Ollama dan jalankan</h3>
+            
+            <p>Pasang Ollama di mesin Anda dan jalankan. Ollama menyajikan model-model yang berjalan di rumah, di prosesor Anda sendiri.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Ollama menjawab di alamatnya sendiri dan menunggu sebuah model. Tidak ada akun yang perlu dibuat dan tidak ada yang perlu dibayar.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Daftar model tetap kosong: Ollama tidak berjalan. Jalankan dan buka lagi panel penyedianya.
+            </p>
+            
+          </article>
           
-          <li>Tidak ada kunci: server di mesin Anda sendiri tidak menanyakannya. Pilih model lalu tekan Save the provider.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 5
+            </p>
+            <h3 class="guide-step-title">Unduh sebuah model</h3>
+            
+            <p>Minta pada Ollama model yang ingin Anda pakai dan biarkan ia mengunduhnya. Model-model itu tersimpan di disk Anda dan tetap milik Anda.</p>
+            
+            
+            <pre class="guide-commands"><code>ollama pull llama3.2
+</code></pre>
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Modelnya ada di disk Anda, dan daftar model layanan itu menampilkannya.
+            </p>
+            
+            
+          </article>
           
-        </ol>
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>Ke mana kunci ditempel di jendela</h2>
-        
-        <p>Jendela membuka formulir singkat ini sendiri saat agen jendela tidak punya endpoint, kunci, atau modelnya. Anda juga bisa membukanya dari menu File, lalu Settings, di tab Agents &amp; AI Provider.</p>
-        
-        <p>Formulir ini meminta empat hal: layanan, alamat, kunci, dan model. Pilih layanan di baris pertama - alamatnya ikut - lalu tempel kuncinya, tulis nama modelnya, dan tekan Simpan.</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 5
+            </p>
+            <h3 class="guide-step-title">Pilih layanannya di jendela</h3>
+            
+            <p>Di jendela agent, ambil menu File, lalu Settings, dan buka tab Agents &amp; AI Provider. Pilih Ollama (this machine) di baris layanan: alamatnya ikut terbawa.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Formulirnya menampilkan Ollama (this machine), alamatnya, dan kolom kunci yang kosong.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tidak ada kunci: server di mesin Anda sendiri tidak memintanya. Biarkan kolom kunci kosong.
+            </p>
+            
+          </article>
           
-          <li>Buka menu File, lalu Settings, di tab Agents &amp; AI Provider. Jendela membuka formulir ini sendiri saat agen tidak punya yang dibutuhkannya.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 5
+            </p>
+            <h3 class="guide-step-title">Tulis modelnya dan simpan</h3>
+            
+            <p>Tulis nama model yang Anda unduh di kolom model, lalu tekan Save. Centang Apply this setup to every agent untuk menuliskannya sekali untuk semua orang.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Pengaturan jendela tersimpan, dan agent memanggil model Anda mulai sekarang.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.
+            </p>
+            
+          </article>
           
-          <li>Pilih layanan di baris pertama: alamat layanannya ikut.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 5
+            </p>
+            <h3 class="guide-step-title">Buat permintaan pertama Anda</h3>
+            
+            <p>Tulis sesuatu yang singkat di obrolan jendela. Jawaban yang kembali adalah bukti bahwa model itu tersaji.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jawabannya kembali, dan alat yang dipanggil agent tertulis di atasnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Jawaban pertama lambat: modelnya dimuat ke dalam memori mesin. Jawaban setelahnya cepat.
+            </p>
+            
+          </article>
           
-          <li>Tempel kuncinya di kolom kunci.</li>
           
-          <li>Tulis nama modelnya di kolom model.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Selesai</h2>
           
-          <li>Tekan Simpan. Agen jendela memanggil layanan itu mulai sekarang.</li>
+          <p>Model Anda berjalan di mesin Anda sendiri dan agent memanggilnya. Hal berikutnya yang layak dilakukan adalah model di awan dan agent di peramban.</p>
           
-          <li>Tautan di bawah formulir membuka panduan layanannya: panduan itu memberitahu di mana kunci dibuat, langkah demi langkah.</li>
           
-        </ol>
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/id/guides/provider-key/">Ambil kunci layanan Anda, langkah demi langkah</a>
+              <span class="guide-related-summary">Setiap layanan menyembunyikan kuncinya di konsolnya sendiri: buka halaman layanan Anda, buat kunci di sana, dan tempelkan ke jendela agen.</span>
+            </li>
+            
+            <li>
+              <a href="/id/guides/ai-provider/">Beri agen model pilihan Anda</a>
+              <span class="guide-related-summary">Buka pengaturan agen, pilih layanan dan model untuk sebuah peran, tempelkan kunci Anda, dan lihat agen menjawab dengan model itu.</span>
+            </li>
+            
+          </ul>
           
-          <figcaption>Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model.</figcaption>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
           
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>Satu pengaturan untuk semua agent, atau satu untuk masing-masing</h2>
-        
-        <p>Formulir singkat pengaturan dan panel penyedia punya satu kotak: Terapkan pengaturan ini ke semua agen. Kalau dicentang, layanan, model, dan kuncinya ditulis SEKALI, dan semua agen di mesin ini memakainya.</p>
-        
-        <p>Saat tidak dicentang, hanya agent yang Anda pilih di atas tab yang berubah. Agent lain tetap pada miliknya.</p>
-        
-        <p>Kotak ini mati sendiri setelah penyimpanan pertama: perubahan berikutnya milik agent yang sedang dilihat saja. Centang lagi saat Anda ingin perubahannya sampai ke semua orang.</p>
-        
-        
-        <ul role="list">
+          <section id="ollama-this-machine" class="blog-section">
+            <h3>Ollama (this machine)</h3>
+            
+
+
+<p>Layanan ini berjalan di mesin Anda sendiri: gratis, milik Anda, dan tidak butuh kunci sama sekali.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Dicentang: pengembang, penguji, perencana, dan asisten semuanya memanggil layanan, model, dan kunci yang sama.</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>Ke mana kunci ditempel di jendela</h3>
+            
+
+
+<p>Jendela membuka formulir singkat ini sendiri saat agen jendela tidak punya endpoint, kunci, atau modelnya. Anda juga bisa membukanya dari menu File, lalu Settings, di tab Agents &amp; AI Provider.</p>
+
+<p>Formulir ini meminta empat hal: layanan, alamat, kunci, dan model. Pilih layanan di baris pertama - alamatnya ikut - lalu tempel kuncinya, tulis nama modelnya, dan tekan Simpan.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Buka menu File, lalu Settings, di tab Agents &amp; AI Provider. Jendela membuka formulir ini sendiri saat agen tidak punya yang dibutuhkannya.</li>
+  
+  <li>Pilih layanan di baris pertama: alamat layanannya ikut.</li>
+  
+  <li>Tempel kuncinya di kolom kunci.</li>
+  
+  <li>Tulis nama modelnya di kolom model.</li>
+  
+  <li>Tekan Simpan. Agen jendela memanggil layanan itu mulai sekarang.</li>
+  
+  <li>Tautan di bawah formulir membuka panduan layanannya: panduan itu memberitahu di mana kunci dibuat, langkah demi langkah.</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>Tidak dicentang: hanya agent di kiri atas yang berubah; setiap agent lain tetap memakai endpoint-nya sendiri.</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>Satu pengaturan untuk semua agent, atau satu untuk masing-masing</h3>
+            
+
+
+<p>Formulir singkat pengaturan dan panel penyedia punya satu kotak: Terapkan pengaturan ini ke semua agen. Kalau dicentang, layanan, model, dan kuncinya ditulis SEKALI, dan semua agen di mesin ini memakainya.</p>
+
+<p>Saat tidak dicentang, hanya agent yang Anda pilih di atas tab yang berubah. Agent lain tetap pada miliknya.</p>
+
+<p>Kotak ini mati sendiri setelah penyimpanan pertama: perubahan berikutnya milik agent yang sedang dilihat saja. Centang lagi saat Anda ingin perubahannya sampai ke semua orang.</p>
+
+
+<ul role="list">
+  
+  <li>Dicentang: pengembang, penguji, perencana, dan asisten semuanya memanggil layanan, model, dan kunci yang sama.</li>
+  
+  <li>Tidak dicentang: hanya agent di kiri atas yang berubah; setiap agent lain tetap memakai endpoint-nya sendiri.</li>
+  
+  <li>Kotak ini tercentang di mesin yang belum pernah dikonfigurasi: pengaturan pertama ditulis sekali, untuk semua orang.</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
+  
+  <figcaption>Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa.</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>Kotak ini tercentang di mesin yang belum pernah dikonfigurasi: pengaturan pertama ditulis sekali, untuk semua orang.</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Ketika tidak berhasil</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Daftar model tetap kosong: kuncinya salah, atau alamatnya. Periksa layanan di baris pertama dan kuncinya.</li>
+  
+  <li>Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.</li>
+  
+  <li>Kunci ditolak dengan pesan tentang wilayah: akun dan kunci harus dari wilayah yang sama. Buka halaman kunci di wilayah akun Anda.</li>
+  
+  <li>Model itu tidak dilayani: pilih model lain di kartu-kartu kecil.</li>
+  
+  <li>Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="the-other-services" class="blog-section">
+            <h3>Layanan lainnya</h3>
+            
+
+
+<p>Setiap layanan punya halaman sendiri di sini, dengan langkah-langkahnya sendiri dan aturan akunnya sendiri.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/id/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - paket gratis</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
-          
-          <figcaption>Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Ketika tidak berhasil</h2>
-        
-        
-        <ul role="list">
-          
-          <li>Daftar model tetap kosong: kuncinya salah, atau alamatnya. Periksa layanan di baris pertama dan kuncinya.</li>
-          
-          <li>Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.</li>
-          
-          <li>Kunci ditolak dengan pesan tentang wilayah: akun dan kunci harus dari wilayah yang sama. Buka halaman kunci di wilayah akun Anda.</li>
-          
-          <li>Model itu tidak dilayani: pilih model lain di kartu-kartu kecil.</li>
-          
-          <li>Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>Layanan lainnya</h2>
-        
-        <p>Setiap layanan punya halaman sendiri di sini, dengan langkah-langkahnya sendiri dan aturan akunnya sendiri.</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/id/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - paket gratis</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Panduan lain dengan topik yang sama</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/id/guides/provider-key/">Ambil kunci layanan Anda, langkah demi langkah</a>
-          <span class="guide-related-summary">Setiap layanan menyembunyikan kuncinya di konsolnya sendiri, di balik menunya sendiri, di bawah aturannya sendiri. Setiap layanan punya halaman sendiri di sini: apa yang harus diklik, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.</span>
-        </li>
-        
-        <li>
-          <a href="/id/guides/ai-provider/">Memilih model: pengaturan agen</a>
-          <span class="guide-related-summary">Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

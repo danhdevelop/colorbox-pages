@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Schedule the agent: the calendar - Colorbox Guides</title>
-  <meta name="description" content="The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.">
+  <title>Schedule a task and follow it in the calendar - Colorbox Guides</title>
+  <meta name="description" content="Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat.">
   <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Schedule the agent: the calendar - Colorbox Guides">
-  <meta property="og:description" content="The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.">
+  <meta property="og:title" content="Schedule a task and follow it in the calendar - Colorbox Guides">
+  <meta property="og:description" content="Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat.">
   <meta property="og:url" content="https://colorbox.dev/en/guides/calendar/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Schedule the agent: the calendar - Colorbox Guides">
-  <meta name="twitter:description" content="The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.">
+  <meta name="twitter:title" content="Schedule a task and follow it in the calendar - Colorbox Guides">
+  <meta name="twitter:description" content="Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/calendar/#webpage", "url": "https://colorbox.dev/en/guides/calendar/", "name": "Schedule the agent: the calendar - Colorbox Guides", "description": "The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/calendar/#webpage", "url": "https://colorbox.dev/en/guides/calendar/", "name": "Schedule a task and follow it in the calendar - Colorbox Guides", "description": "Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,169 +176,392 @@
       <p class="blog-kicker">
         <a href="/en/guides/">Guides</a>
       </p>
-      <h1>Schedule the agent: the calendar</h1>
-      <p class="blog-intro">The agent schedules work for later and the calendar shows it: a month of the tasks, the tasks of the day that is picked, and every task the agent is waiting for. The rules of the repetition live in one place, so the window and the browser always show the same thing.</p>
+      <h1>Schedule a task and follow it in the calendar</h1>
+      <p class="blog-intro">Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Setup</span>
         <span class="blog-reading">
-          5 min read
+          
+            about 8 min to finish
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="On this page">
-        <h2>On this page</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-calendar-is">What the calendar is</a></li>
-          
-            <li><a href="#how-a-task-is-made">How a task is made</a></li>
-          
-            <li><a href="#the-states">The states of a task</a></li>
-          
-            <li><a href="#where-to-see-it">Where to see it</a></li>
-          
-            <li><a href="#the-report-of-the-morning">The report of the morning</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="The steps">
+        
+          <h2>The steps</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Ask the agent for a task</a></li>
+            
+              <li><a href="#guide-step-2">Open the calendar</a></li>
+            
+              <li><a href="#guide-step-3">Read the tasks of the day</a></li>
+            
+              <li><a href="#guide-step-4">Follow a task that repeats</a></li>
+            
+              <li><a href="#guide-step-5">Call off a task</a></li>
+            
+              <li><a href="#guide-step-6">Add a task from the calendar</a></li>
+            
+              <li><a href="#guide-step-7">Read the report of the morning</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-calendar-is" class="blog-section">
-        <h2>What the calendar is</h2>
+
         
-        <p>The calendar is a month view of the work the agent scheduled. It is a view, not a place where the work is kept: the tasks live in the store of the scheduler, and the calendar reads them and expands them into the days of the month that is shown.</p>
+        <section class="guide-outcome">
+          <h2>What you will do</h2>
+          <p>Your work is scheduled and the calendar shows the month of it: the tasks of every day, their state, and the tasks that are waiting for their moment.</p>
+        </section>
         
-        <p>The window of the agent and the panel of the browser show the same month, because both use the same model of the agent. A task that repeats is written once, and every day it lands on is computed by the same code.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Before you start</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>The agent running</strong>
+              <span>The window of the agent, or the browser. The calendar is a view of the store of the scheduler, and the scheduler runs with the agent.</span>
+            </li>
+            
+            <li>
+              <strong>A folder with your project</strong>
+              <span>The place your files live. A scheduled task runs on it, with your rights, like the tasks you ask for in the chat.</span>
+            </li>
+            
+            <li>
+              <strong>Something to schedule</strong>
+              <span>The work you want done later, and the moment you want it done. The agent writes the two of them in the store of the scheduler.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/calendar.png" alt="The calendar of the scheduled tasks: the month, the tasks of the day that is picked, and every task the agent is waiting for." loading="lazy">
+
+        <section class="guide-path">
           
-          <figcaption>The calendar of the scheduled tasks: the month, the tasks of the day that is picked, and every task the agent is waiting for.</figcaption>
           
-        </figure>
-        
-      </section>
-      
-      <section id="how-a-task-is-made" class="blog-section">
-        <h2>How a task is made</h2>
-        
-        <p>You do not fill a form to make a task: you ask the agent for it. The agent calls the scheduler, which writes the task in the store with the moment it runs, the instruction it carries, and the way it repeats.</p>
-        
-        <p>A task that repeats follows one of five rules: it runs once, it repeats every hour, every day, every week, or every few minutes. A task that is done for ever keeps its last run, and a task that fails keeps the failure, so the calendar shows the truth of what happened.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Step 1 of 7
+            </p>
+            <h3 class="guide-step-title">Ask the agent for a task</h3>
+            
+            <p>Write in the chat what the agent must do, and when it must do it: every weekday at eight, read the news of the project. The agent calls the scheduler, which writes the task with the moment it runs, the instruction it carries and the way it repeats.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The agent answers that the task is scheduled, and the tools it called are written above the answer.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              The store of the scheduler belongs to the machine: the window and the browser read the same tasks, and the tasks wait for you even when the agent was closed.
+            </p>
+            
+          </article>
           
-          <li>Once: the task runs at its moment, and that is all.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Step 2 of 7
+            </p>
+            <h3 class="guide-step-title">Open the calendar</h3>
+            
+            <p>Press the calendar button beside the chat. The month of the tasks opens, with the days of the month and the panel of the day that is picked.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/calendar.png" alt="The calendar of the scheduled tasks: the month, the tasks of the day that is picked, and every task the agent is waiting for." loading="lazy">
+              
+              <figcaption>The calendar of the scheduled tasks: the month, the tasks of the day that is picked, and every task the agent is waiting for.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The month opens: the days carry the number of the tasks they hold, and the panel on the right shows the day that is picked.
+            </p>
+            
+            
+          </article>
           
-          <li>Hourly: the task runs again every hour.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Step 3 of 7
+            </p>
+            <h3 class="guide-step-title">Read the tasks of the day</h3>
+            
+            <p>Click a day of the month to pick it. The list of the day holds the tasks of that day, with the state of each one.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The tasks of the day are listed, with their state: pending, running, completed, failed or cancelled.
+            </p>
+            
+            
+          </article>
           
-          <li>Daily: the task runs again every day.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Step 4 of 7
+            </p>
+            <h3 class="guide-step-title">Follow a task that repeats</h3>
+            
+            <p>A task that repeats is written once, and every day it lands on is computed by the same code. Walk through the weeks of the month and look for the task of every day.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The task appears on every day of its rule: once, every hour, every day, every week, or every few minutes.
+            </p>
+            
+            
+          </article>
           
-          <li>Weekly: the task runs again every week.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Step 5 of 7
+            </p>
+            <h3 class="guide-step-title">Call off a task</h3>
+            
+            <p>Select the task in the list of the day, or in the list of every task, and press the button that cancels it. The agent is not asked: the task is called off at once.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The task takes the state cancelled, and it does not run again.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              A task that is running is not cancelled: wait for its answer before you call it off.
+            </p>
+            
+          </article>
           
-          <li>Interval: the task runs again every few minutes.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Step 6 of 7
+            </p>
+            <h3 class="guide-step-title">Add a task from the calendar</h3>
+            
+            <p>Press the button that adds a task and pick the day. The window writes the request in the message box: complete it and send it, and the agent schedules the task.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The chat of the window holds the request, ready to be sent.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">If it does not work</span>
+              Nothing is scheduled when the request is not sent: the calendar never builds a task by itself.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-states" class="blog-section">
-        <h2>The states of a task</h2>
-        
-        <p>A task is always in one of five states, and the calendar writes the state next to the task, so you see at once what is still to come and what is already done.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Step 7 of 7
+            </p>
+            <h3 class="guide-step-title">Read the report of the morning</h3>
+            
+            <p>When the machine was off, some tasks were waiting. The agent does not run them in a burst the moment it starts: it writes a summary of the tasks it missed, and you decide what to do with it.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">You will see</span>
+              The summary is a task of its own in the store, and it appears in the calendar like any other.
+            </p>
+            
+            
+          </article>
           
-          <li>Pending: the task waits for its moment.</li>
           
-          <li>Running: the task was given to the agent and waits for its answer.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>You are done</h2>
           
-          <li>Completed: the task is done, or its last run is done.</li>
+          <p>The agent works on your schedule and the calendar shows the month of it. The next things worth doing are the chat on Telegram and the key of a service.</p>
           
-          <li>Failed: the last delivery of the task did not work.</li>
           
-          <li>Cancelled: the task was called off, by you or by the agent.</li>
+          <p class="guide-done-next">Where to go next</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/en/guides/gui-mode/">Open the agent on your machine and make your first request</a>
+              <span class="guide-related-summary">Open the agent on your computer, ask it your first thing, and find your way around the window: the chat on the left, the menus on top, the panels on the right.</span>
+            </li>
+            
+            <li>
+              <a href="/en/guides/web-mode/">Run the agent in a browser and reach it from anywhere</a>
+              <span class="guide-related-summary">Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.</span>
+            </li>
+            
+            <li>
+              <a href="/en/guides/telegram/">Talk to your agent from Telegram</a>
+              <span class="guide-related-summary">Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-        
-        
-      </section>
-      
-      <section id="where-to-see-it" class="blog-section">
-        <h2>Where to see it</h2>
-        
-        
-        <ul role="list">
+        <section class="guide-further">
+          <h2>Going further</h2>
           
-          <li>In the window of the agent: the calendar button beside the chat opens the month of the tasks.</li>
+          <section id="what-the-calendar-is" class="blog-section">
+            <h3>What the calendar is</h3>
+            
+
+
+<p>The calendar is a month view of the work the agent scheduled. It is a view, not a place where the work is kept: the tasks live in the store of the scheduler, and the calendar reads them and expands them into the days of the month that is shown.</p>
+
+<p>The window of the agent and the panel of the browser show the same month, because both use the same model of the agent. A task that repeats is written once, and every day it lands on is computed by the same code.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>In the browser: the calendar is one of the applications of the desktop of Live Mode, and it shows the same month.</li>
+          <section id="how-a-task-is-made" class="blog-section">
+            <h3>How a task is made</h3>
+            
+
+
+<p>You do not fill a form to make a task: you ask the agent for it. The agent calls the scheduler, which writes the task in the store with the moment it runs, the instruction it carries, and the way it repeats.</p>
+
+<p>A task that repeats follows one of five rules: it runs once, it repeats every hour, every day, every week, or every few minutes. A task that is done for ever keeps its last run, and a task that fails keeps the failure, so the calendar shows the truth of what happened.</p>
+
+
+<ul role="list">
+  
+  <li>Once: the task runs at its moment, and that is all.</li>
+  
+  <li>Hourly: the task runs again every hour.</li>
+  
+  <li>Daily: the task runs again every day.</li>
+  
+  <li>Weekly: the task runs again every week.</li>
+  
+  <li>Interval: the task runs again every few minutes.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>A task of the day that is picked can be called off from the list of the day, without asking the agent.</li>
+          <section id="the-states" class="blog-section">
+            <h3>The states of a task</h3>
+            
+
+
+<p>A task is always in one of five states, and the calendar writes the state next to the task, so you see at once what is still to come and what is already done.</p>
+
+
+<ul role="list">
+  
+  <li>Pending: the task waits for its moment.</li>
+  
+  <li>Running: the task was given to the agent and waits for its answer.</li>
+  
+  <li>Completed: the task is done, or its last run is done.</li>
+  
+  <li>Failed: the last delivery of the task did not work.</li>
+  
+  <li>Cancelled: the task was called off, by you or by the agent.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="where-to-see-it" class="blog-section">
+            <h3>Where to see it</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>In the window of the agent: the calendar button beside the chat opens the month of the tasks.</li>
+  
+  <li>In the browser: the calendar is one of the applications of the desktop of Live Mode, and it shows the same month.</li>
+  
+  <li>A task of the day that is picked can be called off from the list of the day, without asking the agent.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-report-of-the-morning" class="blog-section">
+            <h3>The report of the morning</h3>
+            
+
+
+<p>That summary is a task of its own, in the store, and it appears in the calendar like any other.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-report-of-the-morning" class="blog-section">
-        <h2>The report of the morning</h2>
-        
-        <p>When the machine was off, some tasks were waiting. The agent does not run them in a burst the moment it starts: it writes a summary of the tasks it missed, and you decide what to do with it.</p>
-        
-        <p>That summary is a task of its own, in the store, and it appears in the calendar like any other.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>The other guides of the same subject</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/en/guides/gui-mode/">The window of the agent: the desktop mode</a>
-          <span class="guide-related-summary">The window is the agent itself: the chat on the left, the panels on the right, the menus on top. It runs on your machine, it works on your files, and every tool it calls is shown to you while it happens.</span>
-        </li>
-        
-        <li>
-          <a href="/en/guides/web-mode/">The agent in a browser: the web mode</a>
-          <span class="guide-related-summary">The web mode serves the agent in a browser: one port carries the page and the conversation, every browser that connects gets its own chat, and the server needs no screen at all.</span>
-        </li>
-        
-        <li>
-          <a href="/en/guides/telegram/">Talk to your agent from Telegram</a>
-          <span class="guide-related-summary">A bot on Telegram becomes the assistant of your machine. The agent reports there when the window is closed, and you answer it from your phone. The setup is three steps, and it is done once.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

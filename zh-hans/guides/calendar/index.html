@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>给智能体安排日程：日历 - Colorbox 指南</title>
-  <meta name="description" content="智能体把工作安排到以后，日历把它们显示出来：一个月的任务、所选那天的任务，以及智能体正在等待的每一个任务。重复规则集中放在一处，所以窗口和浏览器看到的始终一样。">
+  <title>安排一个任务，并在日历里跟着它走 - Colorbox 指南</title>
+  <meta name="description" content="向智能体要一个任务，打开日历，看一眼这个月的工作：每天的任务、每个任务的状态，以及会重复的任务。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="给智能体安排日程：日历 - Colorbox 指南">
-  <meta property="og:description" content="智能体把工作安排到以后，日历把它们显示出来：一个月的任务、所选那天的任务，以及智能体正在等待的每一个任务。重复规则集中放在一处，所以窗口和浏览器看到的始终一样。">
+  <meta property="og:title" content="安排一个任务，并在日历里跟着它走 - Colorbox 指南">
+  <meta property="og:description" content="向智能体要一个任务，打开日历，看一眼这个月的工作：每天的任务、每个任务的状态，以及会重复的任务。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/calendar/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="给智能体安排日程：日历 - Colorbox 指南">
-  <meta name="twitter:description" content="智能体把工作安排到以后，日历把它们显示出来：一个月的任务、所选那天的任务，以及智能体正在等待的每一个任务。重复规则集中放在一处，所以窗口和浏览器看到的始终一样。">
+  <meta name="twitter:title" content="安排一个任务，并在日历里跟着它走 - Colorbox 指南">
+  <meta name="twitter:description" content="向智能体要一个任务，打开日历，看一眼这个月的工作：每天的任务、每个任务的状态，以及会重复的任务。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/calendar/#webpage", "url": "https://colorbox.dev/zh-hans/guides/calendar/", "name": "给智能体安排日程：日历 - Colorbox 指南", "description": "智能体把工作安排到以后，日历把它们显示出来：一个月的任务、所选那天的任务，以及智能体正在等待的每一个任务。重复规则集中放在一处，所以窗口和浏览器看到的始终一样。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/calendar/#webpage", "url": "https://colorbox.dev/zh-hans/guides/calendar/", "name": "安排一个任务，并在日历里跟着它走 - Colorbox 指南", "description": "向智能体要一个任务，打开日历，看一眼这个月的工作：每天的任务、每个任务的状态，以及会重复的任务。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,169 +176,392 @@
       <p class="blog-kicker">
         <a href="/zh-hans/guides/">指南</a>
       </p>
-      <h1>给智能体安排日程：日历</h1>
-      <p class="blog-intro">智能体把工作安排到以后，日历把它们显示出来：一个月的任务、所选那天的任务，以及智能体正在等待的每一个任务。重复规则集中放在一处，所以窗口和浏览器看到的始终一样。</p>
+      <h1>安排一个任务，并在日历里跟着它走</h1>
+      <p class="blog-intro">向智能体要一个任务，打开日历，看一眼这个月的工作：每天的任务、每个任务的状态，以及会重复的任务。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">设置</span>
         <span class="blog-reading">
-          阅读需 5 分钟
+          
+            大约 8 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-calendar-is">日历是什么</a></li>
-          
-            <li><a href="#how-a-task-is-made">任务是怎样产生的</a></li>
-          
-            <li><a href="#the-states">任务的状态</a></li>
-          
-            <li><a href="#where-to-see-it">在哪里查看</a></li>
-          
-            <li><a href="#the-report-of-the-morning">早晨的汇报</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">向智能体要一个任务</a></li>
+            
+              <li><a href="#guide-step-2">打开日历</a></li>
+            
+              <li><a href="#guide-step-3">读当天的任务</a></li>
+            
+              <li><a href="#guide-step-4">跟着一个会重复的任务</a></li>
+            
+              <li><a href="#guide-step-5">取消一个任务</a></li>
+            
+              <li><a href="#guide-step-6">从日历里加一个任务</a></li>
+            
+              <li><a href="#guide-step-7">读早晨的报告</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-calendar-is" class="blog-section">
-        <h2>日历是什么</h2>
+
         
-        <p>日历是智能体所安排工作的月度视图。它只是一个视图，不是保存工作的地方：任务存放在调度器的存储里，日历读取它们，并把它们展开到当前显示的那个月的各天里。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>你的工作已经安排好了，日历显示着这个月的安排：每天的任务、它们的状态，以及那些还在等待时机的任务。</p>
+        </section>
         
-        <p>智能体的窗口和浏览器的面板显示的是同一个月份，因为两边用的是同一份智能体模型。会重复的任务只写一次，它落到哪一天由同一段代码算出。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>正在运行的智能体</strong>
+              <span>智能体的窗口，或者浏览器。日历是调度器存储的一个视图，而调度器和智能体一起运行。</span>
+            </li>
+            
+            <li>
+              <strong>放着你的项目的文件夹</strong>
+              <span>你的文件所在的地方。安排好的任务就在那里运行，用着你的权限，就像你在聊天里交代的那些任务。</span>
+            </li>
+            
+            <li>
+              <strong>一件要安排的事</strong>
+              <span>你想以后再做的工作，和你想让它发生的时刻。智能体把这两样都写进调度器的存储里。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/calendar.png" alt="已安排任务的日历：月份、所选那天的任务，以及智能体正在等待的每一个任务。" loading="lazy">
+
+        <section class="guide-path">
           
-          <figcaption>已安排任务的日历：月份、所选那天的任务，以及智能体正在等待的每一个任务。</figcaption>
           
-        </figure>
-        
-      </section>
-      
-      <section id="how-a-task-is-made" class="blog-section">
-        <h2>任务是怎样产生的</h2>
-        
-        <p>您不用填表单来建任务：直接向智能体提要求即可。智能体调用调度器，调度器把任务写进存储，同时记下它运行的时刻、它携带的指令以及它的重复方式。</p>
-        
-        <p>会重复的任务遵循五条规则之一：运行一次、每小时重复、每天重复、每周重复，或每隔几分钟重复。永久完成的任务会保留它最后一次运行的结果，失败的任务会保留失败记录，这样日历显示的才是真实发生的情况。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">向智能体要一个任务</h3>
+            
+            <p>在聊天里写下智能体要做什么、什么时候做：每个工作日八点，读项目的新闻。智能体会调用调度器，调度器把任务写下来，连同它运行的时刻、它带的指令，以及它重复的方式。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              智能体回答说任务已经安排好了，它调用过的工具写在回答的上面。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              调度器的存储属于这台机器：窗口和浏览器读到的是同一批任务，即使智能体关着，任务也在那里等你。
+            </p>
+            
+          </article>
           
-          <li>一次：任务在它设定的时刻运行，仅此而已。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">打开日历</h3>
+            
+            <p>按聊天旁边的日历按钮。任务所在的月份打开了，带着这个月的各天，以及被选中那一天的侧栏。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/calendar.png" alt="已安排任务的日历：月份、所选那天的任务，以及智能体正在等待的每一个任务。" loading="lazy">
+              
+              <figcaption>已安排任务的日历：月份、所选那天的任务，以及智能体正在等待的每一个任务。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              月份打开了：每一天带着它所含任务的数量，右侧的面板显示被选中的那一天。
+            </p>
+            
+            
+          </article>
           
-          <li>每小时：任务每个小时再运行一次。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">读当天的任务</h3>
+            
+            <p>点月份里的某一天来选中它。那一天的列表装着那天的任务，并带着每个任务的状态。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              当天的任务列了出来，带着各自的状态：待执行、执行中、已完成、失败或已取消。
+            </p>
+            
+            
+          </article>
           
-          <li>每天：任务每天再运行一次。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">跟着一个会重复的任务</h3>
+            
+            <p>会重复的任务只写一次，它落到的每一天都由同一段代码算出来。走过这个月的各周，找一找每天的那个任务。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              任务出现在它的规则所覆盖的每一天上：一次、每小时、每天、每周，或每几分钟。
+            </p>
+            
+            
+          </article>
           
-          <li>每周：任务每周再运行一次。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">取消一个任务</h3>
+            
+            <p>在当天的列表里，或在所有任务的列表里选中那个任务，然后按取消它的按钮。不用去问智能体：任务当场就被取消了。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              任务变成已取消的状态，它不会再运行。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              正在运行的任务不会被取消：等它回答完再取消。
+            </p>
+            
+          </article>
           
-          <li>间隔：任务每隔几分钟再运行一次。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">从日历里加一个任务</h3>
+            
+            <p>按添加任务的按钮，并选那一天。窗口把这个请求写进消息框：把它写完并发出去，智能体就会安排这个任务。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              窗口的聊天里放着这个请求，已经可以发出去了。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              请求没有发出去，就什么都不会被安排：日历从来不会自己造出一个任务。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-states" class="blog-section">
-        <h2>任务的状态</h2>
-        
-        <p>任务总是处于五种状态之一，日历会把状态写在任务旁边，您一眼就能看出哪些还没到、哪些已经完成。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              第 7 步，共 7 步
+            </p>
+            <h3 class="guide-step-title">读早晨的报告</h3>
+            
+            <p>机器关着的时候，有一些任务在等着。智能体不会一启动就一口气把它们全跑掉：它会写一份错过任务的汇总，由您决定怎么处理。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              这份总结是存储里一个独立的任务，它和其他任务一样出现在日历里。
+            </p>
+            
+            
+          </article>
           
-          <li>待执行：任务在等待它的时刻。</li>
           
-          <li>运行中：任务已交给智能体，正在等待它的答复。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-          <li>已完成：任务完成了，或者它最后一次运行结束了。</li>
+          <p>智能体按你的时间表工作，日历显示着这个月的安排。接下来值得做的事是 Telegram 上的聊天，以及某个服务的密钥。</p>
           
-          <li>失败：任务最后一次执行没有成功。</li>
           
-          <li>已取消：任务被您或智能体撤下了。</li>
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/gui-mode/">在自己的电脑上打开智能体，发出第一个请求</a>
+              <span class="guide-related-summary">在你的电脑上打开智能体，问它你要做的第一件事，并熟悉这个窗口：左边是聊天，上面是菜单，右边是面板。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/web-mode/">在浏览器里运行智能体，从任何地方连上它</a>
+              <span class="guide-related-summary">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/telegram/">在 Telegram 上和您的智能体对话</a>
+              <span class="guide-related-summary">创建一个 bot，粘贴它的 token，打开聊天：你的智能体在手机上回答你，窗口关着的时候也在那里向你报告。</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-        
-        
-      </section>
-      
-      <section id="where-to-see-it" class="blog-section">
-        <h2>在哪里查看</h2>
-        
-        
-        <ul role="list">
+        <section class="guide-further">
+          <h2>想了解更多</h2>
           
-          <li>在智能体的窗口里：聊天旁边的日历按钮会打开任务所在的月份。</li>
+          <section id="what-the-calendar-is" class="blog-section">
+            <h3>日历是什么</h3>
+            
+
+
+<p>日历是智能体所安排工作的月度视图。它只是一个视图，不是保存工作的地方：任务存放在调度器的存储里，日历读取它们，并把它们展开到当前显示的那个月的各天里。</p>
+
+<p>智能体的窗口和浏览器的面板显示的是同一个月份，因为两边用的是同一份智能体模型。会重复的任务只写一次，它落到哪一天由同一段代码算出。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>在浏览器里：日历是 Live Mode 桌面上的应用之一，显示的是同一个月份。</li>
+          <section id="how-a-task-is-made" class="blog-section">
+            <h3>任务是怎样产生的</h3>
+            
+
+
+<p>您不用填表单来建任务：直接向智能体提要求即可。智能体调用调度器，调度器把任务写进存储，同时记下它运行的时刻、它携带的指令以及它的重复方式。</p>
+
+<p>会重复的任务遵循五条规则之一：运行一次、每小时重复、每天重复、每周重复，或每隔几分钟重复。永久完成的任务会保留它最后一次运行的结果，失败的任务会保留失败记录，这样日历显示的才是真实发生的情况。</p>
+
+
+<ul role="list">
+  
+  <li>一次：任务在它设定的时刻运行，仅此而已。</li>
+  
+  <li>每小时：任务每个小时再运行一次。</li>
+  
+  <li>每天：任务每天再运行一次。</li>
+  
+  <li>每周：任务每周再运行一次。</li>
+  
+  <li>间隔：任务每隔几分钟再运行一次。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>所选那天的任务可以直接从当天列表里撤下，不必麻烦智能体。</li>
+          <section id="the-states" class="blog-section">
+            <h3>任务的状态</h3>
+            
+
+
+<p>任务总是处于五种状态之一，日历会把状态写在任务旁边，您一眼就能看出哪些还没到、哪些已经完成。</p>
+
+
+<ul role="list">
+  
+  <li>待执行：任务在等待它的时刻。</li>
+  
+  <li>运行中：任务已交给智能体，正在等待它的答复。</li>
+  
+  <li>已完成：任务完成了，或者它最后一次运行结束了。</li>
+  
+  <li>失败：任务最后一次执行没有成功。</li>
+  
+  <li>已取消：任务被您或智能体撤下了。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="where-to-see-it" class="blog-section">
+            <h3>在哪里查看</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>在智能体的窗口里：聊天旁边的日历按钮会打开任务所在的月份。</li>
+  
+  <li>在浏览器里：日历是 Live Mode 桌面上的应用之一，显示的是同一个月份。</li>
+  
+  <li>所选那天的任务可以直接从当天列表里撤下，不必麻烦智能体。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-report-of-the-morning" class="blog-section">
+            <h3>早晨的汇报</h3>
+            
+
+
+<p>这份汇总本身也是存储里的一个任务，和其他任务一样会出现在日历中。</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-report-of-the-morning" class="blog-section">
-        <h2>早晨的汇报</h2>
-        
-        <p>机器关着的时候，有一些任务在等着。智能体不会一启动就一口气把它们全跑掉：它会写一份错过任务的汇总，由您决定怎么处理。</p>
-        
-        <p>这份汇总本身也是存储里的一个任务，和其他任务一样会出现在日历中。</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
-          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
-          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/telegram/">在 Telegram 上和您的智能体对话</a>
-          <span class="guide-related-summary">Telegram 上的一个 bot 就成了您机器上的助手。窗口关闭时智能体会在那里汇报，您用手机回复它。设置分三步，只需做一次。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

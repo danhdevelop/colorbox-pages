@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>添加您自己的菜单和工具 - Colorbox 指南</title>
-  <meta name="description" content="项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。">
+  <meta name="description" content="给 agent 的窗口加一个菜单，再加一个你自己的工具：写出菜单的 JSON 文件，写出它各项的 python，写出工具，然后建立索引，让 agent 找得到它。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="添加您自己的菜单和工具 - Colorbox 指南">
-  <meta property="og:description" content="项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。">
+  <meta property="og:description" content="给 agent 的窗口加一个菜单，再加一个你自己的工具：写出菜单的 JSON 文件，写出它各项的 python，写出工具，然后建立索引，让 agent 找得到它。">
   <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="添加您自己的菜单和工具 - Colorbox 指南">
-  <meta name="twitter:description" content="项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。">
+  <meta name="twitter:description" content="给 agent 的窗口加一个菜单，再加一个你自己的工具：写出菜单的 JSON 文件，写出它各项的 python，写出工具，然后建立索引，让 agent 找得到它。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/", "name": "添加您自己的菜单和工具 - Colorbox 指南", "description": "项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/zh-hans/guides/extra-menus-and-tools/", "name": "添加您自己的菜单和工具 - Colorbox 指南", "description": "给 agent 的窗口加一个菜单，再加一个你自己的工具：写出菜单的 JSON 文件，写出它各项的 python，写出工具，然后建立索引，让 agent 找得到它。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,83 +177,86 @@
         <a href="/zh-hans/guides/">指南</a>
       </p>
       <h1>添加您自己的菜单和工具</h1>
-      <p class="blog-intro">项目里的两个文件夹能改变应用：菜单栏右侧那组菜单在一个 JSON 文件里声明，而内置工具提供不了的那些工具用 python 写。两者都属于项目，而不是智能体。</p>
+      <p class="blog-intro">给 agent 的窗口加一个菜单，再加一个你自己的工具：写出菜单的 JSON 文件，写出它各项的 python，写出工具，然后建立索引，让 agent 找得到它。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">扩展</span>
         <span class="blog-reading">
-          阅读需 8 分钟
+          
+            大约 30 分钟完成
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="本页内容">
-        <h2>本页内容</h2>
-        <ol role="list">
-          
-            <li><a href="#the-two-places">两个位置</a></li>
-          
-            <li><a href="#a-menu">写一个菜单</a></li>
-          
-            <li><a href="#a-tool">写一个工具</a></li>
-          
-            <li><a href="#the-order-of-the-work">工作的顺序</a></li>
-          
-            <li><a href="#a-menu-is-never-half-done">菜单永远不做一半</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="步骤">
+        
+          <h2>步骤</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">写出菜单的 JSON 文件</a></li>
+            
+              <li><a href="#guide-step-2">写出各项的 python</a></li>
+            
+              <li><a href="#guide-step-3">在窗口里看到菜单</a></li>
+            
+              <li><a href="#guide-step-4">写出项目的工具</a></li>
+            
+              <li><a href="#guide-step-5">给工具建立索引，再把它找回来</a></li>
+            
+              <li><a href="#guide-step-6">运行工具</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="the-two-places" class="blog-section">
-        <h2>两个位置</h2>
+
         
-        <p>菜单栏分隔线右侧的菜单是数据，不是代码：由一个 JSON 文件声明，它各项的代码就放在旁边。智能体内置工具提供不了的工具，是项目里的一个 python 文件，智能体通过额外工具的工具重新找到它。</p>
+        <section class="guide-outcome">
+          <h2>你将要做到的事</h2>
+          <p>agent 的窗口上带着你项目的一个菜单，agent 在需要的时候也能找到你项目里的一个工具。</p>
+        </section>
         
-        <p>这两个位置都属于运行智能体的那个项目。智能体的 wheel 里一个也没有：智能体装到别处时什么都不会复制，应用发布时也不会带上您自己的菜单。</p>
+
         
+        <section class="guide-requirements">
+          <h2>开始之前</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>你自己的项目</strong>
+              <span>extra_menus/ 和 extra_tools/ 两个文件夹位于项目的根目录。它们属于项目：agent 的安装包不带其中任何一个，应用程序的发布版本也不会带上你自己的菜单。</span>
+            </li>
+            
+            <li>
+              <strong>运行项目所用的 python</strong>
+              <span>你写的代码是 python，agent 也用同一个 python 启动。当项目里的某个库要求特定版本时，版本就很重要。</span>
+            </li>
+            
+            <li>
+              <strong>agent 的窗口，正在运行</strong>
+              <span>窗口会重新读取这些文件夹里的文件，所以菜单不用重启就出现了。工具则在索引写好之后出现。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>extra_menus/*.json：菜单的声明，一个菜单一个文件。</li>
           
-          <li>extra_menus/*_handlers.py：菜单各项的代码，放在菜单文件旁边。</li>
-          
-          <li>extra_tools/*.py：额外工具的代码，一个工具一个文件。</li>
-          
-          <li>extra_tools/.extra_tools.db：工具搜索的索引。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="a-menu" class="blog-section">
-        <h2>写一个菜单</h2>
-        
-        <p>JSON 文件里写着菜单的名称、它在组中的位置以及它包含的条目。一个条目有标题，并且要么是 handler，要么是 script，绝不同时写两个：同时写两者的文件会被拒绝。</p>
-        
-        <p>条目的代码放在菜单文件旁边的模块里。模块里有一个接收窗口的类，以及每个条目一个方法。这个类不会被混入窗口：菜单构建器用它和窗口一起创建，然后调用它。</p>
-        
-        
-        <ul role="list">
-          
-          <li>文件一有变化，窗口就会重新读取：菜单无需重启就能出现。</li>
-          
-          <li>用已存在菜单的 id 的文件会替换那个菜单，并保留原来的位置，除非它自己要求了别的位置。</li>
-          
-          <li>JSON 指向的脚本必须存在。指向不存在的脚本的条目会被拒绝。</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>{
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              第 1 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">写出菜单的 JSON 文件</h3>
+            
+            <p>菜单栏右组里的每一个菜单都是项目的一个文件：extra_menus/my_tools.json。这个文件带着菜单的名字、它在组里的位置，以及它所含的条目。一个条目有标题，并且要么是 handler，要么是 script —— 绝不会同时是两者。分隔线写成 {&quot;separator&quot;: true}。菜单的标题可以带一个语言目录里的键，那样菜单就说读者的语言。</p>
+            
+            
+            <pre class="guide-commands"><code>{
   &quot;id&quot;: &quot;my_tools&quot;,
   &quot;title&quot;: &quot;My Tools&quot;,
   &quot;position&quot;: 3,
@@ -264,100 +267,316 @@
   ]
 }
 </code></pre>
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/menu-bar.png" alt="菜单栏：分隔线右侧的菜单由您的项目声明。" loading="lazy">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              这个文件是合法的 JSON，窗口没有对它写下任何抱怨。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              同时写了 handler 和 script 的条目会被拒绝，写了不存在的 script 的条目也会被拒绝。
+            </p>
+            
+          </article>
           
-          <figcaption>菜单栏：分隔线右侧的菜单由您的项目声明。</figcaption>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              第 2 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">写出各项的 python</h3>
+            
+            <p>各项的代码放在菜单文件旁边的模块里：extra_menus/my_tools_handlers.py。这个模块持有一个接收窗口的类，每个条目一个调用 handler 的方法。这个类不会混进窗口里：菜单的构建器用窗口把它造出来，然后调用它。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              这个模块导入时没有错误，窗口也没有对它写下任何抱怨。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              模块就是菜单文件后面接上 _handlers，除非 JSON 文件用 handlers 这个键指定了另一个模块。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="a-tool" class="blog-section">
-        <h2>写一个工具</h2>
-        
-        <p>一个工具就是一个文件：它给自己命名，用一句话说明自己做什么，并声明它的操作。每个操作有一段说明、它需要的参数以及这些参数可取的属性。</p>
-        
-        <p>额外工具的基类把操作转换成智能体能读的格式，检查传进来的参数，并捕获函数体的失败，而不是让整轮任务崩掉。</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">在窗口里看到菜单</h3>
+            
+            <p>文件夹里的文件一有变化，窗口就重新读取它们，所以菜单不用重启就出现了。它立在菜单栏分隔线的右边，和项目的其他菜单排在一起。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/menu-bar.png" alt="菜单栏：分隔线右侧的菜单由您的项目声明。" loading="lazy">
+              
+              <figcaption>菜单栏：分隔线右侧的菜单由您的项目声明。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              你的菜单名字出现在菜单栏里，它的条目也在里面。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              菜单没出现，说明文件坏了：窗口会把原因写进日志。带着已有菜单 id 的文件会替换那个菜单。
+            </p>
+            
+          </article>
           
-          <li>工具的名称，以及说明它做什么的那句话。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              第 4 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">写出项目的工具</h3>
+            
+            <p>凡是 agent 自带的工具都不提供的能力，就写成项目的一个文件：extra_tools/my_tool.py。这个文件扩展 ExtraTool，给工具命名，用一句话说明它做什么，并声明它的各个操作。每个操作有一段说明、它需要的参数，以及这些参数具有的属性。基类把这些操作变成 agent 读得懂的形状，检查到来的参数，并接住函数体的失败，而不是让整个回合垮掉。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              这个文件是一个合法的 python 模块，工具的类继承自 ExtraTool。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              agent 自带的工具不是这样写的：它们的说明已经在 agent 的系统提示里了。
+            </p>
+            
+          </article>
           
-          <li>各个操作，以及它们需要的参数。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              第 5 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">给工具建立索引，再把它找回来</h3>
+            
+            <p>额外工具的搜索会读取项目的文件夹，并为它写下一份索引：每个工具的名字、说明和向量。写完工具的代码就马上调用 index 操作，然后搜索它，再询问它的说明。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              工具从搜索里回来了，最合适的排在最前面，describe 则告诉你它有哪些操作、参数是什么。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              不在索引里的工具是找不到的：索引由 index 操作写出，而不是由写入文件这个动作写出。
+            </p>
+            
+          </article>
           
-          <li>每个操作的函数体：真正干活的部分。</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              第 6 步，共 6 步
+            </p>
+            <h3 class="guide-step-title">运行工具</h3>
+            
+            <p>execute 操作带着 agent 给出的参数运行工具的某一个操作。工具的函数体做实际的活，答案回到 agent 手里，agent 在当前这一轮就用它。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              工具的答案回来了，agent 使用它。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              失败的函数体不会让整个回合垮掉：失败被接住，作为这次调用的答案回来。
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-order-of-the-work" class="blog-section">
-        <h2>工作的顺序</h2>
-        
-        <p>不在索引里的工具是找不到的。索引由 index 操作写入，所以要在工具代码写好之后立刻调用它。</p>
-        
-        <p>智能体的内置工具不在那个索引里：它们的说明已经在智能体的系统提示里了，搜索只查看项目内的文件夹。</p>
-        
-        
-        <ul role="list">
           
-          <li>把工具写在 extra_tools/ 里，然后调用 index()：工具就进入了搜索索引。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完成了</h2>
           
-          <li>搜索它：工具就会回来，最匹配的排在最前。</li>
+          <p>你的项目现在带着一个属于它自己的菜单和一个工具。接下来值得做的是给工具它的密钥：用户的密钥存放在保险库里，绝不写在代码中。</p>
           
-          <li>索取它的说明：各个操作及其参数就都清楚了。</li>
           
-          <li>运行它：工具就干活了。</li>
+          <p class="guide-done-next">接下来做什么</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/zh-hans/guides/gui-mode/">在自己的电脑上打开智能体，发出第一个请求</a>
+              <span class="guide-related-summary">在你的电脑上打开智能体，问它你要做的第一件事，并熟悉这个窗口：左边是聊天，上面是菜单，右边是面板。</span>
+            </li>
+            
+            <li>
+              <a href="/zh-hans/guides/web-mode/">在浏览器里运行智能体，从任何地方连上它</a>
+              <span class="guide-related-summary">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>想了解更多</h2>
+          
+          <section id="the-two-places" class="blog-section">
+            <h3>两个位置</h3>
+            
+
+
+<p>菜单栏分隔线右侧的菜单是数据，不是代码：由一个 JSON 文件声明，它各项的代码就放在旁边。智能体内置工具提供不了的工具，是项目里的一个 python 文件，智能体通过额外工具的工具重新找到它。</p>
+
+<p>这两个位置都属于运行智能体的那个项目。智能体的 wheel 里一个也没有：智能体装到别处时什么都不会复制，应用发布时也不会带上您自己的菜单。</p>
+
+
+<ul role="list">
+  
+  <li>extra_menus/*.json：菜单的声明，一个菜单一个文件。</li>
+  
+  <li>extra_menus/*_handlers.py：菜单各项的代码，放在菜单文件旁边。</li>
+  
+  <li>extra_tools/*.py：额外工具的代码，一个工具一个文件。</li>
+  
+  <li>extra_tools/.extra_tools.db：工具搜索的索引。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu" class="blog-section">
+            <h3>写一个菜单</h3>
+            
+
+
+<p>JSON 文件里写着菜单的名称、它在组中的位置以及它包含的条目。一个条目有标题，并且要么是 handler，要么是 script，绝不同时写两个：同时写两者的文件会被拒绝。</p>
+
+<p>条目的代码放在菜单文件旁边的模块里。模块里有一个接收窗口的类，以及每个条目一个方法。这个类不会被混入窗口：菜单构建器用它和窗口一起创建，然后调用它。</p>
+
+
+<ul role="list">
+  
+  <li>文件一有变化，窗口就会重新读取：菜单无需重启就能出现。</li>
+  
+  <li>用已存在菜单的 id 的文件会替换那个菜单，并保留原来的位置，除非它自己要求了别的位置。</li>
+  
+  <li>JSON 指向的脚本必须存在。指向不存在的脚本的条目会被拒绝。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-tool" class="blog-section">
+            <h3>写一个工具</h3>
+            
+
+
+<p>一个工具就是一个文件：它给自己命名，用一句话说明自己做什么，并声明它的操作。每个操作有一段说明、它需要的参数以及这些参数可取的属性。</p>
+
+<p>额外工具的基类把操作转换成智能体能读的格式，检查传进来的参数，并捕获函数体的失败，而不是让整轮任务崩掉。</p>
+
+
+<ul role="list">
+  
+  <li>工具的名称，以及说明它做什么的那句话。</li>
+  
+  <li>各个操作，以及它们需要的参数。</li>
+  
+  <li>每个操作的函数体：真正干活的部分。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-order-of-the-work" class="blog-section">
+            <h3>工作的顺序</h3>
+            
+
+
+<p>不在索引里的工具是找不到的。索引由 index 操作写入，所以要在工具代码写好之后立刻调用它。</p>
+
+<p>智能体的内置工具不在那个索引里：它们的说明已经在智能体的系统提示里了，搜索只查看项目内的文件夹。</p>
+
+
+<ul role="list">
+  
+  <li>把工具写在 extra_tools/ 里，然后调用 index()：工具就进入了搜索索引。</li>
+  
+  <li>搜索它：工具就会回来，最匹配的排在最前。</li>
+  
+  <li>索取它的说明：各个操作及其参数就都清楚了。</li>
+  
+  <li>运行它：工具就干活了。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="a-menu-is-never-half-done" class="blog-section">
+            <h3>菜单永远不做一半</h3>
+            
+
+
+<p>JSON 文件才是声明：没有它，条目就不存在，别人既看不到菜单也看不到条目。python 文件只是 JSON 所声明条目的函数体。</p>
+
+<p>写了文件却忘了声明，别人就什么都得不到。这两个文件要在同一次改动里一起写。</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-      </section>
-      
-      <section id="a-menu-is-never-half-done" class="blog-section">
-        <h2>菜单永远不做一半</h2>
-        
-        <p>JSON 文件才是声明：没有它，条目就不存在，别人既看不到菜单也看不到条目。python 文件只是 JSON 所声明条目的函数体。</p>
-        
-        <p>写了文件却忘了声明，别人就什么都得不到。这两个文件要在同一次改动里一起写。</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同一主题的其他指南</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/zh-hans/guides/gui-mode/">智能体的窗口：桌面模式</a>
-          <span class="guide-related-summary">窗口就是智能体本身：左边是聊天，右边是面板，上面是菜单。它跑在您的机器上，操作您的文件，它调用的每个工具都会在发生时展示给您。</span>
-        </li>
-        
-        <li>
-          <a href="/zh-hans/guides/web-mode/">浏览器里的智能体：Web 模式</a>
-          <span class="guide-related-summary">Web 模式在浏览器里为智能体提供服务：一个端口承载页面和对话，每个连上来的浏览器都有自己的聊天，服务器完全不需要屏幕。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

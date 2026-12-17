@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Ollama (this machine) のキーを一歩ずつ取得する - Colorbox ガイド</title>
-  <meta name="description" content="Ollama (this machine) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。">
+  <title>自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド</title>
+  <meta name="description" content="マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Ollama (this machine) のキーを一歩ずつ取得する - Colorbox ガイド">
-  <meta property="og:description" content="Ollama (this machine) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。">
+  <meta property="og:title" content="自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド">
+  <meta property="og:description" content="マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ollama (this machine) のキーを一歩ずつ取得する - Colorbox ガイド">
-  <meta name="twitter:description" content="Ollama (this machine) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。">
+  <meta name="twitter:title" content="自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド">
+  <meta name="twitter:description" content="マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/", "name": "Ollama (this machine) のキーを一歩ずつ取得する - Colorbox ガイド", "description": "Ollama (this machine) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/", "name": "自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド", "description": "マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,207 +176,381 @@
       <p class="blog-kicker">
         <a href="/ja/guides/">ガイド</a>
       </p>
-      <h1>Ollama (this machine) のキーを一歩ずつ取得する</h1>
-      <p class="blog-intro">Ollama (this machine) のキーを作る手順、アカウントが要求すること、そして agent のウィンドウのどこにキーを貼るか。</p>
+      <h1>自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ</h1>
+      <p class="blog-intro">マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">プロバイダー</span>
         <span class="blog-reading">
-          5分で読めます
+          
+            およそ 15 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#ollama-this-machine">Ollama (this machine)</a></li>
-          
-            <li><a href="#the-key-in-the-window">キーをウィンドウのどこに入れるか</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">すべての agent に一つの設定か、agent ごとの設定か</a></li>
-          
-            <li><a href="#when-it-does-not-work">うまく動かないとき</a></li>
-          
-            <li><a href="#the-other-services">ほかのサービス</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Ollama を入れて動かす</a></li>
+            
+              <li><a href="#guide-step-2">モデルを取得する</a></li>
+            
+              <li><a href="#guide-step-3">ウィンドウでサービスを選ぶ</a></li>
+            
+              <li><a href="#guide-step-4">モデルを書いて保存する</a></li>
+            
+              <li><a href="#guide-step-5">最初の依頼をする</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="ollama-this-machine" class="blog-section">
-        <h2>Ollama (this machine)</h2>
+
         
-        <p>このサービスは自分のマシンで動きます。無料で、あなたのもので、キーはまったく要りません。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>Ollama はあなたのマシンで動き、エージェントはそれを呼びます。キーはまったく要りません。</p>
+        </section>
         
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Ollama、インストール済み</strong>
+              <span>自分のマシンでモデルを配信するプログラムです。無料で、あなたのもので、アカウントもキーも要りません。</span>
+            </li>
+            
+            <li>
+              <strong>エージェントのウィンドウ</strong>
+              <span>設定はそこに書かれ、自分のマシンに留まります。何も私たちには届きません。</span>
+            </li>
+            
+            <li>
+              <strong>マシン上のモデル</strong>
+              <span>Ollama のモデルは一つずつ取得され、ディスクに残ります。使いたいモデルを Ollama に頼んでください。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>自分のマシンに Ollama を入れて起動します。</li>
           
-          <li>サービスの行で Ollama (this machine) を選びます。アドレスは自動で入ります。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 5 ステップ
+            </p>
+            <h3 class="guide-step-title">Ollama を入れて動かす</h3>
+            
+            <p>マシンに Ollama を入れて動かします。Ollama は、自分のプロセッサで家で動くモデルを配信します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              Ollama は自分のアドレスで答え、モデルを待ちます。作るアカウントはなく、払うお金もありません。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              モデルの一覧が空のままです：Ollama が動いていません。動かして、プロバイダーのパネルを開き直してください。
+            </p>
+            
+          </article>
           
-          <li>キーは要りません。自分のマシン上のサーバーはキーを求めません。モデルを選んで Save the provider を押します。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 5 ステップ
+            </p>
+            <h3 class="guide-step-title">モデルを取得する</h3>
+            
+            <p>使いたいモデルを Ollama に頼み、ダウンロードさせます。モデルはディスクに残り、あなたのものです。</p>
+            
+            
+            <pre class="guide-commands"><code>ollama pull llama3.2
+</code></pre>
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              モデルはディスクにあり、サービスのモデル一覧にも現れます。
+            </p>
+            
+            
+          </article>
           
-        </ol>
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>キーをウィンドウのどこに入れるか</h2>
-        
-        <p>ウィンドウのエージェントにエンドポイント、キー、モデルのいずれかが欠けているとき、ウィンドウは自動的にこの簡易フォームを開きます。File メニューの「Settings」の「Agents &amp; AI Provider」タブからも開けます。</p>
-        
-        <p>このフォームは四つのことを尋ねます：サービス、アドレス、キー、モデル。一行目でサービスを選ぶとアドレスも一緒に表示されます。キーを貼り付け、モデル名を入力して保存を押します。</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 5 ステップ
+            </p>
+            <h3 class="guide-step-title">ウィンドウでサービスを選ぶ</h3>
+            
+            <p>エージェントのウィンドウで File メニューを選び、Settings を開き、Agents &amp; AI Provider のタブを開きます。サービスの行で Ollama (this machine) を選びます：アドレスは一緒に付いてきます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              フォームは Ollama (this machine)、そのアドレス、空のキー欄を見せます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              キーは要りません：自分のマシン上のサーバーは要求しません。キー欄は空のままにしてください。
+            </p>
+            
+          </article>
           
-          <li>File メニューを開き、「Settings」の「Agents &amp; AI Provider」タブを選びます。エージェントに足りないものがあると、ウィンドウはこのフォームを自動的に開きます。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 5 ステップ
+            </p>
+            <h3 class="guide-step-title">モデルを書いて保存する</h3>
+            
+            <p>取得したモデルの名前をモデル欄に書き、Save を押します。Apply this setup to every agent にチェックを入れると、全員のために一度に書かれます。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ウィンドウの設定が保存され、エージェントは今からあなたのモデルを呼びます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。
+            </p>
+            
+          </article>
           
-          <li>一行目でサービスを選びます：サービスのアドレスも一緒に表示されます。</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 5 ステップ
+            </p>
+            <h3 class="guide-step-title">最初の依頼をする</h3>
+            
+            <p>ウィンドウのチャットで小さいことを一つ書きます。返ってきた答えは、そのモデルが配信されている証拠です。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              答えが返り、エージェントが呼んだツールが上に書かれています。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              最初の答えは遅いです：モデルがマシンのメモリに読み込まれています。その後の答えは速くなります。
+            </p>
+            
+          </article>
           
-          <li>キーをキーの欄に貼り付けます。</li>
           
-          <li>モデル名をモデルの欄に記入します。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-          <li>保存を押します。ウィンドウのエージェントは以降そのサービスを呼びます。</li>
+          <p>あなたのモデルは自分のマシンで動き、エージェントはそれを呼びます。次に価値があるのはクラウドのモデルと、ブラウザーの中のエージェントです。</p>
           
-          <li>フォームの下のリンクはそのサービスのガイドを開きます。ガイドは、キーが作られる場所を手順ごとに説明しています。</li>
           
-        </ol>
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。" loading="lazy">
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/provider-key/">サービスのキーを一歩ずつ取得する</a>
+              <span class="guide-related-summary">各サービスは、キーを自分のコンソールに隠しています：使っているサービスのページを開き、そこでキーを作り、エージェントのウィンドウに貼り付けます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/ai-provider/">エージェントに欲しいモデルを与える</a>
+              <span class="guide-related-summary">エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。</span>
+            </li>
+            
+          </ul>
           
-          <figcaption>AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。</figcaption>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
           
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>すべての agent に一つの設定か、agent ごとの設定か</h2>
-        
-        <p>簡易セットアップフォームとプロバイダーのパネルには、同じチェックボックスがあります：Apply this setup to every agent。チェックすると、サービス、モデル、キーは一度だけ書かれ、このマシン上のすべてのエージェントがそれを使います。</p>
-        
-        <p>オフのときは、タブの上で選んだ agent だけが変わり、他の agent はそのままです。</p>
-        
-        <p>最初の保存のあと、このチェックは自動的にオフになります。次の変更は、いま見ている agent だけのものです。みんなに届けたいときは、もう一度オンにします。</p>
-        
-        
-        <ul role="list">
+          <section id="ollama-this-machine" class="blog-section">
+            <h3>Ollama (this machine)</h3>
+            
+
+
+<p>このサービスは自分のマシンで動きます。無料で、あなたのもので、キーはまったく要りません。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>オンのとき：開発者、テスト担当、計画担当、アシスタントが、すべて同じサービス、同じモデル、同じキーで呼びます。</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>キーをウィンドウのどこに入れるか</h3>
+            
+
+
+<p>ウィンドウのエージェントにエンドポイント、キー、モデルのいずれかが欠けているとき、ウィンドウは自動的にこの簡易フォームを開きます。File メニューの「Settings」の「Agents &amp; AI Provider」タブからも開けます。</p>
+
+<p>このフォームは四つのことを尋ねます：サービス、アドレス、キー、モデル。一行目でサービスを選ぶとアドレスも一緒に表示されます。キーを貼り付け、モデル名を入力して保存を押します。</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>File メニューを開き、「Settings」の「Agents &amp; AI Provider」タブを選びます。エージェントに足りないものがあると、ウィンドウはこのフォームを自動的に開きます。</li>
+  
+  <li>一行目でサービスを選びます：サービスのアドレスも一緒に表示されます。</li>
+  
+  <li>キーをキーの欄に貼り付けます。</li>
+  
+  <li>モデル名をモデルの欄に記入します。</li>
+  
+  <li>保存を押します。ウィンドウのエージェントは以降そのサービスを呼びます。</li>
+  
+  <li>フォームの下のリンクはそのサービスのガイドを開きます。ガイドは、キーが作られる場所を手順ごとに説明しています。</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>オフのとき：左上にある agent だけが変わり、他の agent は自分のエンドポイントを保ちます。</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>すべての agent に一つの設定か、agent ごとの設定か</h3>
+            
+
+
+<p>簡易セットアップフォームとプロバイダーのパネルには、同じチェックボックスがあります：Apply this setup to every agent。チェックすると、サービス、モデル、キーは一度だけ書かれ、このマシン上のすべてのエージェントがそれを使います。</p>
+
+<p>オフのときは、タブの上で選んだ agent だけが変わり、他の agent はそのままです。</p>
+
+<p>最初の保存のあと、このチェックは自動的にオフになります。次の変更は、いま見ている agent だけのものです。みんなに届けたいときは、もう一度オンにします。</p>
+
+
+<ul role="list">
+  
+  <li>オンのとき：開発者、テスト担当、計画担当、アシスタントが、すべて同じサービス、同じモデル、同じキーで呼びます。</li>
+  
+  <li>オフのとき：左上にある agent だけが変わり、他の agent は自分のエンドポイントを保ちます。</li>
+  
+  <li>まだ何も設定していないマシンでは、このチェックはオンです。最初の設定は一度だけ書かれ、全部の agent がそれを使います。</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。" loading="lazy">
+  
+  <figcaption>プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>まだ何も設定していないマシンでは、このチェックはオンです。最初の設定は一度だけ書かれ、全部の agent がそれを使います。</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>うまく動かないとき</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>モデルの一覧が空白のままです。キーかアドレスが違います。一行目のサービスとキーを確かめてください。</li>
+  
+  <li>サービスがアカウントについてのエラーを返します。キーに支払い方法か補充か、まだ通していない確認が必要です。</li>
+  
+  <li>地域についてのお知らせとともにキーが拒否されました。アカウントとキーは同じ地域になければなりません。アカウントのある地域のキーのページを開いてください。</li>
+  
+  <li>そのモデルは提供されていません。モデルのチップから別のものを選んでください。</li>
+  
+  <li>他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="the-other-services" class="blog-section">
+            <h3>ほかのサービス</h3>
+            
+
+
+<p>ここではサービスごとにページがあり、そのページにはそのサービス自身の手順とアカウントの規則が書いてあります。</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/ja/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 無料プランなし</a></li>
+  
+  <li><a href="/ja/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 無料プランなし</a></li>
+  
+  <li><a href="/ja/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 無料プラン</a></li>
+  
+  <li><a href="/ja/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 無料クレジット</a></li>
+  
+  <li><a href="/ja/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 無料プラン</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。" loading="lazy">
-          
-          <figcaption>プロバイダーパネルの一番上のチェックボックス。いまの設定が誰のためのものかを物語ります。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>うまく動かないとき</h2>
-        
-        
-        <ul role="list">
-          
-          <li>モデルの一覧が空白のままです。キーかアドレスが違います。一行目のサービスとキーを確かめてください。</li>
-          
-          <li>サービスがアカウントについてのエラーを返します。キーに支払い方法か補充か、まだ通していない確認が必要です。</li>
-          
-          <li>地域についてのお知らせとともにキーが拒否されました。アカウントとキーは同じ地域になければなりません。アカウントのある地域のキーのページを開いてください。</li>
-          
-          <li>そのモデルは提供されていません。モデルのチップから別のものを選んでください。</li>
-          
-          <li>他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>ほかのサービス</h2>
-        
-        <p>ここではサービスごとにページがあり、そのページにはそのサービス自身の手順とアカウントの規則が書いてあります。</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/ja/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - 無料プランなし</a></li>
-          
-          <li><a href="/ja/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - 無料プランなし</a></li>
-          
-          <li><a href="/ja/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - 無料プラン</a></li>
-          
-          <li><a href="/ja/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - 無料クレジット</a></li>
-          
-          <li><a href="/ja/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - 無料プラン</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/provider-key/">サービスのキーを一歩ずつ取得する</a>
-          <span class="guide-related-summary">どのサービスも、キーを自分のコンソールの中、自分のメニューの奥、自分だけの規則のもとで隠しています。ここではサービスごとにページがあり、何を押すのか、アカウントが何を要求するのか、agent のウィンドウのどこにキーを貼るのかが分かります。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
-          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Telegram からエージェントと話す - Colorbox ガイド</title>
-  <meta name="description" content="Telegram のボットは、あなたのマシンのアシスタントになります。ウィンドウを閉じているときはエージェントはそこに報告し、あなたはスマホから答えます。セットアップは 3 ステップで、一度和すれば終わりです。">
+  <meta name="description" content="ボットを作り、そのトークンを貼り付け、チャットを開きます：あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Telegram からエージェントと話す - Colorbox ガイド">
-  <meta property="og:description" content="Telegram のボットは、あなたのマシンのアシスタントになります。ウィンドウを閉じているときはエージェントはそこに報告し、あなたはスマホから答えます。セットアップは 3 ステップで、一度和すれば終わりです。">
+  <meta property="og:description" content="ボットを作り、そのトークンを貼り付け、チャットを開きます：あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/telegram/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Telegram からエージェントと話す - Colorbox ガイド">
-  <meta name="twitter:description" content="Telegram のボットは、あなたのマシンのアシスタントになります。ウィンドウを閉じているときはエージェントはそこに報告し、あなたはスマホから答えます。セットアップは 3 ステップで、一度和すれば終わりです。">
+  <meta name="twitter:description" content="ボットを作り、そのトークンを貼り付け、チャットを開きます：あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/telegram/#webpage", "url": "https://colorbox.dev/ja/guides/telegram/", "name": "Telegram からエージェントと話す - Colorbox ガイド", "description": "Telegram のボットは、あなたのマシンのアシスタントになります。ウィンドウを閉じているときはエージェントはそこに報告し、あなたはスマホから答えます。セットアップは 3 ステップで、一度和すれば終わりです。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/telegram/#webpage", "url": "https://colorbox.dev/ja/guides/telegram/", "name": "Telegram からエージェントと話す - Colorbox ガイド", "description": "ボットを作り、そのトークンを貼り付け、チャットを開きます：あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,160 +177,364 @@
         <a href="/ja/guides/">ガイド</a>
       </p>
       <h1>Telegram からエージェントと話す</h1>
-      <p class="blog-intro">Telegram のボットは、あなたのマシンのアシスタントになります。ウィンドウを閉じているときはエージェントはそこに報告し、あなたはスマホから答えます。セットアップは 3 ステップで、一度和すれば終わりです。</p>
+      <p class="blog-intro">ボットを作り、そのトークンを貼り付け、チャットを開きます：あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">セットアップ</span>
         <span class="blog-reading">
-          6分で読めます
+          
+            およそ 10 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-channel-is">チャネルとは</a></li>
-          
-            <li><a href="#the-three-steps">セットアップの 3 ステップ</a></li>
-          
-            <li><a href="#why-the-code">なぜチャット番号ではなくコードなのか</a></li>
-          
-            <li><a href="#the-token">ボットのトークン</a></li>
-          
-            <li><a href="#when-it-does-not-work">うまく動かないとき</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">BotFather でボットを作る</a></li>
+            
+              <li><a href="#guide-step-2">チャットの設定を開く</a></li>
+            
+              <li><a href="#guide-step-3">トークンを貼り付ける</a></li>
+            
+              <li><a href="#guide-step-4">チャットを開いて Start を押す</a></li>
+            
+              <li><a href="#guide-step-5">電話からアシスタントに書き込む</a></li>
+            
+              <li><a href="#guide-step-6">エージェントに報告させる</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-channel-is" class="blog-section">
-        <h2>チャネルとは</h2>
+
         
-        <p>Live Mode のサーバーは長時間動くプロセスです。エージェントのウィンドウを閉じると、サーバーはあなたに届く方法がありません。Telegram のチャネルがその道です。エージェントはそこに報告し、あなたはスマホから答えます。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>あなたのアシスタントは、電話の Telegram チャットで答えます。ウィンドウを閉じているとき、エージェントはそこへ報告します。</p>
+        </section>
         
-        <p>デスクトップが最初のチャネルです。デスクトップが接続している間、エージェントはそこに報告します。デスクトップがなくなると、エージェントは Telegram に切り替えます。Telegram に届いたメッセージには、デスクトップが接続していても必ず Telegram で答えます。あなたがスマホから尋ねたので、スマホで答えられるのです。</p>
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>電話の Telegram</strong>
+              <span>Telegram のアプリです、答えに使う電話の中に。無料で、電話のアカウントがチャットのアカウントです。</span>
+            </li>
+            
+            <li>
+              <strong>エージェントのウィンドウ</strong>
+              <span>設定はエージェントのウィンドウで行われ、ボットのトークンは自分のマシンに留まります：私たちに送られるものはありません。</span>
+            </li>
+            
+            <li>
+              <strong>動いているエージェント</strong>
+              <span>Live Mode のサーバーは長時間動くプロセスです。Telegram のチャネルはそれに属します：設定の前に起動してください。止めない限り、答えは返ってきません。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-three-steps" class="blog-section">
-        <h2>セットアップの 3 ステップ</h2>
-        
-        <p>セットアップはチャットパネルのボタンから始めます。セッションを動かす Telegram チャットの名前を持つ、そのボタンです。エージェントのウィンドウもブラウザのパネルも同じ手順を同じ言葉で表示します。</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>ステップ 1：ボットを作ってトークンを貼り付けます。@BotFather を開き、/newbot を送り、表示名と bot で終わるユーザー名を与えて、返ってきたトークンを貼り付けます。</li>
           
-          <li>ステップ 2：チャットを開いて Start を押します。ウィンドウには Telegram でスキャンするコードが表示されるか、チャットを直接開くボタンが表示されます。</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">BotFather でボットを作る</h3>
+            
+            <p>Telegram で @BotFather を開き、/newbot を送ります。表示名（たとえば My Assistant）と、bot で終わるユーザー名を付けます。BotFather はボットのトークンで答えます：長い文字の列です。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              BotFather は新しいボットのトークンで答えます。それが見えるのはこの一度きりです。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              そのユーザー名はすでに使われています：別のものにするか、以前作ったボットを開いて、そのトークンをもう一度取り出してください。
+            </p>
+            
+          </article>
           
-          <li>ステップ 3：接続できました。あなたのアシスタントは Telegram のチャットのひとつで、ウィンドウがどれかを表示します。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">チャットの設定を開く</h3>
+            
+            <p>エージェントのウィンドウでチャットパネルを開き、Telegram チャットのボタン——セッションを動かすチャットの名前を持つ、そのボタン——を押します。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-setup.png" alt="ウィザードの最初のステップ：ボットのトークンをセットアップのパネルに貼り付けます。" loading="lazy">
+              
+              <figcaption>ウィザードの最初のステップ：ボットのトークンをセットアップのパネルに貼り付けます。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              設定は最初のステップから開きます：ボットのトークンと、ウィザードの三つのステップ。
+            </p>
+            
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-setup.png" alt="ウィザードの最初のステップ：ボットのトークンをセットアップのパネルに貼り付けます。" loading="lazy">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">トークンを貼り付ける</h3>
+            
+            <p>BotFather がくれたトークンを設定のトークン欄に貼り付け、Continue を押します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              設定は次を尋ねます：あなたのチャットをこのアシスタントに結びつけるコード。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              トークンが拒否されました。スペースを含むままコピーされたか、別のボットのものです。行全体をもう一度コピーしてください。
+            </p>
+            
+          </article>
           
-          <figcaption>ウィザードの最初のステップ：ボットのトークンをセットアップのパネルに貼り付けます。</figcaption>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">チャットを開いて Start を押す</h3>
+            
+            <p>コードを Telegram で読み取るか、チャットを開くボタンを押します。次にボットとのチャットで Start を押します：それがチャットをこのアシスタントにつなぎます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/telegram-qr.png" alt="ウィザードの 2 つ目のステップ：このアシスタントとチャットを結び付けるコード。" loading="lazy">
+              
+              <figcaption>ウィザードの 2 つ目のステップ：このアシスタントとチャットを結び付けるコード。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ボットとのチャットが開き、設定は最後のステップへ進みます：接続されました。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              そのコードは秘密を含むディープリンクです：チャット番号を打つことはなく、他の誰かに読まれるかもしれないコードを打つこともありません。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="why-the-code" class="blog-section">
-        <h2>なぜチャット番号ではなくコードなのか</h2>
-        
-        <p>コードは nonce を含むボットへのディープリンクです。スキャンするとボットとのチャットが開いて nonce が送られるので、サーバーはどのチャットがあなたのものかを学びます。チャット番号を打つ必要も、他の人に読まれうるコードを打つ必要もありません。</p>
-        
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/telegram-qr.png" alt="ウィザードの 2 つ目のステップ：このアシスタントとチャットを結び付けるコード。" loading="lazy">
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">電話からアシスタントに書き込む</h3>
+            
+            <p>Telegram のチャットに短いメッセージを書いて送ります。メッセージはあなたのマシンのエージェントに届き、その答えが同じチャットに返ります。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              答えが Telegram のチャットに、電話の中で現れます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              何も返ってきません：Live Mode のサーバーが動いていません。チャネルはサーバーのものであり、ウィンドウだけのものではありません。
+            </p>
+            
+          </article>
           
-          <figcaption>ウィザードの 2 つ目のステップ：このアシスタントとチャットを結び付けるコード。</figcaption>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">エージェントに報告させる</h3>
+            
+            <p>エージェントのウィンドウを閉じるか、そのままにして、エージェントを動かします。デスクトップが繋がっている間、エージェントはそこに報告します：デスクトップがなくなれば、エージェントは Telegram に切り替わります。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              エージェントのメッセージが Telegram のチャットに、電話の中で届きます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              Telegram に届いたメッセージは、デスクトップが繋がっていても必ず Telegram で答えられます：電話で聞いたら、電話で答えられます。
+            </p>
+            
+          </article>
           
-        </figure>
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>ボットのトークン</h2>
-        
-        <p>ボットのトークンは秘密です。ログに出さず、クライアントに返すこともしません。マシン上に残り、アプリケーションがあなたのボットと話すことを許すだけのものです。</p>
-        
-        <p>Telegram はボットのメッセージの読み手を 1 人しか許しません。同じトークンで 2 人目の読み手を増やすと衝突になり、両方が壊れます。アプリケーションは誰がトークンを持っているかを記録し、ハートビートで保持者がいなくなったことを知らせます。</p>
-        
-        
-        <ul role="list">
           
-          <li>トークンはこのマシンに留まります。私たちに送信されるものはありません。</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>完了です</h2>
           
-          <li>トークンにつき読み手は 1 人だけ：同じボットで 2 つのインスタンスを実行しないでください。</li>
+          <p>あなたのエージェントは電話で答え、ウィンドウを閉じているときにもそこで報告します。次に価値があるのはブラウザーの中のエージェントと、タスクのカレンダーです。</p>
           
-          <li>メッセージは 4096 文字で切られ、ファイルは 20 メガバイトまで読み込まれます。</li>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>うまく動かないとき</h2>
-        
-        
-        <ul role="list">
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/web-mode/">ブラウザーの中でエージェントを動かし、どこからでも接続する</a>
+              <span class="guide-related-summary">エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/ai-provider/">エージェントに欲しいモデルを与える</a>
+              <span class="guide-related-summary">エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。</span>
+            </li>
+            
+          </ul>
           
-          <li>トークンが拒否されました。スペースを含むままコピーされたか、別のボットのものです。行全体をもう一度コピーしてください。</li>
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
           
-          <li>マシンから Telegram の API に到達できません。このコンピュータのネットワーク、そこへ届きません。トークンはほぼ正しいはずです。</li>
+          <section id="what-the-channel-is" class="blog-section">
+            <h3>チャネルとは</h3>
+            
+
+
+<p>Live Mode のサーバーは長時間動くプロセスです。エージェントのウィンドウを閉じると、サーバーはあなたに届く方法がありません。Telegram のチャネルがその道です。エージェントはそこに報告し、あなたはスマホから答えます。</p>
+
+<p>デスクトップが最初のチャネルです。デスクトップが接続している間、エージェントはそこに報告します。デスクトップがなくなると、エージェントは Telegram に切り替えます。Telegram に届いたメッセージには、デスクトップが接続していても必ず Telegram で答えます。あなたがスマホから尋ねたので、スマホで答えられるのです。</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>チャットは接続しているのにエージェントが答えません。Live Mode のサーバーが動いていません。チャネルが属するのはサーバーだけで、ウィンドウだけではありません。</li>
+          <section id="the-three-steps" class="blog-section">
+            <h3>セットアップの 3 ステップ</h3>
+            
+
+
+<p>セットアップはチャットパネルのボタンから始めます。セッションを動かす Telegram チャットの名前を持つ、そのボタンです。エージェントのウィンドウもブラウザのパネルも同じ手順を同じ言葉で表示します。</p>
+
+
+
+
+
+
+
+          </section>
           
-        </ul>
+          <section id="why-the-code" class="blog-section">
+            <h3>なぜチャット番号ではなくコードなのか</h3>
+            
+
+
+<p>コードは nonce を含むボットへのディープリンクです。スキャンするとボットとのチャットが開いて nonce が送られるので、サーバーはどのチャットがあなたのものかを学びます。チャット番号を打つ必要も、他の人に読まれうるコードを打つ必要もありません。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>ボットのトークン</h3>
+            
+
+
+<p>ボットのトークンは秘密です。ログに出さず、クライアントに返すこともしません。マシン上に残り、アプリケーションがあなたのボットと話すことを許すだけのものです。</p>
+
+<p>Telegram はボットのメッセージの読み手を 1 人しか許しません。同じトークンで 2 人目の読み手を増やすと衝突になり、両方が壊れます。アプリケーションは誰がトークンを持っているかを記録し、ハートビートで保持者がいなくなったことを知らせます。</p>
+
+
+<ul role="list">
+  
+  <li>トークンはこのマシンに留まります。私たちに送信されるものはありません。</li>
+  
+  <li>トークンにつき読み手は 1 人だけ：同じボットで 2 つのインスタンスを実行しないでください。</li>
+  
+  <li>メッセージは 4096 文字で切られ、ファイルは 20 メガバイトまで読み込まれます。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>うまく動かないとき</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>トークンが拒否されました。スペースを含むままコピーされたか、別のボットのものです。行全体をもう一度コピーしてください。</li>
+  
+  <li>マシンから Telegram の API に到達できません。このコンピュータのネットワーク、そこへ届きません。トークンはほぼ正しいはずです。</li>
+  
+  <li>チャットは接続しているのにエージェントが答えません。Live Mode のサーバーが動いていません。チャネルが属するのはサーバーだけで、ウィンドウだけではありません。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/web-mode/">ブラウザの中のエージェント：Web モード</a>
-          <span class="guide-related-summary">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
-          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

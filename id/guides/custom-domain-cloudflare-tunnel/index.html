@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Menerbitkan desktop Live Mode di domain Anda sendiri - Panduan Colorbox</title>
-  <meta name="description" content="Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Tunnel cepat memberi Anda alamat acak yang mati bersama tunnelnya. Panduan ini menunjukkan cara memberi desktop alamat milik Anda sendiri - yang selamat dari dinyalakan ulang mesinnya.">
+  <meta name="description" content="Terbitkan desktop Live Mode di alamat milik Anda: arahkan domain Anda ke Cloudflare, buat tunnel bernama, berikan alamatnya ke tunnel, lalu buka domain Anda di peramban.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Menerbitkan desktop Live Mode di domain Anda sendiri - Panduan Colorbox">
-  <meta property="og:description" content="Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Tunnel cepat memberi Anda alamat acak yang mati bersama tunnelnya. Panduan ini menunjukkan cara memberi desktop alamat milik Anda sendiri - yang selamat dari dinyalakan ulang mesinnya.">
+  <meta property="og:description" content="Terbitkan desktop Live Mode di alamat milik Anda: arahkan domain Anda ke Cloudflare, buat tunnel bernama, berikan alamatnya ke tunnel, lalu buka domain Anda di peramban.">
   <meta property="og:url" content="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Menerbitkan desktop Live Mode di domain Anda sendiri - Panduan Colorbox">
-  <meta name="twitter:description" content="Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Tunnel cepat memberi Anda alamat acak yang mati bersama tunnelnya. Panduan ini menunjukkan cara memberi desktop alamat milik Anda sendiri - yang selamat dari dinyalakan ulang mesinnya.">
+  <meta name="twitter:description" content="Terbitkan desktop Live Mode di alamat milik Anda: arahkan domain Anda ke Cloudflare, buat tunnel bernama, berikan alamatnya ke tunnel, lalu buka domain Anda di peramban.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/", "name": "Menerbitkan desktop Live Mode di domain Anda sendiri - Panduan Colorbox", "description": "Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Tunnel cepat memberi Anda alamat acak yang mati bersama tunnelnya. Panduan ini menunjukkan cara memberi desktop alamat milik Anda sendiri - yang selamat dari dinyalakan ulang mesinnya.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/#webpage", "url": "https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/", "name": "Menerbitkan desktop Live Mode di domain Anda sendiri - Panduan Colorbox", "description": "Terbitkan desktop Live Mode di alamat milik Anda: arahkan domain Anda ke Cloudflare, buat tunnel bernama, berikan alamatnya ke tunnel, lalu buka domain Anda di peramban.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,219 +177,467 @@
         <a href="/id/guides/">Panduan</a>
       </p>
       <h1>Menerbitkan desktop Live Mode di domain Anda sendiri</h1>
-      <p class="blog-intro">Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Tunnel cepat memberi Anda alamat acak yang mati bersama tunnelnya. Panduan ini menunjukkan cara memberi desktop alamat milik Anda sendiri - yang selamat dari dinyalakan ulang mesinnya.</p>
+      <p class="blog-intro">Terbitkan desktop Live Mode di alamat milik Anda: arahkan domain Anda ke Cloudflare, buat tunnel bernama, berikan alamatnya ke tunnel, lalu buka domain Anda di peramban.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Live Mode</span>
         <span class="blog-reading">
-          Baca 8 menit
+          
+            sekitar 25 menit untuk selesai
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Di halaman ini">
-        <h2>Di halaman ini</h2>
-        <ol role="list">
-          
-            <li><a href="#what-a-custom-domain-gives-you">Apa yang diberikan domain kustom kepada Anda</a></li>
-          
-            <li><a href="#before-you-start">Sebelum mulai</a></li>
-          
-            <li><a href="#the-two-ways">Dua cara membuat tunnel</a></li>
-          
-            <li><a href="#with-the-dashboard">Dengan dasbor Cloudflare</a></li>
-          
-            <li><a href="#with-the-command-line">Dengan baris perintah</a></li>
-          
-            <li><a href="#fill-the-dialog">Isi dialog Tunnel Settings</a></li>
-          
-            <li><a href="#publish-and-check">Terbitkan desktop dan periksa</a></li>
-          
-            <li><a href="#when-it-does-not-work">Ketika tidak berhasil</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Arahkan domain Anda ke Cloudflare</a></li>
+            
+              <li><a href="#guide-step-2">Buat tunnel di dasbor</a></li>
+            
+              <li><a href="#guide-step-3">Salin token tunnel</a></li>
+            
+              <li><a href="#guide-step-4">Berikan alamatnya ke tunnel</a></li>
+            
+              <li><a href="#guide-step-5">Isi dialog Tunnel Settings</a></li>
+            
+              <li><a href="#guide-step-6">Terbitkan desktop dengan alamat Anda</a></li>
+            
+              <li><a href="#guide-step-7">Buka domain Anda di peramban</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-a-custom-domain-gives-you" class="blog-section">
-        <h2>Apa yang diberikan domain kustom kepada Anda</h2>
+
         
-        <p>Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Cara tercepat adalah tunnel cepat: ia memberi desktop alamat seperti sesuatu.trycloudflare.com, dan tidak meminta apa pun.</p>
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Desktop Live Mode menjawab di domain milik Anda sendiri, dan mempertahankan alamat itu ketika mesin dinyalakan ulang.</p>
+        </section>
         
-        <p>Alamat itu cukup untuk menunjukkan desktop kepada seseorang selama satu sore. Ia punya dua batasan. Ia berubah setiap kali tunnel dimulai, karena setiap kali adalah tunnel yang baru. Dan ia tidak memberi tahu siapa Anda: alamatnya milik Cloudflare, bukan milik Anda.</p>
+
         
-        <p>Tunnel bernama dengan domain milik Anda sendiri memberi desktop sebuah alamat seperti ws.example.com. Alamat itu milik Anda, tetap sama ketika mesin dinyalakan ulang, dan itulah yang bisa Anda simpan di penanda atau kirim dalam pesan.</p>
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Domain milik Anda sendiri</strong>
+              <span>Nama yang Anda inginkan untuk mencapai desktop ini, dibeli di suatu tempat. Itulah domain yang nameserver-nya akan menjadi milik Cloudflare.</span>
+            </li>
+            
+            <li>
+              <strong>Akun Cloudflare</strong>
+              <span>Akun gratis yang memuat tunnel dan zona domain Anda. Dasbor Cloudflare adalah tempat tunnel itu dibuat.</span>
+            </li>
+            
+            <li>
+              <strong>Desktop Live Mode, sedang berjalan</strong>
+              <span>Server desktop itu berjalan di mesin yang akan membawa tunnel. Server dinyalakan dari menu Web desktop di jendela.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="before-you-start" class="blog-section">
-        <h2>Sebelum mulai</h2>
-        
-        <p>Domain kustom butuh tiga hal. Domain milik Anda sendiri, dengan nameserver milik Cloudflare - kalau tidak, Cloudflare tidak bisa meneruskan alamat itu untuk Anda. Desktop Live Mode, yang berjalan di mesin yang akan membawa tunnel. Dan dialog Tunnel Settings milik aplikasi, tempat alamat dan rahasia tunnel ditulis.</p>
-        
-        
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Domain dengan nameserver milik Cloudflare. Zone-nya ditampilkan di dasbor Cloudflare, di bawah domain yang dipegangnya.</li>
           
-          <li>Desktop Live Mode, yang berjalan di mesin yang akan menerbitkannya.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 7
+            </p>
+            <h3 class="guide-step-title">Arahkan domain Anda ke Cloudflare</h3>
+            
+            <p>Di dasbor Cloudflare, tambahkan domain Anda sebagai sebuah situs. Dasbor memberi Anda dua nameserver. Buka tempat Anda membeli domain itu dan ganti nameserver-nya dengan kedua nameserver tersebut.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Zona domain Anda menampilkan status Active, dan nameserver registrar adalah milik Cloudflare.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Status Active bisa memakan beberapa menit, bahkan sampai sehari ketika domain baru dibeli. Sisanya dari panduan ini bisa disiapkan sambil Anda menunggu.
+            </p>
+            
+          </article>
           
-          <li>Dialog Tunnel Settings milik aplikasi, ada di panel Live Mode.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 7
+            </p>
+            <h3 class="guide-step-title">Buat tunnel di dasbor</h3>
+            
+            <p>Di dasbor Cloudflare, buka Networks, lalu Tunnels, dan buat sebuah tunnel. Beri nama yang ingin Anda lihat nanti - nama itu hanya sebuah label, tetapi lebih mudah dikenali.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Halaman tunnel terbuka, dan menampilkan satu perintah panjang yang memasang alat Cloudflare di sebuah mesin dan memberikan token tunnel.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Anda tidak perlu mengetik perintah itu di sini: token di ujungnya adalah satu-satunya yang Anda perlukan, dan aplikasinya sudah membawa alat tersebut.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-two-ways" class="blog-section">
-        <h2>Dua cara membuat tunnel</h2>
-        
-        <p>Tunnel bernama dijalankan dengan sebuah rahasia: token yang diberikan dasbor Cloudflare, atau berkas kredensial yang menyertai tunnel. Kedua cara berakhir di tempat yang sama - dialog yang sama, alamat yang sama - dan mereka hanya berbeda di tempat tunnel itu dibuat.</p>
-        
-        <p>Cara lewat dasbor lebih pendek, dan itu cara yang tepat kalau Anda belum pernah membuat tunnel. Cara baris perintah adalah cara yang tepat kalau Anda sudah menjalankan cloudflared di mesin Anda, karena ia menyimpan semua tunnel akun Anda di satu tempat.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-dashboard" class="blog-section">
-        <h2>Dengan dasbor Cloudflare</h2>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 7
+            </p>
+            <h3 class="guide-step-title">Salin token tunnel</h3>
+            
+            <p>Di halaman tunnel, ambil teks panjang di akhir perintah itu dan salin. Inilah rahasia yang menjalankan tunnel. Token adalah rahasia: ia tetap di mesin Anda dan tidak pernah ditulis dalam kode sebuah proyek.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Token ada di papan klip. Dialog aplikasi menanyakannya pada langkah-langkah berikutnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Token yang Anda salin itu bukan token tunnel: yang ada di perintah berakhir dengan teks panjang, setelah kata --token.
+            </p>
+            
+          </article>
           
-          <li>Di dasbor Cloudflare, buka Networks &gt; Tunnels dan buat sebuah tunnel. Beri nama yang ingin Anda lihat di dialog - nama itu hanya label, tapi lebih mudah dikenali nanti.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 7
+            </p>
+            <h3 class="guide-step-title">Berikan alamatnya ke tunnel</h3>
+            
+            <p>Di halaman tunnel, tambahkan sebuah public hostname: hostname adalah alamat yang Anda pilih - example.com atau ws.example.com - dan service adalah alamat lokal desktop, http://localhost:8765. Port-nya adalah yang ditampilkan panel Live Mode.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Hostname itu tercatat di halaman tunnel, bersama service yang ditunjuknya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Service dengan port yang salah memberi halaman yang menjawab dengan sebuah error service. Ambil portnya dari panel Live Mode.
+            </p>
+            
+          </article>
           
-          <li>Cloudflare lalu menanyakan sistem operasi mesin ini dan menampilkan satu perintah panjang. Teks panjang di akhir perintah itu adalah token tunnel. Salinlah: itu rahasia yang menjalankan tunnel, dan dialog akan memintanya.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 7
+            </p>
+            <h3 class="guide-step-title">Isi dialog Tunnel Settings</h3>
+            
+            <p>Ambil menu Web desktop, lalu Tunnel, lalu Tunnel Settings. Pilih tunnel bernama di kolom yang mengatakan bagaimana desktop diterbitkan, tuliskan alamat desktop, nama tunnel, dan tempel token sebagai rahasianya. Lalu simpan dialognya.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/tunnel-settings.png" alt="Dialog Tunnel Settings di jendela, dengan tunnel bernama terpilih." loading="lazy">
+              
+              <figcaption>Dialog Tunnel Settings di jendela, dengan tunnel bernama terpilih.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jendela mengatakan bahwa tunnel desktop itu sudah diatur. Perubahan itu dipakai saat desktop diterbitkan berikutnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Dialog menolak menyimpan tanpa rahasia: token tunnel, atau berkas JSON kredensialnya. Token yang diketik disimpan dalam berkas yang hanya bisa Anda baca, dan dialog tidak pernah menampilkannya lagi.
+            </p>
+            
+          </article>
           
-          <li>Di halaman tunnel itu, tambahkan published application. Hostname adalah alamat desktop yang Anda pilih - example.com atau ws.example.com - dan service adalah alamat lokal desktop, misalnya http://localhost:8765. Port-nya adalah port yang ditunjukkan panel Live Mode.</li>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Langkah 6 dari 7
+            </p>
+            <h3 class="guide-step-title">Terbitkan desktop dengan alamat Anda</h3>
+            
+            <p>Ambil menu Web desktop, lalu Tunnel, lalu Publish Live Mode. Tunnel domain Anda mulai dan menerbitkan desktop di alamat Anda.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jendela menuliskan alamat domain Anda di informasi koneksi. Alamat yang sedang berjalan tidak berubah: yang baru dipakai saat desktop diterbitkan berikutnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tunnel tidak mulai ketika token salah atau kedaluwarsa. Salin lagi dari dasbor, atau pilih berkas kredensial sebagai gantinya.
+            </p>
+            
+          </article>
           
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="with-the-command-line" class="blog-section">
-        <h2>Dengan baris perintah</h2>
-        
-        <p>Di mesin yang sudah punya cloudflared, login hanya ditanyakan sekali. Perintah itu memberi sertifikat cert.pem, yang membuat baris perintah bisa mengelola tunnel milik akun.</p>
-        
-        
-        <ul role="list">
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Langkah 7 dari 7
+            </p>
+            <h3 class="guide-step-title">Buka domain Anda di peramban</h3>
+            
+            <p>Buka alamat domain Anda di peramban. Halaman menanyakan token dari informasi koneksi, dan desktop terbuka di belakangnya.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Halaman agent terbuka di alamat Anda sendiri: obrolan di kiri, panel di kanan, dan menu di atas.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Alamatnya mengatakan tidak ada yang mendengarkan: rutenya hilang. Tambahkan public hostname di dasbor, atau jalankan perintah route dns dari baris perintah.
+            </p>
+            
+          </article>
           
-          <li>Berkas kredensial ditulis di folder .cloudflared di rumah Anda. Itulah berkas yang diminta dialog ketika Anda memilih cara dengan kredensial.</li>
           
-          <li>Perintah route dns itulah yang mengarahkannya domain akun Anda ke tunnel. Alamat yang dipakainya adalah hostname yang sama dengan yang Anda berikan ke dialog.</li>
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Selesai</h2>
           
-        </ul>
+          <p>Desktop Live Mode menjawab di domain milik Anda sendiri, dan mempertahankan alamat itu ketika mesin dinyalakan ulang. Berikutnya yang layak dilakukan adalah tunnel tanpa domain, yang tidak meminta apa pun.</p>
+          
+          
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/id/guides/web-desktop-cloudflare/">Terbitkan web desktop dengan tunnel Cloudflare</a>
+              <span class="guide-related-summary">Terbitkan desktop Live Mode dengan tunnel Cloudflare, dan jangkau dari mana saja: nyalakan servernya, terbitkan desktop, ambil alamat dan token, lalu buka halamannya.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
-        
-        
-        <pre class="guide-commands"><code>cloudflared tunnel login
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
+          
+          <section id="what-a-custom-domain-gives-you" class="blog-section">
+            <h3>Apa yang diberikan domain kustom kepada Anda</h3>
+            
+
+
+<p>Desktop Live Mode diterbitkan ke internet oleh tunnel Cloudflare. Cara tercepat adalah tunnel cepat: ia memberi desktop alamat seperti sesuatu.trycloudflare.com, dan tidak meminta apa pun.</p>
+
+<p>Alamat itu cukup untuk menunjukkan desktop kepada seseorang selama satu sore. Ia punya dua batasan. Ia berubah setiap kali tunnel dimulai, karena setiap kali adalah tunnel yang baru. Dan ia tidak memberi tahu siapa Anda: alamatnya milik Cloudflare, bukan milik Anda.</p>
+
+<p>Tunnel bernama dengan domain milik Anda sendiri memberi desktop sebuah alamat seperti ws.example.com. Alamat itu milik Anda, tetap sama ketika mesin dinyalakan ulang, dan itulah yang bisa Anda simpan di penanda atau kirim dalam pesan.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="before-you-start" class="blog-section">
+            <h3>Sebelum mulai</h3>
+            
+
+
+<p>Tiga hal untuk memulai sudah tertulis di atas, di blok yang tertulis sebelum Anda mulai. Berikut tempat asal masing-masing.</p>
+
+
+<ul role="list">
+  
+  <li>Domain dengan nameserver milik Cloudflare. Zone-nya ditampilkan di dasbor Cloudflare, di bawah domain yang dipegangnya.</li>
+  
+  <li>Desktop Live Mode, yang berjalan di mesin yang akan menerbitkannya.</li>
+  
+  <li>Dialog Tunnel Settings milik aplikasi, ada di panel Live Mode.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-two-ways" class="blog-section">
+            <h3>Dua cara membuat tunnel</h3>
+            
+
+
+<p>Tunnel bernama dijalankan dengan sebuah rahasia: token yang diberikan dasbor Cloudflare, atau berkas kredensial yang menyertai tunnel. Kedua cara berakhir di tempat yang sama - dialog yang sama, alamat yang sama - dan mereka hanya berbeda di tempat tunnel itu dibuat.</p>
+
+<p>Cara lewat dasbor lebih pendek, dan itu cara yang tepat kalau Anda belum pernah membuat tunnel. Cara baris perintah adalah cara yang tepat kalau Anda sudah menjalankan cloudflared di mesin Anda, karena ia menyimpan semua tunnel akun Anda di satu tempat.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-dashboard" class="blog-section">
+            <h3>Dengan dasbor Cloudflare</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Di dasbor Cloudflare, buka Networks &gt; Tunnels dan buat sebuah tunnel. Beri nama yang ingin Anda lihat di dialog - nama itu hanya label, tapi lebih mudah dikenali nanti.</li>
+  
+  <li>Cloudflare lalu menanyakan sistem operasi mesin ini dan menampilkan satu perintah panjang. Teks panjang di akhir perintah itu adalah token tunnel. Salinlah: itu rahasia yang menjalankan tunnel, dan dialog akan memintanya.</li>
+  
+  <li>Di halaman tunnel itu, tambahkan published application. Hostname adalah alamat desktop yang Anda pilih - example.com atau ws.example.com - dan service adalah alamat lokal desktop, misalnya http://localhost:8765. Port-nya adalah port yang ditunjukkan panel Live Mode.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="with-the-command-line" class="blog-section">
+            <h3>Dengan baris perintah</h3>
+            
+
+
+<p>Di mesin yang sudah punya cloudflared, login hanya ditanyakan sekali. Perintah itu memberi sertifikat cert.pem, yang membuat baris perintah bisa mengelola tunnel milik akun.</p>
+
+
+<ul role="list">
+  
+  <li>Berkas kredensial ditulis di folder .cloudflared di rumah Anda. Itulah berkas yang diminta dialog ketika Anda memilih cara dengan kredensial.</li>
+  
+  <li>Perintah route dns itulah yang mengarahkannya domain akun Anda ke tunnel. Alamat yang dipakainya adalah hostname yang sama dengan yang Anda berikan ke dialog.</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>cloudflared tunnel login
 cloudflared tunnel create ai-agent
 cloudflared tunnel route dns ai-agent ws.example.com
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="fill-the-dialog" class="blog-section">
-        <h2>Isi dialog Tunnel Settings</h2>
-        
-        <p>Di dialog Tunnel Settings, pilih domain kustom dan tulis alamat desktop di kolom alamat: example.com untuk akar domain Anda, atau ws.example.com untuk nama di depannya. Nama tunnel adalah nama yang Anda berikan di dasbor atau di baris perintah.</p>
-        
-        <p>Luego berikan rahasianya ke dialog: token yang Anda salin, atau berkas kredensial. Token yang diketik disimpan di berkas yang hanya bisa Anda baca, dan dialog tidak pernah menampilkannya lagi.</p>
-        
-        
-        <ul role="list">
+
+
+
+          </section>
           
-          <li>Alamat desktop: example.com untuk akar domain Anda, atau ws.example.com untuk nama di depannya.</li>
+          <section id="fill-the-dialog" class="blog-section">
+            <h3>Isi dialog Tunnel Settings</h3>
+            
+
+
+<p>Di dialog Tunnel Settings, pilih domain kustom dan tulis alamat desktop di kolom alamat: example.com untuk akar domain Anda, atau ws.example.com untuk nama di depannya. Nama tunnel adalah nama yang Anda berikan di dasbor atau di baris perintah.</p>
+
+<p>Luego berikan rahasianya ke dialog: token yang Anda salin, atau berkas kredensial. Token yang diketik disimpan di berkas yang hanya bisa Anda baca, dan dialog tidak pernah menampilkannya lagi.</p>
+
+
+<ul role="list">
+  
+  <li>Alamat desktop: example.com untuk akar domain Anda, atau ws.example.com untuk nama di depannya.</li>
+  
+  <li>Nama tunnel-nya: ai-agent, misalnya.</li>
+  
+  <li>Token, atau berkas kredensial tunnel.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>Nama tunnel-nya: ai-agent, misalnya.</li>
+          <section id="publish-and-check" class="blog-section">
+            <h3>Terbitkan desktop dan periksa</h3>
+            
+
+
+<p>Simpan dialog dan terbitkan desktop lagi. Alamat yang sedang berjalan tidak berubah: tunnel yang hidup menyimpan alamat yang diberikan kepadanya. Alamat yang baru dipakai saat desktop diterbitkan lagi.</p>
+
+<p>Kemudian buka alamat domain Anda di peramban. Kalau desktop menjawab di sana, tunnel-nya sudah benar. Kalau alamat itu bilang tidak ada yang mendengarkan, rutenya hilang: published application di dasbor, atau perintah route dns.</p>
+
+
+
+
+
+
+
+          </section>
           
-          <li>Token, atau berkas kredensial tunnel.</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Ketika tidak berhasil</h3>
+            
+
+
+<p>Sering kali alamat tidak menjawab karena satu dari tiga hal hilang. Rute-nya tidak ada di dasbor, jadi tidak ada yang mengarah ke tunnel. Rahasianya salah, jadi tunnel tidak pernah mulai. Atau port service bukan port yang didengarkan desktop.</p>
+
+
+<ul role="list">
+  
+  <li>Alamatnya tetap kosong: rutenya hilang. Tambahkan published application di dasbor, atau jalankan perintah route dns lagi.</li>
+  
+  <li>Tunnel tidak mulai: token salah atau kedaluwarsa. Salin lagi dari dasbor, atau pilih berkas kredensial sebagai gantinya.</li>
+  
+  <li>Halaman menjawab dengan kesalahan service: port-nya bukan port desktop. Ambil port dari panel Live Mode.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-        </ul>
+        </section>
         
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/tunnel-settings.png" alt="Dialog Tunnel Settings di jendela, dengan domain kustom yang dipilih." loading="lazy">
-          
-          <figcaption>Dialog Tunnel Settings di jendela, dengan domain kustom yang dipilih.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="publish-and-check" class="blog-section">
-        <h2>Terbitkan desktop dan periksa</h2>
-        
-        <p>Simpan dialog dan terbitkan desktop lagi. Alamat yang sedang berjalan tidak berubah: tunnel yang hidup menyimpan alamat yang diberikan kepadanya. Alamat yang baru dipakai saat desktop diterbitkan lagi.</p>
-        
-        <p>Kemudian buka alamat domain Anda di peramban. Kalau desktop menjawab di sana, tunnel-nya sudah benar. Kalau alamat itu bilang tidak ada yang mendengarkan, rutenya hilang: published application di dasbor, atau perintah route dns.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Ketika tidak berhasil</h2>
-        
-        <p>Sering kali alamat tidak menjawab karena satu dari tiga hal hilang. Rute-nya tidak ada di dasbor, jadi tidak ada yang mengarah ke tunnel. Rahasianya salah, jadi tunnel tidak pernah mulai. Atau port service bukan port yang didengarkan desktop.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Alamatnya tetap kosong: rutenya hilang. Tambahkan published application di dasbor, atau jalankan perintah route dns lagi.</li>
-          
-          <li>Tunnel tidak mulai: token salah atau kedaluwarsa. Salin lagi dari dasbor, atau pilih berkas kredensial sebagai gantinya.</li>
-          
-          <li>Halaman menjawab dengan kesalahan service: port-nya bukan port desktop. Ambil port dari panel Live Mode.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Panduan lain dengan topik yang sama</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/id/guides/web-desktop-cloudflare/">Terbitkan web desktop dengan tunnel Cloudflare</a>
-          <span class="guide-related-summary">Desktop Live Mode disajikan di mesin Anda dan diterbitkan lewat tunnel Cloudflare. Panduan ini menjelaskan rantai bagian-bagiannya - server, tunnel, alamat, dan token - serta dua jenis tunnel yang bisa Anda pakai.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

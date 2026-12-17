@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>ブラウザの中のエージェント：Web モード - Colorbox ガイド</title>
-  <meta name="description" content="Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。">
+  <title>ブラウザーの中でエージェントを動かし、どこからでも接続する - Colorbox ガイド</title>
+  <meta name="description" content="エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="ブラウザの中のエージェント：Web モード - Colorbox ガイド">
-  <meta property="og:description" content="Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。">
+  <meta property="og:title" content="ブラウザーの中でエージェントを動かし、どこからでも接続する - Colorbox ガイド">
+  <meta property="og:description" content="エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。">
   <meta property="og:url" content="https://colorbox.dev/ja/guides/web-mode/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ブラウザの中のエージェント：Web モード - Colorbox ガイド">
-  <meta name="twitter:description" content="Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。">
+  <meta name="twitter:title" content="ブラウザーの中でエージェントを動かし、どこからでも接続する - Colorbox ガイド">
+  <meta name="twitter:description" content="エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/web-mode/#webpage", "url": "https://colorbox.dev/ja/guides/web-mode/", "name": "ブラウザの中のエージェント：Web モード - Colorbox ガイド", "description": "Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/web-mode/#webpage", "url": "https://colorbox.dev/ja/guides/web-mode/", "name": "ブラウザーの中でエージェントを動かし、どこからでも接続する - Colorbox ガイド", "description": "エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,168 +176,380 @@
       <p class="blog-kicker">
         <a href="/ja/guides/">ガイド</a>
       </p>
-      <h1>ブラウザの中のエージェント：Web モード</h1>
-      <p class="blog-intro">Web モードはブラウザでエージェントを提供します。1 つのポートがページと会話を担い、接続したどのブラウザにも専用のチャットがあり、サーバーは画面を一切必要としません。</p>
+      <h1>ブラウザーの中でエージェントを動かし、どこからでも接続する</h1>
+      <p class="blog-intro">エージェントのサーバーを起動し、そのデスクトップをブラウザーで開き、サーバーのアドレスとトークンで別のコンピューターからつなぎます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">はじめに</span>
         <span class="blog-reading">
-          6分で読めます
+          
+            およそ 10 分で終わります
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="このページの内容">
-        <h2>このページの内容</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-web-mode-is">Web モードとは</a></li>
-          
-            <li><a href="#start-the-server">サーバーを起動する</a></li>
-          
-            <li><a href="#the-client">ブラウザのクライアント</a></li>
-          
-            <li><a href="#the-token">デスクトップを開くトークン</a></li>
-          
-            <li><a href="#beside-the-window">ウィンドウの横のデスクトップ</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="手順">
+        
+          <h2>手順</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">ウェブモードのサーバーを起動する</a></li>
+            
+              <li><a href="#guide-step-2">デスクトップをブラウザーで開く</a></li>
+            
+              <li><a href="#guide-step-3">ブラウザーで最初の依頼を書く</a></li>
+            
+              <li><a href="#guide-step-4">アドレスとトークンを受け取る</a></li>
+            
+              <li><a href="#guide-step-5">別のコンピューターからエージェントにつながる</a></li>
+            
+              <li><a href="#guide-step-6">終わったらサーバーを止める</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-web-mode-is" class="blog-section">
-        <h2>Web モードとは</h2>
+
         
-        <p>Web モードは HTML で作った顔を持つエージェントです。サーバーは 1 つのポートで応答します。デスクトップのページとそこに流れる会話は同じポートを通るので、1 つのアドレスで全部に届きます。</p>
+        <section class="guide-outcome">
+          <h2>あなたが行うこと</h2>
+          <p>エージェントはブラウザーで自分のページを公開します。アドレスとトークンで、別のコンピューターからそのページへつなげます。</p>
+        </section>
         
-        <p>サーバーは画面を必要としません。ノートパソコンでも、隅の小さなマシンでも、自分だけのサーバーでも動き、人はどこからでも届きます。接続したどのブラウザにも専用のチャットボックスがあるので、2 人が同じサーバーを同時に使っても互いのメッセージを読みません。</p>
+
         
+        <section class="guide-requirements">
+          <h2>始める前に</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Colorbox、インストール済み</strong>
+              <span>ダウンロードしたアプリケーションか、自分のマシンにあるプロジェクトのソースです。アカウントを作る必要も、支払う必要もありません。</span>
+            </li>
+            
+            <li>
+              <strong>プロジェクトのあるフォルダ</strong>
+              <span>ファイルのある場所です。エージェントはあなたの権限でそこに働き、ウィンドウの準備ができるとそのフォルダを開きます。</span>
+            </li>
+            
+            <li>
+              <strong>答えてくれるモデル</strong>
+              <span>アプリケーションの既定のモデルですぐに使えます。自分のサービスを使うには、モデルのガイドに従ってください。</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>1 つのポート、2 つのもの：デスクトップのページと会話の WebSocket。</li>
           
-          <li>サーバーのアドレスはページでも会話でも同じです。</li>
-          
-          <li>サーバーは起動時に小さなファイルを書き出します。応答するアドレスと、それを開くトークン。</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/web-desktop-menu.png" alt="ウィンドウの「menu Web desktop」：サーバー、トンネル、接続情報。" loading="lazy">
-          
-          <figcaption>ウィンドウの「menu Web desktop」：サーバー、トンネル、接続情報。</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="start-the-server" class="blog-section">
-        <h2>サーバーを起動する</h2>
-        
-        <p>サーバーはエージェントのウィンドウから、または画面のないマシンでエージェントを動かす場合はターミナルから起動します。</p>
-        
-        
-        <ul role="list">
-          
-          <li>ウィンドウから：「menu Web desktop」から「Start server」。サーバーが必要な項目は、サーバーがないとグレーアウトされます。</li>
-          
-          <li>ターミナルから：上のコマンド。ポート 8765 が通常で、別のポートはオプション --port で選びます。</li>
-          
-          <li>サーバーは起動時に、セッション情報のファイルにアドレスとトークンを書きます。</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>python main.py --live --port 8765
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              ステップ 1 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">ウェブモードのサーバーを起動する</h3>
+            
+            <p>エージェントのウィンドウを開き、Web desktop メニューから Start server を選びます。画面の無いマシンでは、サーバーは下のコマンドで端末から起動します。</p>
+            
+            
+            <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="the-client" class="blog-section">
-        <h2>ブラウザのクライアント</h2>
-        
-        <p>ブラウザのページはサーバーのクライアントです。会話とエージェントのパネルを持ちます。モデルの設定、ソーシャルアカウント、タスクのカレンダー、そして Telegram のセットアップを始めるボタン。</p>
-        
-        <p>ブラウザのパネルとウィンドウのパネルは、エージェントのマシンの同じファイルに書き込みます。ブラウザでロールのエンドポイントを変えるとウィンドウにも見え、逆も同様です。</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>デスクトップを開くトークン</h2>
-        
-        <p>アドレスを知った全員にデスクトップが開くわけではありません。トークンが開きます。トークンはサーバーが起動時に書き、ウィンドウは「menu Web desktop」から「Connection information」で表示します。</p>
-        
-        <p>トークンと公開アドレスは同じメニューからコピーできます。デスクトップに到達해야人に 2 つを一緒に送ってください。アドレスだけでは何も開きません。</p>
-        
-        
-        <ul role="list">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              Start server の項目が Stop server に変わり、メニューはサーバーが答えているアドレスをポート 8765 とともに示します。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              そのポートは別のプログラムが使用中です：別のポートでサーバーを起動してください。--port 8780 を使うとアドレスも変わります。
+            </p>
+            
+          </article>
           
-          <li>「Web desktop」→「Connection information」：トークンとアドレス。</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              ステップ 2 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">デスクトップをブラウザーで開く</h3>
+            
+            <p>Web desktop メニューから Open the desktop を選びます。ブラウザーがサーバーのアドレスでエージェントのページを開きます。</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/web-desktop-menu.png" alt="ウィンドウの「menu Web desktop」：サーバー、トンネル、接続情報。" loading="lazy">
+              
+              <figcaption>ウィンドウの「menu Web desktop」：サーバー、トンネル、接続情報。</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              ページが開きます：チャットが左、パネルが右、メニューが上です。それはブラウザーの中に描かれたエージェントのウィンドウです。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              サーバーが起動していないときは何も開きません：必要な項目は、サーバーが答えるまで薄れたままです。
+            </p>
+            
+          </article>
           
-          <li>「Web desktop」→「Copy token」：トークンだけ、クリップボードに。</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">ブラウザーで最初の依頼を書く</h3>
+            
+            <p>チャットがページの下で待っています。したいことを書いて送ってください。エージェントのウィンドウでするのと同じように。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              答えがチャットに一行ずつ書かれ、エージェントが呼んだすべてのツールが答えの上に書かれます。
+            </p>
+            
+            
+          </article>
           
-          <li>「Web desktop」→「Copy public URL」：公開アドレスだけ。</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              ステップ 4 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">アドレスとトークンを受け取る</h3>
+            
+            <p>デスクトップはアドレスを見つけた誰にでも開くわけではありません：開くのはトークンです。Web desktop メニューから Connection information を選び、公開アドレスとトークンをコピーします。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              パネルがサーバーのアドレスとトークンを示し、それぞれをコピーのボタンがあります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              Copy token はトークンだけを、Copy public URL はアドレスだけをコピーします。来る人は両方が必要です。
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              ステップ 5 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">別のコンピューターからエージェントにつながる</h3>
+            
+            <p>別のコンピューターのブラウザーのバーにアドレスとトークンを貼り付けます。アドレスだけでは何も開きません：デスクトップを開くのはトークンです。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              同じページが別のコンピューターで開き、そこには独自のチャットがあります：接続するブラウザーごとに独自の会話があります。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              別のコンピューターからサーバーのポートへ届く必要があります。ルーターの向こうのサーバーにはトンネルで届きます：トンネルのガイドはこのページの末尾のガイドの中にあります。
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              ステップ 6 / 全 6 ステップ
+            </p>
+            <h3 class="guide-step-title">終わったらサーバーを止める</h3>
+            
+            <p>Web desktop メニューから Stop server を選びます。サーバーは起動時にアドレスとトークンをセッション情報のファイルに書き、次の起動のために残します。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              Start server の項目が戻り、ポートがまた空きます。
+            </p>
+            
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>完了です</h2>
+          
+          <p>エージェントはブラウザーで答え、どこからでも接続できます。次に価値があるのは自分で選んだモデルとサービスのキーです。</p>
+          
+          
+          <p class="guide-done-next">次は何をするか</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/ja/guides/web-desktop-cloudflare/">Cloudflare のトンネルで Web デスクトップを公開する</a>
+              <span class="guide-related-summary">Cloudflare のトンネルで Live Mode のデスクトップを公開し、どこからでも届くようにします：サーバーを起動し、デスクトップを公開し、アドレスとトークンを取り、ページを開きます。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/gui-mode/">自分のマシンでエージェントを開いて、最初の依頼を出す</a>
+              <span class="guide-related-summary">自分のパソコンでエージェントを開き、最初の依頼を伝え、ウィンドウの使い方を覚えます。左がチャット、上がメニュー、右がパネルです。</span>
+            </li>
+            
+            <li>
+              <a href="/ja/guides/ai-provider/">エージェントに欲しいモデルを与える</a>
+              <span class="guide-related-summary">エージェントの設定を開き、ロールごとにサービスとモデルを選び、キーを貼り付け、エージェントがそのモデルで答えるのを見ます。</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>さらに詳しく</h2>
+          
+          <section id="what-the-web-mode-is" class="blog-section">
+            <h3>Web モードとは</h3>
+            
+
+
+<p>Web モードは HTML で作った顔を持つエージェントです。サーバーは 1 つのポートで応答します。デスクトップのページとそこに流れる会話は同じポートを通るので、1 つのアドレスで全部に届きます。</p>
+
+<p>サーバーは画面を必要としません。ノートパソコンでも、隅の小さなマシンでも、自分だけのサーバーでも動き、人はどこからでも届きます。接続したどのブラウザにも専用のチャットボックスがあるので、2 人が同じサーバーを同時に使っても互いのメッセージを読みません。</p>
+
+
+<ul role="list">
+  
+  <li>1 つのポート、2 つのもの：デスクトップのページと会話の WebSocket。</li>
+  
+  <li>サーバーのアドレスはページでも会話でも同じです。</li>
+  
+  <li>サーバーは起動時に小さなファイルを書き出します。応答するアドレスと、それを開くトークン。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="start-the-server" class="blog-section">
+            <h3>サーバーを起動する</h3>
+            
+
+
+<p>サーバーはエージェントのウィンドウから、または画面のないマシンでエージェントを動かす場合はターミナルから起動します。</p>
+
+
+<ul role="list">
+  
+  <li>ウィンドウから：「menu Web desktop」から「Start server」。サーバーが必要な項目は、サーバーがないとグレーアウトされます。</li>
+  
+  <li>ターミナルから：上のコマンド。ポート 8765 が通常で、別のポートはオプション --port で選びます。</li>
+  
+  <li>サーバーは起動時に、セッション情報のファイルにアドレスとトークンを書きます。</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+
+
+
+          </section>
+          
+          <section id="the-client" class="blog-section">
+            <h3>ブラウザのクライアント</h3>
+            
+
+
+<p>ブラウザのページはサーバーのクライアントです。会話とエージェントのパネルを持ちます。モデルの設定、ソーシャルアカウント、タスクのカレンダー、そして Telegram のセットアップを始めるボタン。</p>
+
+<p>ブラウザのパネルとウィンドウのパネルは、エージェントのマシンの同じファイルに書き込みます。ブラウザでロールのエンドポイントを変えるとウィンドウにも見え、逆も同様です。</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>デスクトップを開くトークン</h3>
+            
+
+
+<p>アドレスを知った全員にデスクトップが開くわけではありません。トークンが開きます。トークンはサーバーが起動時に書き、ウィンドウは「menu Web desktop」から「Connection information」で表示します。</p>
+
+<p>トークンと公開アドレスは同じメニューからコピーできます。デスクトップに到達해야人に 2 つを一緒に送ってください。アドレスだけでは何も開きません。</p>
+
+
+<ul role="list">
+  
+  <li>「Web desktop」→「Connection information」：トークンとアドレス。</li>
+  
+  <li>「Web desktop」→「Copy token」：トークンだけ、クリップボードに。</li>
+  
+  <li>「Web desktop」→「Copy public URL」：公開アドレスだけ。</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="beside-the-window" class="blog-section">
+            <h3>ウィンドウの横のデスクトップ</h3>
+            
+
+
+<p>「menu Web desktop」から「Open the desktop」で、ブラウザのページがエージェントのウィンドウの横に立つウィンドウで開きます。人のセッションはデスクトップが横に立つ間もエージェントのウィンドウで動き続け、両方は同じ会話を表示します。</p>
+
+<p>マシンを離れずにそのマシンのエージェントを公開する一番短い道です。サーバーはそこで動き、ブラウザがドアになります。</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-      </section>
-      
-      <section id="beside-the-window" class="blog-section">
-        <h2>ウィンドウの横のデスクトップ</h2>
-        
-        <p>「menu Web desktop」から「Open the desktop」で、ブラウザのページがエージェントのウィンドウの横に立つウィンドウで開きます。人のセッションはデスクトップが横に立つ間もエージェントのウィンドウで動き続け、両方は同じ会話を表示します。</p>
-        
-        <p>マシンを離れずにそのマシンのエージェントを公開する一番短い道です。サーバーはそこで動き、ブラウザがドアになります。</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>同じテーマの他のガイド</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/ja/guides/web-desktop-cloudflare/">Cloudflare のトンネルで Web デスクトップを公開する</a>
-          <span class="guide-related-summary">Live Mode のデスクトップはマシン上で提供され、Cloudflare のトンネルで公開されます。このガイドは部品の連鎖 - サーバー、トンネル、アドレス、トークン - と、使える 2 種類のトンネルを説明します。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/gui-mode/">エージェントのウィンドウ：デスクトップモード</a>
-          <span class="guide-related-summary">ウィンドウはエージェントそのものです。左がチャット、右がパネル、上がメニュー。经济体上で動き、あなたのファイルで働き、呼ぶツールは実行中に見せます。</span>
-        </li>
-        
-        <li>
-          <a href="/ja/guides/ai-provider/">モデルを選ぶ：エージェントの設定</a>
-          <span class="guide-related-summary">エージェントの各ロール - 開発者、テスト担当者、プランナー - は、どれでも選んだサービスに接続します。ウィンドウの設定とブラウザのパネルは同じ場所に書き込むので、どちらの入口から使っても、ロールは同じエンドポイントに到達します。</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

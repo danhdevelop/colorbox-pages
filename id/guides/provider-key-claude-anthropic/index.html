@@ -10,7 +10,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Ambil kunci Claude (Anthropic), langkah demi langkah - Panduan Colorbox</title>
-  <meta name="description" content="Langkah-langkah untuk membuat kunci Claude (Anthropic), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta name="description" content="Buat akun Claude (Anthropic), buat kuncinya di konsol layanan itu, dan tempelkan ke jendela agent.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -37,7 +37,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Ambil kunci Claude (Anthropic), langkah demi langkah - Panduan Colorbox">
-  <meta property="og:description" content="Langkah-langkah untuk membuat kunci Claude (Anthropic), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta property="og:description" content="Buat akun Claude (Anthropic), buat kuncinya di konsol layanan itu, dan tempelkan ke jendela agent.">
   <meta property="og:url" content="https://colorbox.dev/id/guides/provider-key-claude-anthropic/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -66,12 +66,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ambil kunci Claude (Anthropic), langkah demi langkah - Panduan Colorbox">
-  <meta name="twitter:description" content="Langkah-langkah untuk membuat kunci Claude (Anthropic), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.">
+  <meta name="twitter:description" content="Buat akun Claude (Anthropic), buat kuncinya di konsol layanan itu, dan tempelkan ke jendela agent.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-claude-anthropic/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-claude-anthropic/", "name": "Ambil kunci Claude (Anthropic), langkah demi langkah - Panduan Colorbox", "description": "Langkah-langkah untuk membuat kunci Claude (Anthropic), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-claude-anthropic/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-claude-anthropic/", "name": "Ambil kunci Claude (Anthropic), langkah demi langkah - Panduan Colorbox", "description": "Buat akun Claude (Anthropic), buat kuncinya di konsol layanan itu, dan tempelkan ke jendela agent.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -177,226 +177,445 @@
         <a href="/id/guides/">Panduan</a>
       </p>
       <h1>Ambil kunci Claude (Anthropic), langkah demi langkah</h1>
-      <p class="blog-intro">Langkah-langkah untuk membuat kunci Claude (Anthropic), apa yang diminta akun, dan di mana kunci ditempel di jendela agent.</p>
+      <p class="blog-intro">Buat akun Claude (Anthropic), buat kuncinya di konsol layanan itu, dan tempelkan ke jendela agent.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Penyedia</span>
         <span class="blog-reading">
-          Baca 5 menit
+          
+            sekitar 15 menit untuk selesai
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Di halaman ini">
-        <h2>Di halaman ini</h2>
-        <ol role="list">
-          
-            <li><a href="#claude-anthropic">Claude (Anthropic)</a></li>
-          
-            <li><a href="#the-key-in-the-window">Ke mana kunci ditempel di jendela</a></li>
-          
-            <li><a href="#one-setup-for-every-agent">Satu pengaturan untuk semua agent, atau satu untuk masing-masing</a></li>
-          
-            <li><a href="#when-it-does-not-work">Ketika tidak berhasil</a></li>
-          
-            <li><a href="#the-other-services">Layanan lainnya</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Buka konsol Claude (Anthropic)</a></li>
+            
+              <li><a href="#guide-step-2">Capai halaman kunci</a></li>
+            
+              <li><a href="#guide-step-3">Buat kuncinya</a></li>
+            
+              <li><a href="#guide-step-4">Salin kuncinya</a></li>
+            
+              <li><a href="#guide-step-5">Tempelkan kunci di jendela</a></li>
+            
+              <li><a href="#guide-step-6">Tulis modelnya dan simpan</a></li>
+            
+              <li><a href="#guide-step-7">Buat permintaan pertama Anda</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="claude-anthropic" class="blog-section">
-        <h2>Claude (Anthropic)</h2>
+
         
-        <p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Anda memegang kunci Claude (Anthropic), yang sudah ditempel di jendela agent, dan agent memanggil layanan itu mulai sekarang.</p>
+        </section>
         
-        <p>Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.</p>
+
         
-        <p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Sebuah akun di Claude (Anthropic)</strong>
+              <span>Akun di layanan itu. Sebagian besar bisa dibuka gratis, tapi mereka meminta alamat email, dan sebagian meminta nomor telepon.</span>
+            </li>
+            
+            <li>
+              <strong>Jendela agen</strong>
+              <span>Kunci ditempel di sana dan tetap berada di mesin Anda sendiri; kuncinya tidak pernah sampai ke kami.</span>
+            </li>
+            
+            <li>
+              <strong>Model yang dipanggil</strong>
+              <span>Nama model yang dilayani layanan tersebut. Model dari endpoint itu terdaftar di panel penyedia.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        
-        
-        <ol class="guide-steps" role="list">
+
+        <section class="guide-path">
           
-          <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
           
-          <li>Di konsol, buka API keys.</li>
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 7
+            </p>
+            <h3 class="guide-step-title">Buka konsol Claude (Anthropic)</h3>
+            
+            <p>Buka halaman layanan itu dan buat akun dengan alamat surel Anda, lalu masuk. Konsol layanan itulah tempat kuncinya dibuat.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Anda sudah masuk ke konsol Claude (Anthropic), dan menu-menu konsol itu ada di depan Anda.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Isi ulang saldo akun: panggilan dibayar dari saldo itu.
+            </p>
+            
+          </article>
           
-          <li>Klik Create key.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 7
+            </p>
+            <h3 class="guide-step-title">Capai halaman kunci</h3>
+            
+            <p>Di konsol Claude (Anthropic), buka API keys. Menu setiap konsol layanan tidak sama satu sama lain, dan halaman kuncinya selalu ada di akhir.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Halaman kunci Claude (Anthropic) ada di depan Anda, dengan tombol yang membuat kunci baru.
+            </p>
+            
+            
+          </article>
           
-          <li>Isi ulang saldo akun: panggilan dibayar dari saldo itu.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 7
+            </p>
+            <h3 class="guide-step-title">Buat kuncinya</h3>
+            
+            <p>Tekan Create key di konsol layanan itu.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Konsol menampilkan kunci baru itu, dan nama yang Anda berikan padanya. Kunci itu baris panjang karakter: itulah kata sandi akun Anda.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain. Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.
+            </p>
+            
+          </article>
           
-          <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 7
+            </p>
+            <h3 class="guide-step-title">Salin kuncinya</h3>
+            
+            <p>Salin seluruh baris kuncinya. Kunci itu tetap di mesin Anda, dan tidak pernah dibawa oleh kode agent.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Kuncinya ada di papan klip Anda, siap ditempel di jendela agent.
+            </p>
+            
+            
+          </article>
           
-          <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 7
+            </p>
+            <h3 class="guide-step-title">Tempelkan kunci di jendela</h3>
+            
+            <p>Di jendela agent, ambil menu File, lalu Settings, dan buka tab Agents &amp; AI Provider. Tempelkan kunci itu di kolom kunci.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
+              
+              <figcaption>Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Formulir singkat setup ada di depan Anda: layanan, alamat, kunci, dan model.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Pilih Claude (Anthropic) di baris pertama: alamat layanannya ikut terbawa.
+            </p>
+            
+          </article>
           
-        </ol>
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Langkah 6 dari 7
+            </p>
+            <h3 class="guide-step-title">Tulis modelnya dan simpan</h3>
+            
+            <p>Tulis nama model di kolom model, lalu tekan Save. Kotak di atas panel memberi tahu untuk siapa setup ini: centang Apply this setup to every agent untuk menuliskannya sekali untuk semua orang.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Agent jendela memanggil Claude (Anthropic) mulai sekarang, dan peramban agent menampilkan layanan yang sama.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-7">
+            <p class="guide-step-number">
+              Langkah 7 dari 7
+            </p>
+            <h3 class="guide-step-title">Buat permintaan pertama Anda</h3>
+            
+            <p>Tulis sesuatu yang kecil di obrolan jendela. Jawaban yang kembali adalah bukti bahwa kuncinya benar.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jawabannya kembali tanpa kesalahan dari layanan, dan perkakas yang dipanggil agen tertulis di atasnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
         
-        
-        <ul class="guide-links" role="list">
+        <section class="guide-done">
+          <h2>Selesai</h2>
           
-          <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
+          <p>Kunci Claude (Anthropic) ada di jendela agent, dan agent memanggilnya mulai sekarang. Hal berikutnya yang layak dilakukan adalah model pilihan Anda dan kunci layanan lain.</p>
           
-          <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">Dokumentasi API</a></li>
           
-          <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">Paket dan harganya</a></li>
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/id/guides/provider-key/">Ambil kunci layanan Anda, langkah demi langkah</a>
+              <span class="guide-related-summary">Setiap layanan menyembunyikan kuncinya di konsolnya sendiri: buka halaman layanan Anda, buat kunci di sana, dan tempelkan ke jendela agen.</span>
+            </li>
+            
+            <li>
+              <a href="/id/guides/ai-provider/">Beri agen model pilihan Anda</a>
+              <span class="guide-related-summary">Buka pengaturan agen, pilih layanan dan model untuk sebuah peran, tempelkan kunci Anda, dan lihat agen menjawab dengan model itu.</span>
+            </li>
+            
+          </ul>
           
-        </ul>
+        </section>
         
+
         
-        
-      </section>
-      
-      <section id="the-key-in-the-window" class="blog-section">
-        <h2>Ke mana kunci ditempel di jendela</h2>
-        
-        <p>Jendela membuka formulir singkat ini sendiri saat agen jendela tidak punya endpoint, kunci, atau modelnya. Anda juga bisa membukanya dari menu File, lalu Settings, di tab Agents &amp; AI Provider.</p>
-        
-        <p>Formulir ini meminta empat hal: layanan, alamat, kunci, dan model. Pilih layanan di baris pertama - alamatnya ikut - lalu tempel kuncinya, tulis nama modelnya, dan tekan Simpan.</p>
-        
-        
-        
-        <ol class="guide-steps" role="list">
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
           
-          <li>Buka menu File, lalu Settings, di tab Agents &amp; AI Provider. Jendela membuka formulir ini sendiri saat agen tidak punya yang dibutuhkannya.</li>
+          <section id="claude-anthropic" class="blog-section">
+            <h3>Claude (Anthropic)</h3>
+            
+
+
+<p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
+
+<p>Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.</p>
+
+<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
+  
+  <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">Dokumentasi API</a></li>
+  
+  <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">Paket dan harganya</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>Pilih layanan di baris pertama: alamat layanannya ikut.</li>
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>Ke mana kunci ditempel di jendela</h3>
+            
+
+
+<p>Jendela membuka formulir singkat ini sendiri saat agen jendela tidak punya endpoint, kunci, atau modelnya. Anda juga bisa membukanya dari menu File, lalu Settings, di tab Agents &amp; AI Provider.</p>
+
+<p>Formulir ini meminta empat hal: layanan, alamat, kunci, dan model. Pilih layanan di baris pertama - alamatnya ikut - lalu tempel kuncinya, tulis nama modelnya, dan tekan Simpan.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Buka menu File, lalu Settings, di tab Agents &amp; AI Provider. Jendela membuka formulir ini sendiri saat agen tidak punya yang dibutuhkannya.</li>
+  
+  <li>Pilih layanan di baris pertama: alamat layanannya ikut.</li>
+  
+  <li>Tempel kuncinya di kolom kunci.</li>
+  
+  <li>Tulis nama modelnya di kolom model.</li>
+  
+  <li>Tekan Simpan. Agen jendela memanggil layanan itu mulai sekarang.</li>
+  
+  <li>Tautan di bawah formulir membuka panduan layanannya: panduan itu memberitahu di mana kunci dibuat, langkah demi langkah.</li>
+  
+</ol>
+
+
+
+
+
+          </section>
           
-          <li>Tempel kuncinya di kolom kunci.</li>
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>Satu pengaturan untuk semua agent, atau satu untuk masing-masing</h3>
+            
+
+
+<p>Formulir singkat pengaturan dan panel penyedia punya satu kotak: Terapkan pengaturan ini ke semua agen. Kalau dicentang, layanan, model, dan kuncinya ditulis SEKALI, dan semua agen di mesin ini memakainya.</p>
+
+<p>Saat tidak dicentang, hanya agent yang Anda pilih di atas tab yang berubah. Agent lain tetap pada miliknya.</p>
+
+<p>Kotak ini mati sendiri setelah penyimpanan pertama: perubahan berikutnya milik agent yang sedang dilihat saja. Centang lagi saat Anda ingin perubahannya sampai ke semua orang.</p>
+
+
+<ul role="list">
+  
+  <li>Dicentang: pengembang, penguji, perencana, dan asisten semuanya memanggil layanan, model, dan kunci yang sama.</li>
+  
+  <li>Tidak dicentang: hanya agent di kiri atas yang berubah; setiap agent lain tetap memakai endpoint-nya sendiri.</li>
+  
+  <li>Kotak ini tercentang di mesin yang belum pernah dikonfigurasi: pengaturan pertama ditulis sekali, untuk semua orang.</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
+  
+  <figcaption>Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa.</figcaption>
+  
+</figure>
+
+
+          </section>
           
-          <li>Tulis nama modelnya di kolom model.</li>
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Ketika tidak berhasil</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Daftar model tetap kosong: kuncinya salah, atau alamatnya. Periksa layanan di baris pertama dan kuncinya.</li>
+  
+  <li>Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.</li>
+  
+  <li>Kunci ditolak dengan pesan tentang wilayah: akun dan kunci harus dari wilayah yang sama. Buka halaman kunci di wilayah akun Anda.</li>
+  
+  <li>Model itu tidak dilayani: pilih model lain di kartu-kartu kecil.</li>
+  
+  <li>Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
           
-          <li>Tekan Simpan. Agen jendela memanggil layanan itu mulai sekarang.</li>
+          <section id="the-other-services" class="blog-section">
+            <h3>Layanan lainnya</h3>
+            
+
+
+<p>Setiap layanan punya halaman sendiri di sini, dengan langkah-langkahnya sendiri dan aturan akunnya sendiri.</p>
+
+
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/id/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - paket gratis</a></li>
+  
+  <li><a href="/id/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - berjalan di mesin Anda</a></li>
+  
+</ul>
+
+
+
+
+          </section>
           
-          <li>Tautan di bawah formulir membuka panduan layanannya: panduan itu memberitahu di mana kunci dibuat, langkah demi langkah.</li>
-          
-        </ol>
+        </section>
         
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
-          
-          <figcaption>Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="one-setup-for-every-agent" class="blog-section">
-        <h2>Satu pengaturan untuk semua agent, atau satu untuk masing-masing</h2>
-        
-        <p>Formulir singkat pengaturan dan panel penyedia punya satu kotak: Terapkan pengaturan ini ke semua agen. Kalau dicentang, layanan, model, dan kuncinya ditulis SEKALI, dan semua agen di mesin ini memakainya.</p>
-        
-        <p>Saat tidak dicentang, hanya agent yang Anda pilih di atas tab yang berubah. Agent lain tetap pada miliknya.</p>
-        
-        <p>Kotak ini mati sendiri setelah penyimpanan pertama: perubahan berikutnya milik agent yang sedang dilihat saja. Centang lagi saat Anda ingin perubahannya sampai ke semua orang.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Dicentang: pengembang, penguji, perencana, dan asisten semuanya memanggil layanan, model, dan kunci yang sama.</li>
-          
-          <li>Tidak dicentang: hanya agent di kiri atas yang berubah; setiap agent lain tetap memakai endpoint-nya sendiri.</li>
-          
-          <li>Kotak ini tercentang di mesin yang belum pernah dikonfigurasi: pengaturan pertama ditulis sekali, untuk semua orang.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
-          
-          <figcaption>Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="when-it-does-not-work" class="blog-section">
-        <h2>Ketika tidak berhasil</h2>
-        
-        
-        <ul role="list">
-          
-          <li>Daftar model tetap kosong: kuncinya salah, atau alamatnya. Periksa layanan di baris pertama dan kuncinya.</li>
-          
-          <li>Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.</li>
-          
-          <li>Kunci ditolak dengan pesan tentang wilayah: akun dan kunci harus dari wilayah yang sama. Buka halaman kunci di wilayah akun Anda.</li>
-          
-          <li>Model itu tidak dilayani: pilih model lain di kartu-kartu kecil.</li>
-          
-          <li>Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-other-services" class="blog-section">
-        <h2>Layanan lainnya</h2>
-        
-        <p>Setiap layanan punya halaman sendiri di sini, dengan langkah-langkahnya sendiri dan aturan akunnya sendiri.</p>
-        
-        
-        
-        
-        <ul class="guide-links" role="list">
-          
-          <li><a href="/id/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - paket gratis</a></li>
-          
-          <li><a href="/id/guides/provider-key-ollama-this-machine/" rel="noopener" target="_blank">Ollama (this machine) - berjalan di mesin Anda</a></li>
-          
-        </ul>
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Panduan lain dengan topik yang sama</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/id/guides/provider-key/">Ambil kunci layanan Anda, langkah demi langkah</a>
-          <span class="guide-related-summary">Setiap layanan menyembunyikan kuncinya di konsolnya sendiri, di balik menunya sendiri, di bawah aturannya sendiri. Setiap layanan punya halaman sendiri di sini: apa yang harus diklik, apa yang diminta akun, dan di mana kunci ditempel di jendela agent.</span>
-        </li>
-        
-        <li>
-          <a href="/id/guides/ai-provider/">Memilih model: pengaturan agen</a>
-          <span class="guide-related-summary">Setiap peran agen - developer, tester, planner - diarahkan ke layanan pilihan Anda. Pengaturan jendela dan panel browser menulis ke tempat yang sama, sehingga sebuah peran selalu berakhir di endpoint yang sama, pintu mana pun yang Anda gunakan.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">

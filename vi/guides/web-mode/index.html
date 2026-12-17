@@ -9,8 +9,8 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Agent trong trình duyệt: chế độ web - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.">
+  <title>Chạy trợ lý trong trình duyệt và tới từ mọi nơi - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -36,8 +36,8 @@
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Agent trong trình duyệt: chế độ web - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.">
+  <meta property="og:title" content="Chạy trợ lý trong trình duyệt và tới từ mọi nơi - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/web-mode/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -65,13 +65,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Agent trong trình duyệt: chế độ web - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.">
+  <meta name="twitter:title" content="Chạy trợ lý trong trình duyệt và tới từ mọi nơi - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/web-mode/#webpage", "url": "https://colorbox.dev/vi/guides/web-mode/", "name": "Agent trong trình duyệt: chế độ web - Hướng dẫn Colorbox", "description": "Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/web-mode/#webpage", "url": "https://colorbox.dev/vi/guides/web-mode/", "name": "Chạy trợ lý trong trình duyệt và tới từ mọi nơi - Hướng dẫn Colorbox", "description": "Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -176,168 +176,380 @@
       <p class="blog-kicker">
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
-      <h1>Agent trong trình duyệt: chế độ web</h1>
-      <p class="blog-intro">Chế độ web phục vụ agent trong trình duyệt: một cổng mang cả trang và cuộc trò chuyện, mỗi trình duyệt kết nối vào có hộp thoại riêng, và máy chủ không cần màn hình nào.</p>
+      <h1>Chạy trợ lý trong trình duyệt và tới từ mọi nơi</h1>
+      <p class="blog-intro">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Bắt đầu</span>
         <span class="blog-reading">
-          Đọc 6 phút
+          
+            khoảng 10 phút để xong
+          
         </span>
       </div>
 
-      <nav class="blog-toc" aria-label="Trên trang này">
-        <h2>Trên trang này</h2>
-        <ol role="list">
-          
-            <li><a href="#what-the-web-mode-is">Chế độ web là gì</a></li>
-          
-            <li><a href="#start-the-server">Khởi động máy chủ</a></li>
-          
-            <li><a href="#the-client">Phía trình duyệt</a></li>
-          
-            <li><a href="#the-token">Token mở bàn làm việc</a></li>
-          
-            <li><a href="#beside-the-window">Bàn làm việc bên cạnh cửa sổ</a></li>
-          
-        </ol>
+      <nav class="blog-toc" aria-label="Các bước">
+        
+          <h2>Các bước</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Bật máy chủ của chế độ web</a></li>
+            
+              <li><a href="#guide-step-2">Mở màn hình làm việc trong trình duyệt</a></li>
+            
+              <li><a href="#guide-step-3">Viết yêu cầu đầu tiên trong trình duyệt</a></li>
+            
+              <li><a href="#guide-step-4">Lấy địa chỉ và mã truy cập</a></li>
+            
+              <li><a href="#guide-step-5">Tới trợ lý từ một máy khác</a></li>
+            
+              <li><a href="#guide-step-6">Dừng máy chủ khi bạn xong</a></li>
+            
+          </ol>
+        
       </nav>
     </header>
 
     <div class="blog-body">
       
-      <section id="what-the-web-mode-is" class="blog-section">
-        <h2>Chế độ web là gì</h2>
+
         
-        <p>Chế độ web là agent với một khuôn mặt làm bằng HTML. Một máy chủ trả lời trên một cổng: trang của bàn làm việc và cuộc trò chuyện chạy trong đó đi trên cùng một cổng, nên chỉ một địa chỉ là đủ để tới mọi thứ.</p>
+        <section class="guide-outcome">
+          <h2>Điều bạn sẽ làm</h2>
+          <p>Trợ lý phục vụ trang của nó trong trình duyệt, và bạn có thể tới trang đó từ máy khác bằng địa chỉ và mã truy cập.</p>
+        </section>
         
-        <p>Máy chủ không cần màn hình. Nó chạy trên một chiếc máy tính xách tay, trên một máy nhỏ ở góc phòng, hoặc trên máy chủ của riêng bạn, và người ta tới được nó từ mọi nơi. Mỗi trình duyệt kết nối vào có hộp thoại riêng, nên hai người có thể dùng cùng một máy chủ cùng lúc mà không đọc tin nhắn của nhau.</p>
+
         
+        <section class="guide-requirements">
+          <h2>Trước khi bắt đầu</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Colorbox, đã cài</strong>
+              <span>Ứng dụng bạn đã tải về, hoặc mã nguồn của dự án trên máy bạn. Không có tài khoản nào để tạo và không có gì để trả tiền.</span>
+            </li>
+            
+            <li>
+              <strong>Một thư mục chứa dự án của bạn</strong>
+              <span>Nơi các tập tin của bạn nằm. Agent làm việc trong đó, bằng quyền của bạn, và mở thư mục cho bạn khi cửa sổ đã sẵn sàng.</span>
+            </li>
+            
+            <li>
+              <strong>Một model trả lời được</strong>
+              <span>Model mặc định của ứng dụng chạy được ngay. Nếu muốn dùng dịch vụ của riêng bạn, hãy theo hướng dẫn về model.</span>
+            </li>
+            
+          </ul>
+        </section>
         
-        <ul role="list">
+
+        <section class="guide-path">
           
-          <li>Một cổng, hai thứ: trang của bàn làm việc và WebSocket của cuộc trò chuyện.</li>
           
-          <li>Địa chỉ của máy chủ là như nhau cho cả trang lẫn cuộc trò chuyện.</li>
-          
-          <li>Máy chủ viết một tệp nhỏ khi khởi động: các địa chỉ nó trả lời, và token mở nó.</li>
-          
-        </ul>
-        
-        
-        
-        
-        
-        <figure class="guide-figure">
-          <img src="/static/guides/web-desktop-menu.png" alt="Menu Bàn làm việc web của cửa sổ: máy chủ, tunnel và thông tin kết nối." loading="lazy">
-          
-          <figcaption>Menu Bàn làm việc web của cửa sổ: máy chủ, tunnel và thông tin kết nối.</figcaption>
-          
-        </figure>
-        
-      </section>
-      
-      <section id="start-the-server" class="blog-section">
-        <h2>Khởi động máy chủ</h2>
-        
-        <p>Máy chủ được khởi động từ cửa sổ của agent, hoặc từ một terminal khi agent chạy trên máy không có màn hình.</p>
-        
-        
-        <ul role="list">
-          
-          <li>Từ cửa sổ: menu Bàn làm việc web, rồi Khởi động máy chủ. Những mục cần máy chủ đang chạy sẽ bị làm mờ khi không có máy chủ nào chạy.</li>
-          
-          <li>Từ một terminal: câu lệnh ở trên. Cổng 8765 là cổng thường dùng; chọn cổng khác bằng tuỳ chọn --port.</li>
-          
-          <li>Máy chủ ghi các địa chỉ và token của nó vào tệp thông tin phiên làm việc khi khởi động.</li>
-          
-        </ul>
-        
-        
-        
-        
-        <pre class="guide-commands"><code>python main.py --live --port 8765
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Bước 1 trên 6
+            </p>
+            <h3 class="guide-step-title">Bật máy chủ của chế độ web</h3>
+            
+            <p>Mở cửa sổ của trợ lý và chọn menu Web desktop, rồi Start server. Trên máy không có màn hình, máy chủ được bật từ một terminal bằng lệnh dưới đây.</p>
+            
+            
+            <pre class="guide-commands"><code>python main.py --live --port 8765
 </code></pre>
-        
-        
-      </section>
-      
-      <section id="the-client" class="blog-section">
-        <h2>Phía trình duyệt</h2>
-        
-        <p>Trang của trình duyệt là phía trình duyệt của máy chủ. Nó mang cuộc trò chuyện và các khung của agent: cài đặt của mô hình, các tài khoản mạng xã hội, lịch công việc, và nút bắt đầu cài đặt Telegram.</p>
-        
-        <p>Các khung của trình duyệt và các khung của cửa sổ ghi vào cùng những tệp trên máy của agent. Một thay đổi điểm cuối của một vai trò làm trong trình duyệt thì cửa sổ thấy được, và ngược lại cũng vậy.</p>
-        
-        
-        
-        
-        
-        
-      </section>
-      
-      <section id="the-token" class="blog-section">
-        <h2>Token mở bàn làm việc</h2>
-        
-        <p>Bàn làm việc không mở cho bất kỳ ai tìm thấy địa chỉ: phải có token mới mở. Máy chủ ghi token khi khởi động, và cửa sổ hiện nó trong menu Bàn làm việc web, rồi Thông tin kết nối.</p>
-        
-        <p>Token và địa chỉ công khai có thể được sao chép từ cùng một menu. Hãy gửi cả hai cùng lúc cho người cần tới bàn làm việc: địa chỉ không có token thì không mở được gì.</p>
-        
-        
-        <ul role="list">
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Mục Start server biến thành Stop server, và menu hiện địa chỉ mà máy chủ trả lời, với cổng 8765.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Cổng đó đã bị một chương trình khác chiếm: hãy bật máy chủ với cổng khác, --port 8780, và địa chỉ sẽ đổi theo.
+            </p>
+            
+          </article>
           
-          <li>Bàn làm việc web, rồi Thông tin kết nối: token và các địa chỉ.</li>
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Bước 2 trên 6
+            </p>
+            <h3 class="guide-step-title">Mở màn hình làm việc trong trình duyệt</h3>
+            
+            <p>Chọn menu Web desktop, rồi Open the desktop. Trình duyệt mở trang của trợ lý tại địa chỉ của máy chủ.</p>
+            
+            
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/web-desktop-menu.png" alt="Menu Bàn làm việc web của cửa sổ: máy chủ, tunnel và thông tin kết nối." loading="lazy">
+              
+              <figcaption>Menu Bàn làm việc web của cửa sổ: máy chủ, tunnel và thông tin kết nối.</figcaption>
+              
+            </figure>
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trang mở ra: khung trò chuyện ở bên trái, các bảng ở bên phải, và các menu ở trên cùng. Đó là cửa sổ của trợ lý, vẽ ra trong trình duyệt.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Không có gì mở ra khi máy chủ chưa bật: các mục cần đến máy chủ sẽ mờ đi cho tới khi máy chủ trả lời.
+            </p>
+            
+          </article>
           
-          <li>Bàn làm việc web, rồi Sao chép token: chỉ token, trên bảng nhớ tạm.</li>
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 6
+            </p>
+            <h3 class="guide-step-title">Viết yêu cầu đầu tiên trong trình duyệt</h3>
+            
+            <p>Khung trò chuyện đợi bạn ở dưới trang. Hãy viết điều bạn muốn và gửi đi, đúng như bạn sẽ làm trong cửa sổ của trợ lý.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Câu trả lời hiện ra trong khung trò chuyện, viết từng dòng, và mỗi công cụ trợ lý gọi được viết ở trên câu trả lời.
+            </p>
+            
+            
+          </article>
           
-          <li>Bàn làm việc web, rồi Sao chép URL công khai: chỉ địa chỉ công khai.</li>
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Bước 4 trên 6
+            </p>
+            <h3 class="guide-step-title">Lấy địa chỉ và mã truy cập</h3>
+            
+            <p>Màn hình làm việc không mở cho bất kỳ ai tìm thấy địa chỉ: mã truy cập mới mở nó. Chọn menu Web desktop, rồi Connection information, và chép địa chỉ công khai cùng mã truy cập.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Bảng hiện địa chỉ của máy chủ và mã truy cập, kèm một nút để chép từng thứ.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Copy token chép riêng mã truy cập, và Copy public URL chép riêng địa chỉ. Người tới cần cả hai.
+            </p>
+            
+          </article>
           
-        </ul>
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Bước 5 trên 6
+            </p>
+            <h3 class="guide-step-title">Tới trợ lý từ một máy khác</h3>
+            
+            <p>Dán địa chỉ và mã truy cập vào thanh trình duyệt của máy bên kia. Địa chỉ một mình không mở được gì: mã truy cập mới mở màn hình làm việc.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Trang đó mở ra trên máy bên kia, với khung trò chuyện riêng: mỗi trình duyệt kết nối vào đều có cuộc trò chuyện riêng.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Máy bên kia phải tới được cổng của máy chủ. Máy chủ sau một bộ định tuyến được tới bằng đường hầm: hướng dẫn về đường hầm nằm trong số các hướng dẫn ở cuối trang này.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-6">
+            <p class="guide-step-number">
+              Bước 6 trên 6
+            </p>
+            <h3 class="guide-step-title">Dừng máy chủ khi bạn xong</h3>
+            
+            <p>Chọn menu Web desktop, rồi Stop server. Máy chủ ghi các địa chỉ và mã truy cập của nó vào tệp thông tin của phiên khi nó bật, và giữ chúng cho lần sau.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Mục Start server trở lại, và cổng lại trống.
+            </p>
+            
+            
+          </article>
+          
+          
+        </section>
+
         
+        <section class="guide-done">
+          <h2>Xong rồi</h2>
+          
+          <p>Trợ lý trả lời trong trình duyệt, và bạn tới nó từ bất cứ đâu. Những việc đáng làm tiếp theo là mô hình bạn chọn và khoá của một dịch vụ.</p>
+          
+          
+          <p class="guide-done-next">Tiếp theo nên làm gì</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
+              <span class="guide-related-summary">Công khai desktop của Live Mode bằng một tunnel của Cloudflare, và tới nó từ bất cứ đâu: khởi động máy chủ, công khai desktop, lấy địa chỉ và token, rồi mở trang.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+              <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
+            </li>
+            
+            <li>
+              <a href="/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
+              <span class="guide-related-summary">Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
         
+
         
+        <section class="guide-further">
+          <h2>Muốn đi sâu hơn</h2>
+          
+          <section id="what-the-web-mode-is" class="blog-section">
+            <h3>Chế độ web là gì</h3>
+            
+
+
+<p>Chế độ web là agent với một khuôn mặt làm bằng HTML. Một máy chủ trả lời trên một cổng: trang của bàn làm việc và cuộc trò chuyện chạy trong đó đi trên cùng một cổng, nên chỉ một địa chỉ là đủ để tới mọi thứ.</p>
+
+<p>Máy chủ không cần màn hình. Nó chạy trên một chiếc máy tính xách tay, trên một máy nhỏ ở góc phòng, hoặc trên máy chủ của riêng bạn, và người ta tới được nó từ mọi nơi. Mỗi trình duyệt kết nối vào có hộp thoại riêng, nên hai người có thể dùng cùng một máy chủ cùng lúc mà không đọc tin nhắn của nhau.</p>
+
+
+<ul role="list">
+  
+  <li>Một cổng, hai thứ: trang của bàn làm việc và WebSocket của cuộc trò chuyện.</li>
+  
+  <li>Địa chỉ của máy chủ là như nhau cho cả trang lẫn cuộc trò chuyện.</li>
+  
+  <li>Máy chủ viết một tệp nhỏ khi khởi động: các địa chỉ nó trả lời, và token mở nó.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="start-the-server" class="blog-section">
+            <h3>Khởi động máy chủ</h3>
+            
+
+
+<p>Máy chủ được khởi động từ cửa sổ của agent, hoặc từ một terminal khi agent chạy trên máy không có màn hình.</p>
+
+
+<ul role="list">
+  
+  <li>Từ cửa sổ: menu Bàn làm việc web, rồi Khởi động máy chủ. Những mục cần máy chủ đang chạy sẽ bị làm mờ khi không có máy chủ nào chạy.</li>
+  
+  <li>Từ một terminal: câu lệnh ở trên. Cổng 8765 là cổng thường dùng; chọn cổng khác bằng tuỳ chọn --port.</li>
+  
+  <li>Máy chủ ghi các địa chỉ và token của nó vào tệp thông tin phiên làm việc khi khởi động.</li>
+  
+</ul>
+
+
+
+
+<pre class="guide-commands"><code>python main.py --live --port 8765
+</code></pre>
+
+
+
+          </section>
+          
+          <section id="the-client" class="blog-section">
+            <h3>Phía trình duyệt</h3>
+            
+
+
+<p>Trang của trình duyệt là phía trình duyệt của máy chủ. Nó mang cuộc trò chuyện và các khung của agent: cài đặt của mô hình, các tài khoản mạng xã hội, lịch công việc, và nút bắt đầu cài đặt Telegram.</p>
+
+<p>Các khung của trình duyệt và các khung của cửa sổ ghi vào cùng những tệp trên máy của agent. Một thay đổi điểm cuối của một vai trò làm trong trình duyệt thì cửa sổ thấy được, và ngược lại cũng vậy.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-token" class="blog-section">
+            <h3>Token mở bàn làm việc</h3>
+            
+
+
+<p>Bàn làm việc không mở cho bất kỳ ai tìm thấy địa chỉ: phải có token mới mở. Máy chủ ghi token khi khởi động, và cửa sổ hiện nó trong menu Bàn làm việc web, rồi Thông tin kết nối.</p>
+
+<p>Token và địa chỉ công khai có thể được sao chép từ cùng một menu. Hãy gửi cả hai cùng lúc cho người cần tới bàn làm việc: địa chỉ không có token thì không mở được gì.</p>
+
+
+<ul role="list">
+  
+  <li>Bàn làm việc web, rồi Thông tin kết nối: token và các địa chỉ.</li>
+  
+  <li>Bàn làm việc web, rồi Sao chép token: chỉ token, trên bảng nhớ tạm.</li>
+  
+  <li>Bàn làm việc web, rồi Sao chép URL công khai: chỉ địa chỉ công khai.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+          <section id="beside-the-window" class="blog-section">
+            <h3>Bàn làm việc bên cạnh cửa sổ</h3>
+            
+
+
+<p>Menu Bàn làm việc web, rồi Mở bàn làm việc, mở trang của trình duyệt trong một cửa sổ đứng cạnh cửa sổ của agent. Phiên làm việc của người vẫn chạy trong cửa sổ agent trong khi bàn làm việc đứng cạnh: cả hai hiện cùng một cuộc trò chuyện.</p>
+
+<p>Đây là con đường ngắn nhất để công khai agent của một máy mà không cần rời máy: máy chủ chạy trên chính nó, và trình duyệt là cánh cửa.</p>
+
+
+
+
+
+
+
+          </section>
+          
+        </section>
         
-        
-      </section>
-      
-      <section id="beside-the-window" class="blog-section">
-        <h2>Bàn làm việc bên cạnh cửa sổ</h2>
-        
-        <p>Menu Bàn làm việc web, rồi Mở bàn làm việc, mở trang của trình duyệt trong một cửa sổ đứng cạnh cửa sổ của agent. Phiên làm việc của người vẫn chạy trong cửa sổ agent trong khi bàn làm việc đứng cạnh: cả hai hiện cùng một cuộc trò chuyện.</p>
-        
-        <p>Đây là con đường ngắn nhất để công khai agent của một máy mà không cần rời máy: máy chủ chạy trên chính nó, và trình duyệt là cánh cửa.</p>
-        
-        
-        
-        
-        
-        
-      </section>
+
       
     </div>
 
-    
-    <aside class="guide-related">
-      <h2>Những hướng dẫn khác cùng chủ đề</h2>
-      <ul role="list">
-        
-        <li>
-          <a href="/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
-          <span class="guide-related-summary">Bàn làm việc Live Mode được phục vụ trên máy bạn và được công khai bằng một tunnel của Cloudflare. Hướng dẫn này giải thích chuỗi của các mảnh - máy chủ, tunnel, địa chỉ và token - cùng hai loại tunnel bạn có thể dùng.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/gui-mode/">Cửa sổ của agent: chế độ bàn làm việc</a>
-          <span class="guide-related-summary">Cửa sổ chính là agent: hộp thoại ở bên trái, các khung ở bên phải, menu ở trên. Nó chạy trên máy bạn, làm việc trên tệp của bạn, và mọi công cụ nó gọi đều hiện ra trước mắt bạn ngay lúc chạy.</span>
-        </li>
-        
-        <li>
-          <a href="/vi/guides/ai-provider/">Chọn mô hình: cài đặt của các agent</a>
-          <span class="guide-related-summary">Mỗi vai trò của agent - nhà phát triển, người kiểm thử, người lập kế hoạch - đều trỏ tới dịch vụ của bạn. Cài đặt trong cửa sổ và khung của trình duyệt ghi vào cùng một chỗ, nên một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</span>
-        </li>
-        
-      </ul>
-    </aside>
     
 
     <p class="blog-back">
