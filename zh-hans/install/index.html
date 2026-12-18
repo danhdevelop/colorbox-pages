@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="zh-hans">
+<html lang="zh-hans" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="主导航">
       <a href="/zh-hans/#features">功能</a>
-      <a href="/zh-hans/#apps">应用</a>
-      <a href="/zh-hans/#providers">你的 AI</a>
-      <a href="/zh-hans/#how">工作方式</a>
-      <a href="/zh-hans/#faq">常见问题</a>
+      <a href="/zh-hans/telegram/">Telegram</a>
       <a href="/zh-hans/guides/">指南</a>
       <a href="/zh-hans/blog/">博客</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/zh-hans/#download">下载</a>
+      <a class="btn btn-primary" href="/zh-hans/install/">开始使用</a>
     </div>
   </header>
 
@@ -188,35 +192,453 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The documentation of the installation.                          -->
+    <!-- The guide: the platform of the reader, and four steps.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="section alt">
+    <section id="install" class="section alt install">
       <div class="section-inner">
       <header class="section-head">
         <h2>安装的四个步骤</h2>
+        <p>选一次平台：指南之后只显示你自己的机器，别的一概不显示。</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>准备机器</h3>
-          <p>在 Linux 和 macOS 上，安装器会装上 uv 和 git，以及绘制 agent 窗口所需的库。在 Windows 上，它改为开启 WSL 并在里面装上 Ubuntu。Windows 可能会在那一步要求重启，安装器会在重启后自己继续。</p>
+      <!-- The box where the reader picks his platform. The browser
+           chooses it for him when it can name his machine. The box is
+           the same one the page of the files shows. -->
+      <div class="platform-picker" data-download-targets>
+        <script id="download-targets" type="application/json">{"detected": "\u4f60\u7684\u5e73\u53f0", "targets": [{"key": "macos-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e Apple silicon \u4e0a\u7684 macOS", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
+
+        <h3 class="group-title">选择你的平台</h3>
+
+        
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">选择你的平台</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">Apple silicon 上的 macOS</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 上的 Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">ARM64 上的 Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 上的 Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">ARM64 上的 Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    我们按你机器的平台选好了。选错了就换一个。
+  </p>
+</div>
+
+      </div>
+
+      <!-- The steps. The picture of a step shows what it does, and the
+           note of the platform tells what is different on the machine
+           of the reader. -->
+      <ol class="steps install-steps" role="list">
+        
+        <li class="install-step" data-step="1">
+          <div class="install-step-copy">
+            <span class="step-number">1</span>
+            <h3>拿走属于你平台的文件</h3>
+
+            <p>页面会读出你正在使用的机器，并把按钮指向对应的文件。如果读不出来，请在这里挑选文件。</p>
+
+            
+            <!-- The file of the platform of the reader. One button, the
+                 file of the machine. -->
+            <div class="platform-stack">
+              
+              <div class="platform-panel" data-platform-panel="macos-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+                   data-download-platform="macos-arm64"
+                   data-download-file="colorbox-installer-macos-aarch64.dmg"
+                   data-download-method="picker">
+                  下载适用于 Apple silicon 上的 macOS
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-x86_64"
+                   data-download-file="colorbox-installer-linux-x86_64.zip"
+                   data-download-method="picker">
+                  下载适用于 x86_64 上的 Linux
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-arm64"
+                   data-download-file="colorbox-installer-linux-aarch64.zip"
+                   data-download-method="picker">
+                  下载适用于 ARM64 上的 Linux
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-x86_64"
+                   data-download-file="colorbox-installer-windows-x86_64.zip"
+                   data-download-method="picker">
+                  下载适用于 x86_64 上的 Windows
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-arm64"
+                   data-download-file="colorbox-installer-windows-aarch64.zip"
+                   data-download-method="picker">
+                  下载适用于 ARM64 上的 Windows
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+              </div>
+              
+            </div>
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>macOS 说无法打开安装程序。我该怎么办？</h4>
+                      <p>macOS 版本还没有用 Apple 证书签名：打开系统设置里的“隐私与安全性”，在被拦截的应用上点“Open Anyway”。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-start.png" alt="拿走属于你平台的文件"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">拿走属于你平台的文件</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>安装 agent</h3>
-          <p>由你来选文件夹，它随后就是 agent 的工作目录：wheel 会装进其中的虚拟环境里，agent 准备好自己的状态——环境文件、角色数据库、项目的菜单和工具——最后在你的桌面上放好一个快捷方式。</p>
+        
+        <li class="install-step" data-step="2">
+          <div class="install-step-copy">
+            <span class="step-number">2</span>
+            <h3>准备机器并安装 agent</h3>
+
+            <p>安装器做两件事。它先准备机器：所需的工具，以及绘制 agent 窗口的库。然后它把 agent 装进你选的文件夹——wheel 会装进其中的虚拟环境里，agent 准备好自己的状态——环境文件、角色数据库、项目的菜单和工具——最后在你的桌面上放好一个快捷方式。</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>安装器准备什么</h4>
+                      <p>安装程序会带来 uv 和 git，以及绘制 agent 窗口所需的库。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>桌面上的快捷方式</h4>
+                      <p>一个启动 agent 的应用 bundle。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>安装器准备什么</h4>
+                      <p>安装程序会带来 uv 和 git，以及绘制 agent 窗口所需的库。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>桌面上的快捷方式</h4>
+                      <p>一个启动 agent 的 desktop 文件。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>安装器准备什么</h4>
+                      <p>安装程序会带来 uv 和 git，以及绘制 agent 窗口所需的库。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>桌面上的快捷方式</h4>
+                      <p>一个启动 agent 的 desktop 文件。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>安装器准备什么</h4>
+                      <p>在 Windows 上，安装程序会打开 WSL 并在里面装上 Ubuntu。Windows 可能在那里要求重启，重启后安装程序会自己继续。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>在 Windows 上，agent 住在 WSL 里面</h4>
+                      <p>agent 是 Linux 程序，所以在 Windows 上它跑在 WSL 里面 —— Windows 自带的 Linux 发行版。安装程序会问 agent 用哪个 Linux 账户运行：绝不用 root，因为一个要动你文件的 agent 不该有能力弄坏机器。agent 和你的项目都在这个发行版的 Linux 文件系统里，桌面上的快捷方式是一个普通的 Windows 链接，启动 wsl.exe 并在里面运行 agent。项目应该放在 Linux 文件系统里：从 Windows 盘里读文件更慢。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>安装器准备什么</h4>
+                      <p>在 Windows 上，安装程序会打开 WSL 并在里面装上 Ubuntu。Windows 可能在那里要求重启，重启后安装程序会自己继续。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>在 Windows 上，agent 住在 WSL 里面</h4>
+                      <p>agent 是 Linux 程序，所以在 Windows 上它跑在 WSL 里面 —— Windows 自带的 Linux 发行版。安装程序会问 agent 用哪个 Linux 账户运行：绝不用 root，因为一个要动你文件的 agent 不该有能力弄坏机器。agent 和你的项目都在这个发行版的 Linux 文件系统里，桌面上的快捷方式是一个普通的 Windows 链接，启动 wsl.exe 并在里面运行 agent。项目应该放在 Linux 文件系统里：从 Windows 盘里读文件更慢。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-installed.png" alt="准备机器并安装 agent"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">准备机器并安装 agent</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>指向你想要的 AI</h3>
-          <p>粘贴一把密钥，或者指向你自己电脑上的 Ollama。</p>
+        
+        <li class="install-step" data-step="3">
+          <div class="install-step-copy">
+            <span class="step-number">3</span>
+            <h3>指向你想要的 AI</h3>
+
+            <p>粘贴一把密钥，或者指向你自己电脑上的 Ollama。</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-provider.png" alt="指向你想要的 AI"
+                 width="618" height="342"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">指向你想要的 AI</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>说出你想要什么</h3>
-          <p>一句话就够，而且每一步都看得见。</p>
+        
+        <li class="install-step" data-step="4">
+          <div class="install-step-copy">
+            <span class="step-number">4</span>
+            <h3>说出你想要什么</h3>
+
+            <p>一句话就够，而且每一步都看得见。</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-chat.png" alt="说出你想要什么"
+                 width="1280" height="820"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">说出你想要什么</figcaption>
+          </figure>
         </li>
+        
       </ol>
 
       <!-- The size of the installation, told honestly: the time depends
@@ -226,81 +648,78 @@
         <p>agent 的各个库、它所驱动的浏览器，在 Windows 上还有那套 Linux 发行版本身。压缩模型的权重（681 MB）稍后才来：agent 在启动压缩服务时才去取。时间取决于你的网速，所以我们不承诺时间 - 我们告诉你体积。</p>
       </div>
 
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">在各平台上 agent 跑在哪里</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">平台</th>
-            <th scope="col">x86_64 和 ARM64 上的 Linux</th>
-            <th scope="col">Apple silicon 上的 macOS</th>
-            <th scope="col">x86_64 和 ARM64 上的 Windows</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">agent 跑在哪里</th>
-            <td>就在本机上，原生运行。</td>
-            <td>就在本机上，原生运行。</td>
-            <td>在 WSL 里面，也就是 Windows 自带的 Linux 发行版。</td>
-          </tr>
-          <tr>
-            <th scope="row">安装器准备什么</th>
-            <td>uv 和 git，以及桌面所需的库。</td>
-            <td>uv 和 git，以及桌面所需的库。</td>
-            <td>WSL，并在其中装上 Ubuntu。</td>
-          </tr>
-          <tr>
-            <th scope="row">文件落在哪里</th>
-            <td>在你选择的文件夹里。</td>
-            <td>在你选择的文件夹里。</td>
-            <td>在发行版的 Linux 文件系统里，绝不会落在 Windows 磁盘上。</td>
-          </tr>
-          <tr>
-            <th scope="row">桌面上的快捷方式</th>
-            <td>一个启动 agent 的 desktop 文件。</td>
-            <td>一个启动 agent 的应用 bundle。</td>
-            <td>一个通过 wsl.exe 启动 agent 的 Windows 链接。</td>
-          </tr>
-          <tr>
-            <th scope="row">agent 以哪个账户运行</th>
-            <td>你自己的用户。</td>
-            <td>你自己的用户。</td>
-            <td>发行版里的 Linux 用户，绝不是 root。</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>在 Windows 上，agent 住在 WSL 里面</h3>
-        <p>agent 是一个 Linux 程序，所以在 Windows 上它跑在 WSL 里——Windows 自带的 Linux 发行版。安装器会开启 WSL、装上 Ubuntu，并询问 agent 以哪个 Linux 账户运行：绝不是 root，因为一个会动你文件的 agent 不该有能力弄坏机器。agent 和你的项目都放在发行版的 Linux 文件系统里，桌面上的快捷方式是一个普通的 Windows 链接，先启动 wsl.exe，再在里面跑 agent。项目应当放在 Linux 文件系统里：从 Windows 磁盘读取文件会更慢。</p>
-      </div>
-
-      <!-- The one way out of the block of macOS. -->
-      <div class="note">
-        <h3>macOS 说无法打开安装程序。我该怎么办？</h3>
-        <p>macOS 版本还没有用 Apple 证书签名：打开系统设置里的“隐私与安全性”，在被拦截的应用上点“Open Anyway”。</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="一台 Colorbox 电脑，智能体正在其中工作"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>它长这样：一个真实的桌面，以及正在里面工作的智能体。</figcaption>
-      </figure>
-
-      <!-- The way out of the page: the reader came here to install the
-           agent, so the file and the landing page are both here. -->
-      <div class="download-actions">
-        <a class="btn btn-primary" href="/zh-hans/download/">
-          选择你的平台
+      <!-- The other way in: the wheel, for the reader who already has
+           a Python. -->
+      <div class="wheel-box">
+        <div class="wheel-copy">
+          <h3>适用于所有平台的 wheel</h3>
+          <p>一个 wheel 运行在所有平台上，包括 Windows。它需要你的机器上有 Python 3，并且像二进制包一样安装智能体。</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+           data-download-platform="wheel"
+           data-download-file=""
+           data-download-method="picker">
+          下载
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="btn btn-ghost" href="/zh-hans/#download">
-          下载
+      </div>
+
+      <!-- The platforms side by side, for the reader who wants to know
+           what the other machines do. One click opens it. -->
+      <details class="compare-details">
+        <summary>比较各个平台</summary>
+        <div class="plat-scroll">
+        <table class="plat-table">
+          <thead>
+            <tr>
+              <th scope="col">平台</th>
+              <th scope="col">x86_64 和 ARM64 上的 Linux</th>
+              <th scope="col">Apple silicon 上的 macOS</th>
+              <th scope="col">x86_64 和 ARM64 上的 Windows</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">agent 跑在哪里</th>
+              <td>就在本机上，原生运行。</td>
+              <td>就在本机上，原生运行。</td>
+              <td>在 WSL 里面，也就是 Windows 自带的 Linux 发行版。</td>
+            </tr>
+            <tr>
+              <th scope="row">安装器准备什么</th>
+              <td>uv 和 git，以及桌面所需的库。</td>
+              <td>uv 和 git，以及桌面所需的库。</td>
+              <td>WSL，并在其中装上 Ubuntu。</td>
+            </tr>
+            <tr>
+              <th scope="row">文件落在哪里</th>
+              <td>在你选择的文件夹里。</td>
+              <td>在你选择的文件夹里。</td>
+              <td>在发行版的 Linux 文件系统里，绝不会落在 Windows 磁盘上。</td>
+            </tr>
+            <tr>
+              <th scope="row">桌面上的快捷方式</th>
+              <td>一个启动 agent 的 desktop 文件。</td>
+              <td>一个启动 agent 的应用 bundle。</td>
+              <td>一个通过 wsl.exe 启动 agent 的 Windows 链接。</td>
+            </tr>
+            <tr>
+              <th scope="row">agent 以哪个账户运行</th>
+              <td>你自己的用户。</td>
+              <td>你自己的用户。</td>
+              <td>发行版里的 Linux 用户，绝不是 root。</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </details>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the page of the files and the landing page are both
+           here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/zh-hans/download/">
+          这次发布的全部文件
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost" href="/zh-hans/">
@@ -339,7 +758,7 @@
           <li><a href="/zh-hans/#faq">常见问题</a></li>
           <li><a href="/zh-hans/guides/">指南</a></li>
           <li><a href="/zh-hans/blog/">博客</a></li>
-          <li><a href="/zh-hans/#download">下载</a></li>
+          <li><a href="/zh-hans/install/">安装</a></li>
         </ul>
       </nav>
 

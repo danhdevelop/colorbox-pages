@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Telegram dans Colorbox - votre agent sur votre téléphone</title>
+  <meta name="description" content="Comment Telegram est connecté à Colorbox : le bot, la configuration en quatre étapes, les messages, la voix, les photos et les fichiers que l&#x27;agent reçoit, et les cas où le téléphone est le meilleur endroit pour lui parler.">
+  <meta name="keywords" content="Colorbox Telegram, agent IA Telegram, agent IA sur Telegram, agent IA gratuit avec Telegram, assistant vocal Telegram">
+  <meta name="author" content="Colorbox JSC">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/telegram/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Telegram dans Colorbox - votre agent sur votre téléphone">
+  <meta property="og:description" content="Comment Telegram est connecté à Colorbox : le bot, la configuration en quatre étapes, les messages, la voix, les photos et les fichiers que l&#x27;agent reçoit, et les cas où le téléphone est le meilleur endroit pour lui parler.">
+  <meta property="og:url" content="https://colorbox.dev/fr/telegram/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox - un agent IA qui travaille dans un vrai poste de travail">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Telegram dans Colorbox - votre agent sur votre téléphone">
+  <meta name="twitter:description" content="Comment Telegram est connecté à Colorbox : le bot, la configuration en quatre étapes, les messages, la voix, les photos et les fichiers que l&#x27;agent reçoit, et les cas où le téléphone est le meilleur endroit pour lui parler.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox - un agent IA qui travaille dans un vrai poste de travail">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/telegram/#webpage", "url": "https://colorbox.dev/fr/telegram/", "name": "Telegram dans Colorbox - votre agent sur votre téléphone", "description": "Comment Telegram est connecté à Colorbox : le bot, la configuration en quatre étapes, les messages, la voix, les photos et les fichiers que l'agent reçoit, et les cas où le téléphone est le meilleur endroit pour lui parler.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Comment Telegram est connecté à Colorbox : le bot, la configuration en quatre étapes, les messages, la voix, les photos et les fichiers que l'agent reçoit, et les cas où le téléphone est le meilleur endroit pour lui parler.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/fr/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/fr/#features">Fonctions</a>
+      <a href="/fr/telegram/">Telegram</a>
+      <a href="/fr/guides/">Guides</a>
+      <a href="/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/telegram/">English</option>
+          
+            <option value="/fr/telegram/" selected>Français</option>
+          
+            <option value="/id/telegram/">Bahasa Indonesia</option>
+          
+            <option value="/vi/telegram/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/telegram/">简体中文</option>
+          
+            <option value="/ja/telegram/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/telegram/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/telegram/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/telegram/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/telegram/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/telegram/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/telegram/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The hero: the agent, on the phone of the reader.                 -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="pulse" aria-hidden="true"></span>
+          Votre propre bot, votre propre agent
+        </p>
+
+        <h1>
+          Parlez à votre agent depuis Telegram, où que vous soyez
+        </h1>
+
+        <p class="lede">
+          Colorbox parle Telegram à travers un bot qui vous appartient. Tant que la fenêtre de l'agent est ouverte, c'est là qu'il rapporte. Quand la fenêtre est fermée, l'agent continue de travailler et le dit à votre téléphone. Quand vous écrivez depuis le téléphone, la réponse revient au téléphone.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="/fr/install/">
+            Commencer
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#how">Comment ça marche</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The rule that decides who hears the answer.                     -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="how" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Un agent, deux endroits pour lui parler</h2>
+        <p>Telegram n'est ni un autre agent ni le bot de quelqu'un d'autre. C'est l'agent déjà installé sur votre machine, atteint depuis une autre pièce.
+        </p>
+      </header>
+
+      <div class="matrix">
+        <div class="matrix-item">
+          <strong>Le poste de travail est le premier canal</strong>
+          <span>Tant qu'une fenêtre est ouverte, l'agent y rapporte ce qu'il fait, et vous voyez chaque étape.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Le téléphone prend le relais quand le poste de travail est fermé</strong>
+          <span>Le travail ne s'arrête pas : l'agent termine la tâche et la conversation vous donne le résultat.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Un message arrivé sur Telegram est répondu sur Telegram</strong>
+          <span>Même avec le poste de travail ouvert : vous avez demandé depuis le téléphone, la réponse va au téléphone.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>La même machine, les mêmes outils</strong>
+          <span>L'agent qui vous répond est celui qui lit vos fichiers, lance vos scripts et pilote votre navigateur.</span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The setup: four steps, from the bot to the first answer.        -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="setup" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>La configuration, en quatre étapes</h2>
+        <p>Toute la connexion se fait depuis votre propre compte Telegram et votre propre machine. Rien n'est partagé avec qui que ce soit.
+        </p>
+      </header>
+
+      <ol class="steps" role="list">
+        <li>
+          <span class="step-number">1</span>
+          <h3>Créer le bot</h3>
+          <p>Ouvrez @BotFather dans Telegram, envoyez-lui /newbot, donnez-lui un nom et un nom d'utilisateur, et il vous donne un jeton. Le jeton est le mot de passe du bot : c'est la seule chose qui permet de publier en son nom.</p>
+        </li>
+
+        <li>
+          <span class="step-number">2</span>
+          <h3>Donner le jeton à l'application</h3>
+          <p>Dans la fenêtre de l'agent, ouvrez la configuration Telegram et collez le jeton. Il est vérifié auprès de Telegram une fois, puis écrit dans le fichier de configuration de l'agent, sur votre machine. Il n'arrive jamais dans un journal, jamais dans la conversation et ne quitte jamais la machine.</p>
+        </li>
+
+        <li>
+          <span class="step-number">3</span>
+          <h3>Lier votre conversation</h3>
+          <p>La fenêtre affiche un code QR et le lien derrière. Ouvrez-le dans Telegram : la conversation qui le scanne est celle qui a le droit de piloter l'agent, et toute autre conversation est ignorée dès lors.</p>
+        </li>
+
+        <li>
+          <span class="step-number">4</span>
+          <h3>Dites bonjour</h3>
+          <p>Envoyez /start pour voir l'accueil, puis écrivez ou parlez. L'agent répond dans la conversation, et vous pouvez fermer le poste de travail : le travail continue et la réponse arrive quand même.</p>
+        </li>
+      </ol>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- What the agent understands on Telegram.                        -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="features" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Ce que l'agent comprend sur Telegram</h2>
+        <p>Tout ce que l'agent sait faire sur la machine, il le fait depuis la conversation.
+        </p>
+      </header>
+
+      <div class="cap-grid">
+        <div class="cap-group">
+          <h3 class="group-title">Ce que vous pouvez envoyer</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9993;</span>
+              <div class="cap-text">
+                <h4>Du texte, dans les deux sens</h4>
+                <p>Vous écrivez, l'agent répond et vous raconte ce qu'il a fait.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9835;</span>
+              <div class="cap-text">
+                <h4>Messages vocaux</h4>
+                <p>Parlez au lieu de taper : les mots sont transcrits, et la réponse revient en message vocal.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9635;</span>
+              <div class="cap-text">
+                <h4>Photos et images</h4>
+                <p>Envoyez la photo de l'écran qui vous tracasse : l'agent la voit et travaille avec elle.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#128206;</span>
+              <div class="cap-text">
+                <h4>Fichiers et documents</h4>
+                <p>Jusqu'à 20 Mo : ils sont téléchargés et confiés à l'agent tels quels.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cap-group">
+          <h3 class="group-title">Ce que vous recevez</h3>
+          <ul class="cap-list" role="list">
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9998;</span>
+              <div class="cap-text">
+                <h4>Des réponses mises en forme</h4>
+                <p>Gras, listes, code et liens, exactement comme l'agent les a écrits.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9986;</span>
+              <div class="cap-text">
+                <h4>Les réponses longues, coupées en morceaux</h4>
+                <p>Telegram refuse plus de 4096 caractères par message : une longue réponse arrive entière.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#8987;</span>
+              <div class="cap-text">
+                <h4>La conversation montre que l'agent travaille</h4>
+                <p>Vous n'êtes pas devant une conversation vide pendant que les outils tournent.</p>
+              </div>
+            </li>
+            <li class="cap-item">
+              <span class="cap-icon" aria-hidden="true">&#9873;</span>
+              <div class="cap-text">
+                <h4>La voix de l'agent, dans votre langue</h4>
+                <p>La même voix que dans la fenêtre de l'agent, et elle se prépare en arrière-plan.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note">
+        <h3>Deux commandes, et rien d'autre à retenir</h3>
+        <p>/start vous salue et dit que le bot est connecté. /help explique ce que fait le bot. Tout autre message va à l'agent.</p>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The cases where the phone is the better place.                  -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="use-cases" class="section">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Quand le téléphone est le meilleur endroit</h2>
+        <p>La conversation n'est pas un jouet : c'est le chemin le plus court entre vous et le travail que fait votre machine.
+        </p>
+      </header>
+
+      <ul class="chips" role="list">
+        <li>La longue tâche qui continue après la fermeture du poste de travail</li>
+        <li>La courte question sur le chemin du retour</li>
+        <li>Le déclencheur : lancer le travail depuis le téléphone</li>
+        <li>La photo de l'erreur que vous ne savez pas décrire</li>
+        <li>La réponse mains libres, dite à voix haute</li>
+        <li>Le rapport du jour, envoyé à votre téléphone</li>
+      </ul>
+
+      <div class="matrix">
+        <div class="matrix-item">
+          <strong>Vous avez lancé une longue compilation, puis vous avez fermé l'ordinateur</strong>
+          <span>L'agent continue. Votre téléphone vous dit quand c'est fini et ce qui a changé.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Vous marchez et voulez savoir où en est le travail</strong>
+          <span>Une phrase, une réponse, lue à voix haute dans la voix de l'agent.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>Vous voulez que la tâche commence maintenant</strong>
+          <span>Envoyez la consigne depuis le téléphone : l'agent la fait sur votre machine, comme d'habitude.</span>
+        </div>
+        <div class="matrix-item">
+          <strong>L'erreur est à l'écran et les mots ne suffisent pas</strong>
+          <span>Envoyez la photo. L'agent lit la photo et vous dit ce qui ne va pas.</span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- What stays where.                                              -->
+    <!-- ------------------------------------------------------------- -->
+    <section id="privacy" class="section alt">
+      <div class="section-inner">
+      <header class="section-head">
+        <h2>Ce qui reste où</h2>
+        <p>La conversation est une porte entre votre téléphone et votre machine. Voici ce que cette porte fait de ce qui la traverse.
+        </p>
+      </header>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>Le jeton du bot est le mien, et il reste sur ma machine</summary>
+          <p>Il est écrit dans le fichier de configuration de l'agent, à côté de vos autres réglages. Il est vérifié auprès de Telegram une fois, pour prouver qu'il fonctionne, et il n'est jamais écrit dans un journal, jamais envoyé à l'agent et jamais montré dans la conversation.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Seule ma conversation peut parler à l'agent</summary>
+          <p>La conversation que vous avez liée est la seule autorisée à piloter l'agent. Un message venant d'une autre conversation est ignoré avant d'atteindre l'agent.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Les messages sont consignés sur ma machine</summary>
+          <p>Chaque message reçu est écrit dans le journal de l'agent. C'est ce qui distingue un canal qui reçoit et ne répond de rien d'un jeton qui ne fonctionne plus.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Le téléphone est seulement l'endroit où je parle à l'agent</summary>
+          <p>Le travail se fait sur votre machine, par votre agent, avec vos outils. Telegram transporte la conversation ; il ne transporte ni vos fichiers, ni vos clés, ni votre écran.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Est-ce que ça coûte quelque chose</summary>
+          <p>Telegram est gratuit, et l'application est gratuite. Vous payez votre fournisseur de modèle, ou rien du tout quand le modèle tourne sur votre machine.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Le bot est-il facultatif</summary>
+          <p>Oui. La fenêtre de l'agent fonctionne toute seule, et le bot s'ajoute quand vous voulez être joignable depuis votre téléphone.</p>
+        </details>
+      </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
+    <!-- The last call to action.                                       -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="cta">
+      <h2>Un téléchargement, et votre agent répond à votre téléphone</h2>
+      <p>Installez l'application, créez le bot en deux minutes, et parlez à votre agent de n'importe où.</p>
+      <div class="download-actions">
+        <a class="btn btn-primary btn-lg" href="/fr/install/">
+          Commencer
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="/fr/">Retour à la page d'accueil</a>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/fr/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        
+        <p class="footer-contact">Contact: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/fr/#features">Fonctions</a></li>
+          <li><a href="/fr/#apps">Applications</a></li>
+          <li><a href="/fr/#providers">Votre IA</a></li>
+          <li><a href="/fr/#how">Comment ça marche</a></li>
+          <li><a href="/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/fr/guides/">Guides</a></li>
+          <li><a href="/fr/blog/">Blog</a></li>
+          <li><a href="/fr/install/">Installation</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox JSC. Tous droits réservés.</span>
+      <span class="muted">Numéro d'immatriculation: 0316 458 221</span>
+      <span class="muted">Code fiscal: 0316458221</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

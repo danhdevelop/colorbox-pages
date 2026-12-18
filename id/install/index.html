@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Utama">
       <a href="/id/#features">Fitur</a>
-      <a href="/id/#apps">Aplikasi</a>
-      <a href="/id/#providers">AI Anda</a>
-      <a href="/id/#how">Cara kerjanya</a>
-      <a href="/id/#faq">Tanya jawab</a>
+      <a href="/id/telegram/">Telegram</a>
       <a href="/id/guides/">Panduan</a>
       <a href="/id/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/id/#download">Unduh</a>
+      <a class="btn btn-primary" href="/id/install/">Mulai</a>
     </div>
   </header>
 
@@ -188,35 +192,453 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The documentation of the installation.                          -->
+    <!-- The guide: the platform of the reader, and four steps.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="section alt">
+    <section id="install" class="section alt install">
       <div class="section-inner">
       <header class="section-head">
         <h2>Empat langkah pemasangan</h2>
+        <p>Pilih platform Anda sekali: panduan lalu hanya menampilkan mesin Anda, dan tidak ada yang lain.</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>Menyiapkan mesin</h3>
-          <p>Di Linux dan macOS, installer memasang uv dan git, serta pustaka yang menggambar jendela agent. Di Windows, ia menyalakan WSL dan memasang Ubuntu di dalamnya. Windows mungkin meminta restart di titik itu, dan installer melanjutkan sendiri setelahnya.</p>
+      <!-- The box where the reader picks his platform. The browser
+           chooses it for him when it can name his machine. The box is
+           the same one the page of the files shows. -->
+      <div class="platform-picker" data-download-targets>
+        <script id="download-targets" type="application/json">{"detected": "Platform Anda", "targets": [{"key": "macos-arm64", "label": "Unduh untuk macOS di Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Unduh untuk Linux di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Unduh untuk Linux di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Unduh untuk Windows di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Unduh untuk Windows di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
+
+        <h3 class="group-title">Pilih platform Anda</h3>
+
+        
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">Pilih platform Anda</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">macOS pada Apple silicon</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">Linux pada x86_64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">Linux pada ARM64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">Windows pada x86_64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">Windows pada ARM64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    Kami memilih platform mesin Anda. Pilih yang lain jika kami salah tebak.
+  </p>
+</div>
+
+      </div>
+
+      <!-- The steps. The picture of a step shows what it does, and the
+           note of the platform tells what is different on the machine
+           of the reader. -->
+      <ol class="steps install-steps" role="list">
+        
+        <li class="install-step" data-step="1">
+          <div class="install-step-copy">
+            <span class="step-number">1</span>
+            <h3>Ambil berkas untuk platform Anda</h3>
+
+            <p>Halaman ini membaca mesin yang sedang Anda pakai dan mengarahkan tombolnya ke berkas yang sesuai. Jika tidak bisa, pilih berkasnya di sini.</p>
+
+            
+            <!-- The file of the platform of the reader. One button, the
+                 file of the machine. -->
+            <div class="platform-stack">
+              
+              <div class="platform-panel" data-platform-panel="macos-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+                   data-download-platform="macos-arm64"
+                   data-download-file="colorbox-installer-macos-aarch64.dmg"
+                   data-download-method="picker">
+                  Unduh untuk macOS di Apple silicon
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-x86_64"
+                   data-download-file="colorbox-installer-linux-x86_64.zip"
+                   data-download-method="picker">
+                  Unduh untuk Linux di x86_64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-arm64"
+                   data-download-file="colorbox-installer-linux-aarch64.zip"
+                   data-download-method="picker">
+                  Unduh untuk Linux di ARM64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-x86_64"
+                   data-download-file="colorbox-installer-windows-x86_64.zip"
+                   data-download-method="picker">
+                  Unduh untuk Windows di x86_64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-arm64"
+                   data-download-file="colorbox-installer-windows-aarch64.zip"
+                   data-download-method="picker">
+                  Unduh untuk Windows di ARM64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+              </div>
+              
+            </div>
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>macOS bilang tidak bisa membuka installer. Apa yang harus saya lakukan?</h4>
+                      <p>Build macOS-nya belum ditandatangani dengan sertifikat Apple: buka System Settings, Privacy &amp; Security, lalu tekan &quot;Open Anyway&quot; pada aplikasi yang diblokir.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-start.png" alt="Ambil berkas untuk platform Anda"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Ambil berkas untuk platform Anda</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>Memasang agent</h3>
-          <p>Anda memilih folder, dan folder itu menjadi folder kerja agent: wheel dipasang ke dalam virtual environment di dalamnya, agent menyiapkan keadaannya sendiri - berkas environment, basis data peran, menu, dan alat proyek - dan sebuah pintasan mendarat di desktop Anda.</p>
+        
+        <li class="install-step" data-step="2">
+          <div class="install-step-copy">
+            <span class="step-number">2</span>
+            <h3>Menyiapkan mesin dan memasang agent</h3>
+
+            <p>Installer melakukan dua hal. Ia menyiapkan mesin: alat-alat yang dibutuhkannya, dan pustaka-pustaka yang menggambar jendela agent. Lalu ia memasang agent di folder yang Anda pilih - wheel dipasang ke dalam virtual environment di dalamnya, agent menyiapkan keadaannya sendiri - berkas environment, basis data peran, menu, dan alat proyek - dan sebuah pintasan mendarat di desktop Anda.</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Apa yang disiapkan installer</h4>
+                      <p>Pemasang membawa uv dan git, serta pustaka yang menggambar jendela agent.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Pintasan di desktop</h4>
+                      <p>Paket aplikasi yang memulai agent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>Apa yang disiapkan installer</h4>
+                      <p>Pemasang membawa uv dan git, serta pustaka yang menggambar jendela agent.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>Pintasan di desktop</h4>
+                      <p>Berkas desktop yang memulai agent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>Apa yang disiapkan installer</h4>
+                      <p>Pemasang membawa uv dan git, serta pustaka yang menggambar jendela agent.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>Pintasan di desktop</h4>
+                      <p>Berkas desktop yang memulai agent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Apa yang disiapkan installer</h4>
+                      <p>Di Windows, pemasang menyalakan WSL dan memasang Ubuntu di dalamnya. Windows mungkin meminta mulai ulang di saat itu, dan pemasang melanjutkan sendiri setelahnya.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Di Windows, agent hidup di dalam WSL</h4>
+                      <p>Agent adalah program Linux, jadi di Windows ia berjalan di dalam WSL - distribusi Linux yang dibawa Windows. Pemasang menanyakan akun Linux mana yang dipakai agent: jangan pernah root, karena agent yang bekerja pada berkas Anda tidak boleh bisa merusak mesin. Agent dan proyek Anda tinggal di sistem berkas Linux distribusi itu, dan pintasan di layar adalah tautan Windows biasa yang menjalankan wsl.exe dan agent di dalamnya. Proyek sebaiknya berada di sistem berkas Linux: membaca berkas dari drive Windows lebih lambat.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Apa yang disiapkan installer</h4>
+                      <p>Di Windows, pemasang menyalakan WSL dan memasang Ubuntu di dalamnya. Windows mungkin meminta mulai ulang di saat itu, dan pemasang melanjutkan sendiri setelahnya.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Di Windows, agent hidup di dalam WSL</h4>
+                      <p>Agent adalah program Linux, jadi di Windows ia berjalan di dalam WSL - distribusi Linux yang dibawa Windows. Pemasang menanyakan akun Linux mana yang dipakai agent: jangan pernah root, karena agent yang bekerja pada berkas Anda tidak boleh bisa merusak mesin. Agent dan proyek Anda tinggal di sistem berkas Linux distribusi itu, dan pintasan di layar adalah tautan Windows biasa yang menjalankan wsl.exe dan agent di dalamnya. Proyek sebaiknya berada di sistem berkas Linux: membaca berkas dari drive Windows lebih lambat.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-installed.png" alt="Menyiapkan mesin dan memasang agent"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Menyiapkan mesin dan memasang agent</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>Arahkan ke AI yang Anda inginkan</h3>
-          <p>Tempel sebuah kunci, atau arahkan ke Ollama di mesin Anda sendiri.</p>
+        
+        <li class="install-step" data-step="3">
+          <div class="install-step-copy">
+            <span class="step-number">3</span>
+            <h3>Arahkan ke AI yang Anda inginkan</h3>
+
+            <p>Tempel sebuah kunci, atau arahkan ke Ollama di mesin Anda sendiri.</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-provider.png" alt="Arahkan ke AI yang Anda inginkan"
+                 width="618" height="342"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Arahkan ke AI yang Anda inginkan</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>Katakan yang Anda inginkan</h3>
-          <p>Satu kalimat sudah cukup, dan ia menampilkan setiap langkah.</p>
+        
+        <li class="install-step" data-step="4">
+          <div class="install-step-copy">
+            <span class="step-number">4</span>
+            <h3>Katakan yang Anda inginkan</h3>
+
+            <p>Satu kalimat sudah cukup, dan ia menampilkan setiap langkah.</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-chat.png" alt="Katakan yang Anda inginkan"
+                 width="1280" height="820"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Katakan yang Anda inginkan</figcaption>
+          </figure>
         </li>
+        
       </ol>
 
       <!-- The size of the installation, told honestly: the time depends
@@ -226,81 +648,78 @@
         <p>Pustaka agent, peramban yang dikendalinya, dan di Windows distribusi Linux itu sendiri. Model kompresor (681 MB) datang belakangan: agent mengambilnya saat layanan kompresinya dimulai. Lamanya bergantung pada kecepatan koneksi Anda, jadi kami tidak menjanjikan waktu - kami memberitahu ukurannya.</p>
       </div>
 
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">Di mana agent berjalan pada tiap platform</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">Platform</th>
-            <th scope="col">Linux pada x86_64 dan ARM64</th>
-            <th scope="col">macOS pada Apple silicon</th>
-            <th scope="col">Windows pada x86_64 dan ARM64</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Di mana agent berjalan</th>
-            <td>Di mesin itu sendiri, secara native.</td>
-            <td>Di mesin itu sendiri, secara native.</td>
-            <td>Di dalam WSL, distribusi Linux yang dibawa Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Apa yang disiapkan installer</th>
-            <td>uv dan git, serta pustaka desktop.</td>
-            <td>uv dan git, serta pustaka desktop.</td>
-            <td>WSL, dengan Ubuntu di dalamnya.</td>
-          </tr>
-          <tr>
-            <th scope="row">Di mana berkas-berkas mendarat</th>
-            <td>Di folder yang Anda pilih.</td>
-            <td>Di folder yang Anda pilih.</td>
-            <td>Di sistem berkas Linux distribusi itu, tidak pernah di drive Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Pintasan di desktop</th>
-            <td>Berkas desktop yang memulai agent.</td>
-            <td>Paket aplikasi yang memulai agent.</td>
-            <td>Tautan Windows yang memulai agent lewat wsl.exe.</td>
-          </tr>
-          <tr>
-            <th scope="row">Akun yang dipakai agent</th>
-            <td>Pengguna Anda sendiri.</td>
-            <td>Pengguna Anda sendiri.</td>
-            <td>Pengguna Linux dari distribusi itu, tidak pernah root.</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Di Windows, agent hidup di dalam WSL</h3>
-        <p>Agent adalah program Linux, jadi di Windows ia berjalan di dalam WSL - distribusi Linux yang dibawa Windows. Installer menyalakan WSL, memasang Ubuntu di dalamnya, dan menanyakan akun Linux mana yang dipakai agent: tidak pernah root, karena agent yang bekerja pada berkas Anda tidak boleh bisa merusak mesin. Agent dan proyek Anda berada di sistem berkas Linux distribusi itu, dan pintasan di desktop adalah tautan Windows biasa yang menjalankan wsl.exe lalu agent di dalamnya. Proyek sebaiknya berada di sistem berkas Linux: membaca berkas dari drive Windows lebih lambat.</p>
-      </div>
-
-      <!-- The one way out of the block of macOS. -->
-      <div class="note">
-        <h3>macOS bilang tidak bisa membuka installer. Apa yang harus saya lakukan?</h3>
-        <p>Build macOS-nya belum ditandatangani dengan sertifikat Apple: buka System Settings, Privacy & Security, lalu tekan "Open Anyway" pada aplikasi yang diblokir.</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="Desktop Colorbox dengan agen yang sedang bekerja"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>Begini tampilannya: desktop sungguhan, dan agen yang bekerja di dalamnya.</figcaption>
-      </figure>
-
-      <!-- The way out of the page: the reader came here to install the
-           agent, so the file and the landing page are both here. -->
-      <div class="download-actions">
-        <a class="btn btn-primary" href="/id/download/">
-          Pilih platform Anda
+      <!-- The other way in: the wheel, for the reader who already has
+           a Python. -->
+      <div class="wheel-box">
+        <div class="wheel-copy">
+          <h3>Roda untuk semua platform</h3>
+          <p>Satu roda berjalan di semua platform, termasuk Windows. Ia membutuhkan Python 3 di mesin Anda, dan memasang agent dengan cara yang sama seperti berkas biner.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+           data-download-platform="wheel"
+           data-download-file=""
+           data-download-method="picker">
+          Unduh
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="btn btn-ghost" href="/id/#download">
-          Unduh
+      </div>
+
+      <!-- The platforms side by side, for the reader who wants to know
+           what the other machines do. One click opens it. -->
+      <details class="compare-details">
+        <summary>Bandingkan platformnya</summary>
+        <div class="plat-scroll">
+        <table class="plat-table">
+          <thead>
+            <tr>
+              <th scope="col">Platform</th>
+              <th scope="col">Linux pada x86_64 dan ARM64</th>
+              <th scope="col">macOS pada Apple silicon</th>
+              <th scope="col">Windows pada x86_64 dan ARM64</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Di mana agent berjalan</th>
+              <td>Di mesin itu sendiri, secara native.</td>
+              <td>Di mesin itu sendiri, secara native.</td>
+              <td>Di dalam WSL, distribusi Linux yang dibawa Windows.</td>
+            </tr>
+            <tr>
+              <th scope="row">Apa yang disiapkan installer</th>
+              <td>uv dan git, serta pustaka desktop.</td>
+              <td>uv dan git, serta pustaka desktop.</td>
+              <td>WSL, dengan Ubuntu di dalamnya.</td>
+            </tr>
+            <tr>
+              <th scope="row">Di mana berkas-berkas mendarat</th>
+              <td>Di folder yang Anda pilih.</td>
+              <td>Di folder yang Anda pilih.</td>
+              <td>Di sistem berkas Linux distribusi itu, tidak pernah di drive Windows.</td>
+            </tr>
+            <tr>
+              <th scope="row">Pintasan di desktop</th>
+              <td>Berkas desktop yang memulai agent.</td>
+              <td>Paket aplikasi yang memulai agent.</td>
+              <td>Tautan Windows yang memulai agent lewat wsl.exe.</td>
+            </tr>
+            <tr>
+              <th scope="row">Akun yang dipakai agent</th>
+              <td>Pengguna Anda sendiri.</td>
+              <td>Pengguna Anda sendiri.</td>
+              <td>Pengguna Linux dari distribusi itu, tidak pernah root.</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </details>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the page of the files and the landing page are both
+           here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/id/download/">
+          Semua berkas rilis ini
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost" href="/id/">
@@ -339,7 +758,7 @@
           <li><a href="/id/#faq">Tanya jawab</a></li>
           <li><a href="/id/guides/">Panduan</a></li>
           <li><a href="/id/blog/">Blog</a></li>
-          <li><a href="/id/#download">Unduh</a></li>
+          <li><a href="/id/install/">Instalasi</a></li>
         </ul>
       </nav>
 

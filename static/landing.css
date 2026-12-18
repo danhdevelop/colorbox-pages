@@ -1414,6 +1414,224 @@ body.landing {
   .role-maker { grid-template-columns: 1fr; }
 }
 
+/* ------------------------------------------------------------------ */
+/* The guide of the installation: the platform of the reader, and the   */
+/* five steps, each one with a picture.                                */
+/* ------------------------------------------------------------------ */
+
+/* The steps of the guide stand one under the other: each of them has
+   a picture, and a picture beside a text is hard to read. */
+.install-steps {
+  grid-template-columns: 1fr;
+  gap: var(--s5);
+}
+
+/* The picture of a step is a REAL window of the installer or of the
+   agent: it has to be big enough to be read, so it stands under the
+   text of the step, and the text keeps the width of a text. */
+.install-step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s5);
+  align-items: start;
+  padding: var(--s6);
+}
+
+.install-step-copy {
+  max-width: 68ch;
+}
+
+.install-step-copy .step-number {
+  margin-bottom: var(--s3);
+}
+
+/* The picture of a step. It keeps its own size: a picture that is
+   stretched to fill the page is a picture nobody can read. */
+.step-figure {
+  margin: 0;
+  max-width: 1100px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(6, 11, 24, 0.8);
+  overflow: hidden;
+}
+
+.step-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* On a narrow screen the picture comes under the text. */
+@media (max-width: 900px) {
+  .install-step {
+    grid-template-columns: 1fr;
+    gap: var(--s4);
+  }
+}
+
+/* The box where the reader picks his platform. */
+.platform-picker {
+  margin: 0 0 var(--s6);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+}
+
+.platform-picker .group-title {
+  margin-top: 0;
+}
+
+.platform-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: var(--s3);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.platform-choice {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding: var(--s4);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.platform-choice:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+/* The radio button itself stays in the page for the keyboard and for
+   the screen readers; the box around it is what the reader sees. */
+.platform-choice input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.platform-choice:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.platform-choice.is-selected {
+  border-color: var(--accent);
+  background: rgba(56, 189, 248, 0.1);
+  box-shadow: 0 14px 34px rgba(2, 6, 23, 0.5);
+}
+
+.platform-choice-name {
+  font-weight: 600;
+}
+
+.platform-choice .platform-badge {
+  margin: 0;
+  align-self: flex-start;
+}
+
+.platform-hint {
+  margin: var(--s4) 0 0;
+  font-size: 0.9rem;
+}
+
+/* The parts of a step that belong to one platform. Only the platform
+   of the reader is shown; without JavaScript every one of them stays
+   in the page, so nothing is ever lost. */
+.platform-stack {
+  display: grid;
+  gap: var(--s3);
+  margin-top: var(--s4);
+}
+
+.js [data-platform-panel] { display: none; }
+.js [data-platform-panel].is-selected { display: block; }
+
+.platform-panel .btn { margin: 0; }
+
+.platform-panel .download-file {
+  margin: var(--s2) 0 0;
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.platform-note {
+  margin-top: var(--s4);
+  padding: var(--s4) var(--s5);
+  border-left: 3px solid rgba(56, 189, 248, 0.55);
+  border-radius: 0 12px 12px 0;
+  background: rgba(56, 189, 248, 0.07);
+}
+
+.platform-note h4 {
+  margin: 0 0 var(--s2);
+  font-size: 0.98rem;
+}
+
+.platform-note p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+/* The wheel: the other way in, for the reader who already has a
+   Python on his machine. */
+.wheel-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s4);
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 var(--s5);
+  padding: var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+}
+
+.wheel-box h3 {
+  margin: 0 0 var(--s2);
+  font-size: 1.05rem;
+}
+
+.wheel-box p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+/* The platforms side by side: one click opens the table. */
+.compare-details {
+  margin: 0 0 var(--s5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(10, 16, 30, 0.6);
+}
+
+.compare-details summary {
+  padding: var(--s4) var(--s5);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.compare-details summary:hover {
+  color: var(--accent);
+}
+
+.compare-details .plat-scroll {
+  padding: 0 var(--s5) var(--s5);
+}
+
 @media (max-width: 640px) {
   .hero { padding-top: var(--s6); }
   .hero-stats { gap: var(--s5); }
@@ -1422,6 +1640,7 @@ body.landing {
   .footer-bottom { flex-direction: column; gap: var(--s2); }
   .hero-split .hero-stats { gap: var(--s4); }
   .hero-split h1 { font-size: 1.9rem; }
+  .install-step { padding: var(--s5); }
 }
 
 @media (prefers-reduced-motion: reduce) {

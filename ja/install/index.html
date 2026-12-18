@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="メイン">
       <a href="/ja/#features">機能</a>
-      <a href="/ja/#apps">アプリケーション</a>
-      <a href="/ja/#providers">あなたのAI</a>
-      <a href="/ja/#how">使い方</a>
-      <a href="/ja/#faq">FAQ</a>
+      <a href="/ja/telegram/">Telegram</a>
       <a href="/ja/guides/">ガイド</a>
       <a href="/ja/blog/">ブログ</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/ja/#download">ダウンロード</a>
+      <a class="btn btn-primary" href="/ja/install/">はじめる</a>
     </div>
   </header>
 
@@ -188,35 +192,453 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The documentation of the installation.                          -->
+    <!-- The guide: the platform of the reader, and four steps.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="section alt">
+    <section id="install" class="section alt install">
       <div class="section-inner">
       <header class="section-head">
         <h2>インストールの四つのステップ</h2>
+        <p>プラットフォームは一度だけ選べば、あとはあなたのマシンだけのガイドが表示されます。</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>マシンを用意する</h3>
-          <p>Linux と macOS では、インストーラーが uv と git、そして agent のウィンドウを描くためのライブラリを入れます。Windows では代わりに WSL を有効にして、その中に Ubuntu を入れます。Windows はそこで再起動を求めることがあります。インストーラーは再起動のあと自分で続きを進めます。</p>
+      <!-- The box where the reader picks his platform. The browser
+           chooses it for him when it can name his machine. The box is
+           the same one the page of the files shows. -->
+      <div class="platform-picker" data-download-targets>
+        <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
+
+        <h3 class="group-title">プラットフォームを選ぶ</h3>
+
+        
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">プラットフォームを選ぶ</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">Apple silicon の macOS</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 の Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">ARM64 の Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 の Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">ARM64 の Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    あなたのマシンのプラットフォームを選びました。違っていれば選び直してください。
+  </p>
+</div>
+
+      </div>
+
+      <!-- The steps. The picture of a step shows what it does, and the
+           note of the platform tells what is different on the machine
+           of the reader. -->
+      <ol class="steps install-steps" role="list">
+        
+        <li class="install-step" data-step="1">
+          <div class="install-step-copy">
+            <span class="step-number">1</span>
+            <h3>あなたのプラットフォームのファイルを入手する</h3>
+
+            <p>ページは、いま使っているマシンを読み取って、そのファイルのボタンに向けます。読み取れなかったら、ここでファイルを選んでください。</p>
+
+            
+            <!-- The file of the platform of the reader. One button, the
+                 file of the machine. -->
+            <div class="platform-stack">
+              
+              <div class="platform-panel" data-platform-panel="macos-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+                   data-download-platform="macos-arm64"
+                   data-download-file="colorbox-installer-macos-aarch64.dmg"
+                   data-download-method="picker">
+                  macOS (Apple silicon) 用をダウンロード
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-x86_64"
+                   data-download-file="colorbox-installer-linux-x86_64.zip"
+                   data-download-method="picker">
+                  Linux (x86_64) 用をダウンロード
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-arm64"
+                   data-download-file="colorbox-installer-linux-aarch64.zip"
+                   data-download-method="picker">
+                  Linux (ARM64) 用をダウンロード
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-x86_64"
+                   data-download-file="colorbox-installer-windows-x86_64.zip"
+                   data-download-method="picker">
+                  Windows (x86_64) 用をダウンロード
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-arm64"
+                   data-download-file="colorbox-installer-windows-aarch64.zip"
+                   data-download-method="picker">
+                  Windows (ARM64) 用をダウンロード
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+              </div>
+              
+            </div>
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>macOS がインストーラーを開けないと言っています。どうすればよいですか？</h4>
+                      <p>macOS版はまだAppleの証明書で署名されていません。システム設定の「プライバシーとセキュリティ」を開き、ブロックされたアプリケーションで「Open Anyway」を押してください。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-start.png" alt="あなたのプラットフォームのファイルを入手する"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">あなたのプラットフォームのファイルを入手する</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>agent を入れる</h3>
-          <p>フォルダーはあなたが選びます。そしてそれは agent の作業フォルダになります。wheel はその中の仮想環境へ入り、agent は自分の状態を用意します。環境ファイル、ロールのデータベース、プロジェクトのメニューとツールです。そしてデスクトップにショートカットが置かれます。</p>
+        
+        <li class="install-step" data-step="2">
+          <div class="install-step-copy">
+            <span class="step-number">2</span>
+            <h3>マシンを用意して agent を入れる</h3>
+
+            <p>インストーラーは二つのことをします。まずマシンを用意します。必要な道具と、agent の窓を描くライブラリです。次に、あなたが選ぶフォルダーに agent を入れます - wheel はその中の仮想環境へ入り、agent は自分の状態を用意します。環境ファイル、ロールのデータベース、プロジェクトのメニューとツールです。そしてデスクトップにショートカットが置かれます。</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>インストーラーが用意するもの</h4>
+                      <p>インストーラーは uv と git、そして agent のウィンドウを描くライブラリを持ち込みます。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>デスクトップのショートカット</h4>
+                      <p>agent を起動するアプリケーションバンドル。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>インストーラーが用意するもの</h4>
+                      <p>インストーラーは uv と git、そして agent のウィンドウを描くライブラリを持ち込みます。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>デスクトップのショートカット</h4>
+                      <p>agent を起動する desktop ファイル。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>インストーラーが用意するもの</h4>
+                      <p>インストーラーは uv と git、そして agent のウィンドウを描くライブラリを持ち込みます。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>デスクトップのショートカット</h4>
+                      <p>agent を起動する desktop ファイル。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>インストーラーが用意するもの</h4>
+                      <p>Windows では、インストーラーは WSL を有効にして、その中に Ubuntu を入れます。その場で Windows が再起動をお願いすることがあり、再起動のあとインストーラーは自動で続きます。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Windows では agent は WSL の中に住む</h4>
+                      <p>agent は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持っている Linux のディストリビューションです。インストーラーは agent をどの Linux アカウントで動かすかを尋ねます。root ではありません。ファイルに手を加える agent にマシンを壊す力を持たせるべきではないからです。agent とプロジェクトはディストリビューションの Linux ファイルシステムにあり、デスクトップのショートカットは wsl.exe を起動してその中の agent を動かす普通の Windows のリンクです。プロジェクトは Linux ファイルシステムに置くべきです。Windows のドライブからファイルを読むのは遅くなるからです。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>インストーラーが用意するもの</h4>
+                      <p>Windows では、インストーラーは WSL を有効にして、その中に Ubuntu を入れます。その場で Windows が再起動をお願いすることがあり、再起動のあとインストーラーは自動で続きます。</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Windows では agent は WSL の中に住む</h4>
+                      <p>agent は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持っている Linux のディストリビューションです。インストーラーは agent をどの Linux アカウントで動かすかを尋ねます。root ではありません。ファイルに手を加える agent にマシンを壊す力を持たせるべきではないからです。agent とプロジェクトはディストリビューションの Linux ファイルシステムにあり、デスクトップのショートカットは wsl.exe を起動してその中の agent を動かす普通の Windows のリンクです。プロジェクトは Linux ファイルシステムに置くべきです。Windows のドライブからファイルを読むのは遅くなるからです。</p>
+                    </div>
+                  </div>
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-installed.png" alt="マシンを用意して agent を入れる"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">マシンを用意して agent を入れる</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>使いたい AI を指定する</h3>
-          <p>キーを貼り付けるか、自分のパソコンにあるOllamaを指定します。</p>
+        
+        <li class="install-step" data-step="3">
+          <div class="install-step-copy">
+            <span class="step-number">3</span>
+            <h3>使いたい AI を指定する</h3>
+
+            <p>キーを貼り付けるか、自分のパソコンにあるOllamaを指定します。</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-provider.png" alt="使いたい AI を指定する"
+                 width="618" height="342"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">使いたい AI を指定する</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>やりたいことを伝える</h3>
-          <p>一言で足りる。手順もすべて見えます。</p>
+        
+        <li class="install-step" data-step="4">
+          <div class="install-step-copy">
+            <span class="step-number">4</span>
+            <h3>やりたいことを伝える</h3>
+
+            <p>一言で足りる。手順もすべて見えます。</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
+                 width="1280" height="820"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
+          </figure>
         </li>
+        
       </ol>
 
       <!-- The size of the installation, told honestly: the time depends
@@ -226,81 +648,78 @@
         <p>agent のライブラリ、それが操作するブラウザ、そして Windows では Linux ディストリビューションそのもの。圧縮モデルの重み (681 MB) は後で、agent が圧縮サービスを起動するときに取得します。時間がかかるかは回線速度次第なので、時間は約束しません - サイズをお伝えします。</p>
       </div>
 
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">プラットフォームごとに agent はどこで動くか</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">プラットフォーム</th>
-            <th scope="col">x86_64 と ARM64 の Linux</th>
-            <th scope="col">Apple silicon の macOS</th>
-            <th scope="col">x86_64 と ARM64 の Windows</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">agent が動く場所</th>
-            <td>そのマシン上で、ネイティブに。</td>
-            <td>そのマシン上で、ネイティブに。</td>
-            <td>Windows が持つ Linux ディストリビューション、WSL の中。</td>
-          </tr>
-          <tr>
-            <th scope="row">インストーラーが用意するもの</th>
-            <td>uv と git、そしてデスクトップのライブラリ。</td>
-            <td>uv と git、そしてデスクトップのライブラリ。</td>
-            <td>WSL。その中に Ubuntu。</td>
-          </tr>
-          <tr>
-            <th scope="row">ファイルが置かれる場所</th>
-            <td>あなたが選んだフォルダーに。</td>
-            <td>あなたが選んだフォルダーに。</td>
-            <td>ディストリビューションの Linux ファイルシステムの中|Windows のドライブ上には決して置きません。</td>
-          </tr>
-          <tr>
-            <th scope="row">デスクトップのショートカット</th>
-            <td>agent を起動する desktop ファイル。</td>
-            <td>agent を起動するアプリケーションバンドル。</td>
-            <td>wsl.exe 経由で agent を起動する Windows のリンク。</td>
-          </tr>
-          <tr>
-            <th scope="row">agent が実行されるアカウント</th>
-            <td>あなたのユーザー。</td>
-            <td>あなたのユーザー。</td>
-            <td>そのディストリビューションの Linux ユーザー。root ではありません。</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Windows では agent は WSL の中に住む</h3>
-        <p>agent は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持つ Linux ディストリビューションです。インストーラーは WSL を有効にし、その中に Ubuntu を入れ、そして agent をどの Linux アカウントで動かすかを尋ねます。root ではありません。ファイルに手を加える agent がマシンを壊せるあってはならないからです。agent とプロジェクトはディストリビューションの Linux ファイルシステムの中にあり、デスクトップのショートカットはふつうの Windows リンクで、wsl.exe を起動してその中の agent を動かします。プロジェクトは Linux ファイルシステムに置いてください。Windows のドライブからファイルを読むのは遅くなるからです。</p>
-      </div>
-
-      <!-- The one way out of the block of macOS. -->
-      <div class="note">
-        <h3>macOS がインストーラーを開けないと言っています。どうすればよいですか？</h3>
-        <p>macOS版はまだAppleの証明書で署名されていません。システム設定の「プライバシーとセキュリティ」を開き、ブロックされたアプリケーションで「Open Anyway」を押してください。</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="エージェントが働く、Colorbox のデスクトップ"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>姿はこうです。本物のデスクトップと、その中で働くエージェント。</figcaption>
-      </figure>
-
-      <!-- The way out of the page: the reader came here to install the
-           agent, so the file and the landing page are both here. -->
-      <div class="download-actions">
-        <a class="btn btn-primary" href="/ja/download/">
-          プラットフォームを選ぶ
+      <!-- The other way in: the wheel, for the reader who already has
+           a Python. -->
+      <div class="wheel-box">
+        <div class="wheel-copy">
+          <h3>すべてのプラットフォームのための wheel</h3>
+          <p>Windows を含むすべてのプラットフォームで動く 1 つの wheel です。マシンに Python 3 が必要で、バイナリと同じようにエージェントをインストールします。</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+           data-download-platform="wheel"
+           data-download-file=""
+           data-download-method="picker">
+          ダウンロード
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="btn btn-ghost" href="/ja/#download">
-          ダウンロード
+      </div>
+
+      <!-- The platforms side by side, for the reader who wants to know
+           what the other machines do. One click opens it. -->
+      <details class="compare-details">
+        <summary>プラットフォームを比較する</summary>
+        <div class="plat-scroll">
+        <table class="plat-table">
+          <thead>
+            <tr>
+              <th scope="col">プラットフォーム</th>
+              <th scope="col">x86_64 と ARM64 の Linux</th>
+              <th scope="col">Apple silicon の macOS</th>
+              <th scope="col">x86_64 と ARM64 の Windows</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">agent が動く場所</th>
+              <td>そのマシン上で、ネイティブに。</td>
+              <td>そのマシン上で、ネイティブに。</td>
+              <td>Windows が持つ Linux ディストリビューション、WSL の中。</td>
+            </tr>
+            <tr>
+              <th scope="row">インストーラーが用意するもの</th>
+              <td>uv と git、そしてデスクトップのライブラリ。</td>
+              <td>uv と git、そしてデスクトップのライブラリ。</td>
+              <td>WSL。その中に Ubuntu。</td>
+            </tr>
+            <tr>
+              <th scope="row">ファイルが置かれる場所</th>
+              <td>あなたが選んだフォルダーに。</td>
+              <td>あなたが選んだフォルダーに。</td>
+              <td>ディストリビューションの Linux ファイルシステムの中|Windows のドライブ上には決して置きません。</td>
+            </tr>
+            <tr>
+              <th scope="row">デスクトップのショートカット</th>
+              <td>agent を起動する desktop ファイル。</td>
+              <td>agent を起動するアプリケーションバンドル。</td>
+              <td>wsl.exe 経由で agent を起動する Windows のリンク。</td>
+            </tr>
+            <tr>
+              <th scope="row">agent が実行されるアカウント</th>
+              <td>あなたのユーザー。</td>
+              <td>あなたのユーザー。</td>
+              <td>そのディストリビューションの Linux ユーザー。root ではありません。</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </details>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the page of the files and the landing page are both
+           here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/ja/download/">
+          このリリースの全ファイル
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost" href="/ja/">
@@ -335,11 +754,11 @@
           <li><a href="/ja/#features">機能</a></li>
           <li><a href="/ja/#apps">アプリケーション</a></li>
           <li><a href="/ja/#providers">あなたのAI</a></li>
-          <li><a href="/ja/#how">使い方</a></li>
+          <li><a href="/ja/#how">しくみ</a></li>
           <li><a href="/ja/#faq">FAQ</a></li>
           <li><a href="/ja/guides/">ガイド</a></li>
           <li><a href="/ja/blog/">ブログ</a></li>
-          <li><a href="/ja/#download">ダウンロード</a></li>
+          <li><a href="/ja/install/">インストール</a></li>
         </ul>
       </nav>
 

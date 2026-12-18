@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="zh-hans">
+<html lang="zh-hans" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="主导航">
       <a href="/zh-hans/#features">功能</a>
-      <a href="/zh-hans/#apps">应用</a>
-      <a href="/zh-hans/#providers">你的 AI</a>
-      <a href="/zh-hans/#how">工作方式</a>
-      <a href="/zh-hans/#faq">常见问题</a>
+      <a href="/zh-hans/telegram/">Telegram</a>
       <a href="/zh-hans/guides/">指南</a>
       <a href="/zh-hans/blog/">博客</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/zh-hans/#download">下载</a>
+      <a class="btn btn-primary" href="/zh-hans/install/">开始使用</a>
     </div>
   </header>
 
@@ -190,99 +194,190 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The files: the binary of every platform, and the wheel.         -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "\u4f60\u7684\u5e73\u53f0", "targets": [{"key": "macos-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e Apple silicon \u4e0a\u7684 macOS", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
         <h2>下载</h2>
         <p>页面会读出你正在使用的机器，并把按钮指向对应的文件。如果读不出来，请在这里挑选文件。</p>
       </header>
 
-      <div class="cards">
-        
-        <article class="card" data-platform="macos-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>适用于 Apple silicon 上的 macOS 的安装包</h3>
-          <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
-             data-download-platform="macos-arm64"
-             data-download-file="colorbox-installer-macos-aarch64.dmg"
-             data-download-method="picker">
-            下载
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
-        </article>
-        
-        <article class="card" data-platform="linux-x86_64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>适用于 x86_64 上的 Linux 的安装包</h3>
-          <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
-             data-download-platform="linux-x86_64"
-             data-download-file="colorbox-installer-linux-x86_64.zip"
-             data-download-method="picker">
-            下载
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="linux-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>适用于 ARM64 上的 Linux 的安装包</h3>
-          <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
-             data-download-platform="linux-arm64"
-             data-download-file="colorbox-installer-linux-aarch64.zip"
-             data-download-method="picker">
-            下载
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="windows-x86_64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>适用于 x86_64 上的 Windows 的安装包</h3>
-          <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
-             data-download-platform="windows-x86_64"
-             data-download-file="colorbox-installer-windows-x86_64.zip"
-             data-download-method="picker">
-            下载
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="windows-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>适用于 ARM64 上的 Windows 的安装包</h3>
-          <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
-             data-download-platform="windows-arm64"
-             data-download-file="colorbox-installer-windows-aarch64.zip"
-             data-download-method="picker">
-            下载
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
-        </article>
-        
+      
+<!-- -------------------------------------------------------------------- -->
+<!-- The files of the release: the file of the platform of the reader.     -->
+<!--                                                                      -->
+<!-- The page travels with the list of the files and the platform of each -->
+<!-- of them, so the browser can point the button of the reader at the   -->
+<!-- file of his own machine. The box of the platform is the same one    -->
+<!-- the guide of the installation shows: the reader picks his platform   -->
+<!-- once, and this page follows the choice.                             -->
+<!-- -------------------------------------------------------------------- -->
+<div class="download-picker" data-download-targets>
+  <script id="download-targets" type="application/json">{"detected": "\u4f60\u7684\u5e73\u53f0", "targets": [{"key": "macos-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e Apple silicon \u4e0a\u7684 macOS", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
 
-        <article class="card">
-          <h3>适用于所有平台的 wheel</h3>
-          <p>一个 wheel 运行在所有平台上，包括 Windows。它需要你的机器上有 Python 3，并且像二进制包一样安装智能体。</p>
-          <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
-             data-download-platform="wheel"
-             data-download-file=""
-             data-download-method="picker">
-            下载
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-      </div>
+  <div class="platform-picker">
+    <h3 class="group-title">选择你的平台</h3>
+
+    
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">选择你的平台</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">Apple silicon 上的 macOS</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 上的 Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">ARM64 上的 Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 上的 Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">ARM64 上的 Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>你的平台</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    我们按你机器的平台选好了。选错了就换一个。
+  </p>
+</div>
+
+  </div>
+
+  <!-- One file at a time: the card of the platform of the reader, and
+       the wheel. The card keeps the width of a card. -->
+  <div class="cards cards-single">
+    
+    <article class="card" data-platform="macos-arm64"
+             data-platform-panel="macos-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>适用于 Apple silicon 上的 macOS 的安装包</h3>
+      <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+         data-download-platform="macos-arm64"
+         data-download-file="colorbox-installer-macos-aarch64.dmg"
+         data-download-method="picker">
+        下载
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+    </article>
+    
+    <article class="card" data-platform="linux-x86_64"
+             data-platform-panel="linux-x86_64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>适用于 x86_64 上的 Linux 的安装包</h3>
+      <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+         data-download-platform="linux-x86_64"
+         data-download-file="colorbox-installer-linux-x86_64.zip"
+         data-download-method="picker">
+        下载
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="linux-arm64"
+             data-platform-panel="linux-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>适用于 ARM64 上的 Linux 的安装包</h3>
+      <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+         data-download-platform="linux-arm64"
+         data-download-file="colorbox-installer-linux-aarch64.zip"
+         data-download-method="picker">
+        下载
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="windows-x86_64"
+             data-platform-panel="windows-x86_64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>适用于 x86_64 上的 Windows 的安装包</h3>
+      <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+         data-download-platform="windows-x86_64"
+         data-download-file="colorbox-installer-windows-x86_64.zip"
+         data-download-method="picker">
+        下载
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="windows-arm64"
+             data-platform-panel="windows-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>适用于 ARM64 上的 Windows 的安装包</h3>
+      <p>该平台的智能体二进制包。它自带智能体，并把它安装到你选择的文件夹里。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+         data-download-platform="windows-arm64"
+         data-download-file="colorbox-installer-windows-aarch64.zip"
+         data-download-method="picker">
+        下载
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+    </article>
+    
+
+    <article class="card">
+      <h3>适用于所有平台的 wheel</h3>
+      <p>一个 wheel 运行在所有平台上，包括 Windows。它需要你的机器上有 Python 3，并且像二进制包一样安装智能体。</p>
+      <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+         data-download-platform="wheel"
+         data-download-file=""
+         data-download-method="picker">
+        下载
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </article>
+  </div>
+</div>
+
 
       <p class="muted download-note">
         每个版本都附有说明，见项目的发布页面。
@@ -323,7 +418,7 @@
           <li><a href="/zh-hans/#faq">常见问题</a></li>
           <li><a href="/zh-hans/guides/">指南</a></li>
           <li><a href="/zh-hans/blog/">博客</a></li>
-          <li><a href="/zh-hans/#download">下载</a></li>
+          <li><a href="/zh-hans/install/">安装</a></li>
         </ul>
       </nav>
 

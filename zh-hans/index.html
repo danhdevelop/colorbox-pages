@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="zh-hans">
+<html lang="zh-hans" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="主导航">
       <a href="/zh-hans/#features">功能</a>
-      <a href="/zh-hans/#apps">应用</a>
-      <a href="/zh-hans/#providers">你的 AI</a>
-      <a href="/zh-hans/#how">工作方式</a>
-      <a href="/zh-hans/#faq">常见问题</a>
+      <a href="/zh-hans/telegram/">Telegram</a>
       <a href="/zh-hans/guides/">指南</a>
       <a href="/zh-hans/blog/">博客</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/zh-hans/#download">下载</a>
+      <a class="btn btn-primary" href="/zh-hans/install/">开始使用</a>
     </div>
   </header>
 
@@ -186,9 +190,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download"
-             data-download-method="one-click">
-            <span data-download-label>免费下载</span>
+          <a class="btn btn-primary btn-lg" href="/zh-hans/install/">
+            开始使用
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">看看它能做什么</a>
@@ -559,20 +562,18 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The download: the installer of the agent.                         -->
+    <!-- The start: the guide that installs the agent, step by step.      -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "\u4f60\u7684\u5e73\u53f0", "targets": [{"key": "macos-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e Apple silicon \u4e0a\u7684 macOS", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Linux", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e x86_64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "\u4e0b\u8f7d\u9002\u7528\u4e8e ARM64 \u4e0a\u7684 Windows", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
-        <h2>下载</h2>
-        <p>一个适用于您平台的二进制文件，或者一个在所有平台上都能运行的 wheel。它会把 agent 安装到您选择的文件夹中。</p>
+        <h2>开始使用</h2>
+        <p>安装指南一步一步带你走完，里面就有适合你自己平台的安装程序。</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download"
-           data-download-method="one-click">
-          <span data-download-label>免费下载</span>
+        <a class="btn btn-primary btn-lg" href="/zh-hans/install/">
+          开始使用
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost btn-lg" href="/zh-hans/download/">选择你的平台</a>
@@ -631,9 +632,9 @@
 
         <details class="faq-item">
           <summary>我该怎么开始？</summary>
-          <p>从下载这一节取安装包，选好文件夹，然后给 agent 一件真正的活。</p>
+          <p>指南一步一步带你走：取上你自己平台的安装程序，选好文件夹，然后给 agent 一件真正要做的事。</p>
           <p class="muted">
-            <a href="#download">下载</a>
+            <a href="/zh-hans/install/">开始使用</a>
           </p>
         </details>
       </div>
@@ -646,9 +647,8 @@
     <section class="cta">
       <h2>你的智能体只差一次下载</h2>
       <p>装上它，带上你喜欢的 AI，然后给它一件真实的任务。第一件免费，之后也一样免费。</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download"
-         data-download-method="one-click">
-        <span data-download-label>免费下载</span>
+      <a class="btn btn-primary btn-lg" href="/zh-hans/install/">
+        开始使用
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -681,7 +681,7 @@
           <li><a href="/zh-hans/#faq">常见问题</a></li>
           <li><a href="/zh-hans/guides/">指南</a></li>
           <li><a href="/zh-hans/blog/">博客</a></li>
-          <li><a href="/zh-hans/#download">下载</a></li>
+          <li><a href="/zh-hans/install/">安装</a></li>
         </ul>
       </nav>
 

@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Utama">
       <a href="/id/#features">Fitur</a>
-      <a href="/id/#apps">Aplikasi</a>
-      <a href="/id/#providers">AI Anda</a>
-      <a href="/id/#how">Cara kerjanya</a>
-      <a href="/id/#faq">Tanya jawab</a>
+      <a href="/id/telegram/">Telegram</a>
       <a href="/id/guides/">Panduan</a>
       <a href="/id/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/id/#download">Unduh</a>
+      <a class="btn btn-primary" href="/id/install/">Mulai</a>
     </div>
   </header>
 
@@ -190,99 +194,190 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The files: the binary of every platform, and the wheel.         -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "Platform Anda", "targets": [{"key": "macos-arm64", "label": "Unduh untuk macOS di Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Unduh untuk Linux di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Unduh untuk Linux di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Unduh untuk Windows di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Unduh untuk Windows di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
         <h2>Unduh</h2>
         <p>Halaman ini membaca mesin yang sedang Anda pakai dan mengarahkan tombolnya ke berkas yang sesuai. Jika tidak bisa, pilih berkasnya di sini.</p>
       </header>
 
-      <div class="cards">
-        
-        <article class="card" data-platform="macos-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Pemasang untuk macOS di Apple silicon</h3>
-          <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
-             data-download-platform="macos-arm64"
-             data-download-file="colorbox-installer-macos-aarch64.dmg"
-             data-download-method="picker">
-            Unduh
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
-        </article>
-        
-        <article class="card" data-platform="linux-x86_64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Pemasang untuk Linux di x86_64</h3>
-          <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
-             data-download-platform="linux-x86_64"
-             data-download-file="colorbox-installer-linux-x86_64.zip"
-             data-download-method="picker">
-            Unduh
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="linux-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Pemasang untuk Linux di ARM64</h3>
-          <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
-             data-download-platform="linux-arm64"
-             data-download-file="colorbox-installer-linux-aarch64.zip"
-             data-download-method="picker">
-            Unduh
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="windows-x86_64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Pemasang untuk Windows di x86_64</h3>
-          <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
-             data-download-platform="windows-x86_64"
-             data-download-file="colorbox-installer-windows-x86_64.zip"
-             data-download-method="picker">
-            Unduh
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="windows-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Pemasang untuk Windows di ARM64</h3>
-          <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
-             data-download-platform="windows-arm64"
-             data-download-file="colorbox-installer-windows-aarch64.zip"
-             data-download-method="picker">
-            Unduh
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
-        </article>
-        
+      
+<!-- -------------------------------------------------------------------- -->
+<!-- The files of the release: the file of the platform of the reader.     -->
+<!--                                                                      -->
+<!-- The page travels with the list of the files and the platform of each -->
+<!-- of them, so the browser can point the button of the reader at the   -->
+<!-- file of his own machine. The box of the platform is the same one    -->
+<!-- the guide of the installation shows: the reader picks his platform   -->
+<!-- once, and this page follows the choice.                             -->
+<!-- -------------------------------------------------------------------- -->
+<div class="download-picker" data-download-targets>
+  <script id="download-targets" type="application/json">{"detected": "Platform Anda", "targets": [{"key": "macos-arm64", "label": "Unduh untuk macOS di Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Unduh untuk Linux di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Unduh untuk Linux di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Unduh untuk Windows di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Unduh untuk Windows di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
 
-        <article class="card">
-          <h3>Roda untuk semua platform</h3>
-          <p>Satu roda berjalan di semua platform, termasuk Windows. Ia membutuhkan Python 3 di mesin Anda, dan memasang agent dengan cara yang sama seperti berkas biner.</p>
-          <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
-             data-download-platform="wheel"
-             data-download-file=""
-             data-download-method="picker">
-            Unduh
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-      </div>
+  <div class="platform-picker">
+    <h3 class="group-title">Pilih platform Anda</h3>
+
+    
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">Pilih platform Anda</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">macOS pada Apple silicon</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">Linux pada x86_64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">Linux pada ARM64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">Windows pada x86_64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">Windows pada ARM64</span>
+      <span class="platform-badge" data-detected-badge hidden>Platform Anda</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    Kami memilih platform mesin Anda. Pilih yang lain jika kami salah tebak.
+  </p>
+</div>
+
+  </div>
+
+  <!-- One file at a time: the card of the platform of the reader, and
+       the wheel. The card keeps the width of a card. -->
+  <div class="cards cards-single">
+    
+    <article class="card" data-platform="macos-arm64"
+             data-platform-panel="macos-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Pemasang untuk macOS di Apple silicon</h3>
+      <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+         data-download-platform="macos-arm64"
+         data-download-file="colorbox-installer-macos-aarch64.dmg"
+         data-download-method="picker">
+        Unduh
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+    </article>
+    
+    <article class="card" data-platform="linux-x86_64"
+             data-platform-panel="linux-x86_64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Pemasang untuk Linux di x86_64</h3>
+      <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+         data-download-platform="linux-x86_64"
+         data-download-file="colorbox-installer-linux-x86_64.zip"
+         data-download-method="picker">
+        Unduh
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="linux-arm64"
+             data-platform-panel="linux-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Pemasang untuk Linux di ARM64</h3>
+      <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+         data-download-platform="linux-arm64"
+         data-download-file="colorbox-installer-linux-aarch64.zip"
+         data-download-method="picker">
+        Unduh
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="windows-x86_64"
+             data-platform-panel="windows-x86_64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Pemasang untuk Windows di x86_64</h3>
+      <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+         data-download-platform="windows-x86_64"
+         data-download-file="colorbox-installer-windows-x86_64.zip"
+         data-download-method="picker">
+        Unduh
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="windows-arm64"
+             data-platform-panel="windows-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Pemasang untuk Windows di ARM64</h3>
+      <p>Berkas biner agent untuk platform ini. Ia membawa agent bersamanya dan memasangnya ke folder pilihan Anda.</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+         data-download-platform="windows-arm64"
+         data-download-file="colorbox-installer-windows-aarch64.zip"
+         data-download-method="picker">
+        Unduh
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+    </article>
+    
+
+    <article class="card">
+      <h3>Roda untuk semua platform</h3>
+      <p>Satu roda berjalan di semua platform, termasuk Windows. Ia membutuhkan Python 3 di mesin Anda, dan memasang agent dengan cara yang sama seperti berkas biner.</p>
+      <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+         data-download-platform="wheel"
+         data-download-file=""
+         data-download-method="picker">
+        Unduh
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </article>
+  </div>
+</div>
+
 
       <p class="muted download-note">
         Setiap versi membawa catatannya sendiri di halaman rilis proyek.
@@ -323,7 +418,7 @@
           <li><a href="/id/#faq">Tanya jawab</a></li>
           <li><a href="/id/guides/">Panduan</a></li>
           <li><a href="/id/blog/">Blog</a></li>
-          <li><a href="/id/#download">Unduh</a></li>
+          <li><a href="/id/install/">Instalasi</a></li>
         </ul>
       </nav>
 

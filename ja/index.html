@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="メイン">
       <a href="/ja/#features">機能</a>
-      <a href="/ja/#apps">アプリケーション</a>
-      <a href="/ja/#providers">あなたのAI</a>
-      <a href="/ja/#how">使い方</a>
-      <a href="/ja/#faq">FAQ</a>
+      <a href="/ja/telegram/">Telegram</a>
       <a href="/ja/guides/">ガイド</a>
       <a href="/ja/blog/">ブログ</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/ja/#download">ダウンロード</a>
+      <a class="btn btn-primary" href="/ja/install/">はじめる</a>
     </div>
   </header>
 
@@ -186,9 +190,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download"
-             data-download-method="one-click">
-            <span data-download-label>ダウンロード - 無料です</span>
+          <a class="btn btn-primary btn-lg" href="/ja/install/">
+            はじめる
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">何ができるか見てみる</a>
@@ -559,20 +562,18 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The download: the installer of the agent.                         -->
+    <!-- The start: the guide that installs the agent, step by step.      -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
-        <h2>ダウンロード</h2>
-        <p>あなたのプラットフォーム用のバイナリ、またはすべてのプラットフォームで動くwheelのどちらかです。選んだフォルダにエージェントをインストールします。</p>
+        <h2>はじめる</h2>
+        <p>インストールガイドは手順ごとに案内します。その中に、あなたのプラットフォーム用のインストーラーがあります。</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download"
-           data-download-method="one-click">
-          <span data-download-label>ダウンロード - 無料です</span>
+        <a class="btn btn-primary btn-lg" href="/ja/install/">
+          はじめる
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost btn-lg" href="/ja/download/">プラットフォームを選ぶ</a>
@@ -631,9 +632,9 @@
 
         <details class="faq-item">
           <summary>どう始めればいいですか？</summary>
-          <p>ダウンロードの節からインストーラーを取り出し、フォルダーを選んで、agent に真っ当な仕事を一つ渡します。</p>
+          <p>ガイドは手順ごとに案内します。あなたのプラットフォーム用のインストーラーを取り込み、フォルダーを選び、そして agent に本当に一つ現実的な仕事を渡してください。</p>
           <p class="muted">
-            <a href="#download">ダウンロード</a>
+            <a href="/ja/install/">はじめる</a>
           </p>
         </details>
       </div>
@@ -646,9 +647,8 @@
     <section class="cta">
       <h2>あなたのエージェントはダウンロードするだけ</h2>
       <p>インストールして、好きなAIを持ち込んで、実際のタスクを渡します。最初の一回も、その先もすべて無料です。</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download"
-         data-download-method="one-click">
-        <span data-download-label>ダウンロード - 無料です</span>
+      <a class="btn btn-primary btn-lg" href="/ja/install/">
+        はじめる
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -677,11 +677,11 @@
           <li><a href="/ja/#features">機能</a></li>
           <li><a href="/ja/#apps">アプリケーション</a></li>
           <li><a href="/ja/#providers">あなたのAI</a></li>
-          <li><a href="/ja/#how">使い方</a></li>
+          <li><a href="/ja/#how">しくみ</a></li>
           <li><a href="/ja/#faq">FAQ</a></li>
           <li><a href="/ja/guides/">ガイド</a></li>
           <li><a href="/ja/blog/">ブログ</a></li>
-          <li><a href="/ja/#download">ダウンロード</a></li>
+          <li><a href="/ja/install/">インストール</a></li>
         </ul>
       </nav>
 

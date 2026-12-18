@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Main">
       <a href="/en/#features">Features</a>
-      <a href="/en/#apps">Applications</a>
-      <a href="/en/#providers">Your AI</a>
-      <a href="/en/#how">How it works</a>
-      <a href="/en/#faq">FAQ</a>
+      <a href="/en/telegram/">Telegram</a>
       <a href="/en/guides/">Guides</a>
       <a href="/en/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/en/#download">Download</a>
+      <a class="btn btn-primary" href="/en/install/">Get started</a>
     </div>
   </header>
 
@@ -186,9 +190,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download"
-             data-download-method="one-click">
-            <span data-download-label>Download it, it is free</span>
+          <a class="btn btn-primary btn-lg" href="/en/install/">
+            Get started
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">See what it does</a>
@@ -559,20 +562,18 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The download: the installer of the agent.                         -->
+    <!-- The start: the guide that installs the agent, step by step.      -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "Your platform", "targets": [{"key": "macos-arm64", "label": "Download for macOS on Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Download for Linux on x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Download for Linux on ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Download for Windows on x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Download for Windows on ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
-        <h2>Download</h2>
-        <p>A binary for your platform, or one wheel that runs on all of them. It installs the agent into the folder of your choice.</p>
+        <h2>Get started</h2>
+        <p>The installation guide takes you step by step, and the installer of your own platform is in it.</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download"
-           data-download-method="one-click">
-          <span data-download-label>Download it, it is free</span>
+        <a class="btn btn-primary btn-lg" href="/en/install/">
+          Get started
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost btn-lg" href="/en/download/">Choose your platform</a>
@@ -631,9 +632,9 @@
 
         <details class="faq-item">
           <summary>How do I start?</summary>
-          <p>Take the installer from the download section, choose the folder, and give the agent one real task.</p>
+          <p>The guide takes you step by step: take the installer of your platform, choose the folder, and give the agent one real task.</p>
           <p class="muted">
-            <a href="#download">Download</a>
+            <a href="/en/install/">Get started</a>
           </p>
         </details>
       </div>
@@ -646,9 +647,8 @@
     <section class="cta">
       <h2>Your agent is one download away</h2>
       <p>Install it, bring the AI you like, and give it a real task. The first one is free, and so is the rest.</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download"
-         data-download-method="one-click">
-        <span data-download-label>Download it, it is free</span>
+      <a class="btn btn-primary btn-lg" href="/en/install/">
+        Get started
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -681,7 +681,7 @@
           <li><a href="/en/#faq">FAQ</a></li>
           <li><a href="/en/guides/">Guides</a></li>
           <li><a href="/en/blog/">Blog</a></li>
-          <li><a href="/en/#download">Download</a></li>
+          <li><a href="/en/install/">Installation</a></li>
         </ul>
       </nav>
 

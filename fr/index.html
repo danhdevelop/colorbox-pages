@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Navigation principale">
       <a href="/fr/#features">Fonctions</a>
-      <a href="/fr/#apps">Applications</a>
-      <a href="/fr/#providers">Votre IA</a>
-      <a href="/fr/#how">Comment ça marche</a>
-      <a href="/fr/#faq">Questions fréquentes</a>
+      <a href="/fr/telegram/">Telegram</a>
       <a href="/fr/guides/">Guides</a>
       <a href="/fr/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/fr/#download">Télécharger</a>
+      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
     </div>
   </header>
 
@@ -186,9 +190,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download"
-             data-download-method="one-click">
-            <span data-download-label>Téléchargez-la, c'est gratuit</span>
+          <a class="btn btn-primary btn-lg" href="/fr/install/">
+            Commencer
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">Voyez ce qu'elle fait</a>
@@ -559,20 +562,18 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The download: the installer of the agent.                         -->
+    <!-- The start: the guide that installs the agent, step by step.      -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "Votre plateforme", "targets": [{"key": "macos-arm64", "label": "T\u00e9l\u00e9charger pour macOS sur Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "T\u00e9l\u00e9charger pour Linux sur x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "T\u00e9l\u00e9charger pour Linux sur ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "T\u00e9l\u00e9charger pour Windows sur x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "T\u00e9l\u00e9charger pour Windows sur ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
-        <h2>Télécharger</h2>
-        <p>Un binaire pour votre plateforme, ou une roue qui tourne sur toutes. Il installe l'agent dans le dossier de votre choix.</p>
+        <h2>Commencer</h2>
+        <p>Le guide d'installation vous conduit étape par étape, et le programme d'installation de votre plateforme s'y trouve.</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download"
-           data-download-method="one-click">
-          <span data-download-label>Téléchargez-la, c'est gratuit</span>
+        <a class="btn btn-primary btn-lg" href="/fr/install/">
+          Commencer
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost btn-lg" href="/fr/download/">Choisissez votre plateforme</a>
@@ -631,9 +632,9 @@
 
         <details class="faq-item">
           <summary>Comment commencer ?</summary>
-          <p>Prenez l'installeur dans la section de téléchargement, choisissez le dossier, et donnez à l'agent une vraie tâche.</p>
+          <p>Le guide vous conduit étape par étape : prenez le programme d'installation de votre plateforme, choisissez le dossier, et donnez à l'agent une vraie tâche.</p>
           <p class="muted">
-            <a href="#download">Télécharger</a>
+            <a href="/fr/install/">Commencer</a>
           </p>
         </details>
       </div>
@@ -646,9 +647,8 @@
     <section class="cta">
       <h2>Votre agent est à un téléchargement d'ici</h2>
       <p>Installez-la, apportez l'IA que vous aimez, et donnez-lui une vraie tâche. La première est gratuite, et toutes les autres aussi.</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download"
-         data-download-method="one-click">
-        <span data-download-label>Téléchargez-la, c'est gratuit</span>
+      <a class="btn btn-primary btn-lg" href="/fr/install/">
+        Commencer
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -681,7 +681,7 @@
           <li><a href="/fr/#faq">Questions fréquentes</a></li>
           <li><a href="/fr/guides/">Guides</a></li>
           <li><a href="/fr/blog/">Blog</a></li>
-          <li><a href="/fr/#download">Télécharger</a></li>
+          <li><a href="/fr/install/">Installation</a></li>
         </ul>
       </nav>
 

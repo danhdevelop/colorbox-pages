@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Menu chính">
       <a href="/vi/#features">Tính năng</a>
-      <a href="/vi/#apps">Ứng dụng</a>
-      <a href="/vi/#providers">AI của bạn</a>
-      <a href="/vi/#how">Cách hoạt động</a>
-      <a href="/vi/#faq">Câu hỏi thường gặp</a>
+      <a href="/vi/telegram/">Telegram</a>
       <a href="/vi/guides/">Hướng dẫn</a>
       <a href="/vi/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/vi/#download">Tải về</a>
+      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
     </div>
   </header>
 
@@ -186,9 +190,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download"
-             data-download-method="one-click">
-            <span data-download-label>Tải về, hoàn toàn miễn phí</span>
+          <a class="btn btn-primary btn-lg" href="/vi/install/">
+            Bắt đầu
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">Xem nó làm được gì</a>
@@ -559,20 +562,18 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The download: the installer of the agent.                         -->
+    <!-- The start: the guide that installs the agent, step by step.      -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "N\u1ec1n t\u1ea3ng c\u1ee7a b\u1ea1n", "targets": [{"key": "macos-arm64", "label": "T\u1ea3i cho macOS tr\u00ean Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "T\u1ea3i cho Linux tr\u00ean x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "T\u1ea3i cho Linux tr\u00ean ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "T\u1ea3i cho Windows tr\u00ean x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "T\u1ea3i cho Windows tr\u00ean ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
-        <h2>Tải về</h2>
-        <p>Một tệp nhị phân cho nền tảng của bạn, hoặc một wheel chạy trên mọi nền tảng. Nó cài agent vào thư mục bạn chọn.</p>
+        <h2>Bắt đầu</h2>
+        <p>Hướng dẫn cài đặt dẫn bạn từng bước, và trong đó có trình cài đặt cho nền tảng của bạn.</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download"
-           data-download-method="one-click">
-          <span data-download-label>Tải về, hoàn toàn miễn phí</span>
+        <a class="btn btn-primary btn-lg" href="/vi/install/">
+          Bắt đầu
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost btn-lg" href="/vi/download/">Chọn nền tảng của bạn</a>
@@ -631,9 +632,9 @@
 
         <details class="faq-item">
           <summary>Làm sao để bắt đầu?</summary>
-          <p>Lấy trình cài đặt ở mục tải về, chọn thư mục, rồi giao cho agent một việc thật.</p>
+          <p>Hướng dẫn đưa bạn từng bước: lấy trình cài đặt cho nền tảng của bạn, chọn thư mục, và giao cho agent một việc thật.</p>
           <p class="muted">
-            <a href="#download">Tải về</a>
+            <a href="/vi/install/">Bắt đầu</a>
           </p>
         </details>
       </div>
@@ -646,9 +647,8 @@
     <section class="cta">
       <h2>Agent của bạn chỉ cách một lần tải về</h2>
       <p>Cài đặt, mang AI bạn thích đến, rồi giao cho nó một việc thật. Việc đầu tiên miễn phí, và mọi việc sau cũng vậy.</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download"
-         data-download-method="one-click">
-        <span data-download-label>Tải về, hoàn toàn miễn phí</span>
+      <a class="btn btn-primary btn-lg" href="/vi/install/">
+        Bắt đầu
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -681,7 +681,7 @@
           <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
           <li><a href="/vi/guides/">Hướng dẫn</a></li>
           <li><a href="/vi/blog/">Blog</a></li>
-          <li><a href="/vi/#download">Tải về</a></li>
+          <li><a href="/vi/install/">Cài đặt</a></li>
         </ul>
       </nav>
 

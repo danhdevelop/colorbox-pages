@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Utama">
       <a href="/id/#features">Fitur</a>
-      <a href="/id/#apps">Aplikasi</a>
-      <a href="/id/#providers">AI Anda</a>
-      <a href="/id/#how">Cara kerjanya</a>
-      <a href="/id/#faq">Tanya jawab</a>
+      <a href="/id/telegram/">Telegram</a>
       <a href="/id/guides/">Panduan</a>
       <a href="/id/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/id/#download">Unduh</a>
+      <a class="btn btn-primary" href="/id/install/">Mulai</a>
     </div>
   </header>
 
@@ -186,9 +190,8 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" data-download-button href="#download"
-             data-download-method="one-click">
-            <span data-download-label>Unduh, gratis</span>
+          <a class="btn btn-primary btn-lg" href="/id/install/">
+            Mulai
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="btn btn-ghost btn-lg" href="#features">Lihat apa yang ia lakukan</a>
@@ -559,20 +562,18 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The download: the installer of the agent.                         -->
+    <!-- The start: the guide that installs the agent, step by step.      -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "Platform Anda", "targets": [{"key": "macos-arm64", "label": "Unduh untuk macOS di Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Unduh untuk Linux di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Unduh untuk Linux di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Unduh untuk Windows di x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Unduh untuk Windows di ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
-        <h2>Unduh</h2>
-        <p>Berkas biner untuk platform Anda, atau satu wheel yang berjalan di semua platform. Ini memasang agent ke folder pilihan Anda.</p>
+        <h2>Mulai</h2>
+        <p>Panduan pemasangan membawa Anda langkah demi langkah, dan program pemasang untuk platform Anda ada di dalamnya.</p>
       </header>
 
       <div class="download-actions">
-        <a class="btn btn-primary btn-lg" data-download-button href="#download"
-           data-download-method="one-click">
-          <span data-download-label>Unduh, gratis</span>
+        <a class="btn btn-primary btn-lg" href="/id/install/">
+          Mulai
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost btn-lg" href="/id/download/">Pilih platform Anda</a>
@@ -631,9 +632,9 @@
 
         <details class="faq-item">
           <summary>Bagaimana cara memulainya?</summary>
-          <p>Ambil installer dari bagian unduhan, pilih folder, dan berikan agent satu tugas nyata.</p>
+          <p>Panduan itu membawa Anda langkah demi langkah: ambil program pemasang untuk platform Anda, pilih foldernya, lalu berikan satu tugas nyata kepada agent.</p>
           <p class="muted">
-            <a href="#download">Unduh</a>
+            <a href="/id/install/">Mulai</a>
           </p>
         </details>
       </div>
@@ -646,9 +647,8 @@
     <section class="cta">
       <h2>Agen Anda tinggal satu unduhan lagi</h2>
       <p>Pasang, bawa AI yang Anda sukai, lalu berikan satu tugas nyata. Yang pertama gratis, dan semuanya juga.</p>
-      <a class="btn btn-primary btn-lg" data-download-button href="#download"
-         data-download-method="one-click">
-        <span data-download-label>Unduh, gratis</span>
+      <a class="btn btn-primary btn-lg" href="/id/install/">
+        Mulai
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </section>
@@ -681,7 +681,7 @@
           <li><a href="/id/#faq">Tanya jawab</a></li>
           <li><a href="/id/guides/">Panduan</a></li>
           <li><a href="/id/blog/">Blog</a></li>
-          <li><a href="/id/#download">Unduh</a></li>
+          <li><a href="/id/install/">Instalasi</a></li>
         </ul>
       </nav>
 

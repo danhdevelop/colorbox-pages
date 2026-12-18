@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="Navigation principale">
       <a href="/fr/#features">Fonctions</a>
-      <a href="/fr/#apps">Applications</a>
-      <a href="/fr/#providers">Votre IA</a>
-      <a href="/fr/#how">Comment ça marche</a>
-      <a href="/fr/#faq">Questions fréquentes</a>
+      <a href="/fr/telegram/">Telegram</a>
       <a href="/fr/guides/">Guides</a>
       <a href="/fr/blog/">Blog</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/fr/#download">Télécharger</a>
+      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
     </div>
   </header>
 
@@ -188,35 +192,453 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
-    <!-- The documentation of the installation.                          -->
+    <!-- The guide: the platform of the reader, and four steps.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="section alt">
+    <section id="install" class="section alt install">
       <div class="section-inner">
       <header class="section-head">
         <h2>Les quatre étapes de l'installation</h2>
+        <p>Choisissez votre plateforme une fois : le guide n'affiche alors que votre machine, et rien d'autre.</p>
       </header>
 
-      <ol class="steps" role="list">
-        <li>
-          <span class="step-number">1</span>
-          <h3>Préparer la machine</h3>
-          <p>Sur Linux et macOS, l'installateur installe uv et git, ainsi que les bibliothèques qui dessinent la fenêtre de l'agent. Sur Windows, il active WSL et y installe Ubuntu à la place. Windows peut demander un redémarrage à ce moment-là, et l'installateur reprend tout seul après.</p>
+      <!-- The box where the reader picks his platform. The browser
+           chooses it for him when it can name his machine. The box is
+           the same one the page of the files shows. -->
+      <div class="platform-picker" data-download-targets>
+        <script id="download-targets" type="application/json">{"detected": "Votre plateforme", "targets": [{"key": "macos-arm64", "label": "T\u00e9l\u00e9charger pour macOS sur Apple silicon", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "T\u00e9l\u00e9charger pour Linux sur x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "T\u00e9l\u00e9charger pour Linux sur ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "T\u00e9l\u00e9charger pour Windows sur x86_64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "T\u00e9l\u00e9charger pour Windows sur ARM64", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
+
+        <h3 class="group-title">Choisissez votre plateforme</h3>
+
+        
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">Choisissez votre plateforme</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">macOS sur Apple silicon</span>
+      <span class="platform-badge" data-detected-badge hidden>Votre plateforme</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">Linux sur x86_64</span>
+      <span class="platform-badge" data-detected-badge hidden>Votre plateforme</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">Linux sur ARM64</span>
+      <span class="platform-badge" data-detected-badge hidden>Votre plateforme</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">Windows sur x86_64</span>
+      <span class="platform-badge" data-detected-badge hidden>Votre plateforme</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">Windows sur ARM64</span>
+      <span class="platform-badge" data-detected-badge hidden>Votre plateforme</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    Nous avons choisi la plateforme de votre machine. Choisissez-en une autre si nous nous sommes trompés.
+  </p>
+</div>
+
+      </div>
+
+      <!-- The steps. The picture of a step shows what it does, and the
+           note of the platform tells what is different on the machine
+           of the reader. -->
+      <ol class="steps install-steps" role="list">
+        
+        <li class="install-step" data-step="1">
+          <div class="install-step-copy">
+            <span class="step-number">1</span>
+            <h3>Prenez le fichier de votre plateforme</h3>
+
+            <p>La page lit la machine sur laquelle vous êtes et pointe son bouton vers le fichier qui va avec. Si elle n&#x27;y arrive pas, choisissez le fichier ici.</p>
+
+            
+            <!-- The file of the platform of the reader. One button, the
+                 file of the machine. -->
+            <div class="platform-stack">
+              
+              <div class="platform-panel" data-platform-panel="macos-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+                   data-download-platform="macos-arm64"
+                   data-download-file="colorbox-installer-macos-aarch64.dmg"
+                   data-download-method="picker">
+                  Télécharger pour macOS sur Apple silicon
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-x86_64"
+                   data-download-file="colorbox-installer-linux-x86_64.zip"
+                   data-download-method="picker">
+                  Télécharger pour Linux sur x86_64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="linux-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="linux-arm64"
+                   data-download-file="colorbox-installer-linux-aarch64.zip"
+                   data-download-method="picker">
+                  Télécharger pour Linux sur ARM64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-x86_64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-x86_64"
+                   data-download-file="colorbox-installer-windows-x86_64.zip"
+                   data-download-method="picker">
+                  Télécharger pour Windows sur x86_64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+              </div>
+              
+              <div class="platform-panel" data-platform-panel="windows-arm64">
+                <a class="btn btn-primary btn-lg" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+                   data-download-platform="windows-arm64"
+                   data-download-file="colorbox-installer-windows-aarch64.zip"
+                   data-download-method="picker">
+                  Télécharger pour Windows sur ARM64
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+                <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+              </div>
+              
+            </div>
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>macOS dit qu&#x27;il ne peut pas ouvrir l&#x27;installateur. Que faire ?</h4>
+                      <p>La version macOS n&#x27;est pas encore signée avec un certificat Apple : ouvrez les Réglages Système, Confidentialité et sécurité, et appuyez sur « Ouvrir quand même » sur l&#x27;application qui a été bloquée.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-start.png" alt="Prenez le fichier de votre plateforme"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Prenez le fichier de votre plateforme</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">2</span>
-          <h3>Installer l'agent</h3>
-          <p>Vous choisissez le dossier, et il devient le dossier de travail de l'agent : la roue est installée dans un environnement virtuel à l'intérieur, l'agent prépare son propre état - les fichiers d'environnement, la base de données des rôles, les menus et les outils du projet - et un raccourci atterrit sur votre bureau.</p>
+        
+        <li class="install-step" data-step="2">
+          <div class="install-step-copy">
+            <span class="step-number">2</span>
+            <h3>Préparer la machine et installer l&#x27;agent</h3>
+
+            <p>L&#x27;installateur fait deux choses. Il prépare la machine : les outils dont il a besoin, et les bibliothèques qui dessinent la fenêtre de l&#x27;agent. Ensuite, il installe l&#x27;agent dans le dossier que vous choisissez - la roue est installée dans un environnement virtuel à l&#x27;intérieur, l&#x27;agent prépare son propre état - les fichiers d&#x27;environnement, la base de données des rôles, les menus et les outils du projet - et un raccourci atterrit sur votre bureau.</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Ce que l&#x27;installateur prépare</h4>
+                      <p>L&#x27;installateur apporte uv et git, et les bibliothèques qui dessinent la fenêtre de l&#x27;agent.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Le raccourci sur le bureau</h4>
+                      <p>Un paquet d&#x27;application qui lance l&#x27;agent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>Ce que l&#x27;installateur prépare</h4>
+                      <p>L&#x27;installateur apporte uv et git, et les bibliothèques qui dessinent la fenêtre de l&#x27;agent.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>Le raccourci sur le bureau</h4>
+                      <p>Un fichier de bureau qui lance l&#x27;agent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>Ce que l&#x27;installateur prépare</h4>
+                      <p>L&#x27;installateur apporte uv et git, et les bibliothèques qui dessinent la fenêtre de l&#x27;agent.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>Le raccourci sur le bureau</h4>
+                      <p>Un fichier de bureau qui lance l&#x27;agent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Ce que l&#x27;installateur prépare</h4>
+                      <p>Sur Windows, l&#x27;installateur active WSL et y installe Ubuntu. Windows peut demander un redémarrage à ce moment-là, et l&#x27;installateur continue tout seul après le redémarrage.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Sur Windows, l&#x27;agent vit à l&#x27;intérieur de WSL</h4>
+                      <p>L&#x27;agent est un programme Linux, donc sur Windows il tourne à l&#x27;intérieur de WSL - la distribution de Linux que Windows embarque. L&#x27;installateur demande sous quel compte Linux l&#x27;agent doit tourner : jamais root, parce qu&#x27;un agent qui travaille vos fichiers ne doit pas pouvoir casser la machine. L&#x27;agent et votre projet vivent dans le système de fichiers Linux de la distribution, et le raccourci sur le bureau est un lien Windows normal qui lance wsl.exe et l&#x27;agent à l&#x27;intérieur. Le projet appartient au système de fichiers Linux : lire des fichiers depuis un disque Windows est plus lent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Ce que l&#x27;installateur prépare</h4>
+                      <p>Sur Windows, l&#x27;installateur active WSL et y installe Ubuntu. Windows peut demander un redémarrage à ce moment-là, et l&#x27;installateur continue tout seul après le redémarrage.</p>
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Sur Windows, l&#x27;agent vit à l&#x27;intérieur de WSL</h4>
+                      <p>L&#x27;agent est un programme Linux, donc sur Windows il tourne à l&#x27;intérieur de WSL - la distribution de Linux que Windows embarque. L&#x27;installateur demande sous quel compte Linux l&#x27;agent doit tourner : jamais root, parce qu&#x27;un agent qui travaille vos fichiers ne doit pas pouvoir casser la machine. L&#x27;agent et votre projet vivent dans le système de fichiers Linux de la distribution, et le raccourci sur le bureau est un lien Windows normal qui lance wsl.exe et l&#x27;agent à l&#x27;intérieur. Le projet appartient au système de fichiers Linux : lire des fichiers depuis un disque Windows est plus lent.</p>
+                    </div>
+                  </div>
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/installer-installed.png" alt="Préparer la machine et installer l&#x27;agent"
+                 width="900" height="640"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Préparer la machine et installer l&#x27;agent</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">3</span>
-          <h3>Pointer l'IA que vous voulez</h3>
-          <p>Collez une clé, ou pointez-le vers Ollama sur votre machine.</p>
+        
+        <li class="install-step" data-step="3">
+          <div class="install-step-copy">
+            <span class="step-number">3</span>
+            <h3>Pointer l&#x27;IA que vous voulez</h3>
+
+            <p>Collez une clé, ou pointez-le vers Ollama sur votre machine.</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-provider.png" alt="Pointer l&#x27;IA que vous voulez"
+                 width="618" height="342"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Pointer l&#x27;IA que vous voulez</figcaption>
+          </figure>
         </li>
-        <li>
-          <span class="step-number">4</span>
-          <h3>Dites ce que vous voulez</h3>
-          <p>Une phrase suffit, et il montre chaque étape.</p>
+        
+        <li class="install-step" data-step="4">
+          <div class="install-step-copy">
+            <span class="step-number">4</span>
+            <h3>Dites ce que vous voulez</h3>
+
+            <p>Une phrase suffit, et il montre chaque étape.</p>
+
+            
+
+            <!-- What the platform of the reader does differently here. -->
+            <div class="platform-stack">
+              
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                
+                  
+                
+              
+            </div>
+          </div>
+
+          <figure class="step-figure">
+            <img src="/static/install/agent-chat.png" alt="Dites ce que vous voulez"
+                 width="1280" height="820"
+                 loading="lazy" decoding="async">
+            <figcaption class="visually-hidden">Dites ce que vous voulez</figcaption>
+          </figure>
         </li>
+        
       </ol>
 
       <!-- The size of the installation, told honestly: the time depends
@@ -226,81 +648,78 @@
         <p>Les bibliothèques de l'agent, le navigateur qu'il pilote, et sur Windows la distribution Linux elle-même. Le modèle du compresseur (681 Mo) vient plus tard : l'agent le télécharge au démarrage de son service de compression. La durée dépend de la vitesse de votre connexion, alors nous ne promettons pas de temps - nous vous disons la taille.</p>
       </div>
 
-      <!-- The platforms, side by side: the same agent, three places. -->
-      <h3 class="group-title">Où l'agent tourne sur chaque plateforme</h3>
-      <div class="plat-scroll">
-      <table class="plat-table">
-        <thead>
-          <tr>
-            <th scope="col">Plateforme</th>
-            <th scope="col">Linux sur x86_64 et ARM64</th>
-            <th scope="col">macOS sur Apple silicon</th>
-            <th scope="col">Windows sur x86_64 et ARM64</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Où l'agent tourne</th>
-            <td>Sur la machine elle-même, nativement.</td>
-            <td>Sur la machine elle-même, nativement.</td>
-            <td>Dans WSL, une distribution Linux que Windows embarque.</td>
-          </tr>
-          <tr>
-            <th scope="row">Ce que l'installateur prépare</th>
-            <td>uv et git, et les bibliothèques du bureau.</td>
-            <td>uv et git, et les bibliothèques du bureau.</td>
-            <td>WSL, avec Ubuntu dedans.</td>
-          </tr>
-          <tr>
-            <th scope="row">Où atterrissent les fichiers</th>
-            <td>Dans le dossier que vous avez choisi.</td>
-            <td>Dans le dossier que vous avez choisi.</td>
-            <td>Dans le système de fichiers Linux de la distribution, jamais sur le disque Windows.</td>
-          </tr>
-          <tr>
-            <th scope="row">Le raccourci sur le bureau</th>
-            <td>Un fichier de bureau qui lance l'agent.</td>
-            <td>Un paquet d'application qui lance l'agent.</td>
-            <td>Un lien Windows qui lance l'agent via wsl.exe.</td>
-          </tr>
-          <tr>
-            <th scope="row">Le compte sous lequel l'agent tourne</th>
-            <td>Votre propre utilisateur.</td>
-            <td>Votre propre utilisateur.</td>
-            <td>Un utilisateur Linux de la distribution, jamais root.</td>
-          </tr>
-        </tbody>
-      </table>
-      </div>
-
-      <!-- The one difference that makes Windows its own case. -->
-      <div class="note">
-        <h3>Sur Windows, l'agent vit à l'intérieur de WSL</h3>
-        <p>L'agent est un programme Linux, donc sur Windows il tourne dans WSL - la distribution Linux que Windows embarque. L'installateur active WSL, y installe Ubuntu, et demande sous quel compte Linux l'agent doit tourner : jamais root, parce qu'un agent qui travaille vos fichiers ne doit pas pouvoir casser la machine. L'agent et votre projet vivent dans le système de fichiers Linux de la distribution, et le raccourci sur le bureau est un lien Windows ordinaire qui lance wsl.exe puis l'agent à l'intérieur. Le projet a sa place dans le système de fichiers Linux : lire des fichiers depuis un disque Windows est plus lent.</p>
-      </div>
-
-      <!-- The one way out of the block of macOS. -->
-      <div class="note">
-        <h3>macOS dit qu'il ne peut pas ouvrir l'installateur. Que faire ?</h3>
-        <p>La version macOS n'est pas encore signée avec un certificat Apple : ouvrez les Réglages Système, Confidentialité et sécurité, et appuyez sur « Ouvrir quand même » sur l'application qui a été bloquée.</p>
-      </div>
-
-      <figure class="figure">
-        <img src="/static/hero-colorbox.svg"
-             alt="Un poste de travail Colorbox avec l'agent au travail"
-             width="560" height="380" loading="lazy" decoding="async">
-        <figcaption>Voilà à quoi cela ressemble : un vrai bureau, et l'agent qui travaille à l'intérieur.</figcaption>
-      </figure>
-
-      <!-- The way out of the page: the reader came here to install the
-           agent, so the file and the landing page are both here. -->
-      <div class="download-actions">
-        <a class="btn btn-primary" href="/fr/download/">
-          Choisissez votre plateforme
+      <!-- The other way in: the wheel, for the reader who already has
+           a Python. -->
+      <div class="wheel-box">
+        <div class="wheel-copy">
+          <h3>La roue pour toutes les plateformes</h3>
+          <p>Une seule roue fonctionne sur toutes les plateformes, Windows compris. Elle demande un Python 3 sur votre machine et installe l&#x27;agent comme le fait le binaire.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+           data-download-platform="wheel"
+           data-download-file=""
+           data-download-method="picker">
+          Télécharger
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="btn btn-ghost" href="/fr/#download">
-          Télécharger
+      </div>
+
+      <!-- The platforms side by side, for the reader who wants to know
+           what the other machines do. One click opens it. -->
+      <details class="compare-details">
+        <summary>Comparer les plateformes</summary>
+        <div class="plat-scroll">
+        <table class="plat-table">
+          <thead>
+            <tr>
+              <th scope="col">Plateforme</th>
+              <th scope="col">Linux sur x86_64 et ARM64</th>
+              <th scope="col">macOS sur Apple silicon</th>
+              <th scope="col">Windows sur x86_64 et ARM64</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Où l'agent tourne</th>
+              <td>Sur la machine elle-même, nativement.</td>
+              <td>Sur la machine elle-même, nativement.</td>
+              <td>Dans WSL, une distribution Linux que Windows embarque.</td>
+            </tr>
+            <tr>
+              <th scope="row">Ce que l'installateur prépare</th>
+              <td>uv et git, et les bibliothèques du bureau.</td>
+              <td>uv et git, et les bibliothèques du bureau.</td>
+              <td>WSL, avec Ubuntu dedans.</td>
+            </tr>
+            <tr>
+              <th scope="row">Où atterrissent les fichiers</th>
+              <td>Dans le dossier que vous avez choisi.</td>
+              <td>Dans le dossier que vous avez choisi.</td>
+              <td>Dans le système de fichiers Linux de la distribution, jamais sur le disque Windows.</td>
+            </tr>
+            <tr>
+              <th scope="row">Le raccourci sur le bureau</th>
+              <td>Un fichier de bureau qui lance l'agent.</td>
+              <td>Un paquet d'application qui lance l'agent.</td>
+              <td>Un lien Windows qui lance l'agent via wsl.exe.</td>
+            </tr>
+            <tr>
+              <th scope="row">Le compte sous lequel l'agent tourne</th>
+              <td>Votre propre utilisateur.</td>
+              <td>Votre propre utilisateur.</td>
+              <td>Un utilisateur Linux de la distribution, jamais root.</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </details>
+
+      <!-- The way out of the page: the reader came here to install the
+           agent, so the page of the files and the landing page are both
+           here. -->
+      <div class="download-actions">
+        <a class="btn btn-primary" href="/fr/download/">
+          Tous les fichiers de la version
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
         <a class="btn btn-ghost" href="/fr/">
@@ -339,7 +758,7 @@
           <li><a href="/fr/#faq">Questions fréquentes</a></li>
           <li><a href="/fr/guides/">Guides</a></li>
           <li><a href="/fr/blog/">Blog</a></li>
-          <li><a href="/fr/#download">Télécharger</a></li>
+          <li><a href="/fr/install/">Installation</a></li>
         </ul>
       </nav>
 

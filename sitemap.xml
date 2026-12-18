@@ -723,6 +723,126 @@
   </url>
 
   <url>
+    <loc>https://colorbox.dev/en/telegram/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/telegram/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/telegram/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/telegram/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/telegram/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/telegram/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/telegram/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/telegram/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://colorbox.dev/en/blog/</loc>
 
     <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/"/>

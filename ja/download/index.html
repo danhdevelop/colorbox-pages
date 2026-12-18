@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
 
   <!-- ---------------------------------------------------------------- -->
   <!-- What the page says about itself. Every text here is translated,    -->
@@ -116,10 +123,7 @@
 
     <nav class="landing-links" aria-label="メイン">
       <a href="/ja/#features">機能</a>
-      <a href="/ja/#apps">アプリケーション</a>
-      <a href="/ja/#providers">あなたのAI</a>
-      <a href="/ja/#how">使い方</a>
-      <a href="/ja/#faq">FAQ</a>
+      <a href="/ja/telegram/">Telegram</a>
       <a href="/ja/guides/">ガイド</a>
       <a href="/ja/blog/">ブログ</a>
     </nav>
@@ -160,7 +164,7 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/ja/#download">ダウンロード</a>
+      <a class="btn btn-primary" href="/ja/install/">はじめる</a>
     </div>
   </header>
 
@@ -190,99 +194,190 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The files: the binary of every platform, and the wheel.         -->
     <!-- ------------------------------------------------------------- -->
-    <section id="download" class="section alt" data-download-targets>
+    <section id="download" class="section alt">
       <div class="section-inner">
-      <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
       <header class="section-head">
         <h2>ダウンロード</h2>
         <p>ページは、いま使っているマシンを読み取って、そのファイルのボタンに向けます。読み取れなかったら、ここでファイルを選んでください。</p>
       </header>
 
-      <div class="cards">
-        
-        <article class="card" data-platform="macos-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>macOS (Apple silicon) 用のインストーラー</h3>
-          <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
-             data-download-platform="macos-arm64"
-             data-download-file="colorbox-installer-macos-aarch64.dmg"
-             data-download-method="picker">
-            ダウンロード
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
-        </article>
-        
-        <article class="card" data-platform="linux-x86_64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Linux (x86_64) 用のインストーラー</h3>
-          <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
-             data-download-platform="linux-x86_64"
-             data-download-file="colorbox-installer-linux-x86_64.zip"
-             data-download-method="picker">
-            ダウンロード
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="linux-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Linux (ARM64) 用のインストーラー</h3>
-          <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
-             data-download-platform="linux-arm64"
-             data-download-file="colorbox-installer-linux-aarch64.zip"
-             data-download-method="picker">
-            ダウンロード
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="windows-x86_64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Windows (x86_64) 用のインストーラー</h3>
-          <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
-             data-download-platform="windows-x86_64"
-             data-download-file="colorbox-installer-windows-x86_64.zip"
-             data-download-method="picker">
-            ダウンロード
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
-        </article>
-        
-        <article class="card" data-platform="windows-arm64">
-          <span class="platform-badge" data-detected-badge hidden></span>
-          <h3>Windows (ARM64) 用のインストーラー</h3>
-          <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
-          <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
-             data-download-platform="windows-arm64"
-             data-download-file="colorbox-installer-windows-aarch64.zip"
-             data-download-method="picker">
-            ダウンロード
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
-        </article>
-        
+      
+<!-- -------------------------------------------------------------------- -->
+<!-- The files of the release: the file of the platform of the reader.     -->
+<!--                                                                      -->
+<!-- The page travels with the list of the files and the platform of each -->
+<!-- of them, so the browser can point the button of the reader at the   -->
+<!-- file of his own machine. The box of the platform is the same one    -->
+<!-- the guide of the installation shows: the reader picks his platform   -->
+<!-- once, and this page follows the choice.                             -->
+<!-- -------------------------------------------------------------------- -->
+<div class="download-picker" data-download-targets>
+  <script id="download-targets" type="application/json">{"detected": "\u3042\u306a\u305f\u306e\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0", "targets": [{"key": "macos-arm64", "label": "macOS (Apple silicon) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg", "file_name": "colorbox-installer-macos-aarch64.dmg", "system": "macos", "machine": "arm64"}, {"key": "linux-x86_64", "label": "Linux (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip", "file_name": "colorbox-installer-linux-x86_64.zip", "system": "linux", "machine": "x86_64"}, {"key": "linux-arm64", "label": "Linux (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip", "file_name": "colorbox-installer-linux-aarch64.zip", "system": "linux", "machine": "arm64"}, {"key": "windows-x86_64", "label": "Windows (x86_64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip", "file_name": "colorbox-installer-windows-x86_64.zip", "system": "windows", "machine": "x86_64"}, {"key": "windows-arm64", "label": "Windows (ARM64) \u7528\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9", "url": "https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip", "file_name": "colorbox-installer-windows-aarch64.zip", "system": "windows", "machine": "arm64"}]}</script>
 
-        <article class="card">
-          <h3>すべてのプラットフォームのための wheel</h3>
-          <p>Windows を含むすべてのプラットフォームで動く 1 つの wheel です。マシンに Python 3 が必要で、バイナリと同じようにエージェントをインストールします。</p>
-          <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
-             data-download-platform="wheel"
-             data-download-file=""
-             data-download-method="picker">
-            ダウンロード
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-      </div>
+  <div class="platform-picker">
+    <h3 class="group-title">プラットフォームを選ぶ</h3>
+
+    
+<!-- -------------------------------------------------------------------- -->
+<!-- The platform of the reader, chosen once.                             -->
+<!--                                                                      -->
+<!-- The same box stands on the guide of the installation and on the page -->
+<!-- of the files: the reader picks his platform once, and every page    -->
+<!-- that shows a file shows the file of that platform and nothing else.  -->
+<!-- The browser chooses the platform of the machine when it can name it. -->
+<!-- -------------------------------------------------------------------- -->
+<div class="platform-picker" data-platform-picker>
+  <fieldset class="platform-choices">
+    <legend class="visually-hidden">プラットフォームを選ぶ</legend>
+    
+    <label class="platform-choice" for="id_platform_macos-arm64"
+           data-platform-choice="macos-arm64">
+      <input type="radio" name="install-platform" value="macos-arm64"
+             id="id_platform_macos-arm64"
+             checked>
+      <span class="platform-choice-name">Apple silicon の macOS</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-x86_64"
+           data-platform-choice="linux-x86_64">
+      <input type="radio" name="install-platform" value="linux-x86_64"
+             id="id_platform_linux-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 の Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_linux-arm64"
+           data-platform-choice="linux-arm64">
+      <input type="radio" name="install-platform" value="linux-arm64"
+             id="id_platform_linux-arm64"
+             >
+      <span class="platform-choice-name">ARM64 の Linux</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-x86_64"
+           data-platform-choice="windows-x86_64">
+      <input type="radio" name="install-platform" value="windows-x86_64"
+             id="id_platform_windows-x86_64"
+             >
+      <span class="platform-choice-name">x86_64 の Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+    <label class="platform-choice" for="id_platform_windows-arm64"
+           data-platform-choice="windows-arm64">
+      <input type="radio" name="install-platform" value="windows-arm64"
+             id="id_platform_windows-arm64"
+             >
+      <span class="platform-choice-name">ARM64 の Windows</span>
+      <span class="platform-badge" data-detected-badge hidden>あなたのプラットフォーム</span>
+    </label>
+    
+  </fieldset>
+
+  <p class="muted platform-hint" data-platform-hint hidden>
+    あなたのマシンのプラットフォームを選びました。違っていれば選び直してください。
+  </p>
+</div>
+
+  </div>
+
+  <!-- One file at a time: the card of the platform of the reader, and
+       the wheel. The card keeps the width of a card. -->
+  <div class="cards cards-single">
+    
+    <article class="card" data-platform="macos-arm64"
+             data-platform-panel="macos-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>macOS (Apple silicon) 用のインストーラー</h3>
+      <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-macos-aarch64.dmg" target="_blank" rel="noopener"
+         data-download-platform="macos-arm64"
+         data-download-file="colorbox-installer-macos-aarch64.dmg"
+         data-download-method="picker">
+        ダウンロード
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-macos-aarch64.dmg</p>
+    </article>
+    
+    <article class="card" data-platform="linux-x86_64"
+             data-platform-panel="linux-x86_64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Linux (x86_64) 用のインストーラー</h3>
+      <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-x86_64.zip" target="_blank" rel="noopener"
+         data-download-platform="linux-x86_64"
+         data-download-file="colorbox-installer-linux-x86_64.zip"
+         data-download-method="picker">
+        ダウンロード
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-linux-x86_64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="linux-arm64"
+             data-platform-panel="linux-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Linux (ARM64) 用のインストーラー</h3>
+      <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-linux-aarch64.zip" target="_blank" rel="noopener"
+         data-download-platform="linux-arm64"
+         data-download-file="colorbox-installer-linux-aarch64.zip"
+         data-download-method="picker">
+        ダウンロード
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-linux-aarch64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="windows-x86_64"
+             data-platform-panel="windows-x86_64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Windows (x86_64) 用のインストーラー</h3>
+      <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-x86_64.zip" target="_blank" rel="noopener"
+         data-download-platform="windows-x86_64"
+         data-download-file="colorbox-installer-windows-x86_64.zip"
+         data-download-method="picker">
+        ダウンロード
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-windows-x86_64.zip</p>
+    </article>
+    
+    <article class="card" data-platform="windows-arm64"
+             data-platform-panel="windows-arm64">
+      <span class="platform-badge" data-detected-badge hidden></span>
+      <h3>Windows (ARM64) 用のインストーラー</h3>
+      <p>このプラットフォームのエージェントのバイナリです。エージェントと一緒に届き、選んだフォルダにインストールします。</p>
+      <a class="btn btn-primary" href="https://github.com/danhdevelop/colorbox-pages/releases/latest/download/colorbox-installer-windows-aarch64.zip" target="_blank" rel="noopener"
+         data-download-platform="windows-arm64"
+         data-download-file="colorbox-installer-windows-aarch64.zip"
+         data-download-method="picker">
+        ダウンロード
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="download-file">colorbox-installer-windows-aarch64.zip</p>
+    </article>
+    
+
+    <article class="card">
+      <h3>すべてのプラットフォームのための wheel</h3>
+      <p>Windows を含むすべてのプラットフォームで動く 1 つの wheel です。マシンに Python 3 が必要で、バイナリと同じようにエージェントをインストールします。</p>
+      <a class="btn btn-ghost" href="https://github.com/danhdevelop/colorbox-pages/releases/latest" target="_blank" rel="noopener"
+         data-download-platform="wheel"
+         data-download-file=""
+         data-download-method="picker">
+        ダウンロード
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </article>
+  </div>
+</div>
+
 
       <p class="muted download-note">
         どのバージョンにも、プロジェクトのリリースページに説明があります。
@@ -319,11 +414,11 @@
           <li><a href="/ja/#features">機能</a></li>
           <li><a href="/ja/#apps">アプリケーション</a></li>
           <li><a href="/ja/#providers">あなたのAI</a></li>
-          <li><a href="/ja/#how">使い方</a></li>
+          <li><a href="/ja/#how">しくみ</a></li>
           <li><a href="/ja/#faq">FAQ</a></li>
           <li><a href="/ja/guides/">ガイド</a></li>
           <li><a href="/ja/blog/">ブログ</a></li>
-          <li><a href="/ja/#download">ダウンロード</a></li>
+          <li><a href="/ja/install/">インストール</a></li>
         </ul>
       </nav>
 
