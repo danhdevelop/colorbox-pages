@@ -16,36 +16,36 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南</title>
-  <meta name="description" content="在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
+  <title>在你自己的机器上用一个模型跑起智能体，一步一步来 - Colorbox 指南</title>
+  <meta name="description" content="在你的机器上一键装好模型，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
   <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, Live Mode, 本地 AI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
-  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- The same page in the other languages. -->
   
-  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南">
-  <meta property="og:description" content="在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
-  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <meta property="og:title" content="在你自己的机器上用一个模型跑起智能体，一步一步来 - Colorbox 指南">
+  <meta property="og:description" content="在你的机器上一键装好模型，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -72,13 +72,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南">
-  <meta name="twitter:description" content="在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
+  <meta name="twitter:title" content="在你自己的机器上用一个模型跑起智能体，一步一步来 - Colorbox 指南">
+  <meta name="twitter:description" content="在你的机器上一键装好模型，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/", "name": "在你自己的机器上用 Ollama 跑起智能体，一步一步来 - Colorbox 指南", "description": "在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/#webpage", "url": "https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/", "name": "在你自己的机器上用一个模型跑起智能体，一步一步来 - Colorbox 指南", "description": "在你的机器上一键装好模型，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -136,33 +136,33 @@
         <label class="visually-hidden" for="id_landing_language">语言</label>
         <select id="id_landing_language" onchange="window.location.href = this.value;">
           
-            <option value="/en/guides/provider-key-ollama-this-machine/">English</option>
+            <option value="/en/guides/provider-key-llama-cpp-this-machine/">English</option>
           
-            <option value="/fr/guides/provider-key-ollama-this-machine/">Français</option>
+            <option value="/fr/guides/provider-key-llama-cpp-this-machine/">Français</option>
           
-            <option value="/id/guides/provider-key-ollama-this-machine/">Bahasa Indonesia</option>
+            <option value="/id/guides/provider-key-llama-cpp-this-machine/">Bahasa Indonesia</option>
           
-            <option value="/vi/guides/provider-key-ollama-this-machine/">Tiếng Việt</option>
+            <option value="/vi/guides/provider-key-llama-cpp-this-machine/">Tiếng Việt</option>
           
-            <option value="/zh-hans/guides/provider-key-ollama-this-machine/" selected>简体中文</option>
+            <option value="/zh-hans/guides/provider-key-llama-cpp-this-machine/" selected>简体中文</option>
           
-            <option value="/ja/guides/provider-key-ollama-this-machine/">日本語</option>
+            <option value="/ja/guides/provider-key-llama-cpp-this-machine/">日本語</option>
           
         </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/provider-key-ollama-this-machine/" hreflang="en">English</a></li>
+            <li><a href="/en/guides/provider-key-llama-cpp-this-machine/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/provider-key-ollama-this-machine/" hreflang="fr">Français</a></li>
+            <li><a href="/fr/guides/provider-key-llama-cpp-this-machine/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/provider-key-ollama-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/id/guides/provider-key-llama-cpp-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/provider-key-ollama-this-machine/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/vi/guides/provider-key-llama-cpp-this-machine/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/zh-hans/guides/provider-key-llama-cpp-this-machine/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/provider-key-ollama-this-machine/" hreflang="ja">日本語</a></li>
+            <li><a href="/ja/guides/provider-key-llama-cpp-this-machine/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
@@ -180,8 +180,8 @@
       <p class="blog-kicker">
         <a href="/zh-hans/guides/">指南</a>
       </p>
-      <h1>在你自己的机器上用 Ollama 跑起智能体，一步一步来</h1>
-      <p class="blog-intro">在你的机器上装好 Ollama，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。</p>
+      <h1>在你自己的机器上用一个模型跑起智能体，一步一步来</h1>
+      <p class="blog-intro">在你的机器上一键装好模型，在智能体的窗口里选中它，然后看着智能体用一个跑在家里的模型回答。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">服务商</span>
@@ -197,11 +197,11 @@
           <h2>步骤</h2>
           <ol role="list">
             
-              <li><a href="#guide-step-1">安装 Ollama 并启动它</a></li>
+              <li><a href="#guide-step-1">在你的机器上安装 llama.cpp</a></li>
             
-              <li><a href="#guide-step-2">拉一个模型</a></li>
+              <li><a href="#guide-step-2">在窗口里选择服务</a></li>
             
-              <li><a href="#guide-step-3">在窗口里选择服务</a></li>
+              <li><a href="#guide-step-3">安装模型并启动它</a></li>
             
               <li><a href="#guide-step-4">写上模型并保存</a></li>
             
@@ -218,7 +218,7 @@
         
         <section class="guide-outcome">
           <h2>你将要做到的事</h2>
-          <p>Ollama 跑在你的机器上，智能体调用它，完全不需要密钥。</p>
+          <p>llama.cpp 跑在你的机器上，智能体调用它，完全不需要密钥。</p>
         </section>
         
 
@@ -228,7 +228,7 @@
           <ul role="list">
             
             <li>
-              <strong>Ollama，已安装</strong>
+              <strong>llama.cpp，已安装</strong>
               <span>在你自己的机器上提供模型的程序。它是免费的，它始终属于你，而且既不要账号也不要密钥。</span>
             </li>
             
@@ -239,7 +239,7 @@
             
             <li>
               <strong>你机器上的一个模型</strong>
-              <span>Ollama 的模型是一个一个拉下来的，留在你的磁盘上。向 Ollama 要那个你想用的模型。</span>
+              <span>模型是一个一个下载下来的，留在你的磁盘上。智能体的窗口列出那些能和 llama.cpp 一起跑的，还有每个模型的大小。</span>
             </li>
             
           </ul>
@@ -253,22 +253,22 @@
             <p class="guide-step-number">
               第 1 步，共 5 步
             </p>
-            <h3 class="guide-step-title">安装 Ollama 并启动它</h3>
+            <h3 class="guide-step-title">在你的机器上安装 llama.cpp</h3>
             
-            <p>在你的机器上安装 Ollama 并启动它。Ollama 提供那些跑在家里、用你自己处理器的模型。</p>
+            <p>在自己的机器上安装 llama.cpp 程序：它用自己的处理器来跑模型，而且什么都不要求——不要账号，不要密钥，也不要付款。</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">你会看到</span>
-              Ollama 在它自己的地址上回答，等待一个模型。不用创建账号，也不用付钱。
+              程序装好了。你按下 Install and run 的时候，智能体的窗口会自己把它带起来。
             </p>
             
             
             <p class="guide-step-note">
               <span class="guide-step-label">如果不顺利</span>
-              模型列表一直是空的：Ollama 没有在运行。启动它，然后重新打开服务提供者的面板。
+              这个程序是你的，也一直留在你的机器上：它回答的时候，什么都不会离开它。
             </p>
             
           </article>
@@ -277,38 +277,16 @@
             <p class="guide-step-number">
               第 2 步，共 5 步
             </p>
-            <h3 class="guide-step-title">拉一个模型</h3>
-            
-            <p>向 Ollama 要那个你想用的模型，让它下载。模型留在你的磁盘上，也始终属于你。</p>
-            
-            
-            <pre class="guide-commands"><code>ollama pull llama3.2
-</code></pre>
-            
-            
-            
-            <p class="guide-step-expect">
-              <span class="guide-step-label">你会看到</span>
-              模型在你的磁盘上，服务的模型列表里也显示着它。
-            </p>
-            
-            
-          </article>
-          
-          <article class="guide-step" id="guide-step-3">
-            <p class="guide-step-number">
-              第 3 步，共 5 步
-            </p>
             <h3 class="guide-step-title">在窗口里选择服务</h3>
             
-            <p>在智能体的窗口里，选择 File 菜单，然后 Settings，打开 Agents &amp; AI Provider 标签页。在服务那一行选择 Ollama (this machine)：地址会跟着出来。</p>
+            <p>在智能体的窗口里，选择 File 菜单，然后 Settings，打开 Agents &amp; AI Provider 标签页。在服务那一行选择 llama.cpp (this machine)：地址会跟着出来。</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">你会看到</span>
-              表单显示 Ollama (this machine)、它的地址，和一个空的密钥字段。
+              表单显示 llama.cpp (this machine)、它的地址，和一个空的密钥字段。下面是本地模型的面板，把各个模型连同大小一起列出来。
             </p>
             
             
@@ -319,13 +297,37 @@
             
           </article>
           
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              第 3 步，共 5 步
+            </p>
+            <h3 class="guide-step-title">安装模型并启动它</h3>
+            
+            <p>在本地模型的面板里选你要的模型，按下 Install and run。权重只下载一次，留在你的磁盘上，llama.cpp 就在你自己的处理器上把模型跑起来。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">你会看到</span>
+              面板说模型已经就绪，还有它回答用的地址。窗口的设置同时为每一个 agent 写好。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">如果不顺利</span>
+              下载要很久：270 亿参数的 4 比特模型大约 16 GB。窗口会告诉你已经进来了多少字节。
+            </p>
+            
+          </article>
+          
           <article class="guide-step" id="guide-step-4">
             <p class="guide-step-number">
               第 4 步，共 5 步
             </p>
             <h3 class="guide-step-title">写上模型并保存</h3>
             
-            <p>把你拉下来的模型名字写进模型字段，按 Save。勾上 Apply this setup to every agent，就能一次写给所有人。</p>
+            <p>模型名写在模型那一栏，程序的地址写在地址那一栏。按下保存，就为每一个 agent 保留这个选择。</p>
             
             
             
@@ -338,7 +340,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">如果不顺利</span>
-              其他 agent 没有变化：没有勾上“所有 agent”那个方框，或者要重新打开面板才会读到文件。
+              其他 agent 没有变化：这个选择属于所有人，而且要重新打开面板才会读到文件。
             </p>
             
           </article>
@@ -399,8 +401,8 @@
         <section class="guide-further">
           <h2>想了解更多</h2>
           
-          <section id="ollama-this-machine" class="blog-section">
-            <h3>Ollama (this machine)</h3>
+          <section id="llama-cpp-this-machine" class="blog-section">
+            <h3>llama.cpp (this machine)</h3>
             
 
 

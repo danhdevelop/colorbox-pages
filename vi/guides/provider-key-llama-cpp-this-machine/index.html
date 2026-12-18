@@ -16,36 +16,36 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Chạy agent với Ollama trên máy của bạn, từng bước một - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Cài Ollama trên máy bạn, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.">
+  <title>Chạy agent với một mô hình trên máy của bạn, từng bước một - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Cài một mô hình trên máy bạn chỉ với một cú bấm, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
-  <link rel="canonical" href="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <link rel="canonical" href="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- The same page in the other languages. -->
   
-  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Chạy agent với Ollama trên máy của bạn, từng bước một - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Cài Ollama trên máy bạn, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.">
-  <meta property="og:url" content="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <meta property="og:title" content="Chạy agent với một mô hình trên máy của bạn, từng bước một - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Cài một mô hình trên máy bạn chỉ với một cú bấm, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.">
+  <meta property="og:url" content="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -72,13 +72,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Chạy agent với Ollama trên máy của bạn, từng bước một - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Cài Ollama trên máy bạn, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.">
+  <meta name="twitter:title" content="Chạy agent với một mô hình trên máy của bạn, từng bước một - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Cài một mô hình trên máy bạn chỉ với một cú bấm, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/", "name": "Chạy agent với Ollama trên máy của bạn, từng bước một - Hướng dẫn Colorbox", "description": "Cài Ollama trên máy bạn, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/", "name": "Chạy agent với một mô hình trên máy của bạn, từng bước một - Hướng dẫn Colorbox", "description": "Cài một mô hình trên máy bạn chỉ với một cú bấm, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -136,33 +136,33 @@
         <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
         <select id="id_landing_language" onchange="window.location.href = this.value;">
           
-            <option value="/en/guides/provider-key-ollama-this-machine/">English</option>
+            <option value="/en/guides/provider-key-llama-cpp-this-machine/">English</option>
           
-            <option value="/fr/guides/provider-key-ollama-this-machine/">Français</option>
+            <option value="/fr/guides/provider-key-llama-cpp-this-machine/">Français</option>
           
-            <option value="/id/guides/provider-key-ollama-this-machine/">Bahasa Indonesia</option>
+            <option value="/id/guides/provider-key-llama-cpp-this-machine/">Bahasa Indonesia</option>
           
-            <option value="/vi/guides/provider-key-ollama-this-machine/" selected>Tiếng Việt</option>
+            <option value="/vi/guides/provider-key-llama-cpp-this-machine/" selected>Tiếng Việt</option>
           
-            <option value="/zh-hans/guides/provider-key-ollama-this-machine/">简体中文</option>
+            <option value="/zh-hans/guides/provider-key-llama-cpp-this-machine/">简体中文</option>
           
-            <option value="/ja/guides/provider-key-ollama-this-machine/">日本語</option>
+            <option value="/ja/guides/provider-key-llama-cpp-this-machine/">日本語</option>
           
         </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/provider-key-ollama-this-machine/" hreflang="en">English</a></li>
+            <li><a href="/en/guides/provider-key-llama-cpp-this-machine/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/provider-key-ollama-this-machine/" hreflang="fr">Français</a></li>
+            <li><a href="/fr/guides/provider-key-llama-cpp-this-machine/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/provider-key-ollama-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/id/guides/provider-key-llama-cpp-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/provider-key-ollama-this-machine/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/vi/guides/provider-key-llama-cpp-this-machine/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/zh-hans/guides/provider-key-llama-cpp-this-machine/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/provider-key-ollama-this-machine/" hreflang="ja">日本語</a></li>
+            <li><a href="/ja/guides/provider-key-llama-cpp-this-machine/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
@@ -180,8 +180,8 @@
       <p class="blog-kicker">
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
-      <h1>Chạy agent với Ollama trên máy của bạn, từng bước một</h1>
-      <p class="blog-intro">Cài Ollama trên máy bạn, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.</p>
+      <h1>Chạy agent với một mô hình trên máy của bạn, từng bước một</h1>
+      <p class="blog-intro">Cài một mô hình trên máy bạn chỉ với một cú bấm, chọn nó trong cửa sổ của agent, và xem agent trả lời bằng một mô hình chạy ngay tại nhà.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Nhà cung cấp</span>
@@ -197,11 +197,11 @@
           <h2>Các bước</h2>
           <ol role="list">
             
-              <li><a href="#guide-step-1">Cài Ollama và chạy nó</a></li>
+              <li><a href="#guide-step-1">Cài llama.cpp trên máy của bạn</a></li>
             
-              <li><a href="#guide-step-2">Tải một mô hình</a></li>
+              <li><a href="#guide-step-2">Chọn dịch vụ trong cửa sổ</a></li>
             
-              <li><a href="#guide-step-3">Chọn dịch vụ trong cửa sổ</a></li>
+              <li><a href="#guide-step-3">Cài mô hình và chạy nó</a></li>
             
               <li><a href="#guide-step-4">Viết mô hình và lưu</a></li>
             
@@ -218,7 +218,7 @@
         
         <section class="guide-outcome">
           <h2>Điều bạn sẽ làm</h2>
-          <p>Ollama chạy trên máy bạn, agent gọi nó, và không cần khóa nào cả.</p>
+          <p>llama.cpp chạy trên máy bạn, agent gọi nó, và không cần khóa nào cả.</p>
         </section>
         
 
@@ -228,7 +228,7 @@
           <ul role="list">
             
             <li>
-              <strong>Ollama, đã cài</strong>
+              <strong>llama.cpp, đã cài</strong>
               <span>Chương trình phục vụ các mô hình trên máy bạn. Nó miễn phí, nó vẫn là của bạn, và nó không cần tài khoản cũng không cần khóa.</span>
             </li>
             
@@ -239,7 +239,7 @@
             
             <li>
               <strong>Một mô hình trên máy bạn</strong>
-              <span>Các mô hình của Ollama được tải xuống từng cái một và nằm trên đĩa của bạn. Hãy hỏi Ollama cái mô hình bạn muốn dùng.</span>
+              <span>Các mô hình được tải xuống từng cái một và nằm trên đĩa của bạn. Cửa sổ của agent liệt kê những mô hình chạy được với llama.cpp, kèm kích thước của từng mô hình.</span>
             </li>
             
           </ul>
@@ -253,22 +253,22 @@
             <p class="guide-step-number">
               Bước 1 trên 5
             </p>
-            <h3 class="guide-step-title">Cài Ollama và chạy nó</h3>
+            <h3 class="guide-step-title">Cài llama.cpp trên máy của bạn</h3>
             
-            <p>Cài Ollama trên máy bạn và chạy nó. Ollama phục vụ các mô hình chạy ngay tại nhà, trên bộ xử lý của chính bạn.</p>
+            <p>Cài chương trình llama.cpp trên máy của bạn: nó phục vụ các mô hình ngay trên bộ xử lý của bạn, và nó không đòi hỏi gì - không tài khoản, không khóa, không thanh toán.</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Bạn sẽ thấy</span>
-              Ollama trả lời trên địa chỉ của nó và chờ một mô hình. Không có tài khoản nào phải tạo và không có gì phải trả.
+              Chương trình đã cài xong. Cửa sổ của agent tự khởi động nó khi bạn bấm Install and run.
             </p>
             
             
             <p class="guide-step-note">
               <span class="guide-step-label">Nếu không chạy được</span>
-              Danh sách mô hình vẫn trống: Ollama chưa chạy. Hãy chạy nó và mở lại bảng của nhà cung cấp.
+              Chương trình thuộc về bạn và nằm lại trên máy của bạn: không có gì rời khỏi nó khi nó trả lời.
             </p>
             
           </article>
@@ -277,38 +277,16 @@
             <p class="guide-step-number">
               Bước 2 trên 5
             </p>
-            <h3 class="guide-step-title">Tải một mô hình</h3>
-            
-            <p>Hỏi Ollama mô hình bạn muốn dùng và để nó tải xuống. Các mô hình nằm trên đĩa của bạn và vẫn là của bạn.</p>
-            
-            
-            <pre class="guide-commands"><code>ollama pull llama3.2
-</code></pre>
-            
-            
-            
-            <p class="guide-step-expect">
-              <span class="guide-step-label">Bạn sẽ thấy</span>
-              Mô hình ấy nằm trên đĩa của bạn, và danh sách mô hình của dịch vụ hiện nó.
-            </p>
-            
-            
-          </article>
-          
-          <article class="guide-step" id="guide-step-3">
-            <p class="guide-step-number">
-              Bước 3 trên 5
-            </p>
             <h3 class="guide-step-title">Chọn dịch vụ trong cửa sổ</h3>
             
-            <p>Trong cửa sổ của agent, chọn menu File, rồi Settings, và mở tab Agents &amp; AI Provider. Chọn Ollama (this machine) ở dòng dịch vụ: địa chỉ đi kèm theo.</p>
+            <p>Trong cửa sổ của agent, chọn menu File, rồi Settings, và mở tab Agents &amp; AI Provider. Chọn llama.cpp (this machine) ở dòng dịch vụ: địa chỉ đi kèm theo.</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Bạn sẽ thấy</span>
-              Biểu mẫu hiện Ollama (this machine), địa chỉ của nó, và một ô khóa trống.
+              Biểu mẫu hiện llama.cpp (this machine), địa chỉ của nó, và một ô khóa trống. Bên dưới, bảng các mô hình cục bộ liệt kê những mô hình kèm kích thước.
             </p>
             
             
@@ -319,13 +297,37 @@
             
           </article>
           
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Bước 3 trên 5
+            </p>
+            <h3 class="guide-step-title">Cài mô hình và chạy nó</h3>
+            
+            <p>Chọn mô hình bạn muốn trong bảng các mô hình cục bộ rồi bấm Install and run. Trọng số tải xuống một lần và nằm lại trên đĩa của bạn, và llama.cpp khởi động mô hình ngay trên bộ xử lý của bạn.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Bạn sẽ thấy</span>
+              Bảng ấy nói mô hình đã sẵn sàng, và địa chỉ mà nó trả lời. Cấu hình của cửa sổ được viết cho mọi agent cùng lúc.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Nếu không chạy được</span>
+              Tải xuống lâu: một mô hình 27 tỷ tham số ở 4 bit khoảng 16 GB. Cửa sổ nói đã vào được bao nhiêu byte.
+            </p>
+            
+          </article>
+          
           <article class="guide-step" id="guide-step-4">
             <p class="guide-step-number">
               Bước 4 trên 5
             </p>
             <h3 class="guide-step-title">Viết mô hình và lưu</h3>
             
-            <p>Viết tên của mô hình bạn đã tải vào ô mô hình, rồi nhấn Save. Chọn Apply this setup to every agent để viết nó một lần cho tất cả mọi người.</p>
+            <p>Tên mô hình được viết vào ô mô hình, và địa chỉ của chương trình vào ô địa chỉ. Bấm Lưu để giữ lựa chọn cho mọi agent.</p>
             
             
             
@@ -338,7 +340,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Nếu không chạy được</span>
-              Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.
+              Các agent khác không đổi gì: lựa chọn này thuộc về tất cả, và phải mở lại khung để nó đọc tệp.
             </p>
             
           </article>
@@ -399,8 +401,8 @@
         <section class="guide-further">
           <h2>Muốn đi sâu hơn</h2>
           
-          <section id="ollama-this-machine" class="blog-section">
-            <h3>Ollama (this machine)</h3>
+          <section id="llama-cpp-this-machine" class="blog-section">
+            <h3>llama.cpp (this machine)</h3>
             
 
 

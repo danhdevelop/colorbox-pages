@@ -16,36 +16,36 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド</title>
-  <meta name="description" content="マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
+  <title>自分のマシンでモデルを使ってエージェントを動かし、一歩ずつ - Colorbox ガイド</title>
+  <meta name="description" content="クリック一つでマシンにモデルを入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
   <meta name="keywords" content="AIエージェント, ガイド, Cloudflare トンネル, カスタムドメイン, Live Mode, ローカルAI">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
-  <link rel="canonical" href="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <link rel="canonical" href="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- The same page in the other languages. -->
   
-  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド">
-  <meta property="og:description" content="マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
-  <meta property="og:url" content="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <meta property="og:title" content="自分のマシンでモデルを使ってエージェントを動かし、一歩ずつ - Colorbox ガイド">
+  <meta property="og:description" content="クリック一つでマシンにモデルを入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
+  <meta property="og:url" content="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -72,13 +72,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド">
-  <meta name="twitter:description" content="マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
+  <meta name="twitter:title" content="自分のマシンでモデルを使ってエージェントを動かし、一歩ずつ - Colorbox ガイド">
+  <meta name="twitter:description" content="クリック一つでマシンにモデルを入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Colorbox ガイド - エージェントの設定方法">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/", "name": "自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ - Colorbox ガイド", "description": "マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "ja", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/#webpage", "url": "https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/", "name": "自分のマシンでモデルを使ってエージェントを動かし、一歩ずつ - Colorbox ガイド", "description": "クリック一つでマシンにモデルを入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。", "inLanguage": "ja", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -136,33 +136,33 @@
         <label class="visually-hidden" for="id_landing_language">言語</label>
         <select id="id_landing_language" onchange="window.location.href = this.value;">
           
-            <option value="/en/guides/provider-key-ollama-this-machine/">English</option>
+            <option value="/en/guides/provider-key-llama-cpp-this-machine/">English</option>
           
-            <option value="/fr/guides/provider-key-ollama-this-machine/">Français</option>
+            <option value="/fr/guides/provider-key-llama-cpp-this-machine/">Français</option>
           
-            <option value="/id/guides/provider-key-ollama-this-machine/">Bahasa Indonesia</option>
+            <option value="/id/guides/provider-key-llama-cpp-this-machine/">Bahasa Indonesia</option>
           
-            <option value="/vi/guides/provider-key-ollama-this-machine/">Tiếng Việt</option>
+            <option value="/vi/guides/provider-key-llama-cpp-this-machine/">Tiếng Việt</option>
           
-            <option value="/zh-hans/guides/provider-key-ollama-this-machine/">简体中文</option>
+            <option value="/zh-hans/guides/provider-key-llama-cpp-this-machine/">简体中文</option>
           
-            <option value="/ja/guides/provider-key-ollama-this-machine/" selected>日本語</option>
+            <option value="/ja/guides/provider-key-llama-cpp-this-machine/" selected>日本語</option>
           
         </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/provider-key-ollama-this-machine/" hreflang="en">English</a></li>
+            <li><a href="/en/guides/provider-key-llama-cpp-this-machine/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/provider-key-ollama-this-machine/" hreflang="fr">Français</a></li>
+            <li><a href="/fr/guides/provider-key-llama-cpp-this-machine/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/provider-key-ollama-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/id/guides/provider-key-llama-cpp-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/provider-key-ollama-this-machine/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/vi/guides/provider-key-llama-cpp-this-machine/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/zh-hans/guides/provider-key-llama-cpp-this-machine/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/provider-key-ollama-this-machine/" hreflang="ja">日本語</a></li>
+            <li><a href="/ja/guides/provider-key-llama-cpp-this-machine/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
@@ -180,8 +180,8 @@
       <p class="blog-kicker">
         <a href="/ja/guides/">ガイド</a>
       </p>
-      <h1>自分のマシンで Ollama を使ってエージェントを動かし、一歩ずつ</h1>
-      <p class="blog-intro">マシンに Ollama を入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。</p>
+      <h1>自分のマシンでモデルを使ってエージェントを動かし、一歩ずつ</h1>
+      <p class="blog-intro">クリック一つでマシンにモデルを入れ、エージェントのウィンドウでそれを選び、家で動くモデルでエージェントが答えるのを見ます。</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">プロバイダー</span>
@@ -197,11 +197,11 @@
           <h2>手順</h2>
           <ol role="list">
             
-              <li><a href="#guide-step-1">Ollama を入れて動かす</a></li>
+              <li><a href="#guide-step-1">自分のマシンに llama.cpp を入れる</a></li>
             
-              <li><a href="#guide-step-2">モデルを取得する</a></li>
+              <li><a href="#guide-step-2">ウィンドウでサービスを選ぶ</a></li>
             
-              <li><a href="#guide-step-3">ウィンドウでサービスを選ぶ</a></li>
+              <li><a href="#guide-step-3">モデルを入れて動かす</a></li>
             
               <li><a href="#guide-step-4">モデルを書いて保存する</a></li>
             
@@ -218,7 +218,7 @@
         
         <section class="guide-outcome">
           <h2>あなたが行うこと</h2>
-          <p>Ollama はあなたのマシンで動き、エージェントはそれを呼びます。キーはまったく要りません。</p>
+          <p>llama.cpp はあなたのマシンで動き、エージェントはそれを呼びます。キーはまったく要りません。</p>
         </section>
         
 
@@ -228,7 +228,7 @@
           <ul role="list">
             
             <li>
-              <strong>Ollama、インストール済み</strong>
+              <strong>llama.cpp、インストール済み</strong>
               <span>自分のマシンでモデルを配信するプログラムです。無料で、あなたのもので、アカウントもキーも要りません。</span>
             </li>
             
@@ -239,7 +239,7 @@
             
             <li>
               <strong>マシン上のモデル</strong>
-              <span>Ollama のモデルは一つずつ取得され、ディスクに残ります。使いたいモデルを Ollama に頼んでください。</span>
+              <span>モデルは一つずつダウンロードされ、ディスクに残ります。エージェントのウィンドウが llama.cpp で動くものを、大きさと一緒に一覧にします。</span>
             </li>
             
           </ul>
@@ -253,22 +253,22 @@
             <p class="guide-step-number">
               ステップ 1 / 全 5 ステップ
             </p>
-            <h3 class="guide-step-title">Ollama を入れて動かす</h3>
+            <h3 class="guide-step-title">自分のマシンに llama.cpp を入れる</h3>
             
-            <p>マシンに Ollama を入れて動かします。Ollama は、自分のプロセッサで家で動くモデルを配信します。</p>
+            <p>自分のマシンに llama.cpp のプログラムを入れます：自分のプロセッサでモデルを配信し、何も要求しません - アカウントも、キーも、支払いも要りません。</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">こう見えます</span>
-              Ollama は自分のアドレスで答え、モデルを待ちます。作るアカウントはなく、払うお金もありません。
+              プログラムが入りました。Install and run を押すと、エージェントのウィンドウが勝手に起動します。
             </p>
             
             
             <p class="guide-step-note">
               <span class="guide-step-label">うまくいかないときは</span>
-              モデルの一覧が空のままです：Ollama が動いていません。動かして、プロバイダーのパネルを開き直してください。
+              そのプログラムはあなたの 것이、マシンに残ります：応答している間何も外へ出ません。
             </p>
             
           </article>
@@ -277,38 +277,16 @@
             <p class="guide-step-number">
               ステップ 2 / 全 5 ステップ
             </p>
-            <h3 class="guide-step-title">モデルを取得する</h3>
-            
-            <p>使いたいモデルを Ollama に頼み、ダウンロードさせます。モデルはディスクに残り、あなたのものです。</p>
-            
-            
-            <pre class="guide-commands"><code>ollama pull llama3.2
-</code></pre>
-            
-            
-            
-            <p class="guide-step-expect">
-              <span class="guide-step-label">こう見えます</span>
-              モデルはディスクにあり、サービスのモデル一覧にも現れます。
-            </p>
-            
-            
-          </article>
-          
-          <article class="guide-step" id="guide-step-3">
-            <p class="guide-step-number">
-              ステップ 3 / 全 5 ステップ
-            </p>
             <h3 class="guide-step-title">ウィンドウでサービスを選ぶ</h3>
             
-            <p>エージェントのウィンドウで File メニューを選び、Settings を開き、Agents &amp; AI Provider のタブを開きます。サービスの行で Ollama (this machine) を選びます：アドレスは一緒に付いてきます。</p>
+            <p>エージェントのウィンドウで File メニューを選び、Settings を開き、Agents &amp; AI Provider のタブを開きます。サービスの行で llama.cpp (this machine) を選びます：アドレスは一緒に付いてきます。</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">こう見えます</span>
-              フォームは Ollama (this machine)、そのアドレス、空のキー欄を見せます。
+              フォームは llama.cpp (this machine)、そのアドレス、空のキー欄を見せます。その下に、ローカルモデルのパネルがモデルと大きさの一覧を出します。
             </p>
             
             
@@ -319,13 +297,37 @@
             
           </article>
           
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              ステップ 3 / 全 5 ステップ
+            </p>
+            <h3 class="guide-step-title">モデルを入れて動かす</h3>
+            
+            <p>ローカルモデルのパネルで欲しいモデルを選び、Install and run を押します。重みは一度だけダウンロードされてディスクに残り、llama.cpp が自分のプロセッサでモデルを動かします。</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">こう見えます</span>
+              パネルはモデルが準備できたことと、応答するアドレスを知らせます。ウィンドウの設定はすべての agent に同時に書かれます。
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">うまくいかないときは</span>
+              ダウンロードは時間がかかります：270億パラメータの4ビットモデルは16 GBほどです。ウィンドウが何バイト入ったかを知らせます。
+            </p>
+            
+          </article>
+          
           <article class="guide-step" id="guide-step-4">
             <p class="guide-step-number">
               ステップ 4 / 全 5 ステップ
             </p>
             <h3 class="guide-step-title">モデルを書いて保存する</h3>
             
-            <p>取得したモデルの名前をモデル欄に書き、Save を押します。Apply this setup to every agent にチェックを入れると、全員のために一度に書かれます。</p>
+            <p>モデルの名前をモデルの欄に、プログラムのアドレスをアドレスの欄に記入します。Save を押すと、選択がすべての agent のために残ります。</p>
             
             
             
@@ -338,7 +340,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">うまくいかないときは</span>
-              他の agent は何も変わっていません。「すべての agent」のチェックがオフだったか、パネルを開き直さないとファイルを読まないかのどちらかです。
+              他の agent は何も変わっていません。選択はみんなのものですし、パネルを開き直さないとファイルを読まないかのどちらかです。
             </p>
             
           </article>
@@ -399,8 +401,8 @@
         <section class="guide-further">
           <h2>さらに詳しく</h2>
           
-          <section id="ollama-this-machine" class="blog-section">
-            <h3>Ollama (this machine)</h3>
+          <section id="llama-cpp-this-machine" class="blog-section">
+            <h3>llama.cpp (this machine)</h3>
             
 
 

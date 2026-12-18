@@ -16,36 +16,36 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Faites tourner l&#x27;agent avec Ollama sur votre machine, étape par étape - Guides Colorbox</title>
-  <meta name="description" content="Installez Ollama sur votre machine, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.">
+  <title>Faites tourner l&#x27;agent avec un modèle sur votre machine, étape par étape - Guides Colorbox</title>
+  <meta name="description" content="Installez un modèle sur votre machine en un clic, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.">
   <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
-  <link rel="canonical" href="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- The same page in the other languages. -->
   
-  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Faites tourner l&#x27;agent avec Ollama sur votre machine, étape par étape - Guides Colorbox">
-  <meta property="og:description" content="Installez Ollama sur votre machine, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.">
-  <meta property="og:url" content="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <meta property="og:title" content="Faites tourner l&#x27;agent avec un modèle sur votre machine, étape par étape - Guides Colorbox">
+  <meta property="og:description" content="Installez un modèle sur votre machine en un clic, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -72,13 +72,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Faites tourner l&#x27;agent avec Ollama sur votre machine, étape par étape - Guides Colorbox">
-  <meta name="twitter:description" content="Installez Ollama sur votre machine, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.">
+  <meta name="twitter:title" content="Faites tourner l&#x27;agent avec un modèle sur votre machine, étape par étape - Guides Colorbox">
+  <meta name="twitter:description" content="Installez un modèle sur votre machine en un clic, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/", "name": "Faites tourner l'agent avec Ollama sur votre machine, étape par étape - Guides Colorbox", "description": "Installez Ollama sur votre machine, choisissez-le dans la fenêtre de l'agent, et voyez l'agent répondre avec un modèle qui tourne chez vous.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/#webpage", "url": "https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/", "name": "Faites tourner l'agent avec un modèle sur votre machine, étape par étape - Guides Colorbox", "description": "Installez un modèle sur votre machine en un clic, choisissez-le dans la fenêtre de l'agent, et voyez l'agent répondre avec un modèle qui tourne chez vous.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -136,33 +136,33 @@
         <label class="visually-hidden" for="id_landing_language">Langue</label>
         <select id="id_landing_language" onchange="window.location.href = this.value;">
           
-            <option value="/en/guides/provider-key-ollama-this-machine/">English</option>
+            <option value="/en/guides/provider-key-llama-cpp-this-machine/">English</option>
           
-            <option value="/fr/guides/provider-key-ollama-this-machine/" selected>Français</option>
+            <option value="/fr/guides/provider-key-llama-cpp-this-machine/" selected>Français</option>
           
-            <option value="/id/guides/provider-key-ollama-this-machine/">Bahasa Indonesia</option>
+            <option value="/id/guides/provider-key-llama-cpp-this-machine/">Bahasa Indonesia</option>
           
-            <option value="/vi/guides/provider-key-ollama-this-machine/">Tiếng Việt</option>
+            <option value="/vi/guides/provider-key-llama-cpp-this-machine/">Tiếng Việt</option>
           
-            <option value="/zh-hans/guides/provider-key-ollama-this-machine/">简体中文</option>
+            <option value="/zh-hans/guides/provider-key-llama-cpp-this-machine/">简体中文</option>
           
-            <option value="/ja/guides/provider-key-ollama-this-machine/">日本語</option>
+            <option value="/ja/guides/provider-key-llama-cpp-this-machine/">日本語</option>
           
         </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/provider-key-ollama-this-machine/" hreflang="en">English</a></li>
+            <li><a href="/en/guides/provider-key-llama-cpp-this-machine/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/provider-key-ollama-this-machine/" hreflang="fr">Français</a></li>
+            <li><a href="/fr/guides/provider-key-llama-cpp-this-machine/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/provider-key-ollama-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/id/guides/provider-key-llama-cpp-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/provider-key-ollama-this-machine/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/vi/guides/provider-key-llama-cpp-this-machine/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/zh-hans/guides/provider-key-llama-cpp-this-machine/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/provider-key-ollama-this-machine/" hreflang="ja">日本語</a></li>
+            <li><a href="/ja/guides/provider-key-llama-cpp-this-machine/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
@@ -180,8 +180,8 @@
       <p class="blog-kicker">
         <a href="/fr/guides/">Guides</a>
       </p>
-      <h1>Faites tourner l&#x27;agent avec Ollama sur votre machine, étape par étape</h1>
-      <p class="blog-intro">Installez Ollama sur votre machine, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.</p>
+      <h1>Faites tourner l&#x27;agent avec un modèle sur votre machine, étape par étape</h1>
+      <p class="blog-intro">Installez un modèle sur votre machine en un clic, choisissez-le dans la fenêtre de l&#x27;agent, et voyez l&#x27;agent répondre avec un modèle qui tourne chez vous.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Fournisseurs</span>
@@ -197,11 +197,11 @@
           <h2>Les étapes</h2>
           <ol role="list">
             
-              <li><a href="#guide-step-1">Installez Ollama et lancez-le</a></li>
+              <li><a href="#guide-step-1">Installez llama.cpp sur votre machine</a></li>
             
-              <li><a href="#guide-step-2">Téléchargez un modèle</a></li>
+              <li><a href="#guide-step-2">Choisissez le service dans la fenêtre</a></li>
             
-              <li><a href="#guide-step-3">Choisissez le service dans la fenêtre</a></li>
+              <li><a href="#guide-step-3">Installez le modèle et lancez-le</a></li>
             
               <li><a href="#guide-step-4">Écrivez le modèle et enregistrez</a></li>
             
@@ -218,7 +218,7 @@
         
         <section class="guide-outcome">
           <h2>Ce que vous allez faire</h2>
-          <p>Ollama tourne sur votre machine, l&#x27;agent l&#x27;appelle, et aucune clé n&#x27;est nécessaire.</p>
+          <p>llama.cpp tourne sur votre machine, l&#x27;agent l&#x27;appelle, et aucune clé n&#x27;est nécessaire.</p>
         </section>
         
 
@@ -228,7 +228,7 @@
           <ul role="list">
             
             <li>
-              <strong>Ollama, installé</strong>
+              <strong>llama.cpp, installé</strong>
               <span>Le programme qui sert les modèles sur votre machine. Il est gratuit, il reste le vôtre, et il ne demande ni compte ni clé.</span>
             </li>
             
@@ -239,7 +239,7 @@
             
             <li>
               <strong>Un modèle sur votre machine</strong>
-              <span>Les modèles d&#x27;Ollama se téléchargent un par un et restent sur votre disque. Demandez à Ollama celui que vous voulez utiliser.</span>
+              <span>Les modèles se téléchargent un par un et restent sur votre disque. La fenêtre de l&#x27;agent liste ceux qui fonctionnent avec llama.cpp, avec la taille de chacun.</span>
             </li>
             
           </ul>
@@ -253,22 +253,22 @@
             <p class="guide-step-number">
               Étape 1 sur 5
             </p>
-            <h3 class="guide-step-title">Installez Ollama et lancez-le</h3>
+            <h3 class="guide-step-title">Installez llama.cpp sur votre machine</h3>
             
-            <p>Installez Ollama sur votre machine et lancez-le. Ollama sert les modèles qui tournent chez vous, sur votre propre processeur.</p>
+            <p>Installez le programme de llama.cpp sur votre propre machine : il sert les modèles sur votre propre processeur, et il ne demande rien - ni compte, ni clé, ni paiement.</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Vous verrez</span>
-              Ollama répond sur sa propre adresse et attend un modèle. Il n&#x27;y a aucun compte à créer et rien à payer.
+              Le programme est installé. La fenêtre de l&#x27;agent le démarre toute seule quand vous appuyez sur Install and run.
             </p>
             
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              La liste des modèles reste vide : Ollama ne tourne pas. Lancez-le et rouvrez le panneau du fournisseur.
+              Le programme est le vôtre et il reste sur votre machine : rien n&#x27;en sort pendant qu&#x27;il répond.
             </p>
             
           </article>
@@ -277,38 +277,16 @@
             <p class="guide-step-number">
               Étape 2 sur 5
             </p>
-            <h3 class="guide-step-title">Téléchargez un modèle</h3>
-            
-            <p>Demandez à Ollama le modèle que vous voulez utiliser et laissez-le le télécharger. Les modèles restent sur votre disque et restent les vôtres.</p>
-            
-            
-            <pre class="guide-commands"><code>ollama pull llama3.2
-</code></pre>
-            
-            
-            
-            <p class="guide-step-expect">
-              <span class="guide-step-label">Vous verrez</span>
-              Le modèle est sur votre disque, et la liste des modèles du service le montre.
-            </p>
-            
-            
-          </article>
-          
-          <article class="guide-step" id="guide-step-3">
-            <p class="guide-step-number">
-              Étape 3 sur 5
-            </p>
             <h3 class="guide-step-title">Choisissez le service dans la fenêtre</h3>
             
-            <p>Dans la fenêtre de l&#x27;agent, prenez le menu File, puis Settings, et ouvrez l&#x27;onglet Agents &amp; AI Provider. Choisissez Ollama (this machine) dans la ligne du service : l&#x27;adresse vient avec.</p>
+            <p>Dans la fenêtre de l&#x27;agent, prenez le menu File, puis Settings, et ouvrez l&#x27;onglet Agents &amp; AI Provider. Choisissez llama.cpp (this machine) dans la ligne du service : l&#x27;adresse vient avec.</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Vous verrez</span>
-              Le formulaire montre Ollama (this machine), son adresse, et un champ de clé vide.
+              Le formulaire montre llama.cpp (this machine), son adresse, et un champ de clé vide. En dessous, le panneau des modèles locaux liste les modèles avec leur taille.
             </p>
             
             
@@ -319,13 +297,37 @@
             
           </article>
           
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Étape 3 sur 5
+            </p>
+            <h3 class="guide-step-title">Installez le modèle et lancez-le</h3>
+            
+            <p>Choisissez le modèle que vous voulez dans le panneau des modèles locaux et appuyez sur Install and run. Les poids se téléchargent une fois et restent sur votre disque, et llama.cpp démarre le modèle sur votre propre processeur.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Vous verrez</span>
+              Le panneau dit que le modèle est prêt, et l&#x27;adresse à laquelle il répond. Le réglage de la fenêtre est écrit pour tous les agents en même temps.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Si cela ne marche pas</span>
+              Le téléchargement est long : un modèle de 27 milliards de paramètres en 4 bits fait environ 16 Go. La fenêtre dit combien d&#x27;octets sont arrivés.
+            </p>
+            
+          </article>
+          
           <article class="guide-step" id="guide-step-4">
             <p class="guide-step-number">
               Étape 4 sur 5
             </p>
             <h3 class="guide-step-title">Écrivez le modèle et enregistrez</h3>
             
-            <p>Écrivez le nom du modèle que vous avez téléchargé dans le champ du modèle, et appuyez sur Save. Cochez Apply this setup to every agent pour l&#x27;écrire une fois pour tout le monde.</p>
+            <p>Le nom du modèle est écrit dans le champ du modèle et l&#x27;adresse du programme dans le champ de l&#x27;adresse. Appuyez sur Save pour garder le choix pour tous les agents.</p>
             
             
             
@@ -338,7 +340,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              Rien n&#x27;a changé pour les autres agents : la case « tous les agents » n&#x27;était pas cochée, ou le panneau doit être rouvert pour relire le fichier.
+              Rien n&#x27;a changé pour les autres agents : le choix appartient à tout le monde, et le panneau doit être rouvert pour relire le fichier.
             </p>
             
           </article>
@@ -399,8 +401,8 @@
         <section class="guide-further">
           <h2>Pour aller plus loin</h2>
           
-          <section id="ollama-this-machine" class="blog-section">
-            <h3>Ollama (this machine)</h3>
+          <section id="llama-cpp-this-machine" class="blog-section">
+            <h3>llama.cpp (this machine)</h3>
             
 
 

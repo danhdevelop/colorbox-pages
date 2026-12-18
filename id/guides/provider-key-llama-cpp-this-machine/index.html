@@ -16,36 +16,36 @@
   <!-- and the addresses are absolute, because the page is read by        -->
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
-  <title>Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox</title>
-  <meta name="description" content="Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
+  <title>Jalankan agent dengan model di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox</title>
+  <meta name="description" content="Pasang model di mesin Anda dengan satu klik, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
   <meta name="keywords" content="Agent AI, panduan, tunnel Cloudflare, domain kustom, Live Mode, AI lokal">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
-  <link rel="canonical" href="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <link rel="canonical" href="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- The same page in the other languages. -->
   
-  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/provider-key-llama-cpp-this-machine/">
   
-  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-ollama-this-machine/">
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/provider-key-llama-cpp-this-machine/">
 
   <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
-  <meta property="og:title" content="Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox">
-  <meta property="og:description" content="Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
-  <meta property="og:url" content="https://colorbox.dev/id/guides/provider-key-ollama-this-machine/">
+  <meta property="og:title" content="Jalankan agent dengan model di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox">
+  <meta property="og:description" content="Pasang model di mesin Anda dengan satu klik, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
+  <meta property="og:url" content="https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -72,13 +72,13 @@
 
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox">
-  <meta name="twitter:description" content="Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
+  <meta name="twitter:title" content="Jalankan agent dengan model di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox">
+  <meta name="twitter:description" content="Pasang model di mesin Anda dengan satu klik, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-ollama-this-machine/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-ollama-this-machine/", "name": "Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox", "description": "Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/#webpage", "url": "https://colorbox.dev/id/guides/provider-key-llama-cpp-this-machine/", "name": "Jalankan agent dengan model di mesin Anda sendiri, langkah demi langkah - Panduan Colorbox", "description": "Pasang model di mesin Anda dengan satu klik, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -136,33 +136,33 @@
         <label class="visually-hidden" for="id_landing_language">Bahasa</label>
         <select id="id_landing_language" onchange="window.location.href = this.value;">
           
-            <option value="/en/guides/provider-key-ollama-this-machine/">English</option>
+            <option value="/en/guides/provider-key-llama-cpp-this-machine/">English</option>
           
-            <option value="/fr/guides/provider-key-ollama-this-machine/">Français</option>
+            <option value="/fr/guides/provider-key-llama-cpp-this-machine/">Français</option>
           
-            <option value="/id/guides/provider-key-ollama-this-machine/" selected>Bahasa Indonesia</option>
+            <option value="/id/guides/provider-key-llama-cpp-this-machine/" selected>Bahasa Indonesia</option>
           
-            <option value="/vi/guides/provider-key-ollama-this-machine/">Tiếng Việt</option>
+            <option value="/vi/guides/provider-key-llama-cpp-this-machine/">Tiếng Việt</option>
           
-            <option value="/zh-hans/guides/provider-key-ollama-this-machine/">简体中文</option>
+            <option value="/zh-hans/guides/provider-key-llama-cpp-this-machine/">简体中文</option>
           
-            <option value="/ja/guides/provider-key-ollama-this-machine/">日本語</option>
+            <option value="/ja/guides/provider-key-llama-cpp-this-machine/">日本語</option>
           
         </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/provider-key-ollama-this-machine/" hreflang="en">English</a></li>
+            <li><a href="/en/guides/provider-key-llama-cpp-this-machine/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/provider-key-ollama-this-machine/" hreflang="fr">Français</a></li>
+            <li><a href="/fr/guides/provider-key-llama-cpp-this-machine/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/provider-key-ollama-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/id/guides/provider-key-llama-cpp-this-machine/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/provider-key-ollama-this-machine/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/vi/guides/provider-key-llama-cpp-this-machine/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/provider-key-ollama-this-machine/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/zh-hans/guides/provider-key-llama-cpp-this-machine/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/provider-key-ollama-this-machine/" hreflang="ja">日本語</a></li>
+            <li><a href="/ja/guides/provider-key-llama-cpp-this-machine/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
@@ -180,8 +180,8 @@
       <p class="blog-kicker">
         <a href="/id/guides/">Panduan</a>
       </p>
-      <h1>Jalankan agent dengan Ollama di mesin Anda sendiri, langkah demi langkah</h1>
-      <p class="blog-intro">Pasang Ollama di mesin Anda, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.</p>
+      <h1>Jalankan agent dengan model di mesin Anda sendiri, langkah demi langkah</h1>
+      <p class="blog-intro">Pasang model di mesin Anda dengan satu klik, pilih di jendela agent, dan lihat agent menjawab dengan model yang berjalan di rumah.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Penyedia</span>
@@ -197,11 +197,11 @@
           <h2>Langkah-langkahnya</h2>
           <ol role="list">
             
-              <li><a href="#guide-step-1">Pasang Ollama dan jalankan</a></li>
+              <li><a href="#guide-step-1">Pasang llama.cpp di mesin Anda</a></li>
             
-              <li><a href="#guide-step-2">Unduh sebuah model</a></li>
+              <li><a href="#guide-step-2">Pilih layanannya di jendela</a></li>
             
-              <li><a href="#guide-step-3">Pilih layanannya di jendela</a></li>
+              <li><a href="#guide-step-3">Pasang modelnya dan jalankan</a></li>
             
               <li><a href="#guide-step-4">Tulis modelnya dan simpan</a></li>
             
@@ -218,7 +218,7 @@
         
         <section class="guide-outcome">
           <h2>Apa yang akan Anda lakukan</h2>
-          <p>Ollama berjalan di mesin Anda, agent memanggilnya, dan tidak ada kunci yang dibutuhkan sama sekali.</p>
+          <p>llama.cpp berjalan di mesin Anda, agent memanggilnya, dan tidak ada kunci yang dibutuhkan sama sekali.</p>
         </section>
         
 
@@ -228,7 +228,7 @@
           <ul role="list">
             
             <li>
-              <strong>Ollama, sudah dipasang</strong>
+              <strong>llama.cpp, sudah dipasang</strong>
               <span>Program yang menyajikan model-model di mesin Anda sendiri. Program ini gratis, tetap milik Anda, dan tidak butuh akun maupun kunci.</span>
             </li>
             
@@ -239,7 +239,7 @@
             
             <li>
               <strong>Sebuah model di mesin Anda</strong>
-              <span>Model Ollama diunduh satu per satu dan disimpan di disk Anda. Minta pada Ollama model yang ingin Anda pakai.</span>
+              <span>Model diunduh satu per satu dan disimpan di disk Anda. Jendela agent mendaftarkan yang cocok dengan llama.cpp, lengkap dengan ukurannya.</span>
             </li>
             
           </ul>
@@ -253,22 +253,22 @@
             <p class="guide-step-number">
               Langkah 1 dari 5
             </p>
-            <h3 class="guide-step-title">Pasang Ollama dan jalankan</h3>
+            <h3 class="guide-step-title">Pasang llama.cpp di mesin Anda</h3>
             
-            <p>Pasang Ollama di mesin Anda dan jalankan. Ollama menyajikan model-model yang berjalan di rumah, di prosesor Anda sendiri.</p>
+            <p>Pasang program llama.cpp di mesin Anda sendiri: program ini menyajikan model-model di mesin Anda sendiri, dan tidak meminta apa pun - tanpa akun, tanpa kunci, tanpa pembayaran.</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Yang akan Anda lihat</span>
-              Ollama menjawab di alamatnya sendiri dan menunggu sebuah model. Tidak ada akun yang perlu dibuat dan tidak ada yang perlu dibayar.
+              Programnya sudah terpasang. Jendela agent menjalankannya sendiri ketika Anda menekan Install and run.
             </p>
             
             
             <p class="guide-step-note">
               <span class="guide-step-label">Kalau tidak berhasil</span>
-              Daftar model tetap kosong: Ollama tidak berjalan. Jalankan dan buka lagi panel penyedianya.
+              Program itu milik Anda dan tetap ada di mesin Anda: tidak ada yang keluar selama ia menjawab.
             </p>
             
           </article>
@@ -277,38 +277,16 @@
             <p class="guide-step-number">
               Langkah 2 dari 5
             </p>
-            <h3 class="guide-step-title">Unduh sebuah model</h3>
-            
-            <p>Minta pada Ollama model yang ingin Anda pakai dan biarkan ia mengunduhnya. Model-model itu tersimpan di disk Anda dan tetap milik Anda.</p>
-            
-            
-            <pre class="guide-commands"><code>ollama pull llama3.2
-</code></pre>
-            
-            
-            
-            <p class="guide-step-expect">
-              <span class="guide-step-label">Yang akan Anda lihat</span>
-              Modelnya ada di disk Anda, dan daftar model layanan itu menampilkannya.
-            </p>
-            
-            
-          </article>
-          
-          <article class="guide-step" id="guide-step-3">
-            <p class="guide-step-number">
-              Langkah 3 dari 5
-            </p>
             <h3 class="guide-step-title">Pilih layanannya di jendela</h3>
             
-            <p>Di jendela agent, ambil menu File, lalu Settings, dan buka tab Agents &amp; AI Provider. Pilih Ollama (this machine) di baris layanan: alamatnya ikut terbawa.</p>
+            <p>Di jendela agent, ambil menu File, lalu Settings, dan buka tab Agents &amp; AI Provider. Pilih llama.cpp (this machine) di baris layanan: alamatnya ikut terbawa.</p>
             
             
             
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Yang akan Anda lihat</span>
-              Formulirnya menampilkan Ollama (this machine), alamatnya, dan kolom kunci yang kosong.
+              Formulirnya menampilkan llama.cpp (this machine), alamatnya, dan kolom kunci yang kosong. Di bawahnya, panel model lokal mendaftarkan model-model beserta ukurannya.
             </p>
             
             
@@ -319,13 +297,37 @@
             
           </article>
           
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 5
+            </p>
+            <h3 class="guide-step-title">Pasang modelnya dan jalankan</h3>
+            
+            <p>Pilih model yang Anda mau di panel model lokal dan tekan Install and run. Bobotnya diunduh sekali dan tetap di disk Anda, lalu llama.cpp menjalankan modelnya di mesin Anda sendiri.</p>
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Panelnya bilang modelnya siap, dan alamat tempat ia menjawab. Setup jendela ditulis untuk semua agent sekaligus.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau tidak berhasil</span>
+              Unduhannya lama: model 27 miliar parameter dalam 4 bit sekitar 16 GB. Jendela memberi tahu berapa byte yang sudah masuk.
+            </p>
+            
+          </article>
+          
           <article class="guide-step" id="guide-step-4">
             <p class="guide-step-number">
               Langkah 4 dari 5
             </p>
             <h3 class="guide-step-title">Tulis modelnya dan simpan</h3>
             
-            <p>Tulis nama model yang Anda unduh di kolom model, lalu tekan Save. Centang Apply this setup to every agent untuk menuliskannya sekali untuk semua orang.</p>
+            <p>Nama modelnya ditulis di kolom model dan alamat programnya di kolom alamat. Tekan Simpan untuk menyimpan pilihan itu untuk semua agent.</p>
             
             
             
@@ -338,7 +340,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Kalau tidak berhasil</span>
-              Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.
+              Tidak ada yang berubah untuk agent lain: pilihan ini milik semua orang, dan panelnya harus dibuka lagi untuk membaca berkas.
             </p>
             
           </article>
@@ -399,8 +401,8 @@
         <section class="guide-further">
           <h2>Untuk melangkah lebih jauh</h2>
           
-          <section id="ollama-this-machine" class="blog-section">
-            <h3>Ollama (this machine)</h3>
+          <section id="llama-cpp-this-machine" class="blog-section">
+            <h3>llama.cpp (this machine)</h3>
             
 
 
