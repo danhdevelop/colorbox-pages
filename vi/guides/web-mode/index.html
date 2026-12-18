@@ -253,10 +253,10 @@
             </p>
             <h3 class="guide-step-title">Bật máy chủ của chế độ web</h3>
             
-            <p>Mở cửa sổ của trợ lý và chọn menu Web desktop, rồi Start server. Trên máy không có màn hình, máy chủ được bật từ một terminal bằng lệnh dưới đây.</p>
+            <p>Mở cửa sổ của trợ lý và chọn menu Web desktop, rồi Start server. Trên máy không có màn hình, máy chủ được bật từ một terminal, trong thư mục nơi agent được cài đặt, bằng lệnh dưới đây.</p>
             
             
-            <pre class="guide-commands"><code>python main.py --live --port 8765
+            <pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
             
             
@@ -269,7 +269,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Nếu không chạy được</span>
-              Cổng đó đã bị một chương trình khác chiếm: hãy bật máy chủ với cổng khác, --port 8780, và địa chỉ sẽ đổi theo.
+              Trên Windows, lệnh là .venv\Scripts\colorbox.exe --live --port 8765. Cổng đó đã bị một chương trình khác chiếm: hãy bật máy chủ với cổng khác, --port 8780, và địa chỉ sẽ đổi theo.
             </p>
             
           </article>
@@ -460,14 +460,14 @@
             
 
 
-<p>Máy chủ được khởi động từ cửa sổ của agent, hoặc từ một terminal khi agent chạy trên máy không có màn hình.</p>
+<p>Máy chủ được khởi động từ cửa sổ của agent, hoặc từ một terminal, trong thư mục nơi agent được cài đặt, khi agent chạy trên máy không có màn hình.</p>
 
 
 <ul role="list">
   
   <li>Từ cửa sổ: menu Bàn làm việc web, rồi Khởi động máy chủ. Những mục cần máy chủ đang chạy sẽ bị làm mờ khi không có máy chủ nào chạy.</li>
   
-  <li>Từ một terminal: câu lệnh ở trên. Cổng 8765 là cổng thường dùng; chọn cổng khác bằng tuỳ chọn --port.</li>
+  <li>Từ một terminal, trong thư mục nơi agent được cài đặt: câu lệnh ở trên. Cổng 8765 là cổng thường dùng; chọn cổng khác bằng tuỳ chọn --port.</li>
   
   <li>Máy chủ ghi các địa chỉ và token của nó vào tệp thông tin phiên làm việc khi khởi động.</li>
   
@@ -476,7 +476,7 @@
 
 
 
-<pre class="guide-commands"><code>python main.py --live --port 8765
+<pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
 
 

@@ -253,10 +253,10 @@
             </p>
             <h3 class="guide-step-title">启动 web 模式的服务器</h3>
             
-            <p>打开智能体窗口，选择 Web desktop 菜单，然后 Start server。在没有屏幕的机器上，服务器是用下面的命令在终端里启动的。</p>
+            <p>打开智能体窗口，选择 Web desktop 菜单，然后 Start server。在没有屏幕的机器上，服务器是用下面的命令在安装智能体的那个文件夹里、从终端启动的。</p>
             
             
-            <pre class="guide-commands"><code>python main.py --live --port 8765
+            <pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
             
             
@@ -269,7 +269,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">如果不顺利</span>
-              端口已经被别的程序占用了：换个端口启动服务器，--port 8780，地址也跟着变。
+              在 Windows 上命令是 .venv\Scripts\colorbox.exe --live --port 8765。端口已经被别的程序占用了：换个端口启动服务器，--port 8780，地址也跟着变。
             </p>
             
           </article>
@@ -460,14 +460,14 @@
             
 
 
-<p>服务器从智能体的窗口启动；如果智能体跑在没有屏幕的机器上，就从终端启动。</p>
+<p>服务器从智能体的窗口启动；如果智能体跑在没有屏幕的机器上，就从安装它的那个文件夹里的终端启动。</p>
 
 
 <ul role="list">
   
   <li>从窗口启动：menu Web desktop，然后 Start server。服务器没在运行时，需要它的那些条目会变灰。</li>
   
-  <li>从终端启动：就是上面那条命令。端口通常用 8765；要用别的端口就加选项 --port。</li>
+  <li>从安装智能体的那个文件夹里的终端启动：就是上面那条命令。端口通常用 8765；要用别的端口就加选项 --port。</li>
   
   <li>服务器启动时，会把自己的地址和 token 写进会话信息文件。</li>
   
@@ -476,7 +476,7 @@
 
 
 
-<pre class="guide-commands"><code>python main.py --live --port 8765
+<pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
 
 

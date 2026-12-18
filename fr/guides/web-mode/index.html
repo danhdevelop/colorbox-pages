@@ -253,10 +253,10 @@
             </p>
             <h3 class="guide-step-title">Démarrez le serveur du mode web</h3>
             
-            <p>Ouvrez la fenêtre de l&#x27;agent et prenez le menu Web desktop, puis Start server. Sur une machine sans écran, le serveur se démarre depuis un terminal avec la commande ci-dessous.</p>
+            <p>Ouvrez la fenêtre de l&#x27;agent et prenez le menu Web desktop, puis Start server. Sur une machine sans écran, le serveur se démarre depuis un terminal, dans le dossier où l&#x27;agent a été installé, avec la commande ci-dessous.</p>
             
             
-            <pre class="guide-commands"><code>python main.py --live --port 8765
+            <pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
             
             
@@ -269,7 +269,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              Le port est déjà pris par un autre programme : démarrez le serveur avec un autre port, --port 8780, et l&#x27;adresse change avec lui.
+              Sur Windows, la commande est .venv\Scripts\colorbox.exe --live --port 8765. Le port est déjà pris par un autre programme : démarrez le serveur avec un autre port, --port 8780, et l&#x27;adresse change avec lui.
             </p>
             
           </article>
@@ -460,14 +460,14 @@
             
 
 
-<p>Le serveur se démarre depuis la fenêtre de l&#x27;agent, ou depuis un terminal quand l&#x27;agent tourne sur une machine sans écran.</p>
+<p>Le serveur se démarre depuis la fenêtre de l&#x27;agent, ou depuis un terminal, dans le dossier où l&#x27;agent a été installé, quand l&#x27;agent tourne sur une machine sans écran.</p>
 
 
 <ul role="list">
   
   <li>Depuis la fenêtre : le menu Web desktop, puis Start server. Les entrées qui demandent un serveur en marche sont grisées quand il n&#x27;y en a pas.</li>
   
-  <li>Depuis un terminal : la commande ci-dessus. Le port 8765 est le port habituel ; un autre port se choisit avec l&#x27;option --port.</li>
+  <li>Depuis un terminal, dans le dossier où l&#x27;agent a été installé : la commande ci-dessus. Le port 8765 est le port habituel ; un autre port se choisit avec l&#x27;option --port.</li>
   
   <li>Le serveur écrit ses adresses et son token dans le fichier des informations de session à son démarrage.</li>
   
@@ -476,7 +476,7 @@
 
 
 
-<pre class="guide-commands"><code>python main.py --live --port 8765
+<pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
 
 

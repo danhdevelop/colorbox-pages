@@ -253,10 +253,10 @@
             </p>
             <h3 class="guide-step-title">Jalankan server mode web</h3>
             
-            <p>Buka jendela agen dan ambil menu Web desktop, lalu Start server. Pada mesin tanpa layar, server dijalankan dari terminal dengan perintah di bawah.</p>
+            <p>Buka jendela agen dan ambil menu Web desktop, lalu Start server. Pada mesin tanpa layar, server dijalankan dari terminal, di folder tempat agen diinstal, dengan perintah di bawah.</p>
             
             
-            <pre class="guide-commands"><code>python main.py --live --port 8765
+            <pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
             
             
@@ -269,7 +269,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Kalau tidak berhasil</span>
-              Port itu sudah dipakai program lain: jalankan server dengan port lain, --port 8780, dan alamatnya ikut berubah.
+              Di Windows perintahnya .venv\Scripts\colorbox.exe --live --port 8765. Port itu sudah dipakai program lain: jalankan server dengan port lain, --port 8780, dan alamatnya ikut berubah.
             </p>
             
           </article>
@@ -460,14 +460,14 @@
             
 
 
-<p>Server dijalankan dari jendela agen, atau dari terminal ketika agen berjalan di mesin tanpa layar.</p>
+<p>Server dijalankan dari jendela agen, atau dari terminal, di folder tempat agen diinstal, ketika agen berjalan di mesin tanpa layar.</p>
 
 
 <ul role="list">
   
   <li>Dari jendela: menu Web desktop, lalu Start server. Entri yang membutuhkan server yang sedang berjalan akan digelapkan ketika tidak ada server.</li>
   
-  <li>Dari terminal: perintah di atas. Port 8765 adalah yang biasa; port lain dipilih dengan opsi --port.</li>
+  <li>Dari terminal, di folder tempat agen diinstal: perintah di atas. Port 8765 adalah yang biasa; port lain dipilih dengan opsi --port.</li>
   
   <li>Server menulis alamat-alamat dan tokennya di berkas informasi sesi ketika ia mulai.</li>
   
@@ -476,7 +476,7 @@
 
 
 
-<pre class="guide-commands"><code>python main.py --live --port 8765
+<pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
 
 

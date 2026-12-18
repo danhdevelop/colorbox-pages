@@ -253,10 +253,10 @@
             </p>
             <h3 class="guide-step-title">ウェブモードのサーバーを起動する</h3>
             
-            <p>エージェントのウィンドウを開き、Web desktop メニューから Start server を選びます。画面の無いマシンでは、サーバーは下のコマンドで端末から起動します。</p>
+            <p>エージェントのウィンドウを開き、Web desktop メニューから Start server を選びます。画面の無いマシンでは、サーバーはエージェントが入ったフォルダの端末から、下のコマンドで起動します。</p>
             
             
-            <pre class="guide-commands"><code>python main.py --live --port 8765
+            <pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
             
             
@@ -269,7 +269,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">うまくいかないときは</span>
-              そのポートは別のプログラムが使用中です：別のポートでサーバーを起動してください。--port 8780 を使うとアドレスも変わります。
+              Windows ではコマンドは .venv\Scripts\colorbox.exe --live --port 8765 です。そのポートは別のプログラムが使用中です：別のポートでサーバーを起動してください。--port 8780 を使うとアドレスも変わります。
             </p>
             
           </article>
@@ -460,14 +460,14 @@
             
 
 
-<p>サーバーはエージェントのウィンドウから、または画面のないマシンでエージェントを動かす場合はターミナルから起動します。</p>
+<p>サーバーはエージェントのウィンドウから、または画面のないマシンではエージェントが入ったフォルダの端末から起動します。</p>
 
 
 <ul role="list">
   
   <li>ウィンドウから：「menu Web desktop」から「Start server」。サーバーが必要な項目は、サーバーがないとグレーアウトされます。</li>
   
-  <li>ターミナルから：上のコマンド。ポート 8765 が通常で、別のポートはオプション --port で選びます。</li>
+  <li>ターミナルから、エージェントが入ったフォルダで：上のコマンド。ポート 8765 が通常で、別のポートはオプション --port で選びます。</li>
   
   <li>サーバーは起動時に、セッション情報のファイルにアドレスとトークンを書きます。</li>
   
@@ -476,7 +476,7 @@
 
 
 
-<pre class="guide-commands"><code>python main.py --live --port 8765
+<pre class="guide-commands"><code>.venv/bin/colorbox --live --port 8765
 </code></pre>
 
 
