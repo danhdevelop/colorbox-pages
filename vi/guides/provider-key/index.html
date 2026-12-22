@@ -17,7 +17,7 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox</title>
-  <meta name="description" content="Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.">
+  <meta name="description" content="Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.">
   <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
   <meta name="author" content="Colorbox JSC">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -44,7 +44,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox">
-  <meta property="og:description" content="Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.">
+  <meta property="og:description" content="Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/provider-key/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -73,12 +73,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox">
-  <meta name="twitter:description" content="Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.">
+  <meta name="twitter:description" content="Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key/", "name": "Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox", "description": "Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "hello@colorbox.dev", "address": {"@type": "PostalAddress", "streetAddress": "27 Nguyen Van Trang", "addressLocality": "Ho Chi Minh City", "addressRegion": "District 1", "addressCountry": "VN"}}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/provider-key/#webpage", "url": "https://colorbox.dev/vi/guides/provider-key/", "name": "Lấy khóa của dịch vụ, từng bước - Hướng dẫn Colorbox", "description": "Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -181,7 +181,7 @@
         <a href="/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Lấy khóa của dịch vụ, từng bước</h1>
-      <p class="blog-intro">Mỗi dịch vụ giấu khoá của nó trong trung tâm quản trị riêng: mở trang của dịch vụ bạn dùng, tạo khoá ở đó, rồi dán vào cửa sổ của trợ lý.</p>
+      <p class="blog-intro">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.</p>
 
       <div class="blog-card-meta">
         <span class="blog-category">Cài đặt</span>
@@ -259,7 +259,7 @@
             </p>
             <h3 class="guide-step-title">Mở trang của dịch vụ bạn dùng</h3>
             
-            <p>Trang của mọi dịch vụ được liệt kê ở cuối trang này. Hãy mở trang của dịch vụ bạn dùng: trang đó có các bước của dịch vụ đó, các quy tắc của tài khoản, và những trang nơi khoá của nó được tạo.</p>
+            <p>Mỗi dịch vụ có phần riêng ở dưới đây. Mở phần của dịch vụ bạn dùng: trong đó có các menu của trung tâm quản trị, các nút cần bấm, và những trang nơi khóa được tạo.</p>
             
             
             
@@ -273,7 +273,7 @@
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Bạn sẽ thấy</span>
-              Trang của dịch vụ bạn dùng mở ra, với các bước riêng và liên kết tới trang nơi khoá được tạo.
+              Phần của dịch vụ bạn mở ra, với các menu của trung tâm quản trị và liên kết đến trang nơi khóa được tạo.
             </p>
             
             
@@ -309,7 +309,7 @@
             </p>
             <h3 class="guide-step-title">Làm theo các bước của dịch vụ</h3>
             
-            <p>Đi theo các bước trên trang của dịch vụ: chúng nêu tên những menu trong trung tâm quản trị của dịch vụ đó, theo thứ tự được bấm.</p>
+            <p>Làm theo các bước trong phần của dịch vụ bạn: các bước ấy nêu menu của trung tâm quản trị của dịch vụ đó, theo đúng thứ tự bấm.</p>
             
             
             
@@ -464,7 +464,7 @@
 
 <p>Khóa là mật khẩu của tài khoản của bạn ở dịch vụ đó. Agent gửi kèm nó trong mỗi lượt gọi, và dịch vụ chỉ trả lời khi nó đúng.</p>
 
-<p>Bạn cần ba thứ: một tài khoản ở dịch vụ, một khóa được tạo trong tài khoản đó, và khóa được dán vào cửa sổ của agent. Mỗi dịch vụ có trang riêng ở đây, và mỗi trang đi qua cả ba.</p>
+<p>Bạn cần ba thứ: một tài khoản ở dịch vụ đó, một khóa được tạo trong tài khoản ấy, và khóa ấy dán vào cửa sổ của agent. Mỗi dịch vụ có phần của riêng nó ở đây, và mỗi phần nói cả ba.</p>
 
 
 <ul role="list">
@@ -484,41 +484,603 @@
 
           </section>
           
-          <section id="the-page-of-every-service" class="blog-section">
-            <h3>Trang của từng dịch vụ</h3>
+          <section id="the-service-of-your-choice" class="blog-section">
+            <h3>Dịch vụ bạn chọn</h3>
             
 
 
-<p>Mở trang của dịch vụ bạn dùng: trang đó có các bước của dịch vụ đó, luật của tài khoản đó, và những trang nơi khóa được tạo ra.</p>
+<p>Mở phần của dịch vụ bạn dùng: trong đó có các bước của dịch vụ đó, các quy tắc của tài khoản, và những trang nơi khóa được tạo.</p>
 
 
 
 
 <ul class="guide-links" role="list">
   
-  <li><a href="/vi/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - không có gói miễn phí</a></li>
+  <li><a href="#chatgpt-openai" rel="noopener" target="_blank">ChatGPT (OpenAI) - không có gói miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
+  <li><a href="#claude-anthropic" rel="noopener" target="_blank">Claude (Anthropic) - tín dụng miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - gói miễn phí</a></li>
+  <li><a href="#gemini-google" rel="noopener" target="_blank">Gemini (Google) - gói miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
+  <li><a href="#deepseek" rel="noopener" target="_blank">DeepSeek - tín dụng miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
+  <li><a href="#minimax" rel="noopener" target="_blank">MiniMax - tín dụng miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
+  <li><a href="#qwen-alibaba" rel="noopener" target="_blank">Qwen (Alibaba) - tín dụng miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
+  <li><a href="#kimi-moonshot" rel="noopener" target="_blank">Kimi (Moonshot) - không có gói miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
+  <li><a href="#mistral" rel="noopener" target="_blank">Mistral - gói miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
+  <li><a href="#stepfun" rel="noopener" target="_blank">StepFun - tín dụng miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
+  <li><a href="#groq" rel="noopener" target="_blank">Groq - gói miễn phí</a></li>
   
-  <li><a href="/vi/guides/provider-key-llama-cpp-this-machine/" rel="noopener" target="_blank">llama.cpp (this machine) - chạy trên máy của bạn</a></li>
+  <li><a href="#llama-cpp-this-machine" rel="noopener" target="_blank">llama.cpp (this machine) - chạy trên máy của bạn</a></li>
   
 </ul>
+
+
+
+
+          </section>
+          
+          <section id="chatgpt-openai" class="blog-section">
+            <h3>ChatGPT (OpenAI)</h3>
+            
+
+
+<p>Dịch vụ này không có gói miễn phí: khóa cần một phương thức thanh toán trước khi dùng được.</p>
+
+<p>Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới Settings &gt; API keys.</li>
+  
+  <li>Bấm Create new secret key.</li>
+  
+  <li>Thêm một phương thức thanh toán vào tài khoản: không có nó, khóa sẽ không dùng được.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.openai.com/api-keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://developers.openai.com/api/docs" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://platform.openai.com/api/docs/pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="claude-anthropic" class="blog-section">
+            <h3>Claude (Anthropic)</h3>
+            
+
+
+<p>Dịch vụ này tặng khoản tín dụng một lần, khi tạo tài khoản. Khi khoản đó hết, tài khoản phải được nạp thêm.</p>
+
+<p>Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API keys.</li>
+  
+  <li>Bấm Create key.</li>
+  
+  <li>Nạp thêm tiền vào số dư của tài khoản: các lượt gọi được trả từ đó.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="gemini-google" class="blog-section">
+            <h3>Gemini (Google)</h3>
+            
+
+
+<p>Dịch vụ này có gói miễn phí vẫn hoạt động: khóa không tốn tiền, và hạn mức miễn phí nhỏ cũng đủ để thử agent.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới Dashboard &gt; Projects.</li>
+  
+  <li>Bấm Get API key.</li>
+  
+  <li>Bấm Create API key.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://aistudio.google.com/apikey" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://ai.google.dev/gemini-api/docs" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="deepseek" class="blog-section">
+            <h3>DeepSeek</h3>
+            
+
+
+<p>Dịch vụ này tặng khoản tín dụng một lần, khi tạo tài khoản. Khi khoản đó hết, tài khoản phải được nạp thêm.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API keys.</li>
+  
+  <li>Bấm Create new API key.</li>
+  
+  <li>Nạp thêm tiền vào số dư của tài khoản: các lượt gọi được trả từ đó.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.deepseek.com/api_keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://api-docs.deepseek.com/" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://api-docs.deepseek.com/quick_start/pricing/" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="minimax" class="blog-section">
+            <h3>MiniMax</h3>
+            
+
+
+<p>Dịch vụ này tặng khoản tín dụng một lần, khi tạo tài khoản. Khi khoản đó hết, tài khoản phải được nạp thêm.</p>
+
+<p>Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</p>
+
+<p>Khóa thuộc về khu vực của tài khoản của bạn: khóa của khu vực này không dùng được ở khu vực khác.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API Keys.</li>
+  
+  <li>Bấm Create new API key.</li>
+  
+  <li>Nạp thêm tiền vào số dư của tài khoản: các lượt gọi được trả từ đó.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.minimax.io/console/keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://platform.minimax.io/docs/guides/text-generation" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://platform.minimax.io/docs/pricing/overview" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="qwen-alibaba" class="blog-section">
+            <h3>Qwen (Alibaba)</h3>
+            
+
+
+<p>Dịch vụ này tặng khoản tín dụng một lần, khi tạo tài khoản. Khi khoản đó hết, tài khoản phải được nạp thêm.</p>
+
+<p>Khóa thuộc về khu vực của tài khoản của bạn: khóa của khu vực này không dùng được ở khu vực khác.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API Key management.</li>
+  
+  <li>Bấm Create API Key.</li>
+  
+  <li>Thêm một phương thức thanh toán vào tài khoản: không có nó, khóa sẽ không dùng được.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://modelstudio.console.alibabacloud.com/ap-southeast-1/settings/api-key" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://www.alibabacloud.com/help/en/model-studio/get-api-key" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="kimi-moonshot" class="blog-section">
+            <h3>Kimi (Moonshot)</h3>
+            
+
+
+<p>Dịch vụ này không có gói miễn phí: khóa cần một phương thức thanh toán trước khi dùng được.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API Keys.</li>
+  
+  <li>Bấm Create API Key.</li>
+  
+  <li>Nạp thêm tiền vào số dư của tài khoản: các lượt gọi được trả từ đó.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.kimi.ai/console/api-keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://platform.kimi.ai/docs/api/overview" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://platform.kimi.ai/docs/pricing/chat" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="mistral" class="blog-section">
+            <h3>Mistral</h3>
+            
+
+
+<p>Dịch vụ này có gói miễn phí vẫn hoạt động: khóa không tốn tiền, và hạn mức miễn phí nhỏ cũng đủ để thử agent.</p>
+
+<p>Khóa chỉ hiện một lần: hãy chép lại ngay, nếu không thì phải tạo khóa mới.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API Keys.</li>
+  
+  <li>Bấm New key.</li>
+  
+  <li>Thêm một phương thức thanh toán vào tài khoản: không có nó, khóa sẽ không dùng được.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://console.mistral.ai/api-keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://mistral.ai/pricing/" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="stepfun" class="blog-section">
+            <h3>StepFun</h3>
+            
+
+
+<p>Dịch vụ này tặng khoản tín dụng một lần, khi tạo tài khoản. Khi khoản đó hết, tài khoản phải được nạp thêm.</p>
+
+<p>Khóa thuộc về khu vực của tài khoản của bạn: khóa của khu vực này không dùng được ở khu vực khác.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới Interface Keys.</li>
+  
+  <li>Bấm Create API Key.</li>
+  
+  <li>Nạp thêm tiền vào số dư của tài khoản: các lượt gọi được trả từ đó.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://platform.stepfun.ai/interface-key" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://platform.stepfun.ai/docs/en/quickstart/overview" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://platform.stepfun.ai/docs/en/guides/pricing/intro" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="groq" class="blog-section">
+            <h3>Groq</h3>
+            
+
+
+<p>Dịch vụ này có gói miễn phí vẫn hoạt động: khóa không tốn tiền, và hạn mức miễn phí nhỏ cũng đủ để thử agent.</p>
+
+<p>Khóa thuộc về một dự án, không thuộc về bạn: hãy giữ lại tên dự án cùng khóa.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở trang của dịch vụ ở dưới, tạo tài khoản và đăng nhập.</li>
+  
+  <li>Trong trung tâm quản trị, đi tới API Keys.</li>
+  
+  <li>Bấm Create API key.</li>
+  
+  <li>Sao chép khóa và dán vào biểu mẫu ngắn của thiết lập, ở ô khóa.</li>
+  
+  <li>Viết tên mô hình, bấm Lưu, và agent sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+</ol>
+
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="https://console.groq.com/keys" rel="noopener" target="_blank">Trang nơi khóa được tạo ra</a></li>
+  
+  <li><a href="https://console.groq.com/docs/quickstart" rel="noopener" target="_blank">Tài liệu của API</a></li>
+  
+  <li><a href="https://console.groq.com/docs/models" rel="noopener" target="_blank">Các gói và giá</a></li>
+  
+</ul>
+
+
+
+
+          </section>
+          
+          <section id="llama-cpp-this-machine" class="blog-section">
+            <h3>llama.cpp (this machine)</h3>
+            
+
+
+<p>Dịch vụ này chạy trên máy của bạn: nó miễn phí, thuộc về bạn, và không cần khóa nào cả.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Cài llama.cpp trên máy của bạn và chạy nó.</li>
+  
+  <li>Chọn llama.cpp (this machine) ở dòng dịch vụ: địa chỉ đi kèm theo.</li>
+  
+  <li>Không cần khóa: một máy chủ trên máy của bạn không hỏi khóa. Chọn một mô hình trong bảng các mô hình cục bộ, bấm Install and run, rồi bấm Save the provider.</li>
+  
+</ol>
+
+
+
+
+
+          </section>
+          
+          <section id="the-key-in-the-window" class="blog-section">
+            <h3>Khóa dán vào đâu trong cửa sổ</h3>
+            
+
+
+<p>Cửa sổ tự mở biểu mẫu ngắn này khi agent của cửa sổ còn thiếu endpoint, khóa hoặc mô hình. Bạn cũng có thể mở nó từ menu File, rồi Settings, ở tab Agents &amp; AI Provider.</p>
+
+<p>Biểu mẫu hỏi bốn thứ: dịch vụ, địa chỉ, khóa và mô hình. Chọn dịch vụ ở dòng đầu tiên - địa chỉ đi kèm với nó - rồi dán khóa, viết tên mô hình và bấm Lưu.</p>
+
+
+
+<ol class="guide-steps" role="list">
+  
+  <li>Mở menu File, rồi Settings, ở tab Agents &amp; AI Provider. Cửa sổ tự mở biểu mẫu này khi agent còn thiếu những gì nó cần.</li>
+  
+  <li>Chọn dịch vụ ở dòng đầu tiên: địa chỉ của dịch vụ đi kèm với nó.</li>
+  
+  <li>Dán khóa vào ô khóa.</li>
+  
+  <li>Viết tên mô hình vào ô mô hình.</li>
+  
+  <li>Bấm Lưu. Agent của cửa sổ sẽ gọi dịch vụ đó từ giờ trở đi.</li>
+  
+  <li>Liên kết dưới biểu mẫu mở hướng dẫn của dịch vụ: hướng dẫn nói khóa được tạo ở đâu, từng bước một.</li>
+  
+</ol>
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-setup.png" alt="Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình." loading="lazy">
+  
+  <figcaption>Biểu mẫu ngắn của thiết lập nhà cung cấp AI: dịch vụ, địa chỉ, khóa và mô hình.</figcaption>
+  
+</figure>
+
+
+          </section>
+          
+          <section id="one-setup-for-every-agent" class="blog-section">
+            <h3>Một cấu hình cho mọi agent, hay một cấu hình cho từng agent</h3>
+            
+
+
+<p>Biểu mẫu ngắn của thiết lập và bảng nhà cung cấp có cùng một ô: Áp dụng thiết lập này cho mọi agent. Khi được chọn, dịch vụ, mô hình và khóa được ghi MỘT LẦN, và mọi agent của máy đều dùng chúng.</p>
+
+<p>Khi ô không được chọn, chỉ agent bạn chọn ở trên tab thay đổi. Các agent khác giữ nguyên điều đã có.</p>
+
+<p>Ô này tự tắt sau lần lưu đầu tiên: thay đổi tiếp theo chỉ thuộc về agent đang xem. Hãy chọn lại khi bạn muốn thay đổi đó đến với tất cả.</p>
+
+
+<ul role="list">
+  
+  <li>Đang chọn: nhà phát triển, người kiểm thử, người lập kế hoạch và trợ lý đều gọi cùng dịch vụ, cùng mô hình và cùng khóa.</li>
+  
+  <li>Không chọn: chỉ agent ở góc trên bên trái thay đổi; mọi agent khác giữ điểm cuối riêng.</li>
+  
+  <li>Ô này được chọn trên máy chưa cài đặt gì: cấu hình đầu tiên được ghi một lần, cho tất cả.</li>
+  
+</ul>
+
+
+
+
+
+<figure class="guide-figure">
+  <img src="/static/guides/provider-every-agent.png" alt="Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai." loading="lazy">
+  
+  <figcaption>Ô ở trên cùng của khung nhà cung cấp: nó nói cấu hình đang xem dành cho ai.</figcaption>
+  
+</figure>
+
+
+          </section>
+          
+          <section id="when-it-does-not-work" class="blog-section">
+            <h3>Khi không hoạt động</h3>
+            
+
+
+
+<ul role="list">
+  
+  <li>Danh sách mô hình vẫn trống: khóa sai, hoặc địa chỉ sai. Hãy kiểm tra dịch vụ ở dòng đầu tiên và khóa.</li>
+  
+  <li>Dịch vụ trả lời bằng lỗi về tài khoản: khóa cần một phương thức thanh toán, một lần nạp tiền, hoặc một bước kiểm tra bạn chưa hoàn thành.</li>
+  
+  <li>Khóa bị từ chối kèm thông báo về khu vực: tài khoản và khóa phải cùng khu vực. Hãy mở trang khóa ở khu vực của tài khoản của bạn.</li>
+  
+  <li>Mô hình đó không được phục vụ: hãy chọn mô hình khác trong các thẻ nhỏ.</li>
+  
+  <li>Các agent khác không đổi gì: ô áp dụng cho mọi agent không được chọn, hoặc phải mở lại khung để nó đọc tệp.</li>
+  
+</ul>
+
+
 
 
 
