@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Talk to your agent from Telegram - Colorbox Guides</title>
   <meta name="description" content="Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.">
-  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Live Mode, local AI">
+  <meta name="keywords" content="AI agent, guides, Cloudflare tunnel, custom domain, Browser desktop, local AI">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -80,13 +80,13 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/telegram/#webpage", "url": "https://colorbox.dev/en/guides/telegram/", "name": "Talk to your agent from Telegram - Colorbox Guides", "description": "Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
-  <link rel="stylesheet" href="/static/blog.css">
-  <link rel="stylesheet" href="/static/guides.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
 
 
   
@@ -120,21 +120,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/en/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/en/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Main">
-      <a href="/en/#features">Features</a>
-      <a href="/en/telegram/">Telegram</a>
-      <a href="/en/guides/">Guides</a>
-      <a href="/en/blog/">Blog</a>
+      <a href="/colorbox-pages/en/">Home</a>
+      <a href="/colorbox-pages/en/organizations/">Organizations</a>
+      <a href="/colorbox-pages/en/telegram/">Telegram</a>
+      <a href="/colorbox-pages/en/guides/">Guides</a>
+      <a href="/colorbox-pages/en/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Language</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/guides/telegram/" selected>English</option>
           
@@ -149,25 +150,41 @@
             <option value="/ja/guides/telegram/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/telegram/" selected>EN</option>
+          
+            <option value="/fr/guides/telegram/">FR</option>
+          
+            <option value="/id/guides/telegram/">ID</option>
+          
+            <option value="/vi/guides/telegram/">VI</option>
+          
+            <option value="/zh-hans/guides/telegram/">中文</option>
+          
+            <option value="/ja/guides/telegram/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/telegram/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/guides/telegram/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/telegram/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/guides/telegram/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/telegram/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/guides/telegram/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/telegram/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/guides/telegram/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/telegram/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/guides/telegram/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/telegram/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/guides/telegram/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/en/install/">Get started</a>
+      <a class="btn btn-primary" href="/colorbox-pages/en/install/">Get started</a>
     </div>
   </header>
 
@@ -178,7 +195,7 @@
 
     <header class="blog-head blog-head-post">
       <p class="blog-kicker">
-        <a href="/en/guides/">Guides</a>
+        <a href="/colorbox-pages/en/guides/">Guides</a>
       </p>
       <h1>Talk to your agent from Telegram</h1>
       <p class="blog-intro">Create a bot, paste its token, and open the chat: your agent answers you on your phone, and it reports to you there when the window is closed.</p>
@@ -241,7 +258,7 @@
             
             <li>
               <strong>The agent running</strong>
-              <span>The server of Live Mode is a long-running process. The channel of Telegram belongs to it: start it before the setup, or the answers never come back.</span>
+              <span>The server of the Browser desktop is a long-running process. The channel of Telegram belongs to it: start it before the setup, or the answers never come back.</span>
             </li>
             
           </ul>
@@ -286,7 +303,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/telegram-setup.png" alt="The first step of the wizard: the token of the bot, pasted in the panel of the setup." loading="lazy">
+              <img src="/colorbox-pages/static/guides/telegram-setup.png" alt="The first step of the wizard: the token of the bot, pasted in the panel of the setup." loading="lazy">
               
               <figcaption>The first step of the wizard: the token of the bot, pasted in the panel of the setup.</figcaption>
               
@@ -336,7 +353,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/telegram-qr.png" alt="The second step of the wizard: the code that binds your chat to this assistant." loading="lazy">
+              <img src="/colorbox-pages/static/guides/telegram-qr.png" alt="The second step of the wizard: the code that binds your chat to this assistant." loading="lazy">
               
               <figcaption>The second step of the wizard: the code that binds your chat to this assistant.</figcaption>
               
@@ -375,7 +392,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">If it does not work</span>
-              Nothing comes back: the server of Live Mode is not running. The channel belongs to the server, not to the window alone.
+              Nothing comes back: the server of the Browser desktop is not running. The channel belongs to the server, not to the window alone.
             </p>
             
           </article>
@@ -418,12 +435,12 @@
           <ul role="list">
             
             <li>
-              <a href="/en/guides/web-mode/">Run the agent in a browser and reach it from anywhere</a>
+              <a href="/colorbox-pages/en/guides/web-mode/">Run the agent in a browser and reach it from anywhere</a>
               <span class="guide-related-summary">Start the server of the agent, open its desktop in a browser, and reach it from another computer with the address and the token it gives you.</span>
             </li>
             
             <li>
-              <a href="/en/guides/ai-provider/">Give the agent the model of your choice</a>
+              <a href="/colorbox-pages/en/guides/ai-provider/">Give the agent the model of your choice</a>
               <span class="guide-related-summary">Open the settings of the agents, pick the service and the model of a role, paste your key, and see the agent answer with it.</span>
             </li>
             
@@ -441,7 +458,7 @@
             
 
 
-<p>The Live Mode server is a long-running process. When the window of the agent is closed, it has no way to reach you. The channel of Telegram is that way: the agent reports to you there, and you answer it from your phone.</p>
+<p>The server of the Browser desktop is a long-running process. When the window of the agent is closed, it has no way to reach you. The channel of Telegram is that way: the agent reports to you there, and you answer it from your phone.</p>
 
 <p>The desktop is the first channel. While a desktop is connected, the agent reports there. When the desktop is gone, the agent switches to Telegram. And a message that arrived on Telegram is always answered on Telegram, even when a desktop is connected: you asked from your phone, you are answered on your phone.</p>
 
@@ -522,7 +539,7 @@
   
   <li>The machine cannot reach the API of Telegram: the network of this computer cannot get there. The token is most probably right.</li>
   
-  <li>The chat is connected but the agent does not answer: the server of Live Mode is not running. The channel belongs to the server, not to the window alone.</li>
+  <li>The chat is connected but the agent does not answer: the server of the Browser desktop is not running. The channel belongs to the server, not to the window alone.</li>
   
 </ul>
 
@@ -542,7 +559,7 @@
     
 
     <p class="blog-back">
-      <a href="/en/guides/">&larr; Back to the guides</a>
+      <a href="/colorbox-pages/en/guides/">&larr; Back to the guides</a>
     </p>
 
   </div>
@@ -556,8 +573,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/en/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/en/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
         
@@ -568,25 +585,26 @@
       <nav class="footer-col" aria-label="Product">
         <h3>Product</h3>
         <ul role="list">
-          <li><a href="/en/#features">Features</a></li>
-          <li><a href="/en/#apps">Applications</a></li>
-          <li><a href="/en/#providers">Your AI</a></li>
-          <li><a href="/en/#faq">FAQ</a></li>
-          <li><a href="/en/guides/">Guides</a></li>
-          <li><a href="/en/blog/">Blog</a></li>
-          <li><a href="/en/install/">Installation</a></li>
-          <li><a href="/en/download/">Download</a></li>
-          <li><a href="/en/donate/">Donate</a></li>
+          <li><a href="/colorbox-pages/en/#features">Features</a></li>
+          <li><a href="/colorbox-pages/en/organizations/">Organizations</a></li>
+          <li><a href="/colorbox-pages/en/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/en/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/en/#faq">FAQ</a></li>
+          <li><a href="/colorbox-pages/en/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/en/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/en/install/">Installation</a></li>
+          <li><a href="/colorbox-pages/en/download/">Download</a></li>
+          <li><a href="/colorbox-pages/en/donate/">Donate</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Legal">
         <h3>Legal</h3>
         <ul role="list">
-          <li><a href="/en/privacy/">Privacy policy</a></li>
-          <li><a href="/en/terms/">Terms of service</a></li>
-          <li><a href="/en/privacy/#security">Security</a></li>
-          <li><a href="/en/privacy/#cookies">Cookies</a></li>
+          <li><a href="/colorbox-pages/en/privacy/">Privacy policy</a></li>
+          <li><a href="/colorbox-pages/en/terms/">Terms of service</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#security">Security</a></li>
+          <li><a href="/colorbox-pages/en/privacy/#cookies">Cookies</a></li>
         </ul>
       </nav>
     </div>
@@ -596,9 +614,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

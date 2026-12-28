@@ -195,6 +195,13 @@ body.landing {
   font-size: 0.85rem;
 }
 
+/* The picker of a narrow screen carries the code of the language: the
+   name of a language does not fit beside the brand and the button of
+   the navigation on a phone. Only one of the two pickers stands at a
+   time: the wide one on the wide screens, the narrow one on the
+   small ones. */
+.language-select-narrow { display: none; }
+
 /* The list of languages, for a reader whose browser has no scripts:
    the picker cannot navigate on its own, so the languages are given
    as plain links. */
@@ -516,6 +523,24 @@ body.landing {
    instead of stretching across the whole page. */
 .cards-single {
   grid-template-columns: minmax(300px, 420px);
+}
+
+/* The organizations are four kinds of organization: they stand in one
+   row on a wide screen, and they fall back to one column on a phone. */
+.cards-four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1100px) {
+  .cards-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .cards-four {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .card {
@@ -1635,7 +1660,21 @@ body.landing {
 @media (max-width: 640px) {
   .hero { padding-top: var(--s6); }
   .hero-stats { gap: var(--s5); }
-  .landing-actions .language-form { display: none; }
+  /* The picker of the language stays on the phone: it is the only way
+     a reader changes the language of the page on a small screen. It
+     carries the code of the language, which fits where the name does
+     not. */
+  .language-select-wide { display: none; }
+  .language-select-narrow { display: inline-block; }
+  .landing-nav { padding: var(--s4) var(--s3); gap: var(--s2); }
+  .landing-actions { gap: var(--s2); }
+  /* The questions of the page and the cards were in columns of
+     340px and 300px, which is wider than a small phone: the page
+     scrolled sideways. */
+  .faq { grid-template-columns: minmax(0, 1fr); }
+  .faq-item { min-width: 0; }
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .card { min-width: 0; }
   .footer-grid { grid-template-columns: 1fr; gap: var(--s5); }
   .footer-bottom { flex-direction: column; gap: var(--s2); }
   .hero-split .hero-stats { gap: var(--s4); }

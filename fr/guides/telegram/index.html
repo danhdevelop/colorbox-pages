@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Parlez à votre agent depuis Telegram - Guides Colorbox</title>
   <meta name="description" content="Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.">
-  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, bureau dans le navigateur, IA locale">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -80,13 +80,13 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/telegram/#webpage", "url": "https://colorbox.dev/fr/guides/telegram/", "name": "Parlez à votre agent depuis Telegram - Guides Colorbox", "description": "Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
-  <link rel="stylesheet" href="/static/blog.css">
-  <link rel="stylesheet" href="/static/guides.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
 
 
   
@@ -120,21 +120,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/fr/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Navigation principale">
-      <a href="/fr/#features">Fonctions</a>
-      <a href="/fr/telegram/">Telegram</a>
-      <a href="/fr/guides/">Guides</a>
-      <a href="/fr/blog/">Blog</a>
+      <a href="/colorbox-pages/fr/">Accueil</a>
+      <a href="/colorbox-pages/fr/organizations/">Organisations</a>
+      <a href="/colorbox-pages/fr/telegram/">Telegram</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Langue</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/guides/telegram/">English</option>
           
@@ -149,25 +150,41 @@
             <option value="/ja/guides/telegram/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Langue" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/telegram/">EN</option>
+          
+            <option value="/fr/guides/telegram/" selected>FR</option>
+          
+            <option value="/id/guides/telegram/">ID</option>
+          
+            <option value="/vi/guides/telegram/">VI</option>
+          
+            <option value="/zh-hans/guides/telegram/">中文</option>
+          
+            <option value="/ja/guides/telegram/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/telegram/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/guides/telegram/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/telegram/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/guides/telegram/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/telegram/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/guides/telegram/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/telegram/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/guides/telegram/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/telegram/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/guides/telegram/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/telegram/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/guides/telegram/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/install/">Commencer</a>
     </div>
   </header>
 
@@ -178,7 +195,7 @@
 
     <header class="blog-head blog-head-post">
       <p class="blog-kicker">
-        <a href="/fr/guides/">Guides</a>
+        <a href="/colorbox-pages/fr/guides/">Guides</a>
       </p>
       <h1>Parlez à votre agent depuis Telegram</h1>
       <p class="blog-intro">Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.</p>
@@ -241,7 +258,7 @@
             
             <li>
               <strong>L&#x27;agent qui tourne</strong>
-              <span>Le serveur de Live Mode est un processus de longue durée. Le canal Telegram lui appartient : lancez-le avant la configuration, sinon les réponses ne reviennent jamais.</span>
+              <span>Le serveur du bureau dans le navigateur est un processus de longue durée. Le canal Telegram lui appartient : lancez-le avant la configuration, sinon les réponses ne reviennent jamais.</span>
             </li>
             
           </ul>
@@ -286,7 +303,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/telegram-setup.png" alt="La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration." loading="lazy">
+              <img src="/colorbox-pages/static/guides/telegram-setup.png" alt="La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration." loading="lazy">
               
               <figcaption>La première étape de l&#x27;assistant : le token du bot, collé dans le panneau de configuration.</figcaption>
               
@@ -336,7 +353,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/telegram-qr.png" alt="La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant." loading="lazy">
+              <img src="/colorbox-pages/static/guides/telegram-qr.png" alt="La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant." loading="lazy">
               
               <figcaption>La deuxième étape de l&#x27;assistant : le code qui lie votre chat à cet assistant.</figcaption>
               
@@ -375,7 +392,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              Rien ne revient : le serveur de Live Mode ne tourne pas. Le canal appartient au serveur, pas à la fenêtre seule.
+              Rien ne revient : le serveur du bureau dans le navigateur ne tourne pas. Le canal appartient au serveur, pas à la fenêtre seule.
             </p>
             
           </article>
@@ -418,12 +435,12 @@
           <ul role="list">
             
             <li>
-              <a href="/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
+              <a href="/colorbox-pages/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
               <span class="guide-related-summary">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</span>
             </li>
             
             <li>
-              <a href="/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
+              <a href="/colorbox-pages/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
               <span class="guide-related-summary">Ouvrez les réglages des agents, choisissez le service et le modèle d&#x27;un rôle, collez votre clé et voyez l&#x27;agent y répondre.</span>
             </li>
             
@@ -441,7 +458,7 @@
             
 
 
-<p>Le serveur de Live Mode est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait ses rapports, et vous lui répondez depuis votre téléphone.</p>
+<p>Le serveur du bureau dans le navigateur est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait ses rapports, et vous lui répondez depuis votre téléphone.</p>
 
 <p>Le bureau est le premier canal. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait ses rapports. Quand le bureau a disparu, l&#x27;agent bascule sur Telegram. Et un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, on vous répond sur votre téléphone.</p>
 
@@ -522,7 +539,7 @@
   
   <li>La machine ne parvient pas à joindre l&#x27;API de Telegram : le réseau de cet ordinateur n&#x27;y arrive pas. Le token est très probablement correct.</li>
   
-  <li>Le chat est connecté mais l&#x27;agent ne répond pas : le serveur de Live Mode n&#x27;est pas démarré. Le canal appartient au serveur, pas à la seule fenêtre.</li>
+  <li>Le chat est connecté mais l&#x27;agent ne répond pas : le serveur du bureau dans le navigateur n&#x27;est pas démarré. Le canal appartient au serveur, pas à la seule fenêtre.</li>
   
 </ul>
 
@@ -542,7 +559,7 @@
     
 
     <p class="blog-back">
-      <a href="/fr/guides/">&larr; Retour aux guides</a>
+      <a href="/colorbox-pages/fr/guides/">&larr; Retour aux guides</a>
     </p>
 
   </div>
@@ -556,8 +573,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/fr/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
         
@@ -568,25 +585,26 @@
       <nav class="footer-col" aria-label="Produit">
         <h3>Produit</h3>
         <ul role="list">
-          <li><a href="/fr/#features">Fonctions</a></li>
-          <li><a href="/fr/#apps">Applications</a></li>
-          <li><a href="/fr/#providers">Votre IA</a></li>
-          <li><a href="/fr/#faq">Questions fréquentes</a></li>
-          <li><a href="/fr/guides/">Guides</a></li>
-          <li><a href="/fr/blog/">Blog</a></li>
-          <li><a href="/fr/install/">Installation</a></li>
-          <li><a href="/fr/download/">Télécharger</a></li>
-          <li><a href="/fr/donate/">Faire un don</a></li>
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/organizations/">Organisations</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/install/">Installation</a></li>
+          <li><a href="/colorbox-pages/fr/download/">Télécharger</a></li>
+          <li><a href="/colorbox-pages/fr/donate/">Faire un don</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Mentions légales">
         <h3>Mentions légales</h3>
         <ul role="list">
-          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
-          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
-          <li><a href="/fr/privacy/#security">Sécurité</a></li>
-          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
         </ul>
       </nav>
     </div>
@@ -596,9 +614,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

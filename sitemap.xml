@@ -843,6 +843,126 @@
   </url>
 
   <url>
+    <loc>https://colorbox.dev/en/organizations/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/organizations/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/organizations/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/organizations/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/organizations/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/organizations/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/organizations/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/organizations/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/organizations/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/organizations/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/organizations/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/organizations/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/organizations/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://colorbox.dev/en/blog/</loc>
 
     <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/blog/"/>

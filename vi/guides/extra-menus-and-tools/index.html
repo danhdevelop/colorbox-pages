@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox</title>
   <meta name="description" content="Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.">
-  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
+  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, bàn làm việc trên trình duyệt, IA cục bộ">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -80,13 +80,13 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/extra-menus-and-tools/#webpage", "url": "https://colorbox.dev/vi/guides/extra-menus-and-tools/", "name": "Thêm menu riêng và công cụ riêng của bạn - Hướng dẫn Colorbox", "description": "Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
-  <link rel="stylesheet" href="/static/blog.css">
-  <link rel="stylesheet" href="/static/guides.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
 
 
   
@@ -120,21 +120,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/vi/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Menu chính">
-      <a href="/vi/#features">Tính năng</a>
-      <a href="/vi/telegram/">Telegram</a>
-      <a href="/vi/guides/">Hướng dẫn</a>
-      <a href="/vi/blog/">Blog</a>
+      <a href="/colorbox-pages/vi/">Trang chủ</a>
+      <a href="/colorbox-pages/vi/organizations/">Tổ chức</a>
+      <a href="/colorbox-pages/vi/telegram/">Telegram</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/guides/extra-menus-and-tools/">English</option>
           
@@ -149,25 +150,41 @@
             <option value="/ja/guides/extra-menus-and-tools/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Ngôn ngữ" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/extra-menus-and-tools/">EN</option>
+          
+            <option value="/fr/guides/extra-menus-and-tools/">FR</option>
+          
+            <option value="/id/guides/extra-menus-and-tools/">ID</option>
+          
+            <option value="/vi/guides/extra-menus-and-tools/" selected>VI</option>
+          
+            <option value="/zh-hans/guides/extra-menus-and-tools/">中文</option>
+          
+            <option value="/ja/guides/extra-menus-and-tools/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/extra-menus-and-tools/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/guides/extra-menus-and-tools/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/extra-menus-and-tools/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/guides/extra-menus-and-tools/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/extra-menus-and-tools/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/guides/extra-menus-and-tools/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/extra-menus-and-tools/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/guides/extra-menus-and-tools/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/extra-menus-and-tools/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/guides/extra-menus-and-tools/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/extra-menus-and-tools/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/guides/extra-menus-and-tools/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/install/">Bắt đầu</a>
     </div>
   </header>
 
@@ -178,7 +195,7 @@
 
     <header class="blog-head blog-head-post">
       <p class="blog-kicker">
-        <a href="/vi/guides/">Hướng dẫn</a>
+        <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
       </p>
       <h1>Thêm menu riêng và công cụ riêng của bạn</h1>
       <p class="blog-intro">Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.</p>
@@ -322,7 +339,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/menu-bar.png" alt="Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo." loading="lazy">
+              <img src="/colorbox-pages/static/guides/menu-bar.png" alt="Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo." loading="lazy">
               
               <figcaption>Thanh menu: các menu ở bên phải của vạch chia là những menu dự án của bạn khai báo.</figcaption>
               
@@ -428,12 +445,12 @@
           <ul role="list">
             
             <li>
-              <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+              <a href="/colorbox-pages/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
               <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
             </li>
             
             <li>
-              <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
+              <a href="/colorbox-pages/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
               <span class="guide-related-summary">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</span>
             </li>
             
@@ -584,7 +601,7 @@
     
 
     <p class="blog-back">
-      <a href="/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
+      <a href="/colorbox-pages/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
     </p>
 
   </div>
@@ -598,8 +615,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/vi/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
         
@@ -610,25 +627,26 @@
       <nav class="footer-col" aria-label="Sản phẩm">
         <h3>Sản phẩm</h3>
         <ul role="list">
-          <li><a href="/vi/#features">Tính năng</a></li>
-          <li><a href="/vi/#apps">Ứng dụng</a></li>
-          <li><a href="/vi/#providers">AI của bạn</a></li>
-          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
-          <li><a href="/vi/guides/">Hướng dẫn</a></li>
-          <li><a href="/vi/blog/">Blog</a></li>
-          <li><a href="/vi/install/">Cài đặt</a></li>
-          <li><a href="/vi/download/">Tải về</a></li>
-          <li><a href="/vi/donate/">Ứng hộ</a></li>
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/organizations/">Tổ chức</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/install/">Cài đặt</a></li>
+          <li><a href="/colorbox-pages/vi/download/">Tải về</a></li>
+          <li><a href="/colorbox-pages/vi/donate/">Ứng hộ</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Pháp lý">
         <h3>Pháp lý</h3>
         <ul role="list">
-          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
-          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
-          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
-          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
         </ul>
       </nav>
     </div>
@@ -638,9 +656,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

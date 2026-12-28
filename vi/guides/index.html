@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Hướng dẫn - Colorbox</title>
   <meta name="description" content="Hướng dẫn từng bước: chế độ bàn làm việc, chế độ web, mô hình của các agent, Telegram, lịch, tunnel của Cloudflare, các menu bổ sung và các công cụ bổ sung.">
-  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, Live Mode, IA cục bộ">
+  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, bàn làm việc trên trình duyệt, IA cục bộ">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -80,13 +80,13 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/#webpage", "url": "https://colorbox.dev/vi/guides/", "name": "Hướng dẫn - Colorbox", "description": "Hướng dẫn từng bước: chế độ bàn làm việc, chế độ web, mô hình của các agent, Telegram, lịch, tunnel của Cloudflare, các menu bổ sung và các công cụ bổ sung.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
-  <link rel="stylesheet" href="/static/blog.css">
-  <link rel="stylesheet" href="/static/guides.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
 
 
   
@@ -120,21 +120,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/vi/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Menu chính">
-      <a href="/vi/#features">Tính năng</a>
-      <a href="/vi/telegram/">Telegram</a>
-      <a href="/vi/guides/">Hướng dẫn</a>
-      <a href="/vi/blog/">Blog</a>
+      <a href="/colorbox-pages/vi/">Trang chủ</a>
+      <a href="/colorbox-pages/vi/organizations/">Tổ chức</a>
+      <a href="/colorbox-pages/vi/telegram/">Telegram</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/guides/">English</option>
           
@@ -149,25 +150,41 @@
             <option value="/ja/guides/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Ngôn ngữ" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/">EN</option>
+          
+            <option value="/fr/guides/">FR</option>
+          
+            <option value="/id/guides/">ID</option>
+          
+            <option value="/vi/guides/" selected>VI</option>
+          
+            <option value="/zh-hans/guides/">中文</option>
+          
+            <option value="/ja/guides/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/guides/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/guides/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/guides/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/guides/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/guides/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/guides/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/install/">Bắt đầu</a>
     </div>
   </header>
 
@@ -196,7 +213,7 @@
             </li>
           
             <li>
-              <a href="#guides-category-3">Live Mode</a>
+              <a href="#guides-category-3">bàn làm việc trên trình duyệt</a>
               <span class="blog-category-count">2</span>
             </li>
           
@@ -235,7 +252,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+            <a href="/colorbox-pages/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
           </h3>
 
           <p class="blog-excerpt">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</p>
@@ -247,7 +264,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/gui-mode/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/gui-mode/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -267,7 +284,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
+            <a href="/colorbox-pages/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
           </h3>
 
           <p class="blog-excerpt">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</p>
@@ -279,7 +296,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/web-mode/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/web-mode/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -307,7 +324,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
+            <a href="/colorbox-pages/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
           </h3>
 
           <p class="blog-excerpt">Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.</p>
@@ -319,7 +336,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/ai-provider/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/ai-provider/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -339,7 +356,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
+            <a href="/colorbox-pages/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
           </h3>
 
           <p class="blog-excerpt">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.</p>
@@ -351,7 +368,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/provider-key/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/provider-key/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -371,7 +388,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/telegram/">Trò chuyện với agent của bạn qua Telegram</a>
+            <a href="/colorbox-pages/vi/guides/telegram/">Trò chuyện với agent của bạn qua Telegram</a>
           </h3>
 
           <p class="blog-excerpt">Tạo một bot, dán token của nó, và mở hộp thoại: agent của bạn trả lời bạn trên điện thoại, và báo cáo với bạn ở đó khi cửa sổ đã đóng.</p>
@@ -383,7 +400,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/telegram/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/telegram/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -403,7 +420,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/calendar/">Hẹn một việc và theo dõi nó trong lịch</a>
+            <a href="/colorbox-pages/vi/guides/calendar/">Hẹn một việc và theo dõi nó trong lịch</a>
           </h3>
 
           <p class="blog-excerpt">Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.</p>
@@ -415,7 +432,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/calendar/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/calendar/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -425,7 +442,7 @@
     </section>
     
     <section class="blog-group" id="guides-category-3">
-      <h2 class="blog-group-title">Live Mode</h2>
+      <h2 class="blog-group-title">bàn làm việc trên trình duyệt</h2>
 
       <div class="blog-list">
         
@@ -434,7 +451,7 @@
             
             <span class="blog-card-icon" aria-hidden="true">🌍</span>
             
-            <span class="blog-category">Live Mode</span>
+            <span class="blog-category">bàn làm việc trên trình duyệt</span>
             <span class="blog-reading">
               
                 khoảng 10 phút để xong
@@ -443,19 +460,19 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
+            <a href="/colorbox-pages/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
           </h3>
 
-          <p class="blog-excerpt">Công khai desktop của Live Mode bằng một tunnel của Cloudflare, và tới nó từ bất cứ đâu: khởi động máy chủ, công khai desktop, lấy địa chỉ và token, rồi mở trang.</p>
+          <p class="blog-excerpt">Công khai bàn làm việc trên trình duyệt bằng một tunnel của Cloudflare, và tới nó từ bất cứ đâu: khởi động máy chủ, công khai bàn làm việc trên trình duyệt, lấy địa chỉ và token, rồi mở trang.</p>
 
           
           <p class="blog-card-outcome">
             <span class="blog-card-outcome-label">Điều bạn sẽ làm</span>
-            Desktop của Live Mode được công khai trên internet: nó trả lời trên một địa chỉ của Cloudflare, và một người mở nó từ bất kỳ trình duyệt nào với địa chỉ đó và token.
+            Bàn làm việc trên trình duyệt được công khai trên internet: nó trả lời trên một địa chỉ của Cloudflare, và một người mở nó từ bất kỳ trình duyệt nào với địa chỉ đó và token.
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/web-desktop-cloudflare/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/web-desktop-cloudflare/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -466,7 +483,7 @@
             
             <span class="blog-card-icon" aria-hidden="true">🔗</span>
             
-            <span class="blog-category">Live Mode</span>
+            <span class="blog-category">bàn làm việc trên trình duyệt</span>
             <span class="blog-reading">
               
                 khoảng 25 phút để xong
@@ -475,19 +492,19 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/custom-domain-cloudflare-tunnel/">Xuất bản bàn làm việc của Live Mode trên tên miền của bạn</a>
+            <a href="/colorbox-pages/vi/guides/custom-domain-cloudflare-tunnel/">Xuất bản bàn làm việc trên trình duyệt trên tên miền của bạn</a>
           </h3>
 
-          <p class="blog-excerpt">Công khai desktop của Live Mode trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.</p>
+          <p class="blog-excerpt">Công khai bàn làm việc trên trình duyệt trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.</p>
 
           
           <p class="blog-card-outcome">
             <span class="blog-card-outcome-label">Điều bạn sẽ làm</span>
-            Desktop của Live Mode trả lời trên tên miền của chính bạn, và giữ nguyên địa chỉ đó khi máy khởi động lại.
+            Bàn làm việc trên trình duyệt trả lời trên tên miền của chính bạn, và giữ nguyên địa chỉ đó khi máy khởi động lại.
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/custom-domain-cloudflare-tunnel/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/custom-domain-cloudflare-tunnel/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -515,7 +532,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/extra-menus-and-tools/">Thêm menu riêng và công cụ riêng của bạn</a>
+            <a href="/colorbox-pages/vi/guides/extra-menus-and-tools/">Thêm menu riêng và công cụ riêng của bạn</a>
           </h3>
 
           <p class="blog-excerpt">Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.</p>
@@ -527,7 +544,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/extra-menus-and-tools/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/extra-menus-and-tools/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -555,7 +572,7 @@
           </div>
 
           <h3>
-            <a href="/vi/guides/join-friend-network/">Kết nối một trợ lý trên máy với trung tâm quản trị của mạng lưới của bạn</a>
+            <a href="/colorbox-pages/vi/guides/join-friend-network/">Kết nối một trợ lý trên máy với trung tâm quản trị của mạng lưới của bạn</a>
           </h3>
 
           <p class="blog-excerpt">Joining một agent máy tính vào một mạng các agent: hãy đăng nhập vào trung tâm quản trị, xin một mã, gõ mã đó vào agent, rồi tìm agent đó trong danh sách của mạng.</p>
@@ -567,7 +584,7 @@
           </p>
           
 
-          <a class="blog-more" href="/vi/guides/join-friend-network/">
+          <a class="blog-more" href="/colorbox-pages/vi/guides/join-friend-network/">
             Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -588,8 +605,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/vi/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
         
@@ -600,25 +617,26 @@
       <nav class="footer-col" aria-label="Sản phẩm">
         <h3>Sản phẩm</h3>
         <ul role="list">
-          <li><a href="/vi/#features">Tính năng</a></li>
-          <li><a href="/vi/#apps">Ứng dụng</a></li>
-          <li><a href="/vi/#providers">AI của bạn</a></li>
-          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
-          <li><a href="/vi/guides/">Hướng dẫn</a></li>
-          <li><a href="/vi/blog/">Blog</a></li>
-          <li><a href="/vi/install/">Cài đặt</a></li>
-          <li><a href="/vi/download/">Tải về</a></li>
-          <li><a href="/vi/donate/">Ứng hộ</a></li>
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/organizations/">Tổ chức</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/install/">Cài đặt</a></li>
+          <li><a href="/colorbox-pages/vi/download/">Tải về</a></li>
+          <li><a href="/colorbox-pages/vi/donate/">Ứng hộ</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Pháp lý">
         <h3>Pháp lý</h3>
         <ul role="list">
-          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
-          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
-          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
-          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
         </ul>
       </nav>
     </div>
@@ -628,9 +646,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

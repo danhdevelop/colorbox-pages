@@ -80,10 +80,10 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/install/#webpage", "url": "https://colorbox.dev/vi/install/", "name": "Trang cài đặt của Colorbox - trình cài đặt làm gì", "description": "Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Trình cài đặt của Colorbox làm gì trên máy bạn: bốn bước, dung lượng tải về, những nền tảng agent chạy, và agent nằm ở đâu.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
 
   
@@ -117,21 +117,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/vi/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/vi/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Menu chính">
-      <a href="/vi/#features">Tính năng</a>
-      <a href="/vi/telegram/">Telegram</a>
-      <a href="/vi/guides/">Hướng dẫn</a>
-      <a href="/vi/blog/">Blog</a>
+      <a href="/colorbox-pages/vi/">Trang chủ</a>
+      <a href="/colorbox-pages/vi/organizations/">Tổ chức</a>
+      <a href="/colorbox-pages/vi/telegram/">Telegram</a>
+      <a href="/colorbox-pages/vi/guides/">Hướng dẫn</a>
+      <a href="/colorbox-pages/vi/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/install/">English</option>
           
@@ -146,25 +147,41 @@
             <option value="/ja/install/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Ngôn ngữ" onchange="window.location.href = this.value;">
+          
+            <option value="/en/install/">EN</option>
+          
+            <option value="/fr/install/">FR</option>
+          
+            <option value="/id/install/">ID</option>
+          
+            <option value="/vi/install/" selected>VI</option>
+          
+            <option value="/zh-hans/install/">中文</option>
+          
+            <option value="/ja/install/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/install/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/install/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/install/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/install/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/install/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/install/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/install/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/install/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/install/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/install/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/install/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/install/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
+      <a class="btn btn-primary" href="/colorbox-pages/vi/install/">Bắt đầu</a>
     </div>
   </header>
 
@@ -397,7 +414,7 @@
           </div>
 
           <figure class="step-figure">
-            <img src="/static/install/installer-start.png" alt="Lấy tệp đúng với nền tảng của bạn"
+            <img src="/colorbox-pages/static/install/installer-start.png" alt="Lấy tệp đúng với nền tảng của bạn"
                  width="900" height="640"
                  loading="lazy" decoding="async">
             <figcaption class="visually-hidden">Lấy tệp đúng với nền tảng của bạn</figcaption>
@@ -522,7 +539,7 @@
           </div>
 
           <figure class="step-figure">
-            <img src="/static/install/installer-installed.png" alt="Chuẩn bị máy và cài agent"
+            <img src="/colorbox-pages/static/install/installer-installed.png" alt="Chuẩn bị máy và cài agent"
                  width="900" height="640"
                  loading="lazy" decoding="async">
             <figcaption class="visually-hidden">Chuẩn bị máy và cài agent</figcaption>
@@ -577,7 +594,7 @@
           </div>
 
           <figure class="step-figure">
-            <img src="/static/install/agent-provider.png" alt="Chỉ nó tới AI bạn muốn dùng"
+            <img src="/colorbox-pages/static/install/agent-provider.png" alt="Chỉ nó tới AI bạn muốn dùng"
                  width="618" height="342"
                  loading="lazy" decoding="async">
             <figcaption class="visually-hidden">Chỉ nó tới AI bạn muốn dùng</figcaption>
@@ -632,7 +649,7 @@
           </div>
 
           <figure class="step-figure">
-            <img src="/static/install/agent-chat.png" alt="Nói điều bạn muốn"
+            <img src="/colorbox-pages/static/install/agent-chat.png" alt="Nói điều bạn muốn"
                  width="1280" height="820"
                  loading="lazy" decoding="async">
             <figcaption class="visually-hidden">Nói điều bạn muốn</figcaption>
@@ -718,11 +735,11 @@
            agent, so the page of the files and the landing page are both
            here. -->
       <div class="download-actions">
-        <a class="btn btn-primary" href="/vi/download/">
+        <a class="btn btn-primary" href="/colorbox-pages/vi/download/">
           Mọi tệp của bản phát hành
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <a class="btn btn-ghost" href="/vi/">
+        <a class="btn btn-ghost" href="/colorbox-pages/vi/">
           Quay lại trang giới thiệu
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
@@ -739,8 +756,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/vi/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/vi/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
         
@@ -751,25 +768,26 @@
       <nav class="footer-col" aria-label="Sản phẩm">
         <h3>Sản phẩm</h3>
         <ul role="list">
-          <li><a href="/vi/#features">Tính năng</a></li>
-          <li><a href="/vi/#apps">Ứng dụng</a></li>
-          <li><a href="/vi/#providers">AI của bạn</a></li>
-          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
-          <li><a href="/vi/guides/">Hướng dẫn</a></li>
-          <li><a href="/vi/blog/">Blog</a></li>
-          <li><a href="/vi/install/">Cài đặt</a></li>
-          <li><a href="/vi/download/">Tải về</a></li>
-          <li><a href="/vi/donate/">Ứng hộ</a></li>
+          <li><a href="/colorbox-pages/vi/#features">Tính năng</a></li>
+          <li><a href="/colorbox-pages/vi/organizations/">Tổ chức</a></li>
+          <li><a href="/colorbox-pages/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/colorbox-pages/vi/#providers">AI của bạn</a></li>
+          <li><a href="/colorbox-pages/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/colorbox-pages/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/colorbox-pages/vi/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/vi/install/">Cài đặt</a></li>
+          <li><a href="/colorbox-pages/vi/download/">Tải về</a></li>
+          <li><a href="/colorbox-pages/vi/donate/">Ứng hộ</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Pháp lý">
         <h3>Pháp lý</h3>
         <ul role="list">
-          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
-          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
-          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
-          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/colorbox-pages/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/colorbox-pages/vi/privacy/#cookies">Cookie</a></li>
         </ul>
       </nav>
     </div>
@@ -779,9 +797,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

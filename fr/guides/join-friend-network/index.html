@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Joindre un agent de bureau à la console de votre réseau - Guides Colorbox</title>
   <meta name="description" content="Rejoignez un agent de bureau avec un réseau d&#x27;agents : connectez-vous à la console, demandez-lui un code, tapez ce code dans l&#x27;agent, et retrouvez l&#x27;agent dans la liste du réseau.">
-  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, Live Mode, IA locale">
+  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, bureau dans le navigateur, IA locale">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -80,13 +80,13 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/join-friend-network/#webpage", "url": "https://colorbox.dev/fr/guides/join-friend-network/", "name": "Joindre un agent de bureau à la console de votre réseau - Guides Colorbox", "description": "Rejoignez un agent de bureau avec un réseau d'agents : connectez-vous à la console, demandez-lui un code, tapez ce code dans l'agent, et retrouvez l'agent dans la liste du réseau.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
-  <link rel="stylesheet" href="/static/blog.css">
-  <link rel="stylesheet" href="/static/guides.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
 
 
   
@@ -120,21 +120,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/fr/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Navigation principale">
-      <a href="/fr/#features">Fonctions</a>
-      <a href="/fr/telegram/">Telegram</a>
-      <a href="/fr/guides/">Guides</a>
-      <a href="/fr/blog/">Blog</a>
+      <a href="/colorbox-pages/fr/">Accueil</a>
+      <a href="/colorbox-pages/fr/organizations/">Organisations</a>
+      <a href="/colorbox-pages/fr/telegram/">Telegram</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Langue</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/guides/join-friend-network/">English</option>
           
@@ -149,25 +150,41 @@
             <option value="/ja/guides/join-friend-network/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Langue" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/join-friend-network/">EN</option>
+          
+            <option value="/fr/guides/join-friend-network/" selected>FR</option>
+          
+            <option value="/id/guides/join-friend-network/">ID</option>
+          
+            <option value="/vi/guides/join-friend-network/">VI</option>
+          
+            <option value="/zh-hans/guides/join-friend-network/">中文</option>
+          
+            <option value="/ja/guides/join-friend-network/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/join-friend-network/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/guides/join-friend-network/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/join-friend-network/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/guides/join-friend-network/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/join-friend-network/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/guides/join-friend-network/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/join-friend-network/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/guides/join-friend-network/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/join-friend-network/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/guides/join-friend-network/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/join-friend-network/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/guides/join-friend-network/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/install/">Commencer</a>
     </div>
   </header>
 
@@ -178,7 +195,7 @@
 
     <header class="blog-head blog-head-post">
       <p class="blog-kicker">
-        <a href="/fr/guides/">Guides</a>
+        <a href="/colorbox-pages/fr/guides/">Guides</a>
       </p>
       <h1>Joindre un agent de bureau à la console de votre réseau</h1>
       <p class="blog-intro">Rejoignez un agent de bureau avec un réseau d&#x27;agents : connectez-vous à la console, demandez-lui un code, tapez ce code dans l&#x27;agent, et retrouvez l&#x27;agent dans la liste du réseau.</p>
@@ -316,7 +333,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              Certaines versions de la fenêtre cachent le menu Network. Le panneau est le même, et le Live Mode le porte.
+              Certaines versions de la fenêtre cachent le menu Network. Le panneau est le même, et le bureau dans le navigateur le porte.
             </p>
             
           </article>
@@ -383,7 +400,7 @@
           <ul role="list">
             
             <li>
-              <a href="/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
+              <a href="/colorbox-pages/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
               <span class="guide-related-summary">Ouvrez l&#x27;agent sur votre ordinateur, demandez-lui votre première chose, et faites le tour de la fenêtre : le chat à gauche, les menus en haut, les panneaux à droite.</span>
             </li>
             
@@ -502,7 +519,7 @@
     
 
     <p class="blog-back">
-      <a href="/fr/guides/">&larr; Retour aux guides</a>
+      <a href="/colorbox-pages/fr/guides/">&larr; Retour aux guides</a>
     </p>
 
   </div>
@@ -516,8 +533,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/fr/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
         
@@ -528,25 +545,26 @@
       <nav class="footer-col" aria-label="Produit">
         <h3>Produit</h3>
         <ul role="list">
-          <li><a href="/fr/#features">Fonctions</a></li>
-          <li><a href="/fr/#apps">Applications</a></li>
-          <li><a href="/fr/#providers">Votre IA</a></li>
-          <li><a href="/fr/#faq">Questions fréquentes</a></li>
-          <li><a href="/fr/guides/">Guides</a></li>
-          <li><a href="/fr/blog/">Blog</a></li>
-          <li><a href="/fr/install/">Installation</a></li>
-          <li><a href="/fr/download/">Télécharger</a></li>
-          <li><a href="/fr/donate/">Faire un don</a></li>
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/organizations/">Organisations</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/install/">Installation</a></li>
+          <li><a href="/colorbox-pages/fr/download/">Télécharger</a></li>
+          <li><a href="/colorbox-pages/fr/donate/">Faire un don</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Mentions légales">
         <h3>Mentions légales</h3>
         <ul role="list">
-          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
-          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
-          <li><a href="/fr/privacy/#security">Sécurité</a></li>
-          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
         </ul>
       </nav>
     </div>
@@ -556,9 +574,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

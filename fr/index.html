@@ -80,10 +80,10 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/#webpage", "url": "https://colorbox.dev/fr/", "name": "Colorbox - l'agent IA gratuit sur votre propre machine", "description": "Colorbox est une application gratuite sur votre machine. Vous lui parlez comme à une personne : elle range vos fichiers, écrit vos réponses et fait le reste. macOS, Linux, Windows.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "SoftwareApplication", "name": "Colorbox", "url": "https://colorbox.dev/", "description": "Colorbox est une application gratuite sur votre machine. Vous lui parlez comme à une personne : elle range vos fichiers, écrit vos réponses et fait le reste. macOS, Linux, Windows.", "applicationCategory": "ProductivityApplication", "operatingSystem": "macOS, Linux", "downloadUrl": "https://github.com/danhdevelop/colorbox-pages/releases/latest", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
 
   
@@ -117,21 +117,22 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/fr/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/fr/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Navigation principale">
-      <a href="/fr/#features">Fonctions</a>
-      <a href="/fr/telegram/">Telegram</a>
-      <a href="/fr/guides/">Guides</a>
-      <a href="/fr/blog/">Blog</a>
+      <a href="/colorbox-pages/fr/">Accueil</a>
+      <a href="/colorbox-pages/fr/organizations/">Organisations</a>
+      <a href="/colorbox-pages/fr/telegram/">Telegram</a>
+      <a href="/colorbox-pages/fr/guides/">Guides</a>
+      <a href="/colorbox-pages/fr/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
       <div class="language-form">
         <label class="visually-hidden" for="id_landing_language">Langue</label>
-        <select id="id_landing_language" onchange="window.location.href = this.value;">
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
           
             <option value="/en/">English</option>
           
@@ -146,25 +147,41 @@
             <option value="/ja/">日本語</option>
           
         </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Langue" onchange="window.location.href = this.value;">
+          
+            <option value="/en/">EN</option>
+          
+            <option value="/fr/" selected>FR</option>
+          
+            <option value="/id/">ID</option>
+          
+            <option value="/vi/">VI</option>
+          
+            <option value="/zh-hans/">中文</option>
+          
+            <option value="/ja/">日本語</option>
+          
+        </select>
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
+      <a class="btn btn-primary" href="/colorbox-pages/fr/install/">Commencer</a>
     </div>
   </header>
 
@@ -190,7 +207,7 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="/fr/install/">
+          <a class="btn btn-primary btn-lg" href="/colorbox-pages/fr/install/">
             Commencer
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
@@ -690,7 +707,7 @@
            they exist and points at them, so the copy of the page stays
            short. -->
       <div class="download-actions">
-        <a class="btn btn-ghost" href="/fr/guides/">
+        <a class="btn btn-ghost" href="/colorbox-pages/fr/guides/">
           Tous les guides
           <span class="arrow" aria-hidden="true">&rarr;</span>
         </a>
@@ -743,7 +760,7 @@
           <summary>Est-ce que ça marche sur Windows, et qu'est-ce que WSL ?</summary>
           <p>Oui : sur Windows l'agent tourne dans WSL, la distribution Linux que Windows embarque.</p>
           <p class="muted">
-            <a href="/fr/install/">Lire la page d'installation</a>
+            <a href="/colorbox-pages/fr/install/">Lire la page d'installation</a>
           </p>
         </details>
 
@@ -751,7 +768,7 @@
           <summary>Comment commencer ?</summary>
           <p>Le guide vous conduit étape par étape : prenez le programme d'installation de votre plateforme, choisissez le dossier, et donnez à l'agent une vraie tâche.</p>
           <p class="muted">
-            <a href="/fr/install/">Commencer</a>
+            <a href="/colorbox-pages/fr/install/">Commencer</a>
           </p>
         </details>
       </div>
@@ -764,7 +781,7 @@
     <section class="cta">
       <h2>Votre agent est à un téléchargement d'ici</h2>
       <p>Installez-la, apportez l'IA que vous aimez, et donnez-lui une vraie tâche. La première est gratuite, et toutes les autres aussi.</p>
-      <a class="btn btn-primary btn-lg" href="/fr/install/">
+      <a class="btn btn-primary btn-lg" href="/colorbox-pages/fr/install/">
         Commencer
         <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
@@ -778,8 +795,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/fr/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/fr/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
         
@@ -790,25 +807,26 @@
       <nav class="footer-col" aria-label="Produit">
         <h3>Produit</h3>
         <ul role="list">
-          <li><a href="/fr/#features">Fonctions</a></li>
-          <li><a href="/fr/#apps">Applications</a></li>
-          <li><a href="/fr/#providers">Votre IA</a></li>
-          <li><a href="/fr/#faq">Questions fréquentes</a></li>
-          <li><a href="/fr/guides/">Guides</a></li>
-          <li><a href="/fr/blog/">Blog</a></li>
-          <li><a href="/fr/install/">Installation</a></li>
-          <li><a href="/fr/download/">Télécharger</a></li>
-          <li><a href="/fr/donate/">Faire un don</a></li>
+          <li><a href="/colorbox-pages/fr/#features">Fonctions</a></li>
+          <li><a href="/colorbox-pages/fr/organizations/">Organisations</a></li>
+          <li><a href="/colorbox-pages/fr/#apps">Applications</a></li>
+          <li><a href="/colorbox-pages/fr/#providers">Votre IA</a></li>
+          <li><a href="/colorbox-pages/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/colorbox-pages/fr/guides/">Guides</a></li>
+          <li><a href="/colorbox-pages/fr/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/fr/install/">Installation</a></li>
+          <li><a href="/colorbox-pages/fr/download/">Télécharger</a></li>
+          <li><a href="/colorbox-pages/fr/donate/">Faire un don</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Mentions légales">
         <h3>Mentions légales</h3>
         <ul role="list">
-          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
-          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
-          <li><a href="/fr/privacy/#security">Sécurité</a></li>
-          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/colorbox-pages/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/colorbox-pages/fr/privacy/#cookies">Cookies</a></li>
         </ul>
       </nav>
     </div>
@@ -818,9 +836,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>
