@@ -203,7 +203,7 @@
         </h1>
 
         <p class="lede">
-          Colorbox 是一个免费的应用程序，安装在你自己电脑上。你像跟人一样跟它说话：它整理你的文件、替你写回复、发布你的帖子，还能做出你需要的小页面。不用写代码，不用注册账号，不用按人头付费，我们也不会向你收取任何 token 费用。
+          Colorbox 是一个免费的应用程序，安装在你自己电脑上。你像跟人一样跟它说话，它就在你的屏幕上干活。
         </p>
 
         <div class="hero-actions">
@@ -237,31 +237,16 @@
         </ul>
       </div>
 
-      <!-- The window of the application, doing the work. The page shows
-           the product instead of describing it. -->
-      <div class="hero-demo">
-        <div class="session">
-          <div class="session-bar">
-            <span class="session-dot" aria-hidden="true"></span>
-            <span class="session-title">一句话，一件做完的事</span>
-          </div>
-
-          <div class="session-body">
-            <p class="session-line user">把我下载文件夹里的每一张发票都放进一张表里。</p>
-            <p class="session-line agent">正在查看你的文件。</p>
-            <ul class="session-tools" role="list">
-              <li><code>Downloads</code><span>找到 48 张发票</span></li>
-              <li><code>receipts.xlsx</code><span>一张按日期排好的表</span></li>
-            </ul>
-            <p class="session-line done">做完了。下个月它还会再做一次。</p>
-          </div>
-
-          <div class="session-foot">
-            <span class="session-pulse" aria-hidden="true"></span>
-            <span>每一步都发生在你的屏幕上。</span>
-          </div>
-        </div>
-      </div>
+      <!-- The real window of the application, doing one job. The page
+           shows the product instead of describing it. -->
+      <figure class="hero-shot">
+        <img src="/static/hero-app.png" width="960" height="640"
+             alt="读者自己电脑上的应用程序">
+        <figcaption>
+          <strong>一句话，一件做完的事</strong>
+          <span>每一步都发生在你的屏幕上。</span>
+        </figcaption>
+      </figure>
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -271,65 +256,31 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>人们都让它做什么</h2>
-        <p>你用一句自己顺口的话说，它就把事情做完，并让你看到它做了什么。</p>
+        <p>你用一句顺口的话说，它就把事情做完，并让你看到它做了什么。</p>
       </header>
 
       <!-- The jobs of a normal week. They are the proof that the agent
            is for everybody and not only for the people who build
            software. -->
-      <div class="cards">
+      <div class="cards cards-four">
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#129534;</span>
           <h3>你忘掉的那些账单</h3>
-          <p>它在你的文件里找出每一张发票，汇成一张表，让你看清你还欠着谁的。</p>
+          <p>它把你文件里的每一张发票汇成一张表。</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#9993;</span>
           <h3>你一直拖着不回的那封回复</h3>
           <p>它用你的语气写好回复，你点发送就行。</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128247;</span>
           <h3>没人命名的那些照片</h3>
           <p>它按照拍摄日期，给三百张照片重新命名。</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128200;</span>
           <h3>你店里的数字</h3>
           <p>每天早上，它打开一个页面，显示昨天的营业额。</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#127760;</span>
-          <h3>一次发布，三个平台</h3>
-          <p>你写一遍，它就发到你的各个账号上。</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128269;</span>
-          <h3>你找不到的那个文件</h3>
-          <p>它翻遍你的整台电脑，找出你弄丢的文件。</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128197;</span>
-          <h3>每周都要做的那件事</h3>
-          <p>它盯着一个文件夹，文件一到手就开始做。</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128241;</span>
-          <h3>装在口袋里的手机</h3>
-          <p>在任何地方用 Telegram 问它，它就在那里回答。</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128218;</span>
-          <h3>你想学会的那件事</h3>
-          <p>它讲解、重复，还给你做一个练习用的小页面。</p>
         </div>
       </div>
       </div>
@@ -342,7 +293,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>谁都能用</h2>
-        <p>不用注册账号，不用交银行卡，不用写代码，也不用等谁准备好。应用程序免费，归你自己，你想什么时候用就什么时候用。</p>
+        <p>不用注册账号，不用交银行卡，不用写代码。</p>
       </header>
 
       <!-- Three steps, and the third one is the agent doing the job. -->
@@ -350,17 +301,17 @@
         <li>
           <span class="step-number">1</span>
           <h3>下载文件</h3>
-          <p>给你的电脑准备一个文件：macOS、Linux 或 Windows。免费。</p>
+          <p>给你的电脑准备一个文件：macOS、Linux 或 Windows。</p>
         </li>
         <li>
           <span class="step-number">2</span>
           <h3>说出你想要什么</h3>
-          <p>像你对人说话那样打出来就行。不用命令，也不用脚本。</p>
+          <p>像你对人说话那样打出来就行。</p>
         </li>
         <li>
           <span class="step-number">3</span>
           <h3>看着它干活</h3>
-          <p>每一步都显示在你的屏幕上，事情都在你自己的电脑上完成。</p>
+          <p>每一步都显示在你的屏幕上。</p>
         </li>
       </ol>
 
@@ -370,7 +321,7 @@
       <div class="matrix">
         <div class="matrix-item">
           <strong>不用账号</strong>
-          <span>你不用注册账号，也没有人问你要邮箱。</span>
+          <span>没有人问你要邮箱。</span>
         </div>
         <div class="matrix-item">
           <strong>不用银行卡</strong>
@@ -382,7 +333,7 @@
         </div>
         <div class="matrix-item">
           <strong>不用等待</strong>
-          <span>它跑在你自己电脑上：你什么时候启动，它什么时候开始。</span>
+          <span>它跑在你自己电脑上。</span>
         </div>
       </div>
 
@@ -413,114 +364,37 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>你会得到什么</h2>
-        <p>安装一次，指向你想要的模型，智能体就在你面前这台电脑上干活。</p>
+        <p>安装一次，指向你想要的模型就行。</p>
       </header>
 
-      <!-- The capabilities, in three columns: the machine, the way it
-           reaches you, and the agent itself. -->
-      <div class="cap-grid">
-        <div class="cap-group">
-          <h3 class="group-title">在你自己的电脑上</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9635;</span>
-              <div class="cap-text">
-                <h4>一个安装包，整个应用</h4>
-                <p>一个文件，一个文件夹，无需账号。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9645;</span>
-              <div class="cap-text">
-                <h4>一个窗口，一个浏览器桌面，并行运行</h4>
-                <p>两个同时打开。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9641;</span>
-              <div class="cap-text">
-                <h4>一个应用，所有平台</h4>
-                <p>macOS、Linux、Windows：同一个智能体。</p>
-              </div>
-            </li>
-          </ul>
+      <!-- The capabilities that matter on the first day: one installer,
+           the two faces of the agent, the phone, and the memory. -->
+      <div class="cards cards-four">
+        <div class="card">
+          <h3>一个安装包，整个应用</h3>
+          <p>一个文件，一个文件夹，无需账号。</p>
         </div>
 
-        <div class="cap-group">
-          <h3 class="group-title">随时找到你</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9993;</span>
-              <div class="cap-text">
-                <h4>装在口袋里的 Telegram</h4>
-                <p>在任何地方和它对话。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#8644;</span>
-              <div class="cap-text">
-                <h4>给智能体一个公网地址</h4>
-                <p>用你自己的域名，走 https。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9744;</span>
-              <div class="cap-text">
-                <h4>社交网络，不用复制粘贴</h4>
-                <p>它发布，也回复。</p>
-              </div>
-            </li>
-          </ul>
+        <div class="card">
+          <h3>一个窗口，一个浏览器桌面，并行运行</h3>
+          <p>两个同时打开。</p>
         </div>
 
-        <div class="cap-group">
-          <h3 class="group-title">智能体本身</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9679;</span>
-              <div class="cap-text">
-                <h4>会记忆的知识系统</h4>
-                <p>它按意思找回学到的东西。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9881;</span>
-              <div class="cap-text">
-                <h4>运行时写出的新智能体角色</h4>
-                <p>你向助手提出要求，它把角色写出来。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9919;</span>
-              <div class="cap-text">
-                <h4>你的密钥留在金库里</h4>
-                <p>密钥的值不会进入对话。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9998;</span>
-              <div class="cap-text">
-                <h4>真正动手干活的工具，而不只是谈谈而已</h4>
-                <p>它读你的文件，运行你的命令。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9673;</span>
-              <div class="cap-text">
-                <h4>智能体扩展它所生活的应用</h4>
-                <p>它缺工具时会自己写一个。</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#10022;</span>
-              <div class="cap-text">
-                <h4>一个问题背后的整支智能体团队</h4>
-                <p>一个规划者，一个开发者，一个测试者。</p>
-              </div>
-            </li>
-          </ul>
+        <div class="card">
+          <h3>装在口袋里的 Telegram</h3>
+          <p>在任何地方和它对话。</p>
+        </div>
+
+        <div class="card">
+          <h3>会记忆的知识系统</h3>
+          <p>它按意思找回学到的东西。</p>
         </div>
       </div>
+
+      <!-- The window of the browser desktop, doing a job. -->
+      <figure class="feature-shot">
+        <img src="/static/hero-colorbox.svg" width="560" height="380" alt="">
+      </figure>
 
       <!-- The one difference that matters, said once. -->
       <div class="compare">
@@ -528,7 +402,6 @@
           <h3 class="compare-title">别的智能体</h3>
           <ul role="list">
             <li>它们带来工具，然后让你自己去接线。</li>
-            <li>工具由开发它们的人决定。</li>
             <li>工作在一个聊天窗口里发生。</li>
           </ul>
         </div>
@@ -536,7 +409,6 @@
           <h3 class="compare-title">Colorbox</h3>
           <ul role="list">
             <li>智能体自己写缺的工具。</li>
-            <li>它注册自己的工作单元和窗口。</li>
             <li>它操作你的电脑，并展示每一步。</li>
           </ul>
         </div>
@@ -585,7 +457,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>它为你做的小应用</h2>
-        <p>要一个小工具吧 —— 一张数字表、一个视频播放器、一个放笔记的地方 —— 它就做出来，给它一个自己的窗口，并发布出去。</p>
+        <p>要一个小工具吧 —— 它就做出来，给它一个自己的窗口，并发布出去。</p>
       </header>
 
       <!-- The applications the agent builds, shown as the windows they
@@ -654,7 +526,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>带上你自己的 AI</h2>
-        <p>什么也不捆绑。你给出服务商、地址和密钥，应用会把它们记下来。</p>
+        <p>什么也不捆绑。你给出服务商、地址和密钥。</p>
       </header>
 
       <ul class="chips" role="list">
@@ -679,7 +551,7 @@
         </div>
         <div class="matrix-item">
           <strong>运行在你自己电脑上的模型</strong>
-          <span>有 Ollama 就够了，什么都不会离开这台机器。</span>
+          <span>什么都不会离开这台机器。</span>
         </div>
         <div class="matrix-item">
           <strong>你自己的网关</strong>
@@ -700,7 +572,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>指南</h2>
-        <p>有些设置不止一个按钮那么快。指南一步一步告诉你怎么做，应用会在你需要的时候指向它。</p>
+        <p>有些设置不止一个按钮那么快。指南一步一步告诉你怎么做。</p>
       </header>
 
       <!-- The guides live on their own page: the landing page says that
@@ -728,48 +600,22 @@
       <div class="faq">
         <details class="faq-item">
           <summary>它和其他 AI 智能体有什么不同？</summary>
-          <p>别的 agent 把工具带来，请你接上去。这个 agent 会把缺的那件工具自己做出来，接着就用，并且把每一步都给你看。</p>
+          <p>它把缺的那件工具自己做出来，并且把每一步都给你看。</p>
         </details>
 
         <details class="faq-item">
           <summary>真的免费吗？</summary>
-          <p>是的：应用免费下载、免费使用，费用由你付给服务商；如果模型跑在你自己的电脑上，你一分钱也不花。</p>
+          <p>是的：应用免费下载、免费使用。</p>
         </details>
 
         <details class="faq-item">
           <summary>我必须会编程吗？</summary>
-          <p>不用。只要你能用一句话说出想要什么，就能用这个智能体。</p>
+          <p>只要你能用一句话说清想要什么，就能用它。</p>
         </details>
 
         <details class="faq-item">
           <summary>我需要注册账号吗？</summary>
-          <p>不需要。你把文件拿下来，打开，跟它说话就行。没有人会问你要邮箱。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>我的密钥放在哪里？</summary>
-          <p>在应用的加密密钥库里：你声明一次密钥，它的值不会进入对话、日志或代码仓库。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>它能离线运行吗？</summary>
-          <p>可以，用跑在自己电脑上的模型即可。用云端服务商时，请求只发往那一家，别处一概不去。</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>在 Windows 上能用吗，WSL 是什么？</summary>
-          <p>可以：在 Windows 上 agent 跑在 WSL 里——Windows 自带的 Linux 发行版。</p>
-          <p class="muted">
-            <a href="/zh-hans/install/">阅读安装页</a>
-          </p>
-        </details>
-
-        <details class="faq-item">
-          <summary>我该怎么开始？</summary>
-          <p>指南一步一步带你走：取上你自己平台的安装程序，选好文件夹，然后给 agent 一件真正要做的事。</p>
-          <p class="muted">
-            <a href="/zh-hans/install/">开始使用</a>
-          </p>
+          <p>不需要。没有人会问你要邮箱。</p>
         </details>
       </div>
       </div>
@@ -780,7 +626,7 @@
     <!-- ------------------------------------------------------------- -->
     <section class="cta">
       <h2>你的智能体只差一次下载</h2>
-      <p>装上它，带上你喜欢的 AI，然后给它一件真实的任务。第一件免费，之后也一样免费。</p>
+      <p>装上它，带上你喜欢的 AI，然后给它一件真实的任务。</p>
       <a class="btn btn-primary btn-lg" href="/zh-hans/install/">
         开始使用
         <span class="arrow" aria-hidden="true">&rarr;</span>

@@ -203,7 +203,7 @@
         </h1>
 
         <p class="lede">
-          Colorbox est une application gratuite que vous installez sur votre propre machine. Vous lui parlez comme à une personne : il range vos fichiers, écrit vos réponses, publie vos posts et construit les petites pages dont vous avez besoin. Pas de code, pas de compte, pas de place à payer, aucun token facturé par nos soins.
+          Colorbox est une application gratuite que vous installez sur votre propre machine. Vous lui parlez comme à une personne, et il travaille sur votre écran.
         </p>
 
         <div class="hero-actions">
@@ -237,31 +237,16 @@
         </ul>
       </div>
 
-      <!-- The window of the application, doing the work. The page shows
-           the product instead of describing it. -->
-      <div class="hero-demo">
-        <div class="session">
-          <div class="session-bar">
-            <span class="session-dot" aria-hidden="true"></span>
-            <span class="session-title">Une phrase, un travail terminé</span>
-          </div>
-
-          <div class="session-body">
-            <p class="session-line user">Mets toutes les factures de mon dossier Téléchargements dans un seul tableau.</p>
-            <p class="session-line agent">Je regarde vos fichiers.</p>
-            <ul class="session-tools" role="list">
-              <li><code>Downloads</code><span>48 factures trouvées</span></li>
-              <li><code>receipts.xlsx</code><span>un seul tableau, trié par date</span></li>
-            </ul>
-            <p class="session-line done">C'est fait. Il fera de même le mois prochain.</p>
-          </div>
-
-          <div class="session-foot">
-            <span class="session-pulse" aria-hidden="true"></span>
-            <span>Chaque étape se passe à l'écran.</span>
-          </div>
-        </div>
-      </div>
+      <!-- The real window of the application, doing one job. The page
+           shows the product instead of describing it. -->
+      <figure class="hero-shot">
+        <img src="/static/hero-app.png" width="960" height="640"
+             alt="L'application, sur l'ordinateur du lecteur">
+        <figcaption>
+          <strong>Une phrase, un travail terminé</strong>
+          <span>Chaque étape se passe à l'écran.</span>
+        </figcaption>
+      </figure>
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -271,65 +256,31 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Ce que les gens lui demandent</h2>
-        <p>Vous le dites en une phrase, dans la langue qui vous va. Il fait le travail et vous montre ce qu'il a fait.</p>
+        <p>Vous le dites en une phrase. Il fait le travail et vous montre ce qu'il a fait.</p>
       </header>
 
       <!-- The jobs of a normal week. They are the proof that the agent
            is for everybody and not only for the people who build
            software. -->
-      <div class="cards">
+      <div class="cards cards-four">
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#129534;</span>
           <h3>Les factures oubliées</h3>
-          <p>Il trouve chaque facture dans vos fichiers et les met dans un seul tableau de ce que vous devez.</p>
+          <p>Il met chaque facture de vos fichiers dans un seul tableau.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#9993;</span>
           <h3>La réponse que vous repoussez toujours</h3>
           <p>Il écrit la réponse avec vos mots, et vous l'envoyez.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128247;</span>
           <h3>Les photos sans nom</h3>
           <p>Il renomme trois cents photos d'après le jour où elles ont été prises.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128200;</span>
           <h3>Les chiffres de votre boutique</h3>
           <p>Il ouvre une page qui montre les ventes d'hier, chaque matin.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#127760;</span>
-          <h3>Une publication, trois réseaux</h3>
-          <p>Vous l'écrivez une fois ; il la publie sur vos comptes.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128269;</span>
-          <h3>Le fichier introuvable</h3>
-          <p>Il cherche dans toute votre machine le document que vous avez perdu.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128197;</span>
-          <h3>La chose qui revient chaque semaine</h3>
-          <p>Il surveille un dossier et fait le travail dès qu'un fichier arrive.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128241;</span>
-          <h3>Votre téléphone, dans votre poche</h3>
-          <p>Demandez-lui sur Telegram, de n'importe où, et il répond là-bas.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128218;</span>
-          <h3>La chose que vous voulez apprendre</h3>
-          <p>Il explique, il répète, et il vous fait une petite page pour vous entraîner.</p>
         </div>
       </div>
       </div>
@@ -342,7 +293,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Tout le monde peut s'en servir</h2>
-        <p>Pas de compte à ouvrir, pas de carte à donner, pas de code à écrire, pas d'équipe à attendre. L'application est gratuite, elle est à vous, et elle démarre quand vous le voulez.</p>
+        <p>Pas de compte à ouvrir, pas de carte à donner, pas de code à écrire.</p>
       </header>
 
       <!-- Three steps, and the third one is the agent doing the job. -->
@@ -350,17 +301,17 @@
         <li>
           <span class="step-number">1</span>
           <h3>Téléchargez le fichier</h3>
-          <p>Un fichier pour votre machine : macOS, Linux ou Windows. C'est gratuit.</p>
+          <p>Un fichier pour votre machine : macOS, Linux ou Windows.</p>
         </li>
         <li>
           <span class="step-number">2</span>
           <h3>Dites ce que vous voulez</h3>
-          <p>Écrivez-le comme vous le diriez à une personne. Ni commande, ni script.</p>
+          <p>Écrivez-le comme vous le diriez à une personne.</p>
         </li>
         <li>
           <span class="step-number">3</span>
           <h3>Regardez-le travailler</h3>
-          <p>Chaque étape se passe sur votre écran, et tout reste sur votre machine.</p>
+          <p>Chaque étape se passe sur votre écran.</p>
         </li>
       </ol>
 
@@ -370,7 +321,7 @@
       <div class="matrix">
         <div class="matrix-item">
           <strong>Pas de compte</strong>
-          <span>Vous ne créez pas de compte, et personne ne demande votre adresse e-mail.</span>
+          <span>Personne ne demande votre adresse e-mail.</span>
         </div>
         <div class="matrix-item">
           <strong>Pas de carte</strong>
@@ -382,7 +333,7 @@
         </div>
         <div class="matrix-item">
           <strong>Pas d'attente</strong>
-          <span>Il tourne sur votre machine : il démarre quand vous le démarrez.</span>
+          <span>Il tourne sur votre propre machine.</span>
         </div>
       </div>
 
@@ -413,114 +364,37 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Ce que vous obtenez</h2>
-        <p>Vous l'installez une fois, vous le pointez vers le modèle que vous voulez, et l'agent fait tourner la machine devant vous.</p>
+        <p>Vous l'installez une fois et vous le pointez vers le modèle que vous voulez.</p>
       </header>
 
-      <!-- The capabilities, in three columns: the machine, the way it
-           reaches you, and the agent itself. -->
-      <div class="cap-grid">
-        <div class="cap-group">
-          <h3 class="group-title">Sur votre machine</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9635;</span>
-              <div class="cap-text">
-                <h4>Un installateur, toute l'application</h4>
-                <p>Un fichier, un dossier, aucun compte.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9645;</span>
-              <div class="cap-text">
-                <h4>Une fenêtre et un bureau navigateur, côte à côte</h4>
-                <p>Les deux s'ouvrent en même temps.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9641;</span>
-              <div class="cap-text">
-                <h4>Une application, toutes les plateformes</h4>
-                <p>macOS, Linux, Windows : le même agent.</p>
-              </div>
-            </li>
-          </ul>
+      <!-- The capabilities that matter on the first day: one installer,
+           the two faces of the agent, the phone, and the memory. -->
+      <div class="cards cards-four">
+        <div class="card">
+          <h3>Un installateur, toute l'application</h3>
+          <p>Un fichier, un dossier, aucun compte.</p>
         </div>
 
-        <div class="cap-group">
-          <h3 class="group-title">Pour vous joindre</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9993;</span>
-              <div class="cap-text">
-                <h4>Telegram dans votre poche</h4>
-                <p>Parlez-lui depuis n'importe où.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#8644;</span>
-              <div class="cap-text">
-                <h4>Une adresse publique pour votre agent</h4>
-                <p>Votre propre nom, en https.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9744;</span>
-              <div class="cap-text">
-                <h4>Les réseaux sociaux, sans copier-coller</h4>
-                <p>Il publie, et il répond.</p>
-              </div>
-            </li>
-          </ul>
+        <div class="card">
+          <h3>Une fenêtre et un bureau navigateur, côte à côte</h3>
+          <p>Les deux s'ouvrent en même temps.</p>
         </div>
 
-        <div class="cap-group">
-          <h3 class="group-title">L'agent lui-même</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9679;</span>
-              <div class="cap-text">
-                <h4>Un système de connaissances qui se souvient</h4>
-                <p>Il retrouve ce qu'il a appris, par le sens.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9881;</span>
-              <div class="cap-text">
-                <h4>De nouveaux rôles d'agent, écrits à l'exécution</h4>
-                <p>Vous demandez à l'assistant, il écrit le rôle.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9919;</span>
-              <div class="cap-text">
-                <h4>Vos clés restent dans le coffre</h4>
-                <p>La valeur n'arrive jamais dans le chat.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9998;</span>
-              <div class="cap-text">
-                <h4>Des outils qui font le travail, au lieu de seulement en parler</h4>
-                <p>Il lit vos fichiers et lance vos commandes.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9673;</span>
-              <div class="cap-text">
-                <h4>L'agent étend l'application qui l'héberge</h4>
-                <p>Il réclame un outil qu'il n'a pas, et il en écrit un.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#10022;</span>
-              <div class="cap-text">
-                <h4>Une équipe d'agents derrière une seule question</h4>
-                <p>Un planificateur, un développeur, un testeur.</p>
-              </div>
-            </li>
-          </ul>
+        <div class="card">
+          <h3>Telegram dans votre poche</h3>
+          <p>Parlez-lui depuis n'importe où.</p>
+        </div>
+
+        <div class="card">
+          <h3>Un système de connaissances qui se souvient</h3>
+          <p>Il retrouve ce qu'il a appris, par le sens.</p>
         </div>
       </div>
+
+      <!-- The window of the browser desktop, doing a job. -->
+      <figure class="feature-shot">
+        <img src="/static/hero-colorbox.svg" width="560" height="380" alt="">
+      </figure>
 
       <!-- The one difference that matters, said once. -->
       <div class="compare">
@@ -528,7 +402,6 @@
           <h3 class="compare-title">Les autres agents</h3>
           <ul role="list">
             <li>Ils apportent les outils et vous demandent de les brancher.</li>
-            <li>Ce sont les personnes qui les ont construits qui décident des outils.</li>
             <li>Le travail se passe dans une fenêtre de chat.</li>
           </ul>
         </div>
@@ -536,7 +409,6 @@
           <h3 class="compare-title">Colorbox</h3>
           <ul role="list">
             <li>L'agent écrit les outils qui lui manquent.</li>
-            <li>Il enregistre ses propres travailleurs et ses propres fenêtres.</li>
             <li>Il fait tourner votre ordinateur et montre chaque étape.</li>
           </ul>
         </div>
@@ -585,7 +457,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Les petites applications qu'il construit pour vous</h2>
-        <p>Demandez un petit outil - une page de chiffres, un lecteur pour vos vidéos, un endroit pour vos notes - et il le construit, lui donne une fenêtre et le publie.</p>
+        <p>Demandez un petit outil : il le construit, lui donne une fenêtre et le publie.</p>
       </header>
 
       <!-- The applications the agent builds, shown as the windows they
@@ -654,7 +526,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Apportez votre IA</h2>
-        <p>Rien n'est fourni d'avance. Vous donnez un fournisseur, une adresse et une clé, et l'application s'en souvient.</p>
+        <p>Rien n'est fourni d'avance. Vous donnez un fournisseur, une adresse et une clé.</p>
       </header>
 
       <ul class="chips" role="list">
@@ -679,7 +551,7 @@
         </div>
         <div class="matrix-item">
           <strong>Un modèle sur votre propre machine</strong>
-          <span>Ollama suffit, et rien ne quitte la machine.</span>
+          <span>Rien ne quitte la machine.</span>
         </div>
         <div class="matrix-item">
           <strong>Votre propre passerelle</strong>
@@ -700,7 +572,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Guides</h2>
-        <p>Certaines configurations demandent plus qu'un clic. Les guides expliquent quoi faire, étape par étape, et l'application y renvoie quand vous en avez besoin.</p>
+        <p>Certaines configurations demandent plus qu'un clic. Les guides expliquent quoi faire, étape par étape.</p>
       </header>
 
       <!-- The guides live on their own page: the landing page says that
@@ -728,48 +600,22 @@
       <div class="faq">
         <details class="faq-item">
           <summary>En quoi est-ce différent des autres agents IA ?</summary>
-          <p>Les autres vous apportent les outils et vous demandent de les brancher. Cet agent construit l'outil qui lui manque, s'en sert tout de suite et montre chaque étape.</p>
+          <p>Il construit l'outil qui lui manque et montre chaque étape.</p>
         </details>
 
         <details class="faq-item">
           <summary>Est-elle vraiment gratuite ?</summary>
-          <p>Oui : l'application est gratuite à télécharger et gratuite à utiliser, et vous payez votre fournisseur, ou rien du tout si le modèle tourne sur votre machine.</p>
+          <p>Oui : l'application est gratuite à télécharger et gratuite à utiliser.</p>
         </details>
 
         <details class="faq-item">
           <summary>Dois-je savoir coder ?</summary>
-          <p>Non. Si vous pouvez écrire ce que vous voulez en une phrase, vous pouvez utiliser l'agent.</p>
+          <p>Si vous savez écrire une phrase, vous savez vous en servir.</p>
         </details>
 
         <details class="faq-item">
           <summary>Dois-je créer un compte ?</summary>
-          <p>Non. Vous prenez le fichier, vous l'ouvrez et vous lui parlez. Personne ne demande votre adresse e-mail.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Où vivent mes clés ?</summary>
-          <p>Dans le magasin chiffré des clés de l'application : vous déclarez une clé une fois, et la valeur n'arrive jamais dans le chat, les logs ou le dépôt.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Peut-elle fonctionner hors ligne ?</summary>
-          <p>Oui, avec un modèle sur votre machine. Avec un fournisseur cloud, les appels vont chez ce fournisseur et nulle part ailleurs.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Est-ce que ça marche sur Windows, et qu'est-ce que WSL ?</summary>
-          <p>Oui : sur Windows l'agent tourne dans WSL, la distribution Linux que Windows embarque.</p>
-          <p class="muted">
-            <a href="/fr/install/">Lire la page d'installation</a>
-          </p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Comment commencer ?</summary>
-          <p>Le guide vous conduit étape par étape : prenez le programme d'installation de votre plateforme, choisissez le dossier, et donnez à l'agent une vraie tâche.</p>
-          <p class="muted">
-            <a href="/fr/install/">Commencer</a>
-          </p>
+          <p>Non. Personne ne demande votre adresse e-mail.</p>
         </details>
       </div>
       </div>
@@ -780,7 +626,7 @@
     <!-- ------------------------------------------------------------- -->
     <section class="cta">
       <h2>Votre agent est à un téléchargement d'ici</h2>
-      <p>Installez-la, apportez l'IA que vous aimez, et donnez-lui une vraie tâche. La première est gratuite, et toutes les autres aussi.</p>
+      <p>Installez-la, apportez l'IA que vous aimez, et donnez-lui une vraie tâche.</p>
       <a class="btn btn-primary btn-lg" href="/fr/install/">
         Commencer
         <span class="arrow" aria-hidden="true">&rarr;</span>

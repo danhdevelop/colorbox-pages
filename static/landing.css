@@ -951,6 +951,60 @@ body.landing {
 .hero-split h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); }
 
 /* ------------------------------------------------------------------ */
+/* The picture of the real application: a window, not a drawing.       */
+/* ------------------------------------------------------------------ */
+
+.hero-shot {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.6);
+}
+
+.hero-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-shot figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: var(--s3) var(--s4);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.hero-shot figcaption strong { color: var(--text); font-size: 0.9rem; }
+
+/* ------------------------------------------------------------------ */
+/* The drawing of the browser desktop, in the section that says what   */
+/* the reader gets.                                                     */
+/* ------------------------------------------------------------------ */
+
+.feature-shot {
+  margin: var(--s6) 0 0;
+}
+
+.feature-shot img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.5);
+}
+
+/* In the hero of a page, the picture stands in the middle. */
+.hero .feature-shot { text-align: center; }
+.hero .feature-shot img { margin: 0 auto; }
+
+/* ------------------------------------------------------------------ */
 /* The window of the application, working.                             */
 /* ------------------------------------------------------------------ */
 
@@ -1431,7 +1485,7 @@ body.landing {
   /* The two columns of the hero do not fit on a tablet: the promise
      comes first, the window of the application under it. */
   .hero-split { grid-template-columns: 1fr; }
-  .hero-demo { max-width: 560px; }
+  .hero-shot { max-width: 560px; }
   .cap-grid { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: 1fr; }
   .compare { grid-template-columns: 1fr; }

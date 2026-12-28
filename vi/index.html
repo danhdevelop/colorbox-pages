@@ -203,7 +203,7 @@
         </h1>
 
         <p class="lede">
-          Colorbox là ứng dụng miễn phí bạn cài trên máy của mình. Bạn nói chuyện với nó như với một người: nó sắp xếp tệp của bạn, viết thay bạn, đăng bài của bạn và dựng những trang nhỏ bạn cần. Không cần viết code, không cần tài khoản, không phí theo người dùng, không có token nào bị chúng tôi tính phí.
+          Colorbox là ứng dụng miễn phí bạn cài trên máy của mình. Bạn nói chuyện với nó như nói chuyện với một người, và nó làm việc ngay trên màn hình của bạn.
         </p>
 
         <div class="hero-actions">
@@ -237,31 +237,16 @@
         </ul>
       </div>
 
-      <!-- The window of the application, doing the work. The page shows
-           the product instead of describing it. -->
-      <div class="hero-demo">
-        <div class="session">
-          <div class="session-bar">
-            <span class="session-dot" aria-hidden="true"></span>
-            <span class="session-title">Một câu, một việc hoàn thành</span>
-          </div>
-
-          <div class="session-body">
-            <p class="session-line user">Gộp mọi hóa đơn trong thư mục Tải về của tôi vào một bảng.</p>
-            <p class="session-line agent">Đang xem các tệp của bạn.</p>
-            <ul class="session-tools" role="list">
-              <li><code>Downloads</code><span>Tìm thấy 48 hóa đơn</span></li>
-              <li><code>receipts.xlsx</code><span>một bảng, xếp theo ngày</span></li>
-            </ul>
-            <p class="session-line done">Xong. Tháng sau nó sẽ làm tiếp.</p>
-          </div>
-
-          <div class="session-foot">
-            <span class="session-pulse" aria-hidden="true"></span>
-            <span>Mọi bước diễn ra ngay trên màn hình của bạn.</span>
-          </div>
-        </div>
-      </div>
+      <!-- The real window of the application, doing one job. The page
+           shows the product instead of describing it. -->
+      <figure class="hero-shot">
+        <img src="/static/hero-app.png" width="960" height="640"
+             alt="Ứng dụng, trên máy của người đọc">
+        <figcaption>
+          <strong>Một câu, một việc hoàn thành</strong>
+          <span>Mọi bước diễn ra ngay trên màn hình của bạn.</span>
+        </figcaption>
+      </figure>
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -271,65 +256,31 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Những việc người ta nhờ nó làm</h2>
-        <p>Bạn nói trong một câu, bằng ngôn ngữ bạn thấy thoải mái. Nó làm xong rồi và cho bạn xem nó đã làm gì.</p>
+        <p>Bạn nói trong một câu. Nó làm xong việc và cho bạn thấy nó đã làm gì.</p>
       </header>
 
       <!-- The jobs of a normal week. They are the proof that the agent
            is for everybody and not only for the people who build
            software. -->
-      <div class="cards">
+      <div class="cards cards-four">
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#129534;</span>
           <h3>Những hóa đơn bạn quên</h3>
-          <p>Nó tìm mọi hóa đơn trong tệp của bạn và gộp vào một bảng cho biết bạn còn nợ ai.</p>
+          <p>Nó gộp mọi hóa đơn trong tệp của bạn vào một bảng.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#9993;</span>
           <h3>Câu trả lời bạn cứ trì hoãn</h3>
           <p>Nó viết câu trả lời theo đúng giọng của bạn, và bạn bấm gửi.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128247;</span>
           <h3>Những bức ảnh chưa ai đặt tên</h3>
           <p>Nó đổi tên ba trăm bức ảnh theo ngày chúng được chụp.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128200;</span>
           <h3>Con số của cửa hàng bạn</h3>
           <p>Nó mở một trang hiện doanh số hôm qua, mỗi sáng.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#127760;</span>
-          <h3>Một bài đăng, ba mạng xã hội</h3>
-          <p>Bạn viết một lần; nó đăng lên các tài khoản của bạn.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128269;</span>
-          <h3>Tệp bạn không tìm thấy</h3>
-          <p>Nó tìm khắp cả máy tính của bạn tài liệu bạn đã đánh mất.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128197;</span>
-          <h3>Việc lặp lại mỗi tuần</h3>
-          <p>Nó canh một thư mục và làm việc ngay khi có tệp mới.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128241;</span>
-          <h3>Điện thoại của bạn, trong túi bạn</h3>
-          <p>Hỏi nó trên Telegram, từ bất cứ đâu, và nó trả lời ngay đó.</p>
-        </div>
-
-        <div class="card">
-          <span class="card-icon" aria-hidden="true">&#128218;</span>
-          <h3>Thứ bạn muốn học</h3>
-          <p>Nó giải thích, nhắc lại, và làm cho bạn một trang nhỏ để luyện tập.</p>
         </div>
       </div>
       </div>
@@ -342,7 +293,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Ai cũng dùng được</h2>
-        <p>Không cần mở tài khoản, không cần đưa thẻ, không cần viết code, không cần chờ đợi ai cả. Ứng dụng miễn phí, thuộc về bạn, và chạy khi bạn muốn.</p>
+        <p>Không cần mở tài khoản, không cần đưa thẻ, không cần viết mã lệnh.</p>
       </header>
 
       <!-- Three steps, and the third one is the agent doing the job. -->
@@ -350,17 +301,17 @@
         <li>
           <span class="step-number">1</span>
           <h3>Tải tệp</h3>
-          <p>Một tệp cho máy của bạn: macOS, Linux hoặc Windows. Miễn phí.</p>
+          <p>Một tệp cho máy của bạn: macOS, Linux hoặc Windows.</p>
         </li>
         <li>
           <span class="step-number">2</span>
           <h3>Nói điều bạn muốn</h3>
-          <p>Gõ ra như bạn sẽ nói với một người. Không lệnh, không kịch bản.</p>
+          <p>Bạn gõ như cách bạn nói với một người.</p>
         </li>
         <li>
           <span class="step-number">3</span>
           <h3>Xem nó làm việc</h3>
-          <p>Từng bước đều hiện trên màn hình của bạn, và mọi thứ ở lại trên máy bạn.</p>
+          <p>Mọi bước diễn ra ngay trên màn hình của bạn.</p>
         </li>
       </ol>
 
@@ -370,7 +321,7 @@
       <div class="matrix">
         <div class="matrix-item">
           <strong>Không tài khoản</strong>
-          <span>Bạn không phải tạo tài khoản, và không ai hỏi email của bạn.</span>
+          <span>Không ai hỏi email của bạn.</span>
         </div>
         <div class="matrix-item">
           <strong>Không thẻ</strong>
@@ -382,7 +333,7 @@
         </div>
         <div class="matrix-item">
           <strong>Không phải chờ</strong>
-          <span>Nó chạy trên máy của bạn: khởi động khi bạn khởi động nó.</span>
+          <span>Nó chạy trên máy của bạn.</span>
         </div>
       </div>
 
@@ -413,114 +364,37 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Bạn được gì</h2>
-        <p>Bạn cài một lần, trỏ nó tới mô hình bạn muốn, và agent làm việc trên chiếc máy trước mặt bạn.</p>
+        <p>Bạn cài một lần, rồi chỉ cho nó mô hình bạn muốn dùng.</p>
       </header>
 
-      <!-- The capabilities, in three columns: the machine, the way it
-           reaches you, and the agent itself. -->
-      <div class="cap-grid">
-        <div class="cap-group">
-          <h3 class="group-title">Trên máy của bạn</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9635;</span>
-              <div class="cap-text">
-                <h4>Một trình cài, cả ứng dụng</h4>
-                <p>Một tệp, một thư mục, không tài khoản.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9645;</span>
-              <div class="cap-text">
-                <h4>Một cửa sổ và một bàn làm việc trên trình duyệt, song song</h4>
-                <p>Cả hai cùng mở.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9641;</span>
-              <div class="cap-text">
-                <h4>Một ứng dụng, mọi nền tảng</h4>
-                <p>macOS, Linux, Windows: cùng một agent.</p>
-              </div>
-            </li>
-          </ul>
+      <!-- The capabilities that matter on the first day: one installer,
+           the two faces of the agent, the phone, and the memory. -->
+      <div class="cards cards-four">
+        <div class="card">
+          <h3>Một trình cài, cả ứng dụng</h3>
+          <p>Một tệp, một thư mục, không tài khoản.</p>
         </div>
 
-        <div class="cap-group">
-          <h3 class="group-title">Tìm đường tới bạn</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9993;</span>
-              <div class="cap-text">
-                <h4>Telegram trong túi của bạn</h4>
-                <p>Trò chuyện với nó từ mọi nơi.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#8644;</span>
-              <div class="cap-text">
-                <h4>Một địa chỉ công khai cho agent</h4>
-                <p>Tên riêng của bạn, qua https.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9744;</span>
-              <div class="cap-text">
-                <h4>Mạng xã hội, khỏi copy và paste</h4>
-                <p>Nó đăng bài, và nó trả lời.</p>
-              </div>
-            </li>
-          </ul>
+        <div class="card">
+          <h3>Một cửa sổ và một bàn làm việc trên trình duyệt, song song</h3>
+          <p>Cả hai cùng mở.</p>
         </div>
 
-        <div class="cap-group">
-          <h3 class="group-title">Bản thân agent</h3>
-          <ul class="cap-list" role="list">
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9679;</span>
-              <div class="cap-text">
-                <h4>Hệ thống tri thức ghi nhớ</h4>
-                <p>Nó tìm thứ nó đã học, theo ý nghĩa.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9881;</span>
-              <div class="cap-text">
-                <h4>Vai trò agent mới, viết ngay khi chạy</h4>
-                <p>Bạn hỏi trợ lý, nó viết ra vai trò đó.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9919;</span>
-              <div class="cap-text">
-                <h4>Key của bạn nằm trong kho bí mật</h4>
-                <p>Giá trị không bao giờ đến được hộp thoại.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9998;</span>
-              <div class="cap-text">
-                <h4>Công cụ làm việc, chứ không chỉ nói về việc</h4>
-                <p>Nó đọc tệp của bạn và chạy các câu lệnh của bạn.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#9673;</span>
-              <div class="cap-text">
-                <h4>Agent mở rộng chính ứng dụng nơi nó sống</h4>
-                <p>Nó đòi một công cụ mà nó chưa có, và nó viết một cái.</p>
-              </div>
-            </li>
-            <li class="cap-item">
-              <span class="cap-icon" aria-hidden="true">&#10022;</span>
-              <div class="cap-text">
-                <h4>Một đội agent đứng sau một câu hỏi</h4>
-                <p>Một người lập kế hoạch, một nhà phát triển, một người kiểm thử.</p>
-              </div>
-            </li>
-          </ul>
+        <div class="card">
+          <h3>Telegram trong túi của bạn</h3>
+          <p>Trò chuyện với nó từ mọi nơi.</p>
+        </div>
+
+        <div class="card">
+          <h3>Hệ thống tri thức ghi nhớ</h3>
+          <p>Nó tìm thứ nó đã học, theo ý nghĩa.</p>
         </div>
       </div>
+
+      <!-- The window of the browser desktop, doing a job. -->
+      <figure class="feature-shot">
+        <img src="/static/hero-colorbox.svg" width="560" height="380" alt="">
+      </figure>
 
       <!-- The one difference that matters, said once. -->
       <div class="compare">
@@ -528,7 +402,6 @@
           <h3 class="compare-title">Những agent khác</h3>
           <ul role="list">
             <li>Chúng mang công cụ tới và nhờ bạn nối chúng lại.</li>
-            <li>Công cụ do những người làm ra nó quyết định.</li>
             <li>Công việc diễn ra trong một cửa sổ hộp thoại.</li>
           </ul>
         </div>
@@ -536,7 +409,6 @@
           <h3 class="compare-title">Colorbox</h3>
           <ul role="list">
             <li>Agent viết ra những công cụ nó còn thiếu.</li>
-            <li>Nó đăng ký những worker và cửa sổ riêng của nó.</li>
             <li>Nó làm việc trên máy tính của bạn, và hiện từng bước.</li>
           </ul>
         </div>
@@ -585,7 +457,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Những ứng dụng nhỏ nó dựng cho bạn</h2>
-        <p>Bạn chỉ cần nhờ một công cụ nhỏ - một trang số liệu, một trình phát video, một chỗ để ghi chú - và nó dựng ra, cho nó một cửa sổ riêng và công bố.</p>
+        <p>Bạn xin một công cụ nhỏ, và nó làm ra, cho nó một cửa sổ rồi xuất bản.</p>
       </header>
 
       <!-- The applications the agent builds, shown as the windows they
@@ -654,7 +526,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Mang AI của riêng bạn đến</h2>
-        <p>Không có gì được đóng gói sẵn. Bạn đưa một nhà cung cấp, một địa chỉ và một khóa, và ứng dụng ghi nhớ chúng.</p>
+        <p>Không có gì đi kèm sẵn. Bạn đưa nhà cung cấp, địa chỉ và khóa.</p>
       </header>
 
       <ul class="chips" role="list">
@@ -679,7 +551,7 @@
         </div>
         <div class="matrix-item">
           <strong>Mô hình chạy trên máy của bạn</strong>
-          <span>Ollama là đủ, và không gì rời khỏi máy.</span>
+          <span>Không gì rời khỏi máy.</span>
         </div>
         <div class="matrix-item">
           <strong>Cổng kết nối của riêng bạn</strong>
@@ -700,7 +572,7 @@
       <div class="section-inner">
       <header class="section-head">
         <h2>Hướng dẫn</h2>
-        <p>Một số cấu hình cần nhiều hơn một cú nhấp. Các hướng dẫn nói cần làm gì, từng bước một, và ứng dụng trỏ tới chúng khi bạn cần.</p>
+        <p>Một số cấu hình cần nhiều hơn một cú nhấp. Các hướng dẫn nói cần làm gì, từng bước một.</p>
       </header>
 
       <!-- The guides live on their own page: the landing page says that
@@ -728,48 +600,22 @@
       <div class="faq">
         <details class="faq-item">
           <summary>Điều gì khác với những agent AI khác?</summary>
-          <p>Những agent khác đưa sẵn công cụ và bắt bạn tự nối. Agent này tự dựng công cụ còn thiếu, dùng ngay và hiện từng bước.</p>
+          <p>Nó tự dựng công cụ còn thiếu và hiện từng bước.</p>
         </details>
 
         <details class="faq-item">
           <summary>Thật sự miễn phí sao?</summary>
-          <p>Có: ứng dụng miễn phí tải về và miễn phí sử dụng, và bạn trả cho nhà cung cấp của mình, hoặc không phải trả gì cả nếu mô hình chạy trên máy bạn.</p>
+          <p>Có: ứng dụng miễn phí tải về và miễn phí sử dụng.</p>
         </details>
 
         <details class="faq-item">
           <summary>Tôi có phải biết lập trình không?</summary>
-          <p>Không. Nếu bạn viết được điều mình muốn trong một câu, bạn dùng được agent.</p>
+          <p>Nếu bạn viết được một câu, bạn dùng được nó.</p>
         </details>
 
         <details class="faq-item">
           <summary>Tôi có cần tài khoản không?</summary>
-          <p>Không. Bạn tải tệp, mở lên và nói chuyện với nó. Không ai hỏi email của bạn.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Key của tôi nằm ở đâu?</summary>
-          <p>Trong kho khóa đã mã hóa của ứng dụng: bạn khai báo một khóa một lần, và giá trị không bao giờ đến hộp thoại, nhật ký hay kho mã nguồn.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Nó có chạy được khi không có mạng không?</summary>
-          <p>Có, với một mô hình chạy trên máy của bạn. Với một nhà cung cấp đám mây, các lời gọi đi tới nhà cung cấp đó và không đi đâu khác.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Nó có chạy trên Windows không, và WSL là gì?</summary>
-          <p>Có: trên Windows agent chạy bên trong WSL, bản phân phối Linux do Windows mang theo.</p>
-          <p class="muted">
-            <a href="/vi/install/">Đọc trang cài đặt</a>
-          </p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Làm sao để bắt đầu?</summary>
-          <p>Hướng dẫn đưa bạn từng bước: lấy trình cài đặt cho nền tảng của bạn, chọn thư mục, và giao cho agent một việc thật.</p>
-          <p class="muted">
-            <a href="/vi/install/">Bắt đầu</a>
-          </p>
+          <p>Không. Không ai hỏi email của bạn.</p>
         </details>
       </div>
       </div>
@@ -780,7 +626,7 @@
     <!-- ------------------------------------------------------------- -->
     <section class="cta">
       <h2>Agent của bạn chỉ cách một lần tải về</h2>
-      <p>Cài đặt, mang AI bạn thích đến, rồi giao cho nó một việc thật. Việc đầu tiên miễn phí, và mọi việc sau cũng vậy.</p>
+      <p>Cài đặt, mang AI bạn thích đến, rồi giao cho nó một việc thật.</p>
       <a class="btn btn-primary btn-lg" href="/vi/install/">
         Bắt đầu
         <span class="arrow" aria-hidden="true">&rarr;</span>
