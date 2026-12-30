@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="vi" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Hệ thống tri thức: những gì agent ghi nhớ - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Agent ghi lại những gì nó học thế nào, nó tìm lại điều đó theo ý nghĩa chứ không theo từ khóa như thế nào, và điều đó thay đổi gì trong cách nó làm việc cùng bạn.">
+  <meta name="keywords" content="Agent AI, hướng dẫn, cửa sổ của agent, Telegram, AI cục bộ">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/guides/the-knowledge-system/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Hệ thống tri thức: những gì agent ghi nhớ - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Agent ghi lại những gì nó học thế nào, nó tìm lại điều đó theo ý nghĩa chứ không theo từ khóa như thế nào, và điều đó thay đổi gì trong cách nó làm việc cùng bạn.">
+  <meta property="og:url" content="https://colorbox.dev/vi/guides/the-knowledge-system/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hệ thống tri thức: những gì agent ghi nhớ - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Agent ghi lại những gì nó học thế nào, nó tìm lại điều đó theo ý nghĩa chứ không theo từ khóa như thế nào, và điều đó thay đổi gì trong cách nó làm việc cùng bạn.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/the-knowledge-system/#webpage", "url": "https://colorbox.dev/vi/guides/the-knowledge-system/", "name": "Hệ thống tri thức: những gì agent ghi nhớ - Hướng dẫn Colorbox", "description": "Agent ghi lại những gì nó học thế nào, nó tìm lại điều đó theo ý nghĩa chứ không theo từ khóa như thế nào, và điều đó thay đổi gì trong cách nó làm việc cùng bạn.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/vi/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/vi/">Trang chủ</a>
+      <a href="/vi/organizations/">Tổ chức</a>
+      <a href="/vi/telegram/">Telegram</a>
+      <a href="/vi/guides/">Hướng dẫn</a>
+      <a href="/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-knowledge-system/">English</option>
+          
+            <option value="/fr/guides/the-knowledge-system/">Français</option>
+          
+            <option value="/id/guides/the-knowledge-system/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-knowledge-system/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-knowledge-system/">简体中文</option>
+          
+            <option value="/ja/guides/the-knowledge-system/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Ngôn ngữ" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-knowledge-system/">EN</option>
+          
+            <option value="/fr/guides/the-knowledge-system/">FR</option>
+          
+            <option value="/id/guides/the-knowledge-system/">ID</option>
+          
+            <option value="/vi/guides/the-knowledge-system/" selected>VI</option>
+          
+            <option value="/zh-hans/guides/the-knowledge-system/">中文</option>
+          
+            <option value="/ja/guides/the-knowledge-system/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/the-knowledge-system/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/the-knowledge-system/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/the-knowledge-system/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/the-knowledge-system/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/the-knowledge-system/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/the-knowledge-system/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/vi/guides/">Hướng dẫn</a>
+      </p>
+      <h1>Hệ thống tri thức: những gì agent ghi nhớ</h1>
+      <p class="blog-intro">Agent ghi lại những gì nó học thế nào, nó tìm lại điều đó theo ý nghĩa chứ không theo từ khóa như thế nào, và điều đó thay đổi gì trong cách nó làm việc cùng bạn.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Hiểu về agent</span>
+        <span class="blog-reading">
+          
+            Đọc 6 phút
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        
+          <h2>Trên trang này</h2>
+          <ol role="list">
+            
+              <li><a href="#what-it-is">Hệ thống tri thức là gì</a></li>
+            
+              <li><a href="#how-it-is-built">Cách nó được xây dựng</a></li>
+            
+              <li><a href="#what-it-gives-you">Nó cho bạn điều gì</a></li>
+            
+              <li><a href="#in-the-real-world">Ở đâu nó giúp ích trong thế giới thực</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="what-it-is" class="blog-section">
+          <h2>Hệ thống tri thức là gì</h2>
+          
+
+
+<p>Hệ thống tri thức là bộ nhớ của agent. Khi nó học một điều sẽ có ý nghĩa về sau - dự án của bạn được xây dựng thế nào, một quyết định đã được chốt, một lỗi đã được sửa, một cách làm việc bạn đã yêu cầu - nó ghi lại. Khi cuộc trò chuyện đi lại gần chủ đề đó, nó tìm những gì nó đã viết.</p>
+
+<p>Bộ nhớ thuộc về dự án. Không có tài khoản và không có đám mây: những gì một dự án biết được viết trong thư mục của dự án đó, trên máy chạy nó. Hai dự án trên cùng một máy không chia sẻ những gì chúng biết, và không gì trong đó được gửi đi đâu.</p>
+
+
+<ul role="list">
+  
+  <li>Agent tự viết ra nó, và bạn có thể bảo nó nhớ một điều gì đó.</li>
+  
+  <li>Nó được tìm thấy theo ý nghĩa: bạn không phải lặp lại đúng những từ bạn đã dùng lần đầu.</li>
+  
+  <li>Mỗi mục nhớ mang một kiểu, một mức ưu tiên và các thẻ, nên bạn biết đó là thứ gì.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>Cách nó được xây dựng</h2>
+          
+
+
+<p>Một mục nhớ là một dòng trong kho nhỏ của dự án: văn bản, kiểu, mức ưu tiên, các thẻ, và thư mục nó thuộc về. Một dòng có thể thuộc về nhiều thư mục, và một mục nhớ của thư mục cha được tìm thấy từ mọi thư mục bên dưới nó.</p>
+
+<p>Việc tìm trộn hai cách tìm. Từ của câu hỏi bạn được so khớp như mục lục của một cuốn sách, và ý nghĩa của câu hỏi bạn được so với ý nghĩa của mục nhớ bởi một mô hình embedding nhỏ. Hai điểm số được trộn lại, nên một mục nhớ được tìm thấy bởi cả cách diễn đạt lẫn ý nghĩa của nó.</p>
+
+
+<ul role="list">
+  
+  <li>Mô hình embedding là một mô hình nhỏ, và nó chạy trên máy của bạn: không một văn bản nào trong bộ nhớ của bạn rời khỏi máy tính.</li>
+  
+  <li>Những mục nhớ quan trọng tự đưa mình trở lại cuộc trò chuyện, trước khi câu trả lời được viết ra. Bạn không phải xin chúng; chúng đến khi chủ đề ấy xuất hiện.</li>
+  
+  <li>Công việc cũng được ghi lại: những công cụ đã được gọi, những quyết định đã được chốt, những tệp đã được đọc.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>Nó cho bạn điều gì</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Agent không còn bắt đầu từ con số không mỗi phiên mới. Những quy ước của dự án bạn, tên các tệp, các quyết định của tuần trước đã có sẵn ở đó.</li>
+  
+  <li>Những câu hỏi bạn phải hỏi lại trở nên ít hơn, và câu trả lời càng cụ thể hơn với dự án của bạn.</li>
+  
+  <li>Bạn có thể đọc nó, sửa nó và xóa nó: khung của cửa sổ hiện những gì agent nhớ, và bạn quyết định cái gì ở lại.</li>
+  
+  <li>Những gì nó học nằm lại trên máy bạn, bên cạnh các tệp của bạn.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="in-the-real-world" class="blog-section">
+          <h2>Ở đâu nó giúp ích trong thế giới thực</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Một dự án bạn quay lại mỗi ngày: agent biết bạn đã dừng ở đâu, và nó không hỏi lại bạn các thư mục của bạn tên gì.</li>
+  
+  <li>Một việc mất nhiều tuần: công việc, các quyết định và những ngõ cụt được ghi lại, nên phiên làm việc sau bắt đầu từ giữa chừng thay vì từ đầu.</li>
+  
+  <li>Một lỗi quay lại: cách sửa và lý do nằm trong bộ nhớ, và agent không vấp lại vào nó hai lần.</li>
+  
+  <li>Một cách làm việc là của bạn: nói một lần bạn muốn câu trả lời viết thế nào, và những câu trả lời sau đó trông sẽ như vậy.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Những hướng dẫn khác cùng chủ đề</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
+          <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
+        </li>
+        
+        <li>
+          <a href="/vi/guides/extra-menus-and-tools/">Thêm menu riêng và công cụ riêng của bạn</a>
+          <span class="guide-related-summary">Thêm một menu vào cửa sổ của agent và một công cụ của riêng bạn: hãy viết tệp JSON của menu, viết phần python cho các mục của nó, viết công cụ, rồi lập chỉ mục để agent tìm thấy.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/vi/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        
+        <p class="footer-contact">Liên hệ: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/vi/#features">Tính năng</a></li>
+          <li><a href="/vi/organizations/">Tổ chức</a></li>
+          <li><a href="/vi/#apps">Việc nó làm</a></li>
+          <li><a href="/vi/#providers">AI của bạn</a></li>
+          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/vi/blog/">Blog</a></li>
+          <li><a href="/vi/install/">Cài đặt</a></li>
+          <li><a href="/vi/download/">Tải về</a></li>
+          <li><a href="/vi/donate/">Ứng hộ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. Bảo lưu mọi quyền.</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

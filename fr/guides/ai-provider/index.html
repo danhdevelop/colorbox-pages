@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Donnez à l&#x27;agent le modèle de votre choix - Guides Colorbox</title>
   <meta name="description" content="Ouvrez les réglages des agents, choisissez le service et le modèle d&#x27;un rôle, collez votre clé et voyez l&#x27;agent y répondre.">
-  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, bureau dans le navigateur, IA locale">
+  <meta name="keywords" content="Agent IA, guides, la fenêtre de l&#x27;agent, Telegram, IA locale">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -239,7 +239,7 @@
         
         <section class="guide-outcome">
           <h2>Ce que vous allez faire</h2>
-          <p>Un rôle de l&#x27;agent pointe vers le service et le modèle de votre choix, avec votre propre clé, dans la fenêtre comme dans le navigateur.</p>
+          <p>Un rôle de l&#x27;agent désigne le service et le modèle de votre choix, avec votre propre clé, dans la fenêtre de l&#x27;agent.</p>
         </section>
         
 
@@ -436,7 +436,7 @@
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Vous verrez</span>
-              La réponse arrive, et les outils que l&#x27;agent a appelés sont écrits au-dessus. L&#x27;autre porte - la fenêtre ou le navigateur - montre le même choix.
+              La réponse arrive, et les outils que l&#x27;agent a appelés sont écrits au-dessus d&#x27;elle. Chaque rôle de la fenêtre montre le même choix.
             </p>
             
             
@@ -449,7 +449,7 @@
         <section class="guide-done">
           <h2>C'est fait</h2>
           
-          <p>Le rôle de l&#x27;agent appelle le modèle de votre choix, avec votre propre clé. Les prochaines choses qui valent la peine sont la clé d&#x27;un autre service et l&#x27;agent dans un navigateur.</p>
+          <p>L&#x27;agent de ce rôle appelle le modèle de votre choix, avec votre propre clé. Les prochaines choses qui valent la peine d&#x27;être faites sont la clé d&#x27;un autre service et les menus de votre projet.</p>
           
           
           <p class="guide-done-next">Où aller ensuite</p>
@@ -458,11 +458,6 @@
             <li>
               <a href="/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
               <span class="guide-related-summary">Ouvrez l&#x27;agent sur votre ordinateur, demandez-lui votre première chose, et faites le tour de la fenêtre : le chat à gauche, les menus en haut, les panneaux à droite.</span>
-            </li>
-            
-            <li>
-              <a href="/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
-              <span class="guide-related-summary">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</span>
             </li>
             
           </ul>
@@ -481,7 +476,7 @@
 
 <p>Le point d&#x27;accès d&#x27;un rôle et la clé d&#x27;un rôle sont cherchés dans quatre couches. L&#x27;environnement contient ce qu&#x27;un déploiement fixe. Le document de la configuration contient ce que le projet déclare. Les constantes du code contiennent ce que personne n&#x27;a choisi. Et par-dessus tout cela se trouve le choix de la personne devant l&#x27;écran.</p>
 
-<p>Votre choix est la couche du dessus : c&#x27;est ce qu&#x27;écrivent les réglages de la fenêtre et le panneau du navigateur. Il vit dans le fichier des surcharges, sur la machine de la personne, en dehors du projet. Rien de tout cela ne voyage avec le code.</p>
+<p>Votre choix est la couche du dessus : c&#x27;est ce que les réglages de la fenêtre écrivent. Il vit dans le fichier des surcharges, sur la machine de la personne, en dehors du projet. Rien de tout cela ne voyage avec le code.</p>
 
 
 <ul role="list">
@@ -511,23 +506,6 @@
 <p>Le panneau est compact à dessein. Le service tient sur une ligne - la liste apporte avec elle l&#x27;adresse et le protocole. L&#x27;adresse de la personne s&#x27;affiche quand le service ne figure pas au catalogue. Les modèles sont des puces que la personne clique. La clé a son propre champ.</p>
 
 <p>Le panneau demande au point d&#x27;accès quels modèles il sert : vous voyez donc ce que vous pouvez choisir avant de le choisir. Cet appel sort vers le réseau, il s&#x27;exécute donc dans un thread et la fenêtre ne se fige jamais.</p>
-
-
-
-
-
-
-
-          </section>
-          
-          <section id="in-the-browser" class="blog-section">
-            <h3>Dans le navigateur</h3>
-            
-
-
-<p>Le client du navigateur a le même panneau, dans l&#x27;onglet des agents. Il écrit la même couche, à travers le même module : les deux portes ne peuvent donc jamais diverger, un rôle aboutit toujours au même point d&#x27;accès, quelle que soit la porte que vous ayez prise.</p>
-
-<p>Les libellés appartiennent au navigateur : le panneau répond avec des données et avec les clés des textes, pour que la page puisse les afficher dans la langue du lecteur.</p>
 
 
 
@@ -622,7 +600,7 @@
   
   <li>Le rôle répond avec une erreur du service : le modèle n&#x27;est pas servi par ce point d&#x27;accès. Choisissez un autre modèle parmi les puces.</li>
   
-  <li>Le changement n&#x27;est pas vu par l&#x27;autre porte : la fenêtre et le navigateur relisent le fichier, fermez donc le panneau et rouvrez-le.</li>
+  <li>Le changement n&#x27;est pas vu par le panneau : la fenêtre relit le fichier, donc fermez le panneau et rouvrez-le.</li>
   
 </ul>
 
@@ -670,7 +648,7 @@
         <ul role="list">
           <li><a href="/fr/#features">Fonctions</a></li>
           <li><a href="/fr/organizations/">Organisations</a></li>
-          <li><a href="/fr/#apps">Applications</a></li>
+          <li><a href="/fr/#apps">Ce qu'il fait</a></li>
           <li><a href="/fr/#providers">Votre IA</a></li>
           <li><a href="/fr/#faq">Questions fréquentes</a></li>
           <li><a href="/fr/guides/">Guides</a></li>

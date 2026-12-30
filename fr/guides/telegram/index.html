@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Parlez à votre agent depuis Telegram - Guides Colorbox</title>
   <meta name="description" content="Créez un bot, collez son jeton, et ouvrez le chat : votre agent vous répond sur votre téléphone, et il vous y fait un rapport quand la fenêtre est fermée.">
-  <meta name="keywords" content="Agent IA, guides, tunnel Cloudflare, domaine personnalisé, bureau dans le navigateur, IA locale">
+  <meta name="keywords" content="Agent IA, guides, la fenêtre de l&#x27;agent, Telegram, IA locale">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -258,7 +258,7 @@
             
             <li>
               <strong>L&#x27;agent qui tourne</strong>
-              <span>Le serveur du bureau dans le navigateur est un processus de longue durée. Le canal Telegram lui appartient : lancez-le avant la configuration, sinon les réponses ne reviennent jamais.</span>
+              <span>L&#x27;agent est un processus de longue durée. Le canal de Telegram lui appartient : lancez-le avant la configuration, sinon les réponses ne reviennent jamais.</span>
             </li>
             
           </ul>
@@ -392,7 +392,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              Rien ne revient : le serveur du bureau dans le navigateur ne tourne pas. Le canal appartient au serveur, pas à la fenêtre seule.
+              Rien ne revient : l&#x27;agent ne tourne pas. Le canal appartient à l&#x27;agent, pas à la seule fenêtre.
             </p>
             
           </article>
@@ -403,7 +403,7 @@
             </p>
             <h3 class="guide-step-title">Laissez l&#x27;agent vous faire un rapport</h3>
             
-            <p>Fermez la fenêtre de l&#x27;agent, ou laissez-la comme elle est, et laissez l&#x27;agent travailler. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait son rapport ; quand le bureau est parti, l&#x27;agent passe sur Telegram.</p>
+            <p>Fermez la fenêtre de l&#x27;agent, ou laissez-la comme elle est, et laissez l&#x27;agent travailler. Tant que la fenêtre est ouverte l&#x27;agent y fait rapport ; quand la fenêtre a disparu, l&#x27;agent passe à Telegram.</p>
             
             
             
@@ -416,7 +416,7 @@
             
             <p class="guide-step-note">
               <span class="guide-step-label">Si cela ne marche pas</span>
-              Un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, vous êtes répondu sur votre téléphone.
+              Un message arrivé sur Telegram est toujours répondu sur Telegram, même quand la fenêtre est ouverte : vous avez demandé depuis votre téléphone, vous êtes répondu sur votre téléphone.
             </p>
             
           </article>
@@ -428,16 +428,11 @@
         <section class="guide-done">
           <h2>C'est fait</h2>
           
-          <p>Votre agent vous répond sur votre téléphone et vous y fait un rapport quand la fenêtre est fermée. Les prochaines choses qui valent la peine sont l&#x27;agent dans un navigateur et le calendrier des tâches.</p>
+          <p>Votre agent vous répond sur votre téléphone et vous y fait rapport quand la fenêtre est fermée. Les prochaines choses qui valent la peine d&#x27;être faites sont le calendrier des tâches et les menus de votre projet.</p>
           
           
           <p class="guide-done-next">Où aller ensuite</p>
           <ul role="list">
-            
-            <li>
-              <a href="/fr/guides/web-mode/">Faites tourner l&#x27;agent dans un navigateur et joignez-le de n&#x27;importe où</a>
-              <span class="guide-related-summary">Démarrez le serveur de l&#x27;agent, ouvrez son bureau dans un navigateur, et joignez-le depuis un autre ordinateur avec l&#x27;adresse et le jeton qu&#x27;il vous donne.</span>
-            </li>
             
             <li>
               <a href="/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
@@ -458,9 +453,9 @@
             
 
 
-<p>Le serveur du bureau dans le navigateur est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait ses rapports, et vous lui répondez depuis votre téléphone.</p>
+<p>L&#x27;agent est un processus de longue durée. Quand la fenêtre de l&#x27;agent est fermée, il n&#x27;a aucun moyen de vous joindre. Le canal de Telegram est ce moyen : l&#x27;agent vous y fait rapport, et vous lui répondez depuis votre téléphone.</p>
 
-<p>Le bureau est le premier canal. Tant qu&#x27;un bureau est connecté, l&#x27;agent y fait ses rapports. Quand le bureau a disparu, l&#x27;agent bascule sur Telegram. Et un message arrivé sur Telegram est toujours répondu sur Telegram, même quand un bureau est connecté : vous avez demandé depuis votre téléphone, on vous répond sur votre téléphone.</p>
+<p>La fenêtre est le premier canal. Tant que la fenêtre est ouverte, l&#x27;agent y fait rapport. Quand la fenêtre a disparu, l&#x27;agent passe à Telegram. Et un message arrivé sur Telegram est toujours répondu sur Telegram, même quand la fenêtre est ouverte : vous avez demandé depuis votre téléphone, vous êtes répondu sur votre téléphone.</p>
 
 
 
@@ -475,7 +470,7 @@
             
 
 
-<p>La configuration se lance depuis le bouton du panneau de chat - celui qui porte le nom du chat Telegram qui pilote la session. La fenêtre de l&#x27;agent et le panneau du navigateur montrent les mêmes étapes avec les mêmes mots.</p>
+<p>La configuration est lancée depuis le bouton du panneau de chat - celui qui porte le nom du chat Telegram qui conduit la session. La fenêtre de l&#x27;agent montre les mêmes étapes avec les mêmes mots.</p>
 
 
 
@@ -539,7 +534,7 @@
   
   <li>La machine ne parvient pas à joindre l&#x27;API de Telegram : le réseau de cet ordinateur n&#x27;y arrive pas. Le token est très probablement correct.</li>
   
-  <li>Le chat est connecté mais l&#x27;agent ne répond pas : le serveur du bureau dans le navigateur n&#x27;est pas démarré. Le canal appartient au serveur, pas à la seule fenêtre.</li>
+  <li>Le chat est connecté mais l&#x27;agent ne répond pas : l&#x27;agent ne tourne pas. Le canal appartient à l&#x27;agent, pas à la seule fenêtre.</li>
   
 </ul>
 
@@ -587,7 +582,7 @@
         <ul role="list">
           <li><a href="/fr/#features">Fonctions</a></li>
           <li><a href="/fr/organizations/">Organisations</a></li>
-          <li><a href="/fr/#apps">Applications</a></li>
+          <li><a href="/fr/#apps">Ce qu'il fait</a></li>
           <li><a href="/fr/#providers">Votre IA</a></li>
           <li><a href="/fr/#faq">Questions fréquentes</a></li>
           <li><a href="/fr/guides/">Guides</a></li>

@@ -39,12 +39,12 @@
     ".role-maker",
     ".matrix-item",
     ".shot",
+    ".loop-step",
     ".guide-item",
     ".steps li",
     ".faq-item",
     ".figure",
-    ".cta",
-    ".hero-stats li"
+    ".cta"
   ].join(", ");
 
   function markRevealTargets() {

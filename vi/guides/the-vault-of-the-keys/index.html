@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="vi" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Kho khóa: những khóa không bao giờ đến khung chat - Hướng dẫn Colorbox</title>
+  <meta name="description" content="Các khóa của người đọc được giữ ngoài mã, ngoài cuộc trò chuyện và ngoài nhật ký như thế nào, và điều đó đem lại gì cho bạn khi agent làm việc với những dịch vụ bạn trả tiền.">
+  <meta name="keywords" content="Agent AI, hướng dẫn, cửa sổ của agent, Telegram, AI cục bộ">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Kho khóa: những khóa không bao giờ đến khung chat - Hướng dẫn Colorbox">
+  <meta property="og:description" content="Các khóa của người đọc được giữ ngoài mã, ngoài cuộc trò chuyện và ngoài nhật ký như thế nào, và điều đó đem lại gì cho bạn khi agent làm việc với những dịch vụ bạn trả tiền.">
+  <meta property="og:url" content="https://colorbox.dev/vi/guides/the-vault-of-the-keys/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+  <meta property="og:locale" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kho khóa: những khóa không bao giờ đến khung chat - Hướng dẫn Colorbox">
+  <meta name="twitter:description" content="Các khóa của người đọc được giữ ngoài mã, ngoài cuộc trò chuyện và ngoài nhật ký như thế nào, và điều đó đem lại gì cho bạn khi agent làm việc với những dịch vụ bạn trả tiền.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/the-vault-of-the-keys/#webpage", "url": "https://colorbox.dev/vi/guides/the-vault-of-the-keys/", "name": "Kho khóa: những khóa không bao giờ đến khung chat - Hướng dẫn Colorbox", "description": "Các khóa của người đọc được giữ ngoài mã, ngoài cuộc trò chuyện và ngoài nhật ký như thế nào, và điều đó đem lại gì cho bạn khi agent làm việc với những dịch vụ bạn trả tiền.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/vi/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Menu chính">
+      <a href="/vi/">Trang chủ</a>
+      <a href="/vi/organizations/">Tổ chức</a>
+      <a href="/vi/telegram/">Telegram</a>
+      <a href="/vi/guides/">Hướng dẫn</a>
+      <a href="/vi/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Ngôn ngữ</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-vault-of-the-keys/">English</option>
+          
+            <option value="/fr/guides/the-vault-of-the-keys/">Français</option>
+          
+            <option value="/id/guides/the-vault-of-the-keys/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-vault-of-the-keys/" selected>Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-vault-of-the-keys/">简体中文</option>
+          
+            <option value="/ja/guides/the-vault-of-the-keys/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Ngôn ngữ" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-vault-of-the-keys/">EN</option>
+          
+            <option value="/fr/guides/the-vault-of-the-keys/">FR</option>
+          
+            <option value="/id/guides/the-vault-of-the-keys/">ID</option>
+          
+            <option value="/vi/guides/the-vault-of-the-keys/" selected>VI</option>
+          
+            <option value="/zh-hans/guides/the-vault-of-the-keys/">中文</option>
+          
+            <option value="/ja/guides/the-vault-of-the-keys/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/the-vault-of-the-keys/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/the-vault-of-the-keys/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/the-vault-of-the-keys/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/the-vault-of-the-keys/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/the-vault-of-the-keys/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/the-vault-of-the-keys/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/vi/guides/">Hướng dẫn</a>
+      </p>
+      <h1>Kho khóa: những khóa không bao giờ đến khung chat</h1>
+      <p class="blog-intro">Các khóa của người đọc được giữ ngoài mã, ngoài cuộc trò chuyện và ngoài nhật ký như thế nào, và điều đó đem lại gì cho bạn khi agent làm việc với những dịch vụ bạn trả tiền.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Hiểu về agent</span>
+        <span class="blog-reading">
+          
+            Đọc 6 phút
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Trên trang này">
+        
+          <h2>Trên trang này</h2>
+          <ol role="list">
+            
+              <li><a href="#what-it-is">Kho khóa là gì</a></li>
+            
+              <li><a href="#how-it-is-built">Cách nó được xây dựng</a></li>
+            
+              <li><a href="#what-it-gives-you">Nó cho bạn điều gì</a></li>
+            
+              <li><a href="#in-the-real-world">Ở đâu nó giúp ích trong thế giới thực</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="what-it-is" class="blog-section">
+          <h2>Kho khóa là gì</h2>
+          
+
+
+<p>Kho khóa là nơi giữ các khóa của người đọc. Các khóa của những dịch vụ AI, của các mạng xã hội, của các cơ sở dữ liệu: chúng được ghi một lần, ở một chỗ, và agent lấy chúng từ đó khi cần.</p>
+
+<p>Giá trị của một khóa không bao giờ quay lại với bạn. Nó không được hiện trong khung chat, không được in trong nhật ký, không được viết trong mã của một dự án, và không được viết trong một tệp mà agent đọc. Cái quay lại là siêu dữ liệu: tên của khóa, nhãn của nó, các máy chủ mà nó được gắn vào.</p>
+
+
+<ul role="list">
+  
+  <li>Khóa được gõ trong một terminal, bởi bạn. Nó không đi qua cuộc trò chuyện.</li>
+  
+  <li>Kho chỉ có một: một script, một menu của dự án bạn và chính agent đều mở cùng một kho, dù chúng chạy từ thư mục nào.</li>
+  
+  <li>Một khóa thuộc về một máy chủ: nó được khai báo cho địa chỉ mà nó dùng, và chỉ địa chỉ đó.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>Cách nó được xây dựng</h2>
+          
+
+
+<p>Một khóa được khai báo trước khi dùng: phần khai báo giữ tên, nhãn và các máy chủ, không gì khác. Phần khai báo là siêu dữ liệu, và nó có thể nằm trong mã của dự án bạn mà không có bí mật nào trong đó.</p>
+
+<p>Khi agent gọi một dịch vụ, khóa được chèn vào yêu cầu đúng lúc gửi đi, và câu trả lời của dịch vụ quay lại mà không có nó. Khi khóa bị thiếu, lỗi nêu tên khóa và máy chủ, và không nói gì khác.</p>
+
+
+<ul role="list">
+  
+  <li>Giá trị bị che bởi chính kho đó trong mọi kết quả xuất, nên một giá trị được in ra vẫn là giá trị đã che.</li>
+  
+  <li>Bạn thấy những gì có ở đó mà không thấy giá trị của nó: danh sách hiện tên, loại và một gợi ý, không bao giờ hiện khóa.</li>
+  
+  <li>Một khóa được gỡ đi đúng như cách nó được đặt vào, và agent nói ra điều đó lần sau khi cần nó.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>Nó cho bạn điều gì</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Dự án của bạn có thể được chia sẻ, xuất bản hoặc đặt lên một máy chủ: nó mang tên của những khóa nó cần, và không có bí mật nào.</li>
+  
+  <li>Cuộc trò chuyện vẫn sạch: agent nói về công việc, còn khóa nằm sau yêu cầu.</li>
+  
+  <li>Một nơi để đổi một khóa: kho trên máy giữ nó, và mọi dịch vụ cần nó đều lấy từ đó.</li>
+  
+  <li>Nhật ký vẫn đọc được: những gì agent đã làm được ghi lại, và không có khóa nào được ghi kèm.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="in-the-real-world" class="blog-section">
+          <h2>Ở đâu nó giúp ích trong thế giới thực</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Một dự án bạn đẩy lên nơi của riêng mình: các khóa nằm lại trên máy của bạn, và mã chỉ mang tên của chúng.</li>
+  
+  <li>Một dịch vụ bạn trả tiền: bạn gõ khóa một lần, và agent dùng nó cho mọi yêu cầu từ hôm đó trở đi.</li>
+  
+  <li>Một máy bạn cho ai đó mượn: kho nằm trên máy đó, và nó đi theo máy.</li>
+  
+  <li>Một khóa hết hạn: bạn thay nó trong kho, và không có gì trong dự án của bạn phải thay đổi.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Những hướng dẫn khác cùng chủ đề</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/vi/guides/provider-key/">Lấy khóa của dịch vụ, từng bước</a>
+          <span class="guide-related-summary">Mỗi dịch vụ giấu khóa của nó trong trung tâm quản trị riêng: mở phần của dịch vụ bạn dùng, tạo khóa ở đó, rồi dán vào cửa sổ của agent.</span>
+        </li>
+        
+        <li>
+          <a href="/vi/guides/ai-provider/">Cho trợ lý mô hình của bạn chọn</a>
+          <span class="guide-related-summary">Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/vi/guides/">&larr; Quay lại danh sách hướng dẫn</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/vi/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Một ứng dụng máy tính miễn phí trao cho một agent AI một chiếc máy thật để làm việc.</p>
+        
+        <p class="footer-contact">Liên hệ: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Sản phẩm">
+        <h3>Sản phẩm</h3>
+        <ul role="list">
+          <li><a href="/vi/#features">Tính năng</a></li>
+          <li><a href="/vi/organizations/">Tổ chức</a></li>
+          <li><a href="/vi/#apps">Việc nó làm</a></li>
+          <li><a href="/vi/#providers">AI của bạn</a></li>
+          <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
+          <li><a href="/vi/guides/">Hướng dẫn</a></li>
+          <li><a href="/vi/blog/">Blog</a></li>
+          <li><a href="/vi/install/">Cài đặt</a></li>
+          <li><a href="/vi/download/">Tải về</a></li>
+          <li><a href="/vi/donate/">Ứng hộ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Pháp lý">
+        <h3>Pháp lý</h3>
+        <ul role="list">
+          <li><a href="/vi/privacy/">Chính sách quyền riêng tư</a></li>
+          <li><a href="/vi/terms/">Điều khoản dịch vụ</a></li>
+          <li><a href="/vi/privacy/#security">Bảo mật</a></li>
+          <li><a href="/vi/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. Bảo lưu mọi quyền.</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

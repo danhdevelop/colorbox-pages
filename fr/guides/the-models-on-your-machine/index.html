@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Les modèles sur votre machine : l&#x27;IA qui ne la quitte jamais - Guides Colorbox</title>
+  <meta name="description" content="Comment vous amenez un modèle qui tourne sur votre propre processeur, pourquoi l&#x27;agent lui parle comme il parle à un service, ce qu&#x27;il vous apporte, et où il aide dans la vraie vie.">
+  <meta name="keywords" content="Agent IA, guides, la fenêtre de l&#x27;agent, Telegram, IA locale">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Les modèles sur votre machine : l&#x27;IA qui ne la quitte jamais - Guides Colorbox">
+  <meta property="og:description" content="Comment vous amenez un modèle qui tourne sur votre propre processeur, pourquoi l&#x27;agent lui parle comme il parle à un service, ce qu&#x27;il vous apporte, et où il aide dans la vraie vie.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/the-models-on-your-machine/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Les modèles sur votre machine : l&#x27;IA qui ne la quitte jamais - Guides Colorbox">
+  <meta name="twitter:description" content="Comment vous amenez un modèle qui tourne sur votre propre processeur, pourquoi l&#x27;agent lui parle comme il parle à un service, ce qu&#x27;il vous apporte, et où il aide dans la vraie vie.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/the-models-on-your-machine/#webpage", "url": "https://colorbox.dev/fr/guides/the-models-on-your-machine/", "name": "Les modèles sur votre machine : l'IA qui ne la quitte jamais - Guides Colorbox", "description": "Comment vous amenez un modèle qui tourne sur votre propre processeur, pourquoi l'agent lui parle comme il parle à un service, ce qu'il vous apporte, et où il aide dans la vraie vie.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/fr/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/fr/">Accueil</a>
+      <a href="/fr/organizations/">Organisations</a>
+      <a href="/fr/telegram/">Telegram</a>
+      <a href="/fr/guides/">Guides</a>
+      <a href="/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-models-on-your-machine/">English</option>
+          
+            <option value="/fr/guides/the-models-on-your-machine/" selected>Français</option>
+          
+            <option value="/id/guides/the-models-on-your-machine/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-models-on-your-machine/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-models-on-your-machine/">简体中文</option>
+          
+            <option value="/ja/guides/the-models-on-your-machine/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Langue" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-models-on-your-machine/">EN</option>
+          
+            <option value="/fr/guides/the-models-on-your-machine/" selected>FR</option>
+          
+            <option value="/id/guides/the-models-on-your-machine/">ID</option>
+          
+            <option value="/vi/guides/the-models-on-your-machine/">VI</option>
+          
+            <option value="/zh-hans/guides/the-models-on-your-machine/">中文</option>
+          
+            <option value="/ja/guides/the-models-on-your-machine/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/the-models-on-your-machine/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/the-models-on-your-machine/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/the-models-on-your-machine/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/the-models-on-your-machine/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/the-models-on-your-machine/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/the-models-on-your-machine/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/fr/guides/">Guides</a>
+      </p>
+      <h1>Les modèles sur votre machine : l&#x27;IA qui ne la quitte jamais</h1>
+      <p class="blog-intro">Comment vous amenez un modèle qui tourne sur votre propre processeur, pourquoi l&#x27;agent lui parle comme il parle à un service, ce qu&#x27;il vous apporte, et où il aide dans la vraie vie.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Comprendre l&#x27;agent</span>
+        <span class="blog-reading">
+          
+            6 min de lecture
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        
+          <h2>Sur cette page</h2>
+          <ol role="list">
+            
+              <li><a href="#what-it-is">Ce qu&#x27;est un modèle sur votre machine</a></li>
+            
+              <li><a href="#how-it-is-built">Comment il est construit</a></li>
+            
+              <li><a href="#what-it-gives-you">Ce qu&#x27;il vous apporte</a></li>
+            
+              <li><a href="#in-the-real-world">Où il aide dans la vraie vie</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="what-it-is" class="blog-section">
+          <h2>Ce qu&#x27;est un modèle sur votre machine</h2>
+          
+
+
+<p>Un modèle sur votre propre machine est une IA qui tourne sur votre processeur, avec votre mémoire, sans appeler personne. L&#x27;agent lui parle comme il parle à un service sur internet : le même chat, les mêmes outils, la même mémoire.</p>
+
+<p>Vous choisissez le modèle vous-même : un de ceux que l&#x27;agent connaît, ou un fichier de votre propre que vous désignez. Rien n&#x27;est téléchargé dans votre dos, et rien de vos conversations ne quitte la machine.</p>
+
+
+<ul role="list">
+  
+  <li>Les modèles sont servis par llama.cpp, qui tourne sur le processeur et sur la carte graphique quand il y en a une.</li>
+  
+  <li>Un modèle déjà sur votre disque est utilisé là où il se trouve : il n&#x27;est pas copié, et il n&#x27;est pas retéléchargé.</li>
+  
+  <li>La liste des modèles est un panneau de la fenêtre : vous voyez ce qui est là, et ce que cela prend sur votre machine.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>Comment il est construit</h2>
+          
+
+
+<p>Le serveur est démarré pour vous, et il répond dans le format que l&#x27;agent attend. Ce format est celui des services, donc un modèle qui tourne sur votre machine est un service pour l&#x27;agent.</p>
+
+<p>Les poids sont au format de llama.cpp, et l&#x27;outil du projet vous dit quels modèles sont connus, ce qu&#x27;ils pèsent sur le disque, et comment ajouter un modèle qui n&#x27;est pas sur la liste.</p>
+
+
+<ul role="list">
+  
+  <li>Le service est local : il écoute sur la machine elle-même, et le port qu&#x27;il utilise est noté.</li>
+  
+  <li>L&#x27;agent demande le service du catalogue comme il demande un service sur internet, donc les outils ne changent pas.</li>
+  
+  <li>Le modèle se choisit dans les réglages de l&#x27;agent, et le changement prend effet à la requête suivante.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>Ce qu&#x27;il vous apporte</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Vos fichiers restent vos fichiers : le texte qui va au modèle ne quitte jamais l&#x27;ordinateur.</li>
+  
+  <li>Pas de facture : le modèle coûte l&#x27;électricité de votre machine, et rien d&#x27;autre.</li>
+  
+  <li>Il fonctionne sans connexion : dans un avion, dans un train, sur une machine qui n&#x27;a pas d&#x27;adresse sur internet.</li>
+  
+  <li>Votre propre modèle, avec la taille qui convient à votre processeur : vous n&#x27;êtes pas limité à un catalogue de services.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="in-the-real-world" class="blog-section">
+          <h2>Où il aide dans la vraie vie</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Travailler sur un document qui ne peut pas quitter la machine : il est lu par un modèle qui est sur votre bureau.</li>
+  
+  <li>Une machine sans bonne connexion : l&#x27;agent continue de travailler, parce que le modèle est local.</li>
+  
+  <li>Beaucoup de texte : le modèle est interrogé sur de nombreux morceaux, et le coût est l&#x27;électricité de votre propre processeur.</li>
+  
+  <li>Une équipe qui ne peut pas envoyer son code à un service : l&#x27;agent travaille dessus avec le modèle de la machine.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/fr/guides/ai-provider/">Donnez à l&#x27;agent le modèle de votre choix</a>
+          <span class="guide-related-summary">Ouvrez les réglages des agents, choisissez le service et le modèle d&#x27;un rôle, collez votre clé et voyez l&#x27;agent y répondre.</span>
+        </li>
+        
+        <li>
+          <a href="/fr/guides/the-voice/">La voix : elle parle, et elle écoute</a>
+          <span class="guide-related-summary">Comment l&#x27;agent lit ce que vous dites et prononce sa réponse, pourquoi la voix tourne sur votre propre machine, ce qu&#x27;elle vous apporte, et où elle aide dans la vraie vie.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/fr/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        
+        <p class="footer-contact">Contact: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/fr/#features">Fonctions</a></li>
+          <li><a href="/fr/organizations/">Organisations</a></li>
+          <li><a href="/fr/#apps">Ce qu'il fait</a></li>
+          <li><a href="/fr/#providers">Votre IA</a></li>
+          <li><a href="/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/fr/guides/">Guides</a></li>
+          <li><a href="/fr/blog/">Blog</a></li>
+          <li><a href="/fr/install/">Installation</a></li>
+          <li><a href="/fr/download/">Télécharger</a></li>
+          <li><a href="/fr/donate/">Faire un don</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

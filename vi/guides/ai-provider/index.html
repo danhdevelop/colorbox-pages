@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>Cho trợ lý mô hình của bạn chọn - Hướng dẫn Colorbox</title>
   <meta name="description" content="Mở cài đặt của các trợ lý, chọn dịch vụ và mô hình cho một vai trò, dán khoá của bạn, và xem trợ lý trả lời bằng nó.">
-  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, bàn làm việc trên trình duyệt, IA cục bộ">
+  <meta name="keywords" content="Agent AI, hướng dẫn, cửa sổ của agent, Telegram, AI cục bộ">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -239,7 +239,7 @@
         
         <section class="guide-outcome">
           <h2>Điều bạn sẽ làm</h2>
-          <p>Một vai trò của trợ lý trỏ tới dịch vụ và mô hình bạn chọn, với khoá của chính bạn, trong cửa sổ lẫn trong trình duyệt.</p>
+          <p>Một vai trò của agent trỏ tới dịch vụ và mô hình bạn chọn, bằng khóa của bạn, trong cửa sổ của agent.</p>
         </section>
         
 
@@ -436,7 +436,7 @@
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Bạn sẽ thấy</span>
-              Câu trả lời tới, và những công cụ trợ lý đã gọi được viết ở trên nó. Cửa khác - cửa sổ hay trình duyệt - hiện cùng một lựa chọn.
+              Câu trả lời đã về, và những công cụ agent đã gọi được ghi ở phía trên. Mọi vai trò trong cửa sổ đều hiển thị cùng một lựa chọn.
             </p>
             
             
@@ -449,7 +449,7 @@
         <section class="guide-done">
           <h2>Xong rồi</h2>
           
-          <p>Vai trò đó của trợ lý gọi mô hình bạn chọn, với khoá của chính bạn. Những việc đáng làm tiếp theo là khoá của một dịch vụ khác và trợ lý trong trình duyệt.</p>
+          <p>Agent của vai trò đó gọi mô hình bạn chọn, bằng khóa của bạn. Những việc đáng làm tiếp theo là khóa của một dịch vụ khác và các menu của dự án của bạn.</p>
           
           
           <p class="guide-done-next">Tiếp theo nên làm gì</p>
@@ -458,11 +458,6 @@
             <li>
               <a href="/vi/guides/gui-mode/">Mở agent trên máy của bạn và gửi yêu cầu đầu tiên</a>
               <span class="guide-related-summary">Mở agent trên máy tính của bạn, hỏi nó điều đầu tiên của bạn, và làm quen với cửa sổ này: khung chat ở bên trái, các menu ở trên, các bảng ở bên phải.</span>
-            </li>
-            
-            <li>
-              <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
-              <span class="guide-related-summary">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</span>
             </li>
             
           </ul>
@@ -481,7 +476,7 @@
 
 <p>Điểm cuối và khóa của một vai trò được tìm trong bốn lớp. Môi trường giữ những gì một bản triển khai đã cố định. Tài liệu cấu hình giữ những gì dự án khai báo. Hằng số trong mã giữ những gì không ai chọn. Và trên đó là lựa chọn của người ngồi trước màn hình.</p>
 
-<p>Lựa chọn của bạn là lớp trên cùng: đó là nơi cài đặt trong cửa sổ và khung của trình duyệt ghi vào. Nó nằm trong tệp ghi đè, trên máy của bạn, ngoài dự án. Không mảnh nào của nó đi cùng mã nguồn.</p>
+<p>Lựa chọn của bạn là lớp trên cùng: đó là thứ mà các thiết lập của cửa sổ ghi ra. Nó nằm trong tệp override, trên máy của người dùng, bên ngoài dự án. Không gì trong đó đi cùng mã nguồn.</p>
 
 
 <ul role="list">
@@ -511,23 +506,6 @@
 <p>Khung cố tình gọn gàng. Dịch vụ là một dòng - danh sách mang theo cả địa chỉ và giao thức. Địa chỉ của bạn hiện ra khi dịch vụ không có trong danh mục. Các mô hình là những thẻ nhỏ để bạn bấm. Khóa có một ô riêng.</p>
 
 <p>Khung hỏi điểm cuối xem nó phục vụ những mô hình nào, nên bạn thấy được lựa chọn trước khi chọn. Lời gọi đó đi ra mạng, nên nó chạy ở một luồng riêng và cửa sổ không bao giờ bị treo.</p>
-
-
-
-
-
-
-
-          </section>
-          
-          <section id="in-the-browser" class="blog-section">
-            <h3>Trong trình duyệt</h3>
-            
-
-
-<p>Phía trình duyệt có cùng khung đó, trong tab của các agent. Nó ghi vào cùng một lớp, qua cùng một mô đun, nên hai cửa không bao giờ lệch nhau: cùng một vai trò luôn dẫn tới cùng một điểm cuối, dù bạn đi cửa nào.</p>
-
-<p>Cách diễn đạt thuộc về trình duyệt: khung trả lời bằng dữ liệu và bằng các khóa của văn bản, nên trang hiển thị chúng theo ngôn ngữ của người đọc.</p>
 
 
 
@@ -622,7 +600,7 @@
   
   <li>Vai trò trả lời bằng lỗi của dịch vụ: điểm cuối đó không phục vụ mô hình này. Hãy chọn một mô hình khác trong các thẻ nhỏ.</li>
   
-  <li>Cửa bên kia chưa thấy thay đổi: cửa sổ và trình duyệt đọc lại tệp, nên hãy đóng khung lại rồi mở ra.</li>
+  <li>Bản thay đổi không được bảng điều khiển nhìn thấy: cửa sổ đọc lại tệp, nên hãy đóng bảng điều khiển rồi mở lại.</li>
   
 </ul>
 
@@ -670,7 +648,7 @@
         <ul role="list">
           <li><a href="/vi/#features">Tính năng</a></li>
           <li><a href="/vi/organizations/">Tổ chức</a></li>
-          <li><a href="/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/vi/#apps">Việc nó làm</a></li>
           <li><a href="/vi/#providers">AI của bạn</a></li>
           <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
           <li><a href="/vi/guides/">Hướng dẫn</a></li>

@@ -70,7 +70,6 @@
   .hero .eyebrow { animation-delay: 0.05s; }
   .hero .lede { animation-delay: 0.28s; }
   .hero .hero-actions { animation-delay: 0.38s; }
-  .hero .hero-stats { animation-delay: 0.5s; }
 
   /* The title carries two animations: it arrives, and its colour
      keeps travelling across the letters. */
@@ -316,7 +315,7 @@
 /* ------------------------------------------------------------------ */
 
 @media (prefers-reduced-motion: no-preference) {
-  .hero-stats strong[data-count] {
+  [data-count] {
     font-variant-numeric: tabular-nums;
   }
 }

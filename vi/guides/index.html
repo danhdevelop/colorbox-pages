@@ -17,8 +17,8 @@
   <!-- machines that are far away.                                        -->
   <!-- ---------------------------------------------------------------- -->
   <title>Hướng dẫn - Colorbox</title>
-  <meta name="description" content="Hướng dẫn từng bước: chế độ bàn làm việc, chế độ web, mô hình của các agent, Telegram, lịch, tunnel của Cloudflare, các menu bổ sung và các công cụ bổ sung.">
-  <meta name="keywords" content="Agent IA, hướng dẫn, tunnel Cloudflare, tên miền riêng, bàn làm việc trên trình duyệt, IA cục bộ">
+  <meta name="description" content="Các hướng dẫn từng bước, và những trang giải thích các tính năng: cửa sổ của agent, mô hình, Telegram, lịch, bộ nhớ, các vai trò và đội agent.">
+  <meta name="keywords" content="Agent AI, hướng dẫn, cửa sổ của agent, Telegram, AI cục bộ">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -44,7 +44,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Colorbox">
   <meta property="og:title" content="Hướng dẫn - Colorbox">
-  <meta property="og:description" content="Hướng dẫn từng bước: chế độ bàn làm việc, chế độ web, mô hình của các agent, Telegram, lịch, tunnel của Cloudflare, các menu bổ sung và các công cụ bổ sung.">
+  <meta property="og:description" content="Các hướng dẫn từng bước, và những trang giải thích các tính năng: cửa sổ của agent, mô hình, Telegram, lịch, bộ nhớ, các vai trò và đội agent.">
   <meta property="og:url" content="https://colorbox.dev/vi/guides/">
   <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
   <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
@@ -73,12 +73,12 @@
   <!-- Twitter and the other card readers. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hướng dẫn - Colorbox">
-  <meta name="twitter:description" content="Hướng dẫn từng bước: chế độ bàn làm việc, chế độ web, mô hình của các agent, Telegram, lịch, tunnel của Cloudflare, các menu bổ sung và các công cụ bổ sung.">
+  <meta name="twitter:description" content="Các hướng dẫn từng bước, và những trang giải thích các tính năng: cửa sổ của agent, mô hình, Telegram, lịch, bộ nhớ, các vai trò và đội agent.">
   <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
   <meta name="twitter:image:alt" content="Hướng dẫn của Colorbox - cách thiết lập agent">
 
   <!-- What the page IS, for a search engine that asks. -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/#webpage", "url": "https://colorbox.dev/vi/guides/", "name": "Hướng dẫn - Colorbox", "description": "Hướng dẫn từng bước: chế độ bàn làm việc, chế độ web, mô hình của các agent, Telegram, lịch, tunnel của Cloudflare, các menu bổ sung và các công cụ bổ sung.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "vi", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/vi/guides/#webpage", "url": "https://colorbox.dev/vi/guides/", "name": "Hướng dẫn - Colorbox", "description": "Các hướng dẫn từng bước, và những trang giải thích các tính năng: cửa sổ của agent, mô hình, Telegram, lịch, bộ nhớ, các vai trò và đội agent.", "inLanguage": "vi", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
   <link rel="stylesheet" href="/static/landing.css">
   <link rel="stylesheet" href="/static/landing-motion.css">
@@ -196,7 +196,7 @@
     <header class="blog-head">
       <p class="blog-kicker">Hướng dẫn</p>
       <h1>Hướng dẫn của Colorbox</h1>
-      <p class="blog-intro">Mọi câu trả lời về sản phẩm, từng bước: hai cách dùng agent, những việc cài đặt đòi hơn một cú bấm, và những cách mở rộng ứng dụng bằng menu riêng và công cụ riêng của bạn.</p>
+      <p class="blog-intro">Mọi câu trả lời về sản phẩm: những cách cài đặt cần nhiều hơn một cú nhấp, những cách mở rộng ứng dụng, và các trang giải thích một tính năng là gì, nó được xây dựng thế nào, nó cho bạn điều gì và giúp ích ở đâu trong đời thực.</p>
 
       
       <nav class="blog-categories-menu" aria-label="Các chủ đề của hướng dẫn">
@@ -204,7 +204,7 @@
           
             <li>
               <a href="#guides-category-1">Bắt đầu</a>
-              <span class="blog-category-count">2</span>
+              <span class="blog-category-count">1</span>
             </li>
           
             <li>
@@ -213,18 +213,18 @@
             </li>
           
             <li>
-              <a href="#guides-category-3">bàn làm việc trên trình duyệt</a>
-              <span class="blog-category-count">2</span>
-            </li>
-          
-            <li>
-              <a href="#guides-category-4">Mở rộng</a>
+              <a href="#guides-category-3">Mở rộng</a>
               <span class="blog-category-count">1</span>
             </li>
           
             <li>
-              <a href="#guides-category-5">Các mạng lưới</a>
+              <a href="#guides-category-4">Các mạng lưới</a>
               <span class="blog-category-count">1</span>
+            </li>
+          
+            <li>
+              <a href="#guides-category-5">Hiểu về agent</a>
+              <span class="blog-category-count">9</span>
             </li>
           
         </ul>
@@ -265,39 +265,9 @@
           
 
           <a class="blog-more" href="/vi/guides/gui-mode/">
-            Đọc hướng dẫn
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-        
-        <article class="blog-card">
-          <div class="blog-card-meta">
             
-            <span class="blog-card-icon" aria-hidden="true">🌐</span>
+              Đọc hướng dẫn
             
-            <span class="blog-category">Bắt đầu</span>
-            <span class="blog-reading">
-              
-                khoảng 10 phút để xong
-              
-            </span>
-          </div>
-
-          <h3>
-            <a href="/vi/guides/web-mode/">Chạy trợ lý trong trình duyệt và tới từ mọi nơi</a>
-          </h3>
-
-          <p class="blog-excerpt">Bật máy chủ của trợ lý, mở màn hình làm việc của nó trong trình duyệt, và tới từ một máy khác bằng địa chỉ cùng mã truy cập mà nó đưa cho bạn.</p>
-
-          
-          <p class="blog-card-outcome">
-            <span class="blog-card-outcome-label">Điều bạn sẽ làm</span>
-            Trợ lý phục vụ trang của nó trong trình duyệt, và bạn có thể tới trang đó từ máy khác bằng địa chỉ và mã truy cập.
-          </p>
-          
-
-          <a class="blog-more" href="/vi/guides/web-mode/">
-            Đọc hướng dẫn
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -332,12 +302,14 @@
           
           <p class="blog-card-outcome">
             <span class="blog-card-outcome-label">Điều bạn sẽ làm</span>
-            Một vai trò của trợ lý trỏ tới dịch vụ và mô hình bạn chọn, với khoá của chính bạn, trong cửa sổ lẫn trong trình duyệt.
+            Một vai trò của agent trỏ tới dịch vụ và mô hình bạn chọn, bằng khóa của bạn, trong cửa sổ của agent.
           </p>
           
 
           <a class="blog-more" href="/vi/guides/ai-provider/">
-            Đọc hướng dẫn
+            
+              Đọc hướng dẫn
+            
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -369,7 +341,9 @@
           
 
           <a class="blog-more" href="/vi/guides/provider-key/">
-            Đọc hướng dẫn
+            
+              Đọc hướng dẫn
+            
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -401,7 +375,9 @@
           
 
           <a class="blog-more" href="/vi/guides/telegram/">
-            Đọc hướng dẫn
+            
+              Đọc hướng dẫn
+            
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -433,7 +409,9 @@
           
 
           <a class="blog-more" href="/vi/guides/calendar/">
-            Đọc hướng dẫn
+            
+              Đọc hướng dẫn
+            
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -442,78 +420,6 @@
     </section>
     
     <section class="blog-group" id="guides-category-3">
-      <h2 class="blog-group-title">bàn làm việc trên trình duyệt</h2>
-
-      <div class="blog-list">
-        
-        <article class="blog-card">
-          <div class="blog-card-meta">
-            
-            <span class="blog-card-icon" aria-hidden="true">🌍</span>
-            
-            <span class="blog-category">bàn làm việc trên trình duyệt</span>
-            <span class="blog-reading">
-              
-                khoảng 10 phút để xong
-              
-            </span>
-          </div>
-
-          <h3>
-            <a href="/vi/guides/web-desktop-cloudflare/">Công khai bàn làm việc web bằng một tunnel của Cloudflare</a>
-          </h3>
-
-          <p class="blog-excerpt">Công khai bàn làm việc trên trình duyệt bằng một tunnel của Cloudflare, và tới nó từ bất cứ đâu: khởi động máy chủ, công khai bàn làm việc trên trình duyệt, lấy địa chỉ và token, rồi mở trang.</p>
-
-          
-          <p class="blog-card-outcome">
-            <span class="blog-card-outcome-label">Điều bạn sẽ làm</span>
-            Bàn làm việc trên trình duyệt được công khai trên internet: nó trả lời trên một địa chỉ của Cloudflare, và một người mở nó từ bất kỳ trình duyệt nào với địa chỉ đó và token.
-          </p>
-          
-
-          <a class="blog-more" href="/vi/guides/web-desktop-cloudflare/">
-            Đọc hướng dẫn
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-        
-        <article class="blog-card">
-          <div class="blog-card-meta">
-            
-            <span class="blog-card-icon" aria-hidden="true">🔗</span>
-            
-            <span class="blog-category">bàn làm việc trên trình duyệt</span>
-            <span class="blog-reading">
-              
-                khoảng 25 phút để xong
-              
-            </span>
-          </div>
-
-          <h3>
-            <a href="/vi/guides/custom-domain-cloudflare-tunnel/">Xuất bản bàn làm việc trên trình duyệt trên tên miền của bạn</a>
-          </h3>
-
-          <p class="blog-excerpt">Công khai bàn làm việc trên trình duyệt trên một địa chỉ của chính bạn: trỏ tên miền của bạn về Cloudflare, tạo một tunnel có tên, đưa địa chỉ cho tunnel, rồi mở tên miền của bạn trong trình duyệt.</p>
-
-          
-          <p class="blog-card-outcome">
-            <span class="blog-card-outcome-label">Điều bạn sẽ làm</span>
-            Bàn làm việc trên trình duyệt trả lời trên tên miền của chính bạn, và giữ nguyên địa chỉ đó khi máy khởi động lại.
-          </p>
-          
-
-          <a class="blog-more" href="/vi/guides/custom-domain-cloudflare-tunnel/">
-            Đọc hướng dẫn
-            <span class="arrow" aria-hidden="true">&rarr;</span>
-          </a>
-        </article>
-        
-      </div>
-    </section>
-    
-    <section class="blog-group" id="guides-category-4">
       <h2 class="blog-group-title">Mở rộng</h2>
 
       <div class="blog-list">
@@ -545,7 +451,9 @@
           
 
           <a class="blog-more" href="/vi/guides/extra-menus-and-tools/">
-            Đọc hướng dẫn
+            
+              Đọc hướng dẫn
+            
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -553,7 +461,7 @@
       </div>
     </section>
     
-    <section class="blog-group" id="guides-category-5">
+    <section class="blog-group" id="guides-category-4">
       <h2 class="blog-group-title">Các mạng lưới</h2>
 
       <div class="blog-list">
@@ -585,7 +493,278 @@
           
 
           <a class="blog-more" href="/vi/guides/join-friend-network/">
-            Đọc hướng dẫn
+            
+              Đọc hướng dẫn
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+      </div>
+    </section>
+    
+    <section class="blog-group" id="guides-category-5">
+      <h2 class="blog-group-title">Hiểu về agent</h2>
+
+      <div class="blog-list">
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🧠</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-knowledge-system/">Hệ thống tri thức: những gì agent ghi nhớ</a>
+          </h3>
+
+          <p class="blog-excerpt">Agent ghi lại những gì nó học thế nào, nó tìm lại điều đó theo ý nghĩa chứ không theo từ khóa như thế nào, và điều đó thay đổi gì trong cách nó làm việc cùng bạn.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-knowledge-system/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🎭</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-roles-and-the-agents/">Các vai trò, và những agent bạn tự làm</a>
+          </h3>
+
+          <p class="blog-excerpt">Tại sao agent có các vai trò, một vai trò gồm những gì, bạn xin một agent riêng mà không phải viết tệp thế nào, và điều đó thay đổi gì trong cách công việc được làm.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-roles-and-the-agents/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔧</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-tools/">Các công cụ: nó viết cái nó còn thiếu</a>
+          </h3>
+
+          <p class="blog-excerpt">Agent làm việc với các công cụ nó có như thế nào, nó viết công cụ nó cần khi chưa có như thế nào, và điều đó thay đổi gì cho việc bạn giao cho nó.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-tools/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">👥</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-team-of-agents/">Đội agent: hai vế của cùng một câu hỏi</a>
+          </h3>
+
+          <p class="blog-excerpt">Một câu hỏi đi tới hai agent như thế nào, tại sao các vai trò nhìn công việc từ những góc khác nhau, một đội cho bạn điều gì, và ở đâu nó xứng đáng trong đời thực.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-team-of-agents/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🔐</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-vault-of-the-keys/">Kho khóa: những khóa không bao giờ đến khung chat</a>
+          </h3>
+
+          <p class="blog-excerpt">Các khóa của người đọc được giữ ngoài mã, ngoài cuộc trò chuyện và ngoài nhật ký như thế nào, và điều đó đem lại gì cho bạn khi agent làm việc với những dịch vụ bạn trả tiền.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-vault-of-the-keys/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">📋</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-prompt-forms/">Các form prompt: prompt bạn điền thay vì tự viết</a>
+          </h3>
+
+          <p class="blog-excerpt">Form prompt là gì, trình dựng biến các câu trả lời của bạn thành một prompt bạn vẫn sửa được thế nào, nó tiết kiệm gì cho bạn, và ở đâu nó giúp ích trong đời thực.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-prompt-forms/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🎙</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-voice/">Giọng nói: nó nói, và nó nghe</a>
+          </h3>
+
+          <p class="blog-excerpt">Agent đọc lời bạn nói và nói câu trả lời ra thế nào, tại sao giọng nói chạy trên máy của bạn, nó cho bạn điều gì, và ở đâu nó giúp ích trong đời thực.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-voice/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">🧠</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-models-on-your-machine/">Mô hình trên máy của bạn: AI không bao giờ rời khỏi máy</a>
+          </h3>
+
+          <p class="blog-excerpt">Bạn mang một mô hình chạy trên bộ xử lý của mình vào như thế nào, tại sao agent nói với nó y như nói với một dịch vụ, nó cho bạn điều gì, và ở đâu nó giúp ích trong đời thực.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-models-on-your-machine/">
+            
+              Đọc phần giải thích
+            
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+        
+        <article class="blog-card">
+          <div class="blog-card-meta">
+            
+            <span class="blog-card-icon" aria-hidden="true">📣</span>
+            
+            <span class="blog-category">Hiểu về agent</span>
+            <span class="blog-reading">
+              
+                Đọc 6 phút
+              
+            </span>
+          </div>
+
+          <h3>
+            <a href="/vi/guides/the-social-networks/">Các mạng xã hội: nó đăng bài, và nó trả lời</a>
+          </h3>
+
+          <p class="blog-excerpt">Agent làm việc trên các mạng bạn đang ở như thế nào, tại sao nó không bao giờ gọi trực tiếp API của một mạng, nó cho bạn điều gì, và ở đâu nó giúp ích trong đời thực.</p>
+
+          
+
+          <a class="blog-more" href="/vi/guides/the-social-networks/">
+            
+              Đọc phần giải thích
+            
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </article>
@@ -619,7 +798,7 @@
         <ul role="list">
           <li><a href="/vi/#features">Tính năng</a></li>
           <li><a href="/vi/organizations/">Tổ chức</a></li>
-          <li><a href="/vi/#apps">Ứng dụng</a></li>
+          <li><a href="/vi/#apps">Việc nó làm</a></li>
           <li><a href="/vi/#providers">AI của bạn</a></li>
           <li><a href="/vi/#faq">Câu hỏi thường gặp</a></li>
           <li><a href="/vi/guides/">Hướng dẫn</a></li>

@@ -1923,126 +1923,6 @@
   </url>
 
   <url>
-    <loc>https://colorbox.dev/en/guides/web-mode/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/fr/guides/web-mode/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/id/guides/web-mode/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/vi/guides/web-mode/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/zh-hans/guides/web-mode/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/ja/guides/web-mode/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-mode/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-mode/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://colorbox.dev/en/guides/ai-provider/</loc>
 
     <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/ai-provider/"/>
@@ -2523,246 +2403,6 @@
   </url>
 
   <url>
-    <loc>https://colorbox.dev/en/guides/web-desktop-cloudflare/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/fr/guides/web-desktop-cloudflare/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/id/guides/web-desktop-cloudflare/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/vi/guides/web-desktop-cloudflare/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/ja/guides/web-desktop-cloudflare/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/web-desktop-cloudflare/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/web-desktop-cloudflare/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/</loc>
-
-    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/custom-domain-cloudflare-tunnel/"/>
-
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/custom-domain-cloudflare-tunnel/"/>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://colorbox.dev/en/guides/extra-menus-and-tools/</loc>
 
     <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/extra-menus-and-tools/"/>
@@ -2998,6 +2638,1086 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/join-friend-network/"/>
 
     <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/join-friend-network/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-knowledge-system/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-knowledge-system/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-knowledge-system/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-knowledge-system/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-knowledge-system/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-knowledge-system/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-roles-and-the-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-roles-and-the-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-roles-and-the-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-roles-and-the-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-roles-and-the-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-tools/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-tools/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-tools/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-tools/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-tools/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-tools/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-tools/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-tools/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-tools/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-tools/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-tools/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-tools/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-tools/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-team-of-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-team-of-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-team-of-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-team-of-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-team-of-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-team-of-agents/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-team-of-agents/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-team-of-agents/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-vault-of-the-keys/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-vault-of-the-keys/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-vault-of-the-keys/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-vault-of-the-keys/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-vault-of-the-keys/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-prompt-forms/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-prompt-forms/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-prompt-forms/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-prompt-forms/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-prompt-forms/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-prompt-forms/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-prompt-forms/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-prompt-forms/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-voice/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-voice/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-voice/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-voice/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-voice/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-voice/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-voice/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-voice/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-voice/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-voice/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-voice/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-voice/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-voice/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-models-on-your-machine/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-models-on-your-machine/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-models-on-your-machine/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-models-on-your-machine/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-models-on-your-machine/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-models-on-your-machine/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-models-on-your-machine/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-social-networks/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-social-networks/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-social-networks/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-social-networks/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-social-networks/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-social-networks/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

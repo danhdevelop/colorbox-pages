@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>The roles, and the agents you make of your own - Colorbox Guides</title>
+  <meta name="description" content="Why the agent comes in roles, what a role is made of, how you ask for an agent of your own without writing a file, and what that changes in the way the work is done.">
+  <meta name="keywords" content="AI agent, guides, the window of the agent, Telegram, local AI">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-roles-and-the-agents/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-roles-and-the-agents/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-roles-and-the-agents/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-roles-and-the-agents/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-roles-and-the-agents/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-roles-and-the-agents/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="The roles, and the agents you make of your own - Colorbox Guides">
+  <meta property="og:description" content="Why the agent comes in roles, what a role is made of, how you ask for an agent of your own without writing a file, and what that changes in the way the work is done.">
+  <meta property="og:url" content="https://colorbox.dev/en/guides/the-roles-and-the-agents/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Colorbox guides - how to set the agent up">
+  <meta property="og:locale" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The roles, and the agents you make of your own - Colorbox Guides">
+  <meta name="twitter:description" content="Why the agent comes in roles, what a role is made of, how you ask for an agent of your own without writing a file, and what that changes in the way the work is done.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="The Colorbox guides - how to set the agent up">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "en", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/en/guides/the-roles-and-the-agents/#webpage", "url": "https://colorbox.dev/en/guides/the-roles-and-the-agents/", "name": "The roles, and the agents you make of your own - Colorbox Guides", "description": "Why the agent comes in roles, what a role is made of, how you ask for an agent of your own without writing a file, and what that changes in the way the work is done.", "inLanguage": "en", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/en/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Main">
+      <a href="/en/">Home</a>
+      <a href="/en/organizations/">Organizations</a>
+      <a href="/en/telegram/">Telegram</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Language</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-roles-and-the-agents/" selected>English</option>
+          
+            <option value="/fr/guides/the-roles-and-the-agents/">Français</option>
+          
+            <option value="/id/guides/the-roles-and-the-agents/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-roles-and-the-agents/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-roles-and-the-agents/">简体中文</option>
+          
+            <option value="/ja/guides/the-roles-and-the-agents/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Language" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-roles-and-the-agents/" selected>EN</option>
+          
+            <option value="/fr/guides/the-roles-and-the-agents/">FR</option>
+          
+            <option value="/id/guides/the-roles-and-the-agents/">ID</option>
+          
+            <option value="/vi/guides/the-roles-and-the-agents/">VI</option>
+          
+            <option value="/zh-hans/guides/the-roles-and-the-agents/">中文</option>
+          
+            <option value="/ja/guides/the-roles-and-the-agents/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/the-roles-and-the-agents/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/the-roles-and-the-agents/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/the-roles-and-the-agents/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/the-roles-and-the-agents/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/the-roles-and-the-agents/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/the-roles-and-the-agents/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/en/install/">Get started</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/en/guides/">Guides</a>
+      </p>
+      <h1>The roles, and the agents you make of your own</h1>
+      <p class="blog-intro">Why the agent comes in roles, what a role is made of, how you ask for an agent of your own without writing a file, and what that changes in the way the work is done.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Understanding the agent</span>
+        <span class="blog-reading">
+          
+            6 min read
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="On this page">
+        
+          <h2>On this page</h2>
+          <ol role="list">
+            
+              <li><a href="#what-it-is">What the roles are</a></li>
+            
+              <li><a href="#how-it-is-built">How an agent of its own is built</a></li>
+            
+              <li><a href="#what-it-gives-you">What it gives you</a></li>
+            
+              <li><a href="#in-the-real-world">Where it helps in the real world</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="what-it-is" class="blog-section">
+          <h2>What the roles are</h2>
+          
+
+
+<p>A role is the way the agent is told to work: not what it may do, but how it is expected to do it. There are six of them in the application: the planner, the developer, the tester, the human, the assistant and the fullstack agent.</p>
+
+<p>Each role comes with its own instructions, its own way of working and the tools it needs. The planner reads a goal and writes the plan; the developer writes the code and runs the commands; the tester tries the result and says what is wrong with it.</p>
+
+
+<ul role="list">
+  
+  <li>The role is chosen in the window, and it is chosen for the job, not for the day.</li>
+  
+  <li>Two windows, two roles: a plan can be written in one while the code is written in the other.</li>
+  
+  <li>A role never hides a tool from you: what a role may do is written in the window, where you can read it.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>How an agent of its own is built</h2>
+          
+
+
+<p>An agent of your own is a persona, not a new species. It borrows one of the six roles and adds its own instructions on top: it keeps the tools, the model and the knowledge of the role it borrows, and it works the way you wrote down.</p>
+
+<p>You do not write a file for it. You ask the assistant in the chat, in plain words - &quot;an agent that reviews only my database migrations&quot; - and it writes the agent and registers it. The agent is in the selector from that moment, with no restart.</p>
+
+
+<ul role="list">
+  
+  <li>An agent carries a name, the role it borrows, the reason it exists and the rules it follows.</li>
+  
+  <li>It is kept in the registry of the agent, and not in a file of your project: there is nothing to lose, and nothing to clean up.</li>
+  
+  <li>The role it borrows can be changed later, and the tools it has follow that role.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>What it gives you</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>The same job, done the same way every time: the instructions of the agent are yours, and they do not depend on how you phrased the request.</li>
+  
+  <li>A language you can hand over: a person, or another agent, knows what that agent is for.</li>
+  
+  <li>A window of the agent that is yours: the name, the purpose and the rules are written once, and they stay.</li>
+  
+  <li>No file to keep: an agent that no longer serves is taken away, and the list stays clean.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="in-the-real-world" class="blog-section">
+          <h2>Where it helps in the real world</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>A job that comes back every week: the agent that does it is written once, and it is the same agent every time.</li>
+  
+  <li>A house style: an agent that answers, writes and explains the way your team writes.</li>
+  
+  <li>A colleague you hand a task to: you ask the agent by name, and it does what that agent was made for.</li>
+  
+  <li>A new agent for a new job: you describe the job, and the agent of that job is there in the selector.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>The other guides of the same subject</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/en/guides/gui-mode/">Open the agent on your machine and make your first request</a>
+          <span class="guide-related-summary">Open the agent on your computer, ask it your first thing, and find your way around the window: the chat on the left, the menus on top, the panels on the right.</span>
+        </li>
+        
+        <li>
+          <a href="/en/guides/extra-menus-and-tools/">Add your own menus and your own tools</a>
+          <span class="guide-related-summary">Add a menu to the window of the agent and a tool of your own: write the JSON file of the menu, write the python of its entries, write the tool, and index it so the agent finds it.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/en/guides/">&larr; Back to the guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/en/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">A free desktop application that gives an AI agent a real computer to work in.</p>
+        
+        <p class="footer-contact">Contact: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Product">
+        <h3>Product</h3>
+        <ul role="list">
+          <li><a href="/en/#features">Features</a></li>
+          <li><a href="/en/organizations/">Organizations</a></li>
+          <li><a href="/en/#apps">What it does</a></li>
+          <li><a href="/en/#providers">Your AI</a></li>
+          <li><a href="/en/#faq">FAQ</a></li>
+          <li><a href="/en/guides/">Guides</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/install/">Installation</a></li>
+          <li><a href="/en/download/">Download</a></li>
+          <li><a href="/en/donate/">Donate</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/en/privacy/">Privacy policy</a></li>
+          <li><a href="/en/terms/">Terms of service</a></li>
+          <li><a href="/en/privacy/#security">Security</a></li>
+          <li><a href="/en/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

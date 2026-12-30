@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Le système de connaissances : ce que l&#x27;agent retient - Guides Colorbox</title>
+  <meta name="description" content="Comment l&#x27;agent note ce qu&#x27;il apprend, comment il le retrouve par le sens et non par des mots-clés, et ce que cela change dans sa façon de travailler avec vous.">
+  <meta name="keywords" content="Agent IA, guides, la fenêtre de l&#x27;agent, Telegram, IA locale">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/fr/guides/the-knowledge-system/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-knowledge-system/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-knowledge-system/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Le système de connaissances : ce que l&#x27;agent retient - Guides Colorbox">
+  <meta property="og:description" content="Comment l&#x27;agent note ce qu&#x27;il apprend, comment il le retrouve par le sens et non par des mots-clés, et ce que cela change dans sa façon de travailler avec vous.">
+  <meta property="og:url" content="https://colorbox.dev/fr/guides/the-knowledge-system/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+  <meta property="og:locale" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Le système de connaissances : ce que l&#x27;agent retient - Guides Colorbox">
+  <meta name="twitter:description" content="Comment l&#x27;agent note ce qu&#x27;il apprend, comment il le retrouve par le sens et non par des mots-clés, et ce que cela change dans sa façon de travailler avec vous.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Les guides Colorbox - comment installer l&#x27;agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "fr", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/fr/guides/the-knowledge-system/#webpage", "url": "https://colorbox.dev/fr/guides/the-knowledge-system/", "name": "Le système de connaissances : ce que l'agent retient - Guides Colorbox", "description": "Comment l'agent note ce qu'il apprend, comment il le retrouve par le sens et non par des mots-clés, et ce que cela change dans sa façon de travailler avec vous.", "inLanguage": "fr", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/fr/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Navigation principale">
+      <a href="/fr/">Accueil</a>
+      <a href="/fr/organizations/">Organisations</a>
+      <a href="/fr/telegram/">Telegram</a>
+      <a href="/fr/guides/">Guides</a>
+      <a href="/fr/blog/">Blog</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Langue</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-knowledge-system/">English</option>
+          
+            <option value="/fr/guides/the-knowledge-system/" selected>Français</option>
+          
+            <option value="/id/guides/the-knowledge-system/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-knowledge-system/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-knowledge-system/">简体中文</option>
+          
+            <option value="/ja/guides/the-knowledge-system/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Langue" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-knowledge-system/">EN</option>
+          
+            <option value="/fr/guides/the-knowledge-system/" selected>FR</option>
+          
+            <option value="/id/guides/the-knowledge-system/">ID</option>
+          
+            <option value="/vi/guides/the-knowledge-system/">VI</option>
+          
+            <option value="/zh-hans/guides/the-knowledge-system/">中文</option>
+          
+            <option value="/ja/guides/the-knowledge-system/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/the-knowledge-system/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/the-knowledge-system/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/the-knowledge-system/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/the-knowledge-system/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/the-knowledge-system/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/the-knowledge-system/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/fr/guides/">Guides</a>
+      </p>
+      <h1>Le système de connaissances : ce que l&#x27;agent retient</h1>
+      <p class="blog-intro">Comment l&#x27;agent note ce qu&#x27;il apprend, comment il le retrouve par le sens et non par des mots-clés, et ce que cela change dans sa façon de travailler avec vous.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Comprendre l&#x27;agent</span>
+        <span class="blog-reading">
+          
+            6 min de lecture
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Sur cette page">
+        
+          <h2>Sur cette page</h2>
+          <ol role="list">
+            
+              <li><a href="#what-it-is">Ce qu&#x27;est le système de connaissances</a></li>
+            
+              <li><a href="#how-it-is-built">Comment il est construit</a></li>
+            
+              <li><a href="#what-it-gives-you">Ce qu&#x27;il vous apporte</a></li>
+            
+              <li><a href="#in-the-real-world">Où il aide dans le monde réel</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="what-it-is" class="blog-section">
+          <h2>Ce qu&#x27;est le système de connaissances</h2>
+          
+
+
+<p>Le système de connaissances est la mémoire de l&#x27;agent. Quand il apprend une chose qui comptent plus tard - comment votre projet est construit, une décision qui a été prise, un bug qui a été corrigé, une façon de travailler que vous avez demandée - il la note. Quand la conversation revient près de ce sujet, il cherche ce qu&#x27;il a écrit.</p>
+
+<p>La mémoire appartient au projet. Il n&#x27;y a ni compte ni cloud : ce qu&#x27;un projet sait est écrit dans le dossier de ce projet, sur la machine qui le fait tourner. Deux projets sur la même machine ne partagent pas ce qu&#x27;ils savent, et rien n&#x27;en est envoyé ailleurs.</p>
+
+
+<ul role="list">
+  
+  <li>L&#x27;agent l&#x27;écrit lui-même, et vous pouvez lui dire de vous-même de retenir quelque chose.</li>
+  
+  <li>Il est trouvé par le sens : vous n&#x27;avez pas à répéter les mots exacts que vous avez employés la première fois.</li>
+  
+  <li>Chaque mémoire porte un type, une priorité et des étiquettes, donc vous voyez de quelle sorte de chose il s&#x27;agit.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>Comment il est construit</h2>
+          
+
+
+<p>Une mémoire est une ligne d&#x27;un petit magasin du projet : le texte, le type, la priorité, les étiquettes et le dossier auquel elle appartient. Une ligne peut appartenir à plusieurs dossiers, et une mémoire d&#x27;un dossier parent se trouve depuis chaque dossier en dessous.</p>
+
+<p>La recherche mêle deux recherches. Les mots de votre question sont confrontés comme l&#x27;index d&#x27;un livre, et le sens de votre question est confronté au sens de la mémoire par un petit modèle d&#x27;ancrage. Les deux scores sont mélangés, donc une mémoire est trouvée par sa formulation et par son sens.</p>
+
+
+<ul role="list">
+  
+  <li>Le modèle d&#x27;ancrage est un petit modèle, et il tourne sur votre propre machine : aucun texte de votre mémoire ne quitte l&#x27;ordinateur.</li>
+  
+  <li>Les mémoires qui comptent sont remises d&#x27;elles-mêmes dans la conversation, avant que la réponse soit écrite. Vous ne les demandez pas ; elles arrivent quand le sujet revient.</li>
+  
+  <li>Le travail est noté aussi : les outils qui ont été appelés, les décisions qui ont été prises, les fichiers qui ont été lus.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>Ce qu&#x27;il vous apporte</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>L&#x27;agent cesse de repartir de zéro à chaque nouvelle session. Les conventions de votre projet, les noms des fichiers, les décisions de la semaine dernière sont déjà là.</li>
+  
+  <li>Les questions que vous devez répéter deviennent moins nombreuses, et les réponses deviennent plus propres à votre projet.</li>
+  
+  <li>Vous pouvez le lire, le corriger et le vider : le panneau de la fenêtre montre ce que l&#x27;agent retient, et vous décidez ce qui reste.</li>
+  
+  <li>Ce qu&#x27;il apprend reste sur votre machine, à côté de vos fichiers.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="in-the-real-world" class="blog-section">
+          <h2>Où il aide dans le monde réel</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>Un projet auquel vous revenez chaque jour : l&#x27;agent sait où vous vous êtes arrêté, et il ne vous redemande pas comment vos dossiers s&#x27;appellent.</li>
+  
+  <li>Un travail qui prend des semaines : le travail, les décisions et les impasses sont notés, donc la session suivante commence au milieu et non au début.</li>
+  
+  <li>Un bug qui revient : la correction et sa raison sont dans la mémoire, et l&#x27;agent ne retombe pas deux fois dedans.</li>
+  
+  <li>Une façon de travailler qui est la vôtre : dites une fois comment vous voulez que les réponses soient écrites, et les réponses suivantes ressemblent à cela.</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>Les autres guides du même sujet</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/fr/guides/gui-mode/">Ouvrir l&#x27;agent sur votre machine et faire votre première demande</a>
+          <span class="guide-related-summary">Ouvrez l&#x27;agent sur votre ordinateur, demandez-lui votre première chose, et faites le tour de la fenêtre : le chat à gauche, les menus en haut, les panneaux à droite.</span>
+        </li>
+        
+        <li>
+          <a href="/fr/guides/extra-menus-and-tools/">Ajoutez vos propres menus et vos propres outils</a>
+          <span class="guide-related-summary">Ajoutez un menu à la fenêtre de l&#x27;agent et un outil de votre propre main : écrivez le fichier JSON du menu, écrivez le python de ses entrées, écrivez l&#x27;outil, et indexez-le pour que l&#x27;agent le trouve.</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/fr/guides/">&larr; Retour aux guides</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/fr/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Une application de bureau gratuite qui donne à un agent IA un vrai ordinateur où travailler.</p>
+        
+        <p class="footer-contact">Contact: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Produit">
+        <h3>Produit</h3>
+        <ul role="list">
+          <li><a href="/fr/#features">Fonctions</a></li>
+          <li><a href="/fr/organizations/">Organisations</a></li>
+          <li><a href="/fr/#apps">Ce qu'il fait</a></li>
+          <li><a href="/fr/#providers">Votre IA</a></li>
+          <li><a href="/fr/#faq">Questions fréquentes</a></li>
+          <li><a href="/fr/guides/">Guides</a></li>
+          <li><a href="/fr/blog/">Blog</a></li>
+          <li><a href="/fr/install/">Installation</a></li>
+          <li><a href="/fr/download/">Télécharger</a></li>
+          <li><a href="/fr/donate/">Faire un don</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Mentions légales">
+        <h3>Mentions légales</h3>
+        <ul role="list">
+          <li><a href="/fr/privacy/">Politique de confidentialité</a></li>
+          <li><a href="/fr/terms/">Conditions d'utilisation</a></li>
+          <li><a href="/fr/privacy/#security">Sécurité</a></li>
+          <li><a href="/fr/privacy/#cookies">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>

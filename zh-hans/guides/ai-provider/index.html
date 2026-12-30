@@ -18,7 +18,7 @@
   <!-- ---------------------------------------------------------------- -->
   <title>给智能体换上你选择的模型 - Colorbox 指南</title>
   <meta name="description" content="打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。">
-  <meta name="keywords" content="AI 智能体, 指南, Cloudflare 隧道, 自定义域名, 浏览器桌面, 本地 AI">
+  <meta name="keywords" content="AI 智能体、指南、智能体的窗口、Telegram、本地 AI">
   <meta name="author" content="Colorbox">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#070b16">
@@ -239,7 +239,7 @@
         
         <section class="guide-outcome">
           <h2>你将要做到的事</h2>
-          <p>智能体的某个角色指向你选择的服务和模型，用着你自己的密钥，无论在窗口里还是在浏览器里。</p>
+          <p>智能体的一个角色在智能体的窗口中指向您选择的服务和模型，用的是您自己的密钥。</p>
         </section>
         
 
@@ -436,7 +436,7 @@
             
             <p class="guide-step-expect">
               <span class="guide-step-label">你会看到</span>
-              回答回来了，智能体调用过的工具写在它上面。另一扇门——窗口或浏览器——显示的是同一个选择。
+              回答回来了，智能体调用过的工具写在它上面。窗口中的每个角色显示的都是同一个选择。
             </p>
             
             
@@ -449,7 +449,7 @@
         <section class="guide-done">
           <h2>完成了</h2>
           
-          <p>那个角色调用你选择的模型，用着你自己的密钥。接下来值得做的事是另一个服务的密钥，以及浏览器里的智能体。</p>
+          <p>该角色的智能体用您自己的密钥调用您选择的模型。接下来值得做的是另一个服务的密钥和您项目的菜单。</p>
           
           
           <p class="guide-done-next">接下来做什么</p>
@@ -458,11 +458,6 @@
             <li>
               <a href="/zh-hans/guides/gui-mode/">在自己的电脑上打开智能体，发出第一个请求</a>
               <span class="guide-related-summary">在你的电脑上打开智能体，问它你要做的第一件事，并熟悉这个窗口：左边是聊天，上面是菜单，右边是面板。</span>
-            </li>
-            
-            <li>
-              <a href="/zh-hans/guides/web-mode/">在浏览器里运行智能体，从任何地方连上它</a>
-              <span class="guide-related-summary">启动智能体的服务器，在浏览器里打开它的桌面，并用它给你的地址和令牌从另一台电脑连上去。</span>
             </li>
             
           </ul>
@@ -481,7 +476,7 @@
 
 <p>角色的 endpoint 和角色的密钥会在四层里依次查找。环境变量层保存部署固定下来的内容；配置文件层保存项目声明的内容；代码常量层保存没人专门选择的内容；而最上面一层，是坐在屏幕前这个人的选择。</p>
 
-<p>您的选择是最上面那一层：窗口设置和浏览器面板写的就是它。它保存在本人机器上的覆盖配置文件里，在项目之外。它的任何东西都不会跟着代码走。</p>
+<p>您的选择是上面的一层：窗口的设置写入的就是它。它就在覆盖文件里，在用户自己的机器上，在项目之外。它不会随代码一起流动。</p>
 
 
 <ul role="list">
@@ -511,23 +506,6 @@
 <p>这个面板是刻意做得紧凑的。服务只占一行——列表会连地址和协议一起带出来。当服务不属于目录时，才显示地址输入框。模型是可以点击的标签。密钥有自己独立的输入框。</p>
 
 <p>面板会向 endpoint 询问它提供哪些模型，这样您在选择之前就能看到可选项。这个请求要走网络，所以它在线程里运行，窗口不会卡住。</p>
-
-
-
-
-
-
-
-          </section>
-          
-          <section id="in-the-browser" class="blog-section">
-            <h3>在浏览器里</h3>
-            
-
-
-<p>浏览器的客户端在智能体标签页里有同样的面板。它通过同一个模块写同一层，所以两个门永远不会走偏：无论您从哪个门进来，同一个角色都落在同一个 endpoint 上。</p>
-
-<p>文案归浏览器管：面板返回数据和文本的 key，页面就能用读者熟悉的语言显示它们。</p>
 
 
 
@@ -622,7 +600,7 @@
   
   <li>该角色返回了服务端错误：这个 endpoint 不提供该模型。请在模型标签里换一个模型。</li>
   
-  <li>另一个门看不到这个改动：窗口和浏览器都会重新读取该文件，请关掉面板再打开。</li>
+  <li>面板看不到这个改动：窗口会重新读取该文件，所以请关闭面板再打开。</li>
   
 </ul>
 
@@ -670,7 +648,7 @@
         <ul role="list">
           <li><a href="/zh-hans/#features">功能</a></li>
           <li><a href="/zh-hans/organizations/">组织</a></li>
-          <li><a href="/zh-hans/#apps">应用</a></li>
+          <li><a href="/zh-hans/#apps">它能做什么</a></li>
           <li><a href="/zh-hans/#providers">你的 AI</a></li>
           <li><a href="/zh-hans/#faq">常见问题</a></li>
           <li><a href="/zh-hans/guides/">指南</a></li>

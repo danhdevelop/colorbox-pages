@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-hans" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>密钥库：不会进入对话的密钥 - Colorbox 指南</title>
+  <meta name="description" content="读者的密钥怎么被挡在代码之外、对话之外和日志之外，以及当智能体和你付费的服务打交道时，这给你换来了什么。">
+  <meta name="keywords" content="AI 智能体、指南、智能体的窗口、Telegram、本地 AI">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-vault-of-the-keys/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-vault-of-the-keys/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="密钥库：不会进入对话的密钥 - Colorbox 指南">
+  <meta property="og:description" content="读者的密钥怎么被挡在代码之外、对话之外和日志之外，以及当智能体和你付费的服务打交道时，这给你换来了什么。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="密钥库：不会进入对话的密钥 - Colorbox 指南">
+  <meta name="twitter:description" content="读者的密钥怎么被挡在代码之外、对话之外和日志之外，以及当智能体和你付费的服务打交道时，这给你换来了什么。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/#webpage", "url": "https://colorbox.dev/zh-hans/guides/the-vault-of-the-keys/", "name": "密钥库：不会进入对话的密钥 - Colorbox 指南", "description": "读者的密钥怎么被挡在代码之外、对话之外和日志之外，以及当智能体和你付费的服务打交道时，这给你换来了什么。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/static/landing.css">
+  <link rel="stylesheet" href="/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+  <link rel="apple-touch-icon" href="/static/og-image.png">
+  
+  <link rel="stylesheet" href="/static/blog.css">
+  <link rel="stylesheet" href="/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-K72XTB4T');</script>
+  <!-- End Google Tag Manager -->
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/zh-hans/">
+      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/zh-hans/">首页</a>
+      <a href="/zh-hans/organizations/">组织</a>
+      <a href="/zh-hans/telegram/">Telegram</a>
+      <a href="/zh-hans/guides/">指南</a>
+      <a href="/zh-hans/blog/">博客</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-vault-of-the-keys/">English</option>
+          
+            <option value="/fr/guides/the-vault-of-the-keys/">Français</option>
+          
+            <option value="/id/guides/the-vault-of-the-keys/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-vault-of-the-keys/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-vault-of-the-keys/" selected>简体中文</option>
+          
+            <option value="/ja/guides/the-vault-of-the-keys/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="语言" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-vault-of-the-keys/">EN</option>
+          
+            <option value="/fr/guides/the-vault-of-the-keys/">FR</option>
+          
+            <option value="/id/guides/the-vault-of-the-keys/">ID</option>
+          
+            <option value="/vi/guides/the-vault-of-the-keys/">VI</option>
+          
+            <option value="/zh-hans/guides/the-vault-of-the-keys/" selected>中文</option>
+          
+            <option value="/ja/guides/the-vault-of-the-keys/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/en/guides/the-vault-of-the-keys/" hreflang="en">English</a></li>
+            
+            <li><a href="/fr/guides/the-vault-of-the-keys/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/id/guides/the-vault-of-the-keys/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/vi/guides/the-vault-of-the-keys/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/zh-hans/guides/the-vault-of-the-keys/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/ja/guides/the-vault-of-the-keys/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+      <a class="btn btn-primary" href="/zh-hans/install/">开始使用</a>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/zh-hans/guides/">指南</a>
+      </p>
+      <h1>密钥库：不会进入对话的密钥</h1>
+      <p class="blog-intro">读者的密钥怎么被挡在代码之外、对话之外和日志之外，以及当智能体和你付费的服务打交道时，这给你换来了什么。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">读懂智能体</span>
+        <span class="blog-reading">
+          
+            阅读需 6 分钟
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        
+          <h2>本页内容</h2>
+          <ol role="list">
+            
+              <li><a href="#what-it-is">密钥库是什么</a></li>
+            
+              <li><a href="#how-it-is-built">它是怎么做的</a></li>
+            
+              <li><a href="#what-it-gives-you">它能给你什么</a></li>
+            
+              <li><a href="#in-the-real-world">它在真实世界里哪里有用</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="what-it-is" class="blog-section">
+          <h2>密钥库是什么</h2>
+          
+
+
+<p>密钥库是读者存放密钥的地方。AI 服务的密钥、社交网络的密钥、数据库的密钥：只写一次，都放在这一处，智能体需要的时候从那里取。</p>
+
+<p>密钥的值永远不会回到你手上。它不在聊天里显示，不打印在日志里，不写进项目的代码，也不写进智能体会读的文件。回来的是元数据：密钥的名字、标签，以及它绑定的主机。</p>
+
+
+<ul role="list">
+  
+  <li>密钥由你在终端里输入。它不会经过对话。</li>
+  
+  <li>密钥库只有一个：脚本、项目里的菜单和智能体本身，打开的都是同一个密钥库，不管它们从哪个文件夹运行。</li>
+  
+  <li>一把密钥属于一个主机：它只为你要用的那个地址声明，别的一概不算。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>它是怎么做的</h2>
+          
+
+
+<p>密钥在使用之前先声明：声明里只有名字、标签和主机，别的一概没有。声明只是元数据，可以放在你项目的代码里，里面没有任何密文。</p>
+
+<p>智能体调用服务时，密钥在请求发出的那一刻插进去，服务的回答回来时不带它。密钥缺失时，报错会点出密钥的名字和主机，别的什么都不说。</p>
+
+
+<ul role="list">
+  
+  <li>密钥库自己在每处输出里把值遮住，所以即使把值打印出来，看到的仍然是遮过的值。</li>
+  
+  <li>你能看见有哪些东西，却看不见它们是什么：列表只显示名字、种类和一点提示，从不显示密钥。</li>
+  
+  <li>密钥被撤走的方式，和放进去的方式一样；下次智能体需要它时，会把这件事说出来。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>它能给你什么</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>你的项目可以分享、发布或者放到服务器上：它带着自己需要的密钥名字，一个密文也没有。</li>
+  
+  <li>对话里干干净净：智能体只谈工作，密钥留在请求的后面。</li>
+  
+  <li>改密钥只有一个地方：密钥由本机的密钥库保管，每个需要它的服务都从那里取。</li>
+  
+  <li>日志保持可读：智能体做过的事会记下来，里面不会夹带密钥。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="in-the-real-world" class="blog-section">
+          <h2>它在真实世界里哪里有用</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>你推到自己服务器上的项目：密钥留在你的机器上，代码里只带密钥的名字。</li>
+  
+  <li>你付费的服务：密钥只写一次，从那天起智能体的每次请求都用它。</li>
+  
+  <li>你借给别人用的机器：密钥库在那台机器上，也跟着那台机器走。</li>
+  
+  <li>会过期的密钥：在密钥库里换一把，你项目里什么都不用改。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/zh-hans/guides/provider-key/">一步步获取你所用服务的密钥</a>
+          <span class="guide-related-summary">每个服务都把密钥藏在自己的控制台里：打开你所用服务的章节，在那里生成密钥，然后粘贴到 agent 的窗口里。</span>
+        </li>
+        
+        <li>
+          <a href="/zh-hans/guides/ai-provider/">给智能体换上你选择的模型</a>
+          <span class="guide-related-summary">打开智能体的设置，为一个角色选择服务和模型，粘贴你的密钥，然后看着智能体用它回答。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/zh-hans/">
+          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        
+        <p class="footer-contact">联系方式: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/zh-hans/#features">功能</a></li>
+          <li><a href="/zh-hans/organizations/">组织</a></li>
+          <li><a href="/zh-hans/#apps">它能做什么</a></li>
+          <li><a href="/zh-hans/#providers">你的 AI</a></li>
+          <li><a href="/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/zh-hans/guides/">指南</a></li>
+          <li><a href="/zh-hans/blog/">博客</a></li>
+          <li><a href="/zh-hans/install/">安装</a></li>
+          <li><a href="/zh-hans/download/">下载</a></li>
+          <li><a href="/zh-hans/donate/">捐赠</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. 版权所有。</span>
+    </div>
+  </footer>
+
+  <script src="/static/landing-motion.js" defer></script>
+  <script src="/static/download.js" defer></script>
+  <script src="/static/analytics.js" defer></script>
+
+</body>
+</html>
