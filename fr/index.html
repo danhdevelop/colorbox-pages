@@ -85,6 +85,13 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The mock of the application: the picture of the hero grows, and   -->
+  <!-- the parts of the picture answer the mouse.                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <link rel="stylesheet" href="/static/hero-mock.css">
+  <script src="/static/hero-app-mock.js" defer></script>
+
 
   
   <!-- ---------------------------------------------------------------- -->
@@ -186,7 +193,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/fr/install/">Commencer</a>
     </div>
   </header>
 
@@ -196,7 +202,7 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The hero: the application, in one line and one button.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="hero hero-split">
+    <section class="hero hero-split" data-hero>
       <div class="hero-copy">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
@@ -229,15 +235,408 @@
       </div>
 
       <!-- The real window of the application, doing one job. The page
-           shows the product instead of describing it. -->
-      <figure class="hero-shot">
-        <img src="/static/hero-app.png" width="960" height="640"
-             alt="L'application, sur l'ordinateur du lecteur">
-        <figcaption>
-          <strong>Une phrase, un travail terminé</strong>
-          <span>Chaque étape se passe à l'écran.</span>
-        </figcaption>
+           shows the product instead of describing it. The picture is
+           the picture of the window: the mock only puts a layer of
+           transparent parts on top of it, so that the parts of the
+           window answer the mouse. -->
+      <figure class="hero-shot hero-mock">
+        <div class="hero-window" data-hero-window>
+          <div class="hero-screen" data-hero-screen>
+            <img src="/static/hero-app.png" width="960" height="640"
+                 alt="L'application, sur l'ordinateur du lecteur">
+
+            <!-- The parts of the picture that answer the mouse. Their
+                 place is a percentage of the picture, so they follow
+                 it when it grows. -->
+            <div class="hero-hotspots">
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="prompt-builder"
+                        data-target="prompt-builder"
+                        data-tip-text="Remplissez les champs d&#x27;un formulaire et le prompt se construit tout seul. Modifiez-le, puis envoyez-le."
+                        aria-describedby="hero-tip"
+                        style="--x: 1.0%; --y: 6.6%; --w: 16.2%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Un générateur de prompts avec des formulaires prêts à remplir</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="roles"
+                        data-target="roles"
+                        data-tip-text="Dites à Colorbox le travail et le domaine : Colorbox enregistre un agent à lui, avec ses propres instructions."
+                        aria-describedby="hero-tip"
+                        style="--x: 22.8%; --y: 6.9%; --w: 12.5%; --h: 5.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox crée le rôle d&#x27;agent dont le travail a besoin</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="menus"
+                        data-target="menus"
+                        data-tip-text="Demandez à Colorbox un menu : il apparaît dans la barre de la fenêtre, avec vos entrées, prêtes à un clic."
+                        aria-describedby="hero-tip"
+                        style="--x: 35.4%; --y: 0.5%; --w: 5.6%; --h: 4.5%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox ajoute ses propres menus à la barre d&#x27;outils</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="calendar"
+                        data-target="calendar"
+                        data-tip-text="Vous fixez l&#x27;heure une fois. L&#x27;agent fait le travail à chaque fois, et garde le calendrier pour vous."
+                        aria-describedby="hero-tip"
+                        style="--x: 76.2%; --y: 7.8%; --w: 3.2%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Un calendrier qui lance la tâche tout seul</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="telegram"
+                        data-target="telegram"
+                        data-tip-text="Messages, fichiers, photos et voix : le même agent, dans votre poche, où que vous soyez."
+                        aria-describedby="hero-tip"
+                        style="--x: 80.8%; --y: 7.8%; --w: 2.6%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Un assistant privé sur Telegram</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="settings"
+                        data-target="settings"
+                        data-tip-text="Rien n&#x27;est fourni d&#x27;avance. Vous donnez un fournisseur, une adresse et une clé."
+                        aria-describedby="hero-tip"
+                        style="--x: 0.6%; --y: 1.0%; --w: 3.9%; --h: 3.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Apportez votre IA</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="knowledges"
+                        data-target="knowledges"
+                        data-tip-text="Colorbox retrouve ce qu&#x27;il a appris, par le sens."
+                        aria-describedby="hero-tip"
+                        style="--x: 36.1%; --y: 7.3%; --w: 11.3%; --h: 4.1%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Un système de connaissances qui se souvient</span>
+                </button>
+              
+            </div>
+          </div>
+
+          <figcaption>
+            <strong>Une phrase, un travail terminé</strong>
+            <span>Chaque étape se passe à l'écran.</span>
+          </figcaption>
+        </div>
+
+        <p class="hero-mock-hint">
+          Survolez une partie de la picture et cliquez dessus : la fenêtre de la fonctionnalité s'ouvre.
+        </p>
       </figure>
+
+      <!-- The sentence that explains the part under the mouse. -->
+      <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
+
+      <!-- The views of the application. They are drawn in HTML, in the
+           language of the page, and they open on the part of the
+           picture that belongs to them. -->
+      
+        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">Le générateur de prompts</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Huit formulaires construisent un prompt à partir de vos réponses : événement de calendrier, relecture de code, création de site web, menu supplémentaire, outil supplémentaire, installation du cache de base de données, nouvel agent, formulaire de prompt."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Les formulaires de prompt</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Les formulaires du projet sont dans une liste avec une recherche : tapez un mot et la liste se resserre."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>La recherche</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Remplissez les champs d&#x27;un formulaire et le prompt se construit tout seul. Modifiez-le, puis envoyez-le."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Les champs du formulaire</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le prompt part vers l&#x27;agent tel quel, ou après que vous l&#x27;avez modifié."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>L&#x27;envoyer à l&#x27;agent</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="menus" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-menus">Les menus du projet</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Chaque menu du groupe de droite de la barre est un fichier du projet : le fichier JSON du menu et le python de ses entrées."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Un menu est un fichier du projet</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="La fenêtre relit les fichiers, donc un menu apparaît sans redémarrage."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Aucun redémarrage</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le calculateur, la base de données, Redis, l&#x27;analyseur, l&#x27;audit de qualité, les réseaux sociaux : les outils du projet vivent à côté des menus."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Les outils du projet</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="roles" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-roles">Les rôles de l&#x27;agent</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le planificateur lit l&#x27;objectif et surveille le travail."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le planificateur</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le développeur écrit le code et lance les commandes."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le développeur</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le testeur essaie le résultat et signale ce qui cloche."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le testeur</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Vous demandez l&#x27;agent à l&#x27;assistant, dans le chat, avec vos propres mots, et l&#x27;assistant écrit le rôle et l&#x27;enregistre pour vous."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Un agent qui vous appartient</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="calendar" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-calendar">Le calendrier</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Demandez une tâche à l&#x27;agent, ouvrez le calendrier, et voyez le mois du travail : les tâches de chaque jour, l&#x27;état de chacune, et les tâches qui se répètent."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le mois du travail</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Vous fixez l&#x27;heure une fois. L&#x27;agent fait le travail à chaque fois, et garde le calendrier pour vous."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Les tâches qui se répètent</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="L&#x27;endroit où vivent vos fichiers. Une tâche planifiée s&#x27;y exécute, avec vos droits, comme les tâches que vous demandez dans le chat."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Un dossier avec votre projet</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="telegram" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le token du bot est une clé : il est écrit dans le coffre de votre machine, et il n&#x27;atteint jamais le chat."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le token du bot</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Le téléphone lit le code du bot et les deux sont appairés : l&#x27;agent répond sur votre téléphone."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le code à lire</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Vous parlez, Colorbox répond à voix haute. Sur Telegram, c&#x27;est une vraie note vocale : vos mains restent libres."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>La voix</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="settings" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-settings">Les réglages</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Rien n&#x27;est fourni d&#x27;avance. Vous donnez un fournisseur, une adresse et une clé."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Votre IA</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Les clés des services d&#x27;IA, les jetons des réseaux, les mots de passe des bases de données : Colorbox les garde à l&#x27;écart du travail, si bien que l&#x27;agent ne lit jamais leur valeur."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Le coffre</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Rien ne quitte la machine."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Un modèle sur votre propre machine</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="knowledges" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-knowledges">Les connaissances</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Fermer</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox rassemble ce qu&#x27;il apprend sur le projet et le remet tout seul dans le contexte quand le travail le concerne."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Ce que l&#x27;agent a appris</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox retrouve ce qu&#x27;il a appris, par le sens."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Trouvé par le sens</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="L&#x27;agent se souvient de ce qu&#x27;il a appris, projet par projet, et le retrouve par le sens, non par des mots-clés."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Un projet à la fois</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -788,6 +1187,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>

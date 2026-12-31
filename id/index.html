@@ -85,6 +85,13 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The mock of the application: the picture of the hero grows, and   -->
+  <!-- the parts of the picture answer the mouse.                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <link rel="stylesheet" href="/static/hero-mock.css">
+  <script src="/static/hero-app-mock.js" defer></script>
+
 
   
   <!-- ---------------------------------------------------------------- -->
@@ -186,7 +193,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/id/install/">Mulai</a>
     </div>
   </header>
 
@@ -196,7 +202,7 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The hero: the application, in one line and one button.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="hero hero-split">
+    <section class="hero hero-split" data-hero>
       <div class="hero-copy">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
@@ -229,15 +235,408 @@
       </div>
 
       <!-- The real window of the application, doing one job. The page
-           shows the product instead of describing it. -->
-      <figure class="hero-shot">
-        <img src="/static/hero-app.png" width="960" height="640"
-             alt="Aplikasi, di komputer pembaca">
-        <figcaption>
-          <strong>Satu kalimat, satu pekerjaan selesai</strong>
-          <span>Setiap langkah terjadi di layar Anda.</span>
-        </figcaption>
+           shows the product instead of describing it. The picture is
+           the picture of the window: the mock only puts a layer of
+           transparent parts on top of it, so that the parts of the
+           window answer the mouse. -->
+      <figure class="hero-shot hero-mock">
+        <div class="hero-window" data-hero-window>
+          <div class="hero-screen" data-hero-screen>
+            <img src="/static/hero-app.png" width="960" height="640"
+                 alt="Aplikasi, di komputer pembaca">
+
+            <!-- The parts of the picture that answer the mouse. Their
+                 place is a percentage of the picture, so they follow
+                 it when it grows. -->
+            <div class="hero-hotspots">
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="prompt-builder"
+                        data-target="prompt-builder"
+                        data-tip-text="Isi kolom formulir dan prompt tersusun untuk Anda. Ubah, lalu kirim."
+                        aria-describedby="hero-tip"
+                        style="--x: 1.0%; --y: 6.6%; --w: 16.2%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Penyusun prompt dengan formulir siap pakai</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="roles"
+                        data-target="roles"
+                        data-tip-text="Sebutkan pekerjaannya dan bidangnya, dan Colorbox mendaftarkan agent sendiri dengan instruksinya sendiri."
+                        aria-describedby="hero-tip"
+                        style="--x: 22.8%; --y: 6.9%; --w: 12.5%; --h: 5.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox membuat peran agent yang sesuai dengan pekerjaan</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="menus"
+                        data-target="menus"
+                        data-tip-text="Minta Colorbox sebuah menu, dan menu itu muncul di bilah jendela, dengan entri Anda, siap diklik."
+                        aria-describedby="hero-tip"
+                        style="--x: 35.4%; --y: 0.5%; --w: 5.6%; --h: 4.5%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox menambahkan menunya sendiri ke bilah alat</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="calendar"
+                        data-target="calendar"
+                        data-tip-text="Anda menetapkan waktunya sekali saja. Agent melakukan tugas itu setiap kali waktunya tiba, dan menyimpan kalender untuk Anda."
+                        aria-describedby="hero-tip"
+                        style="--x: 76.2%; --y: 7.8%; --w: 3.2%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Kalender yang menjalankan tugasnya sendiri</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="telegram"
+                        data-target="telegram"
+                        data-tip-text="Pesan, berkas, foto, dan suara: agent yang sama, di saku Anda, di mana pun."
+                        aria-describedby="hero-tip"
+                        style="--x: 80.8%; --y: 7.8%; --w: 2.6%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Asisten pribadi di Telegram</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="settings"
+                        data-target="settings"
+                        data-tip-text="Tidak ada yang disertakan. Anda memberi penyedia, alamat, dan kunci."
+                        aria-describedby="hero-tip"
+                        style="--x: 0.6%; --y: 1.0%; --w: 3.9%; --h: 3.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Bawa AI Anda sendiri</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="knowledges"
+                        data-target="knowledges"
+                        data-tip-text="Colorbox menemukan apa yang telah dipelajarinya, berdasarkan makna."
+                        aria-describedby="hero-tip"
+                        style="--x: 36.1%; --y: 7.3%; --w: 11.3%; --h: 4.1%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Sistem pengetahuan yang mengingat</span>
+                </button>
+              
+            </div>
+          </div>
+
+          <figcaption>
+            <strong>Satu kalimat, satu pekerjaan selesai</strong>
+            <span>Setiap langkah terjadi di layar Anda.</span>
+          </figcaption>
+        </div>
+
+        <p class="hero-mock-hint">
+          Arahkan mouse ke sebuah bagian dari gambar lalu klik: jendela fitur itu terbuka.
+        </p>
       </figure>
+
+      <!-- The sentence that explains the part under the mouse. -->
+      <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
+
+      <!-- The views of the application. They are drawn in HTML, in the
+           language of the page, and they open on the part of the
+           picture that belongs to them. -->
+      
+        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">Penyusun prompt</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Delapan formulir menyusun prompt dari jawaban Anda: acara kalender, tinjauan kode, membuat situs web, menu tambahan, alat tambahan, memasang cache basis data, agent baru, formulir prompt."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Formulir prompt</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Formulir-formulir proyek ada dalam satu daftar dengan pencarian: ketik satu kata dan daftarnya menyempit."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Pencarian</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Isi kolom formulir dan prompt tersusun untuk Anda. Ubah, lalu kirim."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Kolom formulir</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Prompt dikirim ke agent apa adanya, atau setelah Anda mengubahnya."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Kirim ke agent</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="menus" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-menus">Menu-menu proyek</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Setiap menu di kelompok kanan bilah itu adalah berkas proyek: berkas JSON menunya dan python untuk entrinya."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Sebuah menu adalah berkas proyek</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Jendela membaca ulang berkas-berkas itu, jadi sebuah menu muncul tanpa restart."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Tanpa restart</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Kalkulator, basis data, Redis, pengurai, audit kualitas, jaringan sosial: alat-alat proyek tinggal di sebelah menu."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Alat-alat proyek</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="roles" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-roles">Peran-peran agent</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Perencana membaca tujuan dan mengawasi pekerjaan."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Planner</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Pengembang menulis kode dan menjalankan perintah."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Developer</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Penguji mencoba hasilnya dan melaporkan apa yang salah."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Tester</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Anda meminta agent kepada asisten di obrolan, dengan kata-kata Anda sendiri, dan asisten menuliskan perannya serta mendaftarkannya untuk Anda."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Agent milik Anda sendiri</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="calendar" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-calendar">Kalender</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Bulan pekerjaannya</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Anda menetapkan waktunya sekali saja. Agent melakukan tugas itu setiap kali waktunya tiba, dan menyimpan kalender untuk Anda."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Tugas yang berulang</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Tempat berkas-berkas Anda hidup. Tugas yang dijadwalkan berjalan di sana, dengan hak akses Anda, seperti tugas-tugas yang Anda minta di obrolan."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Satu folder berisi proyek Anda</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="telegram" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Token bot adalah sebuah kunci: ia ditulis di dalam vault mesin Anda, dan tidak pernah sampai ke obrolan."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Token bot</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Ponsel membaca kode bot itu dan keduanya dipasangkan: agent menjawab di ponsel Anda."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Kode yang dibaca</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Anda bicara, Colorbox menjawab dengan suara. Di Telegram itu catatan suara sungguhan, jadi tangan Anda tetap bebas."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Suara</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="settings" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-settings">Pengaturan</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Tidak ada yang disertakan. Anda memberi penyedia, alamat, dan kunci."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>AI Anda</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Kunci layanan-layanan AI, token jaringan-jaringan, dan kata sandi basis data: Colorbox menyimpannya jauh dari pekerjaan itu, sehingga agen tidak pernah membaca nilainya."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Vault</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Tidak ada yang meninggalkan mesin."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Model di komputer Anda sendiri</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="knowledges" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-knowledges">Pengetahuan</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Tutup</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox mengumpulkan apa yang dipelajari tentang proyek dan memuatnya kembali ke konteks sendiri saat pekerjaan menyentuhnya."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Yang dipelajari agent</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox menemukan apa yang telah dipelajarinya, berdasarkan makna."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Ditemukan berdasarkan makna</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Agent mengingat apa yang ia pelajari, per proyek, dan mencarinya berdasarkan makna, bukan kata kunci."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Satu proyek sekaligus</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -788,6 +1187,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>

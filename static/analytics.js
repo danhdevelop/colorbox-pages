@@ -8,7 +8,9 @@
  *
  * The page counts the donations too: the click on a button of the
  * page of the donation is sent as one event, with the tier, the
- * amount and the way of paying. The address of the payment is never
+ * amount and the way of paying. A tier the reader fills himself
+ * carries no amount of its own: the event carries the tier and the
+ * way of paying, and no amount. The address of the payment is never
  * sent: it is the business of the reader.
  *
  * The page is only counted when the deployment gives it the identifier
@@ -196,15 +198,15 @@
       return;
     }
     var amount = amountOfLink(link);
-    if (amount === null) {
-      // A button that says no amount: the measurement cannot add it
-      // up, so it is not counted.
-      return;
-    }
     // The event of a donation never carries the address of the
     // payment. The address of the crypto payment is a hosted invoice,
     // and it can carry a token of the invoice: the payment is the
     // reader's business, not the measurement's.
+    //
+    // The amount of a tier the reader fills himself is not known: the
+    // click is a gift and is counted all the same, and the amount of
+    // it is left out - the measurement cannot add up what it does not
+    // know.
     sender("event", "donation_click", {
       donation_tier: link.getAttribute("data-donation-tier") || "",
       donation_amount: amount,

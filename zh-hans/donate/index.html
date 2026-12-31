@@ -186,7 +186,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/zh-hans/install/">开始使用</a>
     </div>
   </header>
 
@@ -228,7 +227,13 @@
         <article class="card" data-tier="supporter">
           <h3>支持者</h3>
           <p>让 agent 的版本持续到来。</p>
+          <!-- A tier without an amount of its own has no price: the
+               reader writes the amount in the box, and the script
+               writes it into the button, so the page of the payment
+               opens with the amount filled in. -->
+          
           <p class="download-file">$5 USD</p>
+          
 
           <!-- The ways to pay this tier. Every way is a plain link: the
                page needs no script, so the export stays a page a static
@@ -261,7 +266,13 @@
         <article class="card" data-tier="builder">
           <h3>建设者</h3>
           <p>在 agent 的工具上工作一天。</p>
+          <!-- A tier without an amount of its own has no price: the
+               reader writes the amount in the box, and the script
+               writes it into the button, so the page of the payment
+               opens with the amount filled in. -->
+          
           <p class="download-file">$15 USD</p>
+          
 
           <!-- The ways to pay this tier. Every way is a plain link: the
                page needs no script, so the export stays a page a static
@@ -294,7 +305,13 @@
         <article class="card" data-tier="backer">
           <h3>后盾</h3>
           <p>在 agent 上工作一周，您的名字留在版本的说明里。</p>
+          <!-- A tier without an amount of its own has no price: the
+               reader writes the amount in the box, and the script
+               writes it into the button, so the page of the payment
+               opens with the amount filled in. -->
+          
           <p class="download-file">$50 USD</p>
+          
 
           <!-- The ways to pay this tier. Every way is a plain link: the
                page needs no script, so the export stays a page a static
@@ -311,6 +328,51 @@
                data-donation-currency="USD"
                data-donation-method="paypal"
                aria-label="捐赠 $50 USD">
+              捐赠
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            
+            
+          </div>
+          
+
+          <!-- A tier that cannot be paid yet says so beside its price,
+               when another tier can. -->
+          
+        </article>
+        
+        <article class="card" data-tier="angel">
+          <h3>天使</h3>
+          <p>你可以随意捐赠任何金额，每一笔都会用于 Colorbox 的开发。</p>
+          <!-- A tier without an amount of its own has no price: the
+               reader writes the amount in the box, and the script
+               writes it into the button, so the page of the payment
+               opens with the amount filled in. -->
+          
+          <div class="donation-amount">
+            <label for="id_donation_amount">您捐赠的金额</label>
+            <input type="number" id="id_donation_amount" name="donation-amount"
+                   min="1" step="0.01" inputmode="decimal" autocomplete="off"
+                   data-donation-amount-input>
+            <span class="donation-currency">USD</span>
+          </div>
+          
+
+          <!-- The ways to pay this tier. Every way is a plain link: the
+               page needs no script, so the export stays a page a static
+               host can serve. A way that has no address is not shown at
+               all - a button that points at nothing is worse than no
+               button. The name of each link carries the amount, so two
+               links of the same page never sound alike. -->
+          
+          <div class="card-actions">
+            
+            <a class="btn btn-primary" href="https://paypal.me/colorboxdev" target="_blank" rel="noopener"
+               data-donation-tier="angel"
+               data-donation-amount=""
+               data-donation-currency="USD"
+               data-donation-method="paypal"
+               aria-label="捐赠">
               捐赠
               <span class="arrow" aria-hidden="true">&rarr;</span>
             </a>
@@ -432,6 +494,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>

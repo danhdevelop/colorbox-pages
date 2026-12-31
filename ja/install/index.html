@@ -186,7 +186,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/ja/install/">はじめる</a>
     </div>
   </header>
 
@@ -380,8 +379,37 @@
                   
                   <div class="platform-panel" data-platform-panel="macos-arm64">
                     <div class="platform-note">
-                      <h4>macOS がインストーラーを開けないと言っています。どうすればよいですか？</h4>
-                      <p>macOS版はまだAppleの証明書で署名されていません。システム設定の「プライバシーとセキュリティ」を開き、ブロックされたアプリケーションで「Open Anyway」を押してください。</p>
+                      <h4>The file of macOS is a disk image</h4>
+                      <p>The file of macOS is a disk image - a .dmg. The picture shows it in the folder of your downloads. Open it, and the installer comes out of it.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-installer-file.png" alt="The file of macOS is a disk image"
+                             width="776" height="412"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The file of macOS is a disk image</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>The installer goes into the Applications</h4>
+                      <p>Drag colorbox-installer into the Applications folder of your Mac: the picture shows it there, between the applications you already have. Then open it from that folder. macOS stops it the first time - the notes of the next step tell you what to do.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-installer-app.png" alt="The installer goes into the Applications"
+                             width="697" height="403"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The installer goes into the Applications</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
@@ -390,7 +418,17 @@
                 
                   
                 
-              
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
                 
                   
                 
@@ -399,16 +437,138 @@
               
                 
                   
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>The file of Linux is a zip</h4>
+                      <p>The file of Linux is a zip. Unzip it: the folder that appears holds the installer - the file colorbox-installer, 10.6 MB, with the libraries it needs next to it. The picture shows it there, before it is opened.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-installer-file.png" alt="The file of Linux is a zip"
+                             width="973" height="585"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The file of Linux is a zip</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
                 
                   
                 
               
                 
                   
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>The file of Linux is a zip</h4>
+                      <p>The file of Linux is a zip. Unzip it: the folder that appears holds the installer - the file colorbox-installer, 10.6 MB, with the libraries it needs next to it. The picture shows it there, before it is opened.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-installer-file.png" alt="The file of Linux is a zip"
+                             width="973" height="585"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The file of Linux is a zip</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
                 
                   
                 
               
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>The file of Windows is a zip</h4>
+                      <p>The file of Windows is a zip, not an installer. Unzip it: inside the folder colorbox-installer you find colorbox-installer.exe (9.07 MB). Double-click it. Windows asks you about the application before it starts - the next step tells you what to answer.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-installer-file.png" alt="The file of Windows is a zip"
+                             width="768" height="410"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The file of Windows is a zip</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+              
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>The file of Windows is a zip</h4>
+                      <p>The file of Windows is a zip, not an installer. Unzip it: inside the folder colorbox-installer you find colorbox-installer.exe (9.07 MB). Double-click it. Windows asks you about the application before it starts - the next step tells you what to answer.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-installer-file.png" alt="The file of Windows is a zip"
+                             width="768" height="410"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The file of Windows is a zip</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
                 
                   
                 
@@ -418,12 +578,24 @@
             </div>
           </div>
 
-          <figure class="step-figure">
-            <img src="/static/install/installer-start.png" alt="あなたのプラットフォームのファイルを入手する"
-                 width="900" height="640"
-                 loading="lazy" decoding="async">
-            <figcaption class="visually-hidden">あなたのプラットフォームのファイルを入手する</figcaption>
-          </figure>
+          <!-- The picture of the step, of the platform of the reader.
+               Every platform has its own panel: the picture of a step
+               is the picture of the machine of the reader, and the
+               browser shows the panel of the platform he picked. A
+               step may have several pictures on one platform: they
+               are the screens of that step, in the order the reader
+               meets them. -->
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
         </li>
         
         <li class="install-step" data-step="2">
@@ -442,10 +614,165 @@
                   
                 
                   
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>macOS blocked the installer</h4>
+                      <p>The build of macOS is not signed with an Apple certificate, so macOS refuses to open it the first time. The dialog says &quot;colorbox-installer&quot; Not Opened - Apple could not verify &quot;colorbox-installer&quot; is free of malware that may harm your Mac or compromise your privacy. Do not press &quot;Move to Trash&quot;: the installer is ours, and the file is the one you have just opened. Press &quot;Done&quot;, and go on.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-not-opened.png" alt="macOS blocked the installer"
+                             width="364" height="337"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">macOS blocked the installer</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Open the System Settings</h4>
+                      <p>Open the System Settings of your Mac - the Apple menu, then System Settings. macOS keeps the block of the installer in the pane of Privacy &amp; Security, and that is where you let it through.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-settings-general.png" alt="Open the System Settings"
+                             width="748" height="654"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Open the System Settings</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Go to Privacy &amp; Security</h4>
+                      <p>Scroll the list on the left down until &quot;Privacy &amp; Security&quot; shows up - it stands between Lock Screen and Login Password. Click it: the pane opens on the block of the installer.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-settings-sidebar.png" alt="Go to Privacy &amp; Security"
+                             width="235" height="653"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Go to Privacy &amp; Security</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Press Open Anyway</h4>
+                      <p>The pane says &quot;colorbox-installer&quot; was blocked to protect your Mac, and the button &quot;Open Anyway&quot; stands beside the line. Press &quot;Open Anyway&quot;. macOS remembers this choice for this file alone, and asks for it again for another file.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-privacy-security.png" alt="Press Open Anyway"
+                             width="756" height="653"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Press Open Anyway</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Open Anyway, one more time</h4>
+                      <p>macOS asks you a second time: &quot;Open colorbox-installer?&quot; - Apple is not able to verify that it is free from malware that could harm your Mac or compromise your privacy, so do not open it unless you are certain it comes from a source you trust. Press &quot;Open Anyway&quot; again, and not &quot;Move to Trash&quot;.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-open-anyway.png" alt="Open Anyway, one more time"
+                             width="756" height="653"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Open Anyway, one more time</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>Enter your password</h4>
+                      <p>macOS asks for the name and the password of an administrator of the Mac: you are opening an app that may cause harm to your Mac or compromise your privacy. Type your own password and press &quot;OK&quot;. The installer opens right after.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-admin-password.png" alt="Enter your password"
+                             width="756" height="653"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Enter your password</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>The window of the installer</h4>
+                      <p>The installer opens, and its window says what it is about to do: it prepares the machine, then it installs the agent in the folder you choose and puts a shortcut on your desktop. Press &quot;Start the installation&quot; to begin.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-installer-start.png" alt="The window of the installer"
+                             width="706" height="690"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The window of the installer</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
                   <div class="platform-panel" data-platform-panel="macos-arm64">
                     <div class="platform-note">
                       <h4>インストーラーが用意するもの</h4>
                       <p>インストーラーは uv と git、そして agent のウィンドウを描くライブラリを持ち込みます。</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="macos-arm64">
+                    <div class="platform-note">
+                      <h4>The installer asks for your Desktop</h4>
+                      <p>The window of the installer says &quot;Working...&quot; while it prepares the machine and installs the agent. macOS asks it for the Desktop folder, because the shortcut lands there: press &quot;Allow&quot;. The log under the window tells you what the installer does.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/macos-installer-running.png" alt="The installer asks for your Desktop"
+                             width="706" height="690"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The installer asks for your Desktop</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
@@ -455,6 +782,7 @@
                     <div class="platform-note">
                       <h4>デスクトップのショートカット</h4>
                       <p>agent を起動するアプリケーションバンドル。</p>
+                      
                     </div>
                   </div>
                   
@@ -462,10 +790,51 @@
               
                 
                   
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>The window of the installer</h4>
+                      <p>The installer opens, and its window says what it is about to do: it prepares the machine, then it installs the agent in the folder you choose and puts a shortcut on your desktop. Press &quot;Start the installation&quot; to begin.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-installer-start.png" alt="The window of the installer"
+                             width="983" height="930"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The window of the installer</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
                   <div class="platform-panel" data-platform-panel="linux-x86_64">
                     <div class="platform-note">
                       <h4>インストーラーが用意するもの</h4>
                       <p>インストーラーは uv と git、そして agent のウィンドウを描くライブラリを持ち込みます。</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>The agent is installed</h4>
+                      <p>When the installer is done, the agent is installed, and the window says so. The shortcut that runs the agent app is ready on your desktop, and it carries the name of the folder you chose. The button &quot;Start the agent app&quot; opens it right away. To start it by hand: cd /home/your-name/your-folder, then /home/your-name/your-folder/.venv/bin/colorbox.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-install-done.png" alt="The agent is installed"
+                             width="983" height="930"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The agent is installed</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
@@ -474,18 +843,71 @@
                   <div class="platform-panel" data-platform-panel="linux-x86_64">
                     <div class="platform-note">
                       <h4>デスクトップのショートカット</h4>
-                      <p>agent を起動する desktop ファイル。</p>
+                      <p>A desktop file that starts the agent app. It carries the name of the folder you chose: Colorbox-your-folder.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-desktop-shortcut.png" alt="デスクトップのショートカット"
+                             width="430" height="362"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">デスクトップのショートカット</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
                 
+                  
+                
               
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>The window of the installer</h4>
+                      <p>The installer opens, and its window says what it is about to do: it prepares the machine, then it installs the agent in the folder you choose and puts a shortcut on your desktop. Press &quot;Start the installation&quot; to begin.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-installer-start.png" alt="The window of the installer"
+                             width="983" height="930"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The window of the installer</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
                 
                   
                   <div class="platform-panel" data-platform-panel="linux-arm64">
                     <div class="platform-note">
                       <h4>インストーラーが用意するもの</h4>
                       <p>インストーラーは uv と git、そして agent のウィンドウを描くライブラリを持ち込みます。</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>The agent is installed</h4>
+                      <p>When the installer is done, the agent is installed, and the window says so. The shortcut that runs the agent app is ready on your desktop, and it carries the name of the folder you chose. The button &quot;Start the agent app&quot; opens it right away. To start it by hand: cd /home/your-name/your-folder, then /home/your-name/your-folder/.venv/bin/colorbox.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-install-done.png" alt="The agent is installed"
+                             width="983" height="930"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The agent is installed</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
@@ -494,18 +916,100 @@
                   <div class="platform-panel" data-platform-panel="linux-arm64">
                     <div class="platform-note">
                       <h4>デスクトップのショートカット</h4>
-                      <p>agent を起動する desktop ファイル。</p>
+                      <p>A desktop file that starts the agent app. It carries the name of the folder you chose: Colorbox-your-folder.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-desktop-shortcut.png" alt="デスクトップのショートカット"
+                             width="430" height="362"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">デスクトップのショートカット</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
                 
+                  
+                
               
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Windows protected your PC</h4>
+                      <p>Windows stops the installer before it starts. Microsoft Defender SmartScreen does not know the file, because the installer is not signed, and it shows the warning &quot;Windows protected your PC&quot;. The warning is expected: the installer is ours, and the file is the one you have just unzipped. Do not be afraid of it - there is a way past it.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-smartscreen-warning.png" alt="Windows protected your PC"
+                             width="665" height="622"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Windows protected your PC</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>More info, then Run anyway</h4>
+                      <p>Press &quot;More info&quot;. The dialog grows and shows the file - App: colorbox-installer.exe - and the publisher: Unknown publisher. Then press &quot;Run anyway&quot;, not &quot;Don&#x27;t run&quot;. Windows says &quot;Unknown publisher&quot; because the installer carries no signature; the file is the one you have just unzipped.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-smartscreen-run-anyway.png" alt="More info, then Run anyway"
+                             width="665" height="622"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">More info, then Run anyway</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
                 
                   
                   <div class="platform-panel" data-platform-panel="windows-x86_64">
                     <div class="platform-note">
                       <h4>インストーラーが用意するもの</h4>
                       <p>Windows では、インストーラーは WSL を有効にして、その中に Ubuntu を入れます。その場で Windows が再起動をお願いすることがあり、再起動のあとインストーラーは自動で続きます。</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>Where WSL keeps its files</h4>
+                      <p>The installer asks where the files of WSL are kept, so that they do not fill up the disk of Windows that carries you.</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>The folder the agent is installed in</h4>
+                      <p>The installer asks in which folder of the Linux distribution the agent is installed. The distribution is Ubuntu, and your home is /home/your-name. A single click points at a folder, a double click walks into it, &quot;New folder&quot; makes one, and &quot;Copy a folder of Windows...&quot; copies a folder of the Windows drive into the distribution. The agent is installed in /home/your-name/your-folder.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-install-folder.png" alt="The folder the agent is installed in"
+                             width="836" height="597"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The folder the agent is installed in</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
@@ -515,17 +1019,128 @@
                     <div class="platform-note">
                       <h4>Windows では agent は WSL の中に住む</h4>
                       <p>Colorbox は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持っている Linux のディストリビューションです。インストーラーは Colorbox をどの Linux アカウントで動かすかを尋ねます。root ではありません。ファイルに手を加える Colorbox にマシンを壊す力を持たせるべきではないからです。Colorbox とプロジェクトはディストリビューションの Linux ファイルシステムにあり、デスクトップのショートカットは wsl.exe を起動してその中の Colorbox を動かす普通の Windows のリンクです。プロジェクトは Linux ファイルシステムに置くべきです。Windows のドライブからファイルを読むのは遅くなるからです。</p>
+                      
                     </div>
                   </div>
                   
                 
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>The agent is installed</h4>
+                      <p>When the installer is done, the agent is installed. The shortcut that runs the agent app is on your desktop and in the Start Menu of Windows, named after the folder you chose: Colorbox - your-folder. Double-click it to run the agent app. To start it by hand: wsl -d Ubuntu -u your-name, then cd /home/your-name/your-folder, then /home/your-name/your-folder/.venv/bin/colorbox.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-install-done.png" alt="The agent is installed"
+                             width="601" height="520"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The agent is installed</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>デスクトップのショートカット</h4>
+                      <p>A Windows link that starts the agent through wsl.exe. It carries the name of the folder you chose.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-desktop-shortcut.png" alt="デスクトップのショートカット"
+                             width="94" height="96"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">デスクトップのショートカット</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                
               
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Windows protected your PC</h4>
+                      <p>Windows stops the installer before it starts. Microsoft Defender SmartScreen does not know the file, because the installer is not signed, and it shows the warning &quot;Windows protected your PC&quot;. The warning is expected: the installer is ours, and the file is the one you have just unzipped. Do not be afraid of it - there is a way past it.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-smartscreen-warning.png" alt="Windows protected your PC"
+                             width="665" height="622"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">Windows protected your PC</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>More info, then Run anyway</h4>
+                      <p>Press &quot;More info&quot;. The dialog grows and shows the file - App: colorbox-installer.exe - and the publisher: Unknown publisher. Then press &quot;Run anyway&quot;, not &quot;Don&#x27;t run&quot;. Windows says &quot;Unknown publisher&quot; because the installer carries no signature; the file is the one you have just unzipped.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-smartscreen-run-anyway.png" alt="More info, then Run anyway"
+                             width="665" height="622"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">More info, then Run anyway</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
                 
                   
                   <div class="platform-panel" data-platform-panel="windows-arm64">
                     <div class="platform-note">
                       <h4>インストーラーが用意するもの</h4>
                       <p>Windows では、インストーラーは WSL を有効にして、その中に Ubuntu を入れます。その場で Windows が再起動をお願いすることがあり、再起動のあとインストーラーは自動で続きます。</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>Where WSL keeps its files</h4>
+                      <p>The installer asks where the files of WSL are kept, so that they do not fill up the disk of Windows that carries you.</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>The folder the agent is installed in</h4>
+                      <p>The installer asks in which folder of the Linux distribution the agent is installed. The distribution is Ubuntu, and your home is /home/your-name. A single click points at a folder, a double click walks into it, &quot;New folder&quot; makes one, and &quot;Copy a folder of Windows...&quot; copies a folder of the Windows drive into the distribution. The agent is installed in /home/your-name/your-folder.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-install-folder.png" alt="The folder the agent is installed in"
+                             width="836" height="597"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The folder the agent is installed in</figcaption>
+                      </figure>
+                      
                     </div>
                   </div>
                   
@@ -535,20 +1150,73 @@
                     <div class="platform-note">
                       <h4>Windows では agent は WSL の中に住む</h4>
                       <p>Colorbox は Linux のプログラムなので、Windows では WSL の中で動きます。Windows が持っている Linux のディストリビューションです。インストーラーは Colorbox をどの Linux アカウントで動かすかを尋ねます。root ではありません。ファイルに手を加える Colorbox にマシンを壊す力を持たせるべきではないからです。Colorbox とプロジェクトはディストリビューションの Linux ファイルシステムにあり、デスクトップのショートカットは wsl.exe を起動してその中の Colorbox を動かす普通の Windows のリンクです。プロジェクトは Linux ファイルシステムに置くべきです。Windows のドライブからファイルを読むのは遅くなるからです。</p>
+                      
                     </div>
                   </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>The agent is installed</h4>
+                      <p>When the installer is done, the agent is installed. The shortcut that runs the agent app is on your desktop and in the Start Menu of Windows, named after the folder you chose: Colorbox - your-folder. Double-click it to run the agent app. To start it by hand: wsl -d Ubuntu -u your-name, then cd /home/your-name/your-folder, then /home/your-name/your-folder/.venv/bin/colorbox.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-install-done.png" alt="The agent is installed"
+                             width="601" height="520"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The agent is installed</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>デスクトップのショートカット</h4>
+                      <p>A Windows link that starts the agent through wsl.exe. It carries the name of the folder you chose.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/windows-desktop-shortcut.png" alt="デスクトップのショートカット"
+                             width="94" height="96"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">デスクトップのショートカット</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
                   
                 
               
             </div>
           </div>
 
-          <figure class="step-figure">
-            <img src="/static/install/installer-installed.png" alt="マシンを用意して agent を入れる"
-                 width="900" height="640"
-                 loading="lazy" decoding="async">
-            <figcaption class="visually-hidden">マシンを用意して agent を入れる</figcaption>
-          </figure>
+          <!-- The picture of the step, of the platform of the reader.
+               Every platform has its own panel: the picture of a step
+               is the picture of the machine of the reader, and the
+               browser shows the panel of the platform he picked. A
+               step may have several pictures on one platform: they
+               are the screens of that step, in the order the reader
+               meets them. -->
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
         </li>
         
         <li class="install-step" data-step="3">
@@ -570,13 +1238,33 @@
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
               
                 
                   
                 
                   
                 
-              
+                  
+                
+                  
                 
                   
                 
@@ -588,22 +1276,151 @@
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                
               
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-x86_64">
+                    <div class="platform-note">
+                      <h4>The agent asks which AI it talks to</h4>
+                      <p>The agent asks for the AI it talks to: the service, the Endpoint URL, the API key and the model. The button LOAD AVAILABLE MODELS fetches the list of the models from the endpoint, and you pick the one you want.</p>
+                      
+                    </div>
+                  </div>
+                  
+                
+              
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="windows-arm64">
+                    <div class="platform-note">
+                      <h4>The agent asks which AI it talks to</h4>
+                      <p>The agent asks for the AI it talks to: the service, the Endpoint URL, the API key and the model. The button LOAD AVAILABLE MODELS fetches the list of the models from the endpoint, and you pick the one you want.</p>
+                      
+                    </div>
+                  </div>
                   
                 
               
             </div>
           </div>
 
-          <figure class="step-figure">
-            <img src="/static/install/agent-provider.png" alt="使いたい AI を Colorbox に指定する"
-                 width="618" height="342"
-                 loading="lazy" decoding="async">
-            <figcaption class="visually-hidden">使いたい AI を Colorbox に指定する</figcaption>
-          </figure>
+          <!-- The picture of the step, of the platform of the reader.
+               Every platform has its own panel: the picture of a step
+               is the picture of the machine of the reader, and the
+               browser shows the panel of the platform he picked. A
+               step may have several pictures on one platform: they
+               are the screens of that step, in the order the reader
+               meets them. -->
+          
+          
+          <div class="platform-panel" data-platform-panel="macos-arm64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-provider.png" alt="使いたい AI を Colorbox に指定する"
+                   width="618" height="342"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">使いたい AI を Colorbox に指定する</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="linux-x86_64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-provider.png" alt="使いたい AI を Colorbox に指定する"
+                   width="618" height="342"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">使いたい AI を Colorbox に指定する</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="linux-arm64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-provider.png" alt="使いたい AI を Colorbox に指定する"
+                   width="618" height="342"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">使いたい AI を Colorbox に指定する</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="windows-x86_64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/windows-provider-window.png" alt="使いたい AI を Colorbox に指定する"
+                   width="580" height="580"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">使いたい AI を Colorbox に指定する</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="windows-arm64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/windows-provider-window.png" alt="使いたい AI を Colorbox に指定する"
+                   width="580" height="580"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">使いたい AI を Colorbox に指定する</figcaption>
+            </figure>
+            
+          </div>
+          
+          
         </li>
         
         <li class="install-step" data-step="4">
@@ -625,25 +1442,125 @@
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
               
                 
                   
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-x86_64">
+                    <div class="platform-note">
+                      <h4>The agent is running</h4>
+                      <p>Here is the agent on Linux, right after the installation: the window opens, the chat processor starts, and the compression service becomes ready. Type a sentence at the bottom of the window, and the agent begins.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-agent-app.png" alt="The agent is running"
+                             width="1077" height="888"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The agent is running</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
               
                 
                   
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                  <div class="platform-panel" data-platform-panel="linux-arm64">
+                    <div class="platform-note">
+                      <h4>The agent is running</h4>
+                      <p>Here is the agent on Linux, right after the installation: the window opens, the chat processor starts, and the compression service becomes ready. Type a sentence at the bottom of the window, and the agent begins.</p>
+                      
+                      <!-- The picture of the note: the dialog the reader
+                           meets on this machine, so that he recognises it. -->
+                      <figure class="step-figure">
+                        <img src="/static/install/linux-agent-app.png" alt="The agent is running"
+                             width="1077" height="888"
+                             loading="lazy" decoding="async">
+                        <figcaption class="visually-hidden">The agent is running</figcaption>
+                      </figure>
+                      
+                    </div>
+                  </div>
+                  
+                
               
                 
                   
                 
                   
                 
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
               
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
                 
                   
                 
@@ -653,12 +1570,79 @@
             </div>
           </div>
 
-          <figure class="step-figure">
-            <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
-                 width="1280" height="820"
-                 loading="lazy" decoding="async">
-            <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
-          </figure>
+          <!-- The picture of the step, of the platform of the reader.
+               Every platform has its own panel: the picture of a step
+               is the picture of the machine of the reader, and the
+               browser shows the panel of the platform he picked. A
+               step may have several pictures on one platform: they
+               are the screens of that step, in the order the reader
+               meets them. -->
+          
+          
+          <div class="platform-panel" data-platform-panel="macos-arm64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
+                   width="1280" height="820"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="linux-x86_64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
+                   width="1280" height="820"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="linux-arm64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
+                   width="1280" height="820"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="windows-x86_64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
+                   width="1280" height="820"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
+            </figure>
+            
+          </div>
+          
+          
+          
+          <div class="platform-panel" data-platform-panel="windows-arm64">
+            
+            <figure class="step-figure">
+              <img src="/static/install/agent-chat.png" alt="やりたいことを伝える"
+                   width="1280" height="820"
+                   loading="lazy" decoding="async">
+              <figcaption class="visually-hidden">やりたいことを伝える</figcaption>
+            </figure>
+            
+          </div>
+          
+          
         </li>
         
       </ol>
@@ -804,6 +1788,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>

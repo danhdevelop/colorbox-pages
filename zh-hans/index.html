@@ -85,6 +85,13 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The mock of the application: the picture of the hero grows, and   -->
+  <!-- the parts of the picture answer the mouse.                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <link rel="stylesheet" href="/static/hero-mock.css">
+  <script src="/static/hero-app-mock.js" defer></script>
+
 
   
   <!-- ---------------------------------------------------------------- -->
@@ -186,7 +193,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/zh-hans/install/">开始使用</a>
     </div>
   </header>
 
@@ -196,7 +202,7 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The hero: the application, in one line and one button.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="hero hero-split">
+    <section class="hero hero-split" data-hero>
       <div class="hero-copy">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
@@ -229,15 +235,408 @@
       </div>
 
       <!-- The real window of the application, doing one job. The page
-           shows the product instead of describing it. -->
-      <figure class="hero-shot">
-        <img src="/static/hero-app.png" width="960" height="640"
-             alt="读者自己电脑上的应用程序">
-        <figcaption>
-          <strong>一句话，一件做完的事</strong>
-          <span>每一步都发生在你的屏幕上。</span>
-        </figcaption>
+           shows the product instead of describing it. The picture is
+           the picture of the window: the mock only puts a layer of
+           transparent parts on top of it, so that the parts of the
+           window answer the mouse. -->
+      <figure class="hero-shot hero-mock">
+        <div class="hero-window" data-hero-window>
+          <div class="hero-screen" data-hero-screen>
+            <img src="/static/hero-app.png" width="960" height="640"
+                 alt="读者自己电脑上的应用程序">
+
+            <!-- The parts of the picture that answer the mouse. Their
+                 place is a percentage of the picture, so they follow
+                 it when it grows. -->
+            <div class="hero-hotspots">
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="prompt-builder"
+                        data-target="prompt-builder"
+                        data-tip-text="填好表单里的每一项，提示词就自动写好了。改一改，然后发出去。"
+                        aria-describedby="hero-tip"
+                        style="--x: 1.0%; --y: 6.6%; --w: 16.2%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>带现成表单的提示词构建器</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="roles"
+                        data-target="roles"
+                        data-tip-text="你说清工作内容和行业，Colorbox 就注册一个专属智能体，带着自己的指令。"
+                        aria-describedby="hero-tip"
+                        style="--x: 22.8%; --y: 6.9%; --w: 12.5%; --h: 5.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox 为这项工作造出合适的智能体角色</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="menus"
+                        data-target="menus"
+                        data-tip-text="向 Colorbox 要一个菜单，它就出现在窗口的工具栏上，带着你的条目，点一下就能用。"
+                        aria-describedby="hero-tip"
+                        style="--x: 35.4%; --y: 0.5%; --w: 5.6%; --h: 4.5%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox 给自己加菜单</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="calendar"
+                        data-target="calendar"
+                        data-tip-text="你定一次时间。之后每次到点，智能体都把活干完，日历也替你管着。"
+                        aria-describedby="hero-tip"
+                        style="--x: 76.2%; --y: 7.8%; --w: 3.2%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>会自己干活的日历</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="telegram"
+                        data-target="telegram"
+                        data-tip-text="消息、文件、照片、语音：同一个智能体，在你的口袋里，走到哪都在。"
+                        aria-describedby="hero-tip"
+                        style="--x: 80.8%; --y: 7.8%; --w: 2.6%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Telegram 上的私人助手</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="settings"
+                        data-target="settings"
+                        data-tip-text="什么也不捆绑。你给出服务商、地址和密钥。"
+                        aria-describedby="hero-tip"
+                        style="--x: 0.6%; --y: 1.0%; --w: 3.9%; --h: 3.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>带上你自己的 AI</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="knowledges"
+                        data-target="knowledges"
+                        data-tip-text="Colorbox 按意思找回学到的东西。"
+                        aria-describedby="hero-tip"
+                        style="--x: 36.1%; --y: 7.3%; --w: 11.3%; --h: 4.1%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>会记忆的知识系统</span>
+                </button>
+              
+            </div>
+          </div>
+
+          <figcaption>
+            <strong>一句话，一件做完的事</strong>
+            <span>每一步都发生在你的屏幕上。</span>
+          </figcaption>
+        </div>
+
+        <p class="hero-mock-hint">
+          把鼠标移到画面的一部分上再点一下：这个功能的窗口就打开了。
+        </p>
       </figure>
+
+      <!-- The sentence that explains the part under the mouse. -->
+      <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
+
+      <!-- The views of the application. They are drawn in HTML, in the
+           language of the page, and they open on the part of the
+           picture that belongs to them. -->
+      
+        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">提示词构建器</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="八个表单根据你的回答拼出提示词：日历事件、代码审查、创建网站、额外菜单、额外工具、安装数据库缓存、新智能体、提示词表单。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>提示词表单</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="项目的表单放在一个带搜索框的列表里：输入一个词，列表就收窄。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>搜索</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="填好表单里的每一项，提示词就自动写好了。改一改，然后发出去。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>表单的字段</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="提示词原样发给智能体，或者在你改过之后才发给它。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>发给智能体</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="menus" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-menus">项目的菜单</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="工具栏右边这一组里的每个菜单都是项目里的文件：菜单的 JSON 文件，以及它那些条目的 python 代码。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>一个菜单就是项目里的一个文件</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="窗口会重新读一遍这些文件，所以菜单不用重启就出现了。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>不用重启</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="计算器、数据库、Redis、解析器、质量审计、社交网络：项目的工具就放在菜单旁边。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>项目的工具</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="roles" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-roles">智能体的角色</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="规划者读懂目标，盯着这项工作。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>规划者</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="开发者写代码、跑命令。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>开发者</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="测试者动手试结果，把问题报出来。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>测试者</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="你在对话里用自己的话向助手要一个智能体，助手替你把这个智能体的角色写出来并注册好。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>你自己的智能体</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="calendar" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-calendar">日历</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="向智能体要一个任务，打开日历，看一眼这个月的工作：每天的任务、每个任务的状态，以及会重复的任务。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>这个月的工作</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="你定一次时间。之后每次到点，智能体都把活干完，日历也替你管着。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>会重复的任务</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="你的文件所在的地方。安排好的任务就在那里运行，用着你的权限，就像你在聊天里交代的那些任务。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>放着你的项目的文件夹</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="telegram" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="bot 的令牌是一把密钥：它写在你机器的密钥库里，从不到聊天里来。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>bot 的 token</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="手机读 bot 的代码，两者配成一对：智能体在你的手机上回答。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>要读的代码</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="你说话，Colorbox 用声音回答。在 Telegram 上就是一条语音回复，你的手始终空着。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>声音</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="settings" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-settings">设置</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="什么也不捆绑。你给出服务商、地址和密钥。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>你的 AI</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="AI 服务的密钥、社交网络的令牌、数据库的密码：Colorbox 把它们与工作分开保存，因此智能体永远读不到它们的值。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>密钥库</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="什么都不会离开这台机器。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>运行在你自己电脑上的模型</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="knowledges" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-knowledges">知识</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">关闭</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox 把学到的项目知识收起来，在工作碰到它们时自己放回上下文里。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>智能体学到的东西</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox 按意思找回学到的东西。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>按意思找到</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="智能体记住所学的东西，按项目分开，并按意思而不是按关键词找回它们。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>一次一个项目</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -788,6 +1187,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>

@@ -85,6 +85,13 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The mock of the application: the picture of the hero grows, and   -->
+  <!-- the parts of the picture answer the mouse.                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <link rel="stylesheet" href="/static/hero-mock.css">
+  <script src="/static/hero-app-mock.js" defer></script>
+
 
   
   <!-- ---------------------------------------------------------------- -->
@@ -131,7 +138,7 @@
       <a href="/vi/telegram/">Telegram</a>
       <a href="/vi/guides/">Hướng dẫn</a>
       <a href="/vi/blog/">Blog</a>
-      <a href="/vi/donate/">Ứng hộ</a>
+      <a href="/vi/donate/">Tài trợ</a>
     </nav>
 
     <div class="landing-actions">
@@ -186,7 +193,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/vi/install/">Bắt đầu</a>
     </div>
   </header>
 
@@ -196,7 +202,7 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The hero: the application, in one line and one button.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="hero hero-split">
+    <section class="hero hero-split" data-hero>
       <div class="hero-copy">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
@@ -229,15 +235,408 @@
       </div>
 
       <!-- The real window of the application, doing one job. The page
-           shows the product instead of describing it. -->
-      <figure class="hero-shot">
-        <img src="/static/hero-app.png" width="960" height="640"
-             alt="Ứng dụng, trên máy của người đọc">
-        <figcaption>
-          <strong>Một câu, một việc hoàn thành</strong>
-          <span>Mọi bước diễn ra ngay trên màn hình của bạn.</span>
-        </figcaption>
+           shows the product instead of describing it. The picture is
+           the picture of the window: the mock only puts a layer of
+           transparent parts on top of it, so that the parts of the
+           window answer the mouse. -->
+      <figure class="hero-shot hero-mock">
+        <div class="hero-window" data-hero-window>
+          <div class="hero-screen" data-hero-screen>
+            <img src="/static/hero-app.png" width="960" height="640"
+                 alt="Ứng dụng, trên máy của người đọc">
+
+            <!-- The parts of the picture that answer the mouse. Their
+                 place is a percentage of the picture, so they follow
+                 it when it grows. -->
+            <div class="hero-hotspots">
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="prompt-builder"
+                        data-target="prompt-builder"
+                        data-tip-text="Điền vào các ô của form và prompt được dựng sẵn cho bạn. Sửa lại rồi gửi."
+                        aria-describedby="hero-tip"
+                        style="--x: 1.0%; --y: 6.6%; --w: 16.2%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Trình dựng prompt với sẵn các form mẫu</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="roles"
+                        data-target="roles"
+                        data-tip-text="Nói rõ việc cần làm và lĩnh vực của nó, và Colorbox đăng ký một agent riêng, với chỉ dẫn riêng."
+                        aria-describedby="hero-tip"
+                        style="--x: 22.8%; --y: 6.9%; --w: 12.5%; --h: 5.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox tự tạo vai trò agent đúng với công việc</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="menus"
+                        data-target="menus"
+                        data-tip-text="Bảo Colorbox một menu, và menu đó xuất hiện trên thanh của cửa sổ, với các mục của bạn, sẵn sàng để bấm."
+                        aria-describedby="hero-tip"
+                        style="--x: 35.4%; --y: 0.5%; --w: 5.6%; --h: 4.5%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox tự thêm menu của riêng mình vào thanh công cụ</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="calendar"
+                        data-target="calendar"
+                        data-tip-text="Bạn đặt giờ một lần. Agent làm việc đó mỗi lần đến giờ, và giữ lịch giúp bạn."
+                        aria-describedby="hero-tip"
+                        style="--x: 76.2%; --y: 7.8%; --w: 3.2%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Lịch chạy việc ngay, không cần bạn nhắc</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="telegram"
+                        data-target="telegram"
+                        data-tip-text="Tin nhắn, tệp, ảnh và giọng nói: cùng một agent, trong túi bạn, ở bất cứ đâu."
+                        aria-describedby="hero-tip"
+                        style="--x: 80.8%; --y: 7.8%; --w: 2.6%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Một trợ lý riêng trên Telegram</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="settings"
+                        data-target="settings"
+                        data-tip-text="Không có gì đi kèm sẵn. Bạn đưa nhà cung cấp, địa chỉ và khóa."
+                        aria-describedby="hero-tip"
+                        style="--x: 0.6%; --y: 1.0%; --w: 3.9%; --h: 3.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Mang AI của riêng bạn đến</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="knowledges"
+                        data-target="knowledges"
+                        data-tip-text="Colorbox tìm lại những gì nó đã học, theo ý nghĩa."
+                        aria-describedby="hero-tip"
+                        style="--x: 36.1%; --y: 7.3%; --w: 11.3%; --h: 4.1%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Hệ thống tri thức ghi nhớ</span>
+                </button>
+              
+            </div>
+          </div>
+
+          <figcaption>
+            <strong>Một câu, một việc hoàn thành</strong>
+            <span>Mọi bước diễn ra ngay trên màn hình của bạn.</span>
+          </figcaption>
+        </div>
+
+        <p class="hero-mock-hint">
+          Đưa chuột vào một phần của hình rồi bấm vào: cửa sổ của tính năng mở ra.
+        </p>
       </figure>
+
+      <!-- The sentence that explains the part under the mouse. -->
+      <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
+
+      <!-- The views of the application. They are drawn in HTML, in the
+           language of the page, and they open on the part of the
+           picture that belongs to them. -->
+      
+        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">Trình dựng prompt</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Tám form dựng prompt từ câu trả lời của bạn: sự kiện lịch, rà soát mã, tạo website, menu thêm, công cụ thêm, cài cache cơ sở dữ liệu, agent mới, form prompt."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Các form prompt</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Các form của dự án nằm trong một danh sách có ô tìm kiếm: gõ một từ và danh sách thu lại."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Tìm kiếm</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Điền vào các ô của form và prompt được dựng sẵn cho bạn. Sửa lại rồi gửi."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Các ô của form</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Prompt đi tới agent nguyên vẹn, hoặc sau khi bạn đã sửa nó."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Gửi cho agent</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="menus" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-menus">Các menu của dự án</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Mọi menu ở nhóm bên phải của thanh công cụ đều là tệp của dự án: tệp JSON của menu và phần python cho các mục của nó."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Một menu là một tệp của dự án</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Cửa sổ đọc lại các tệp, nên một menu hiện ra mà không cần khởi động lại."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Không cần khởi động lại</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Máy tính, cơ sở dữ liệu, Redis, bộ phân tích, kiểm tra chất lượng, mạng xã hội: các công cụ của dự án nằm bên cạnh các menu."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Các công cụ của dự án</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="roles" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-roles">Các vai trò của agent</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Người lập kế hoạch đọc mục tiêu và theo dõi công việc."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Người lập kế hoạch</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Người viết mã viết mã và chạy các lệnh."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Nhà phát triển</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Người kiểm thử thử kết quả và báo lại điều sai."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Người kiểm thử</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Bạn nhờ trợ lý tạo agent trong khung chat, bằng chính lời của bạn, và trợ lý viết ra vai trò đó rồi đăng ký giúp bạn."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Một agent của riêng bạn</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="calendar" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-calendar">Lịch</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Tháng công việc</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Bạn đặt giờ một lần. Agent làm việc đó mỗi lần đến giờ, và giữ lịch giúp bạn."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Những việc lặp lại</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Nơi các tệp của bạn nằm. Một việc được hẹn chạy ở đó, với quyền của bạn, giống những việc bạn nhờ trong hộp thoại."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Một thư mục chứa dự án của bạn</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="telegram" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Token của bot là một khóa: nó được ghi vào kho khóa của máy bạn, và không bao giờ tới cuộc trò chuyện."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Token của bot</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Điện thoại đọc mã của bot và hai bên được ghép cặp: agent trả lời trên điện thoại của bạn."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Mã cần đọc</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Bạn nói, Colorbox đáp bằng giọng nói. Trên Telegram đó là một tin giọng nói thật, nên bạn không cần dùng tay."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Giọng nói</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="settings" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-settings">Cài đặt</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Không có gì đi kèm sẵn. Bạn đưa nhà cung cấp, địa chỉ và khóa."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>AI của bạn</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Khóa của các dịch vụ AI, token của các mạng, mật khẩu của các cơ sở dữ liệu: Colorbox giữ chúng tách khỏi công việc, nên agent không bao giờ đọc được giá trị của chúng."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Kho khóa</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Không gì rời khỏi máy."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Mô hình chạy trên máy của bạn</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="knowledges" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-knowledges">Tri thức</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">Đóng</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox gom những gì nó học về dự án, và tự đưa lại vào ngữ cảnh khi công việc có liên quan."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Những gì agent đã học</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox tìm lại những gì nó đã học, theo ý nghĩa."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Tìm thấy theo ý nghĩa</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Agent nhớ những gì nó đã học, theo từng dự án, và tìm chúng theo ý nghĩa, không theo từ khóa."
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>Một dự án mỗi lần</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -766,7 +1165,7 @@
           <li><a href="/vi/blog/">Blog</a></li>
           <li><a href="/vi/install/">Cài đặt</a></li>
           <li><a href="/vi/download/">Tải về</a></li>
-          <li><a href="/vi/donate/">Ứng hộ</a></li>
+          <li><a href="/vi/donate/">Tài trợ</a></li>
         </ul>
       </nav>
 
@@ -788,6 +1187,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>

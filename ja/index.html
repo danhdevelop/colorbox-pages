@@ -85,6 +85,13 @@
   <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
   <link rel="apple-touch-icon" href="/static/og-image.png">
   
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The mock of the application: the picture of the hero grows, and   -->
+  <!-- the parts of the picture answer the mouse.                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <link rel="stylesheet" href="/static/hero-mock.css">
+  <script src="/static/hero-app-mock.js" defer></script>
+
 
   
   <!-- ---------------------------------------------------------------- -->
@@ -186,7 +193,6 @@
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/ja/install/">はじめる</a>
     </div>
   </header>
 
@@ -196,7 +202,7 @@
     <!-- ------------------------------------------------------------- -->
     <!-- The hero: the application, in one line and one button.          -->
     <!-- ------------------------------------------------------------- -->
-    <section class="hero hero-split">
+    <section class="hero hero-split" data-hero>
       <div class="hero-copy">
         <p class="eyebrow">
           <span class="pulse" aria-hidden="true"></span>
@@ -229,15 +235,408 @@
       </div>
 
       <!-- The real window of the application, doing one job. The page
-           shows the product instead of describing it. -->
-      <figure class="hero-shot">
-        <img src="/static/hero-app.png" width="960" height="640"
-             alt="読み手が使うパソコン上のアプリケーション">
-        <figcaption>
-          <strong>一言で、一つの仕事が完了する</strong>
-          <span>すべてのステップが画面の中で進みます。</span>
-        </figcaption>
+           shows the product instead of describing it. The picture is
+           the picture of the window: the mock only puts a layer of
+           transparent parts on top of it, so that the parts of the
+           window answer the mouse. -->
+      <figure class="hero-shot hero-mock">
+        <div class="hero-window" data-hero-window>
+          <div class="hero-screen" data-hero-screen>
+            <img src="/static/hero-app.png" width="960" height="640"
+                 alt="読み手が使うパソコン上のアプリケーション">
+
+            <!-- The parts of the picture that answer the mouse. Their
+                 place is a percentage of the picture, so they follow
+                 it when it grows. -->
+            <div class="hero-hotspots">
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="prompt-builder"
+                        data-target="prompt-builder"
+                        data-tip-text="フォームの項目を埋めれば、プロンプトが自動で組み立てられます。編集して、そのまま送れます。"
+                        aria-describedby="hero-tip"
+                        style="--x: 1.0%; --y: 6.6%; --w: 16.2%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>すぐ使えるフォーム付きのプロンプトビルダー</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="roles"
+                        data-target="roles"
+                        data-tip-text="仕事の内容と分野を話すだけで、Colorbox が自分だけのエージェントを指示つきで登録します。"
+                        aria-describedby="hero-tip"
+                        style="--x: 22.8%; --y: 6.9%; --w: 12.5%; --h: 5.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox が仕事に合うエージェントの役割を作る</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="menus"
+                        data-target="menus"
+                        data-tip-text="Colorbox にメニューを頼むと、ウィンドウのツールバーにあなたの項目とともに現れ、すぐ押せます。"
+                        aria-describedby="hero-tip"
+                        style="--x: 35.4%; --y: 0.5%; --w: 5.6%; --h: 4.5%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Colorbox は自分のメニューをツールバーに加える</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="calendar"
+                        data-target="calendar"
+                        data-tip-text="時間は一度決めればよいです。エージェントは毎回その仕事を行い、カレンダーも管理します。"
+                        aria-describedby="hero-tip"
+                        style="--x: 76.2%; --y: 7.8%; --w: 3.2%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>自分で動くカレンダー</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="telegram"
+                        data-target="telegram"
+                        data-tip-text="メッセージ、ファイル、写真、音声。同じエージェントがポケットの中で、どこでもそばにいます。"
+                        aria-describedby="hero-tip"
+                        style="--x: 80.8%; --y: 7.8%; --w: 2.6%; --h: 2.9%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Telegram の個人アシスタント</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="settings"
+                        data-target="settings"
+                        data-tip-text="同梱されているものはありません。サービス、アドレス、キーを渡します。"
+                        aria-describedby="hero-tip"
+                        style="--x: 0.6%; --y: 1.0%; --w: 3.9%; --h: 3.0%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>自分のAIを持ち込む</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="knowledges"
+                        data-target="knowledges"
+                        data-tip-text="Colorbox は学んだことを、意味から探し出します。"
+                        aria-describedby="hero-tip"
+                        style="--x: 36.1%; --y: 7.3%; --w: 11.3%; --h: 4.1%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>記憶する知識システム</span>
+                </button>
+              
+            </div>
+          </div>
+
+          <figcaption>
+            <strong>一言で、一つの仕事が完了する</strong>
+            <span>すべてのステップが画面の中で進みます。</span>
+          </figcaption>
+        </div>
+
+        <p class="hero-mock-hint">
+          画面の部分にカーソを乗せてクリックすると、その機能のウィンドウが開きます。
+        </p>
       </figure>
+
+      <!-- The sentence that explains the part under the mouse. -->
+      <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
+
+      <!-- The views of the application. They are drawn in HTML, in the
+           language of the page, and they open on the part of the
+           picture that belongs to them. -->
+      
+        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">プロンプトビルダー</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="八つのフォームがあなたの回答からプロンプトを組み立てます：カレンダーイベント、コードレビュー、Webサイトの作成、メニュー追加、ツール追加、データベースキャッシュのインストール、新しいエージェント、プロンプトフォーム。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>プロンプトのフォーム</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="プロジェクトのフォームは検索つきのリストにあります：単語を入力すると、リストが絞り込まれます。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>検索</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="フォームの項目を埋めれば、プロンプトが自動で組み立てられます。編集して、そのまま送れます。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>フォームの項目</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="プロンプトはそのまま、あるいはあなたが編集してからエージェントへ送られます。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>エージェントに送る</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="menus" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-menus">プロジェクトのメニュー</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="バー右側のグループにあるメニューはすべてプロジェクトのファイルです：メニューの JSON ファイルと、その項目の python コード。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>メニューはプロジェクトのあるファイルです</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="ウィンドウはこれらのファイルを読み直すので、メニューは再起動なしで現れます。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>再起動なし</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="計算機、データベース、Redis、パーサ、品質監査、ソーシャルネットワーク：プロジェクトのツールはメニューの隣にあります。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>プロジェクトのツール</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="roles" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-roles">エージェントの役割</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="プランナーが目標を読み、仕事を見張ります。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>プランナー</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="デベロッパーがコードを書いて、コマンドを実行します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>デベロッパー</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="テスターが結果を試し、誤りを報告します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>テスター</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="チャットで、いつもの言葉でアシスタントにエージェントを頼むだけです。アシスタントが役割を書いて登録します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>あなた自身のエージェント</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="calendar" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-calendar">カレンダー</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>その月の仕事</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="時間は一度決めればよいです。エージェントは毎回その仕事を行い、カレンダーも管理します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>繰り返されるタスク</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="あなたのファイルのある場所。予約されたタスクは、チャットで頼むものと同じように、あなたの権限でそこで動きます。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>プロジェクトのあるフォルダ</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="telegram" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="ボットのトークンは鍵です：それはあなたの機械の保管庫に書かれ、チャットに届くことはありません。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>ボットのトークン</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="スマホがボットのコードを読み、両者が結び付かれます：エージェントはあなたのスマホで答えます。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>読むコード</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="あなたが話すと、Colorbox が声で答えます。Telegram では本物の音声メッセージになるので、手はそのまま空いています。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>声</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="settings" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-settings">設定</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="同梱されているものはありません。サービス、アドレス、キーを渡します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>あなたのAI</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="AI サービスの鍵、ソーシャルネットワークのトークン、データベースのパスワード。Colorbox はそれらを仕事から遠ざけて保管するので、エージェントがその値を読むことはありません。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>保管庫</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="外に何も出ません。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>自分のPCで動かすモデル</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
+        <div class="hero-view" data-hero-view="knowledges" role="dialog"
+             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
+          <div class="hero-view-card">
+            <header class="hero-view-head">
+              <h3 class="hero-view-title" id="hero-view-title-knowledges">知識</h3>
+              <button class="hero-view-close" type="button" data-close-view>
+                <span aria-hidden="true">&times;</span>
+                <span class="visually-hidden">閉じる</span>
+              </button>
+            </header>
+            <ul class="hero-view-parts" role="list">
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox はプロジェクトで学んだことをまとめ、仕事が触れたときに自分でコンテキストへ戻します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>エージェントが学んだこと</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="Colorbox は学んだことを、意味から探し出します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>意味から見つかる</span>
+                  </button>
+                </li>
+              
+                <li>
+                  <button class="hero-view-part" type="button"
+                          data-tip-text="エージェントは学んだことをプロジェクトごとに記憶し、キーワードではなく意味から見つけ直します。"
+                          aria-describedby="hero-tip">
+                    <span class="hero-view-part-name" data-tip-title>一つずつプロジェクト</span>
+                  </button>
+                </li>
+              
+            </ul>
+          </div>
+        </div>
+      
     </section>
 
     <!-- ------------------------------------------------------------- -->
@@ -788,6 +1187,7 @@
 
   <script src="/static/landing-motion.js" defer></script>
   <script src="/static/download.js" defer></script>
+  <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
 
 </body>
