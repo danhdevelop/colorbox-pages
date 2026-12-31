@@ -120,9 +120,13 @@
   margin: var(--s5) 0;
 }
 
+/* The picture keeps its own size: a picture that is stretched to
+   fill the column is a picture nobody can read, and a small one
+   stretched is a picture nobody can trust. */
 .guide-figure img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
   border: 1px solid var(--line);
   border-radius: 12px;

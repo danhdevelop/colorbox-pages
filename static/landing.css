@@ -705,6 +705,50 @@ body.landing {
 }
 
 /* ------------------------------------------------------------------ */
+/* The screens of the setup of the chat.                               */
+/* ------------------------------------------------------------------ */
+
+.setup-shots-title {
+  margin: var(--s7) 0 var(--s2);
+  font-size: 1.25rem;
+}
+
+.setup-shots-note {
+  margin: 0 0 var(--s5);
+  max-width: 68ch;
+  color: var(--muted);
+}
+
+/* The pictures keep their own size: a window that is stretched to
+   fill the column is a window nobody can read. */
+.setup-shots {
+  display: grid;
+  gap: var(--s6);
+  justify-items: start;
+}
+
+.setup-shot {
+  margin: 0;
+  max-width: 900px;
+}
+
+.setup-shot img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(6, 11, 24, 0.8);
+}
+
+.setup-shot figcaption {
+  margin-top: var(--s3);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ------------------------------------------------------------------ */
 /* The platforms of the installer, side by side.                       */
 /* ------------------------------------------------------------------ */
 
