@@ -320,7 +320,1695 @@
                   <span class="hero-hotspot-name" data-tip-title>Sistem pengetahuan yang mengingat</span>
                 </button>
               
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="voice"
+                        data-target="voice"
+                        data-tip-text="Bicara dengan agent - kata-kata muncul di kotak"
+                        aria-describedby="hero-tip"
+                        style="--x: 90.6%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>🎤 Suara</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="attach"
+                        data-target="attach"
+                        data-tip-text="Lampirkan gambar (mendukung PNG, JPG, GIF, WebP)"
+                        aria-describedby="hero-tip"
+                        style="--x: 95.0%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>📎 Lampirkan</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="big-editor"
+                        data-target="big-editor"
+                        data-tip-text="Buka pesan di jendela besar - tulis dengan Markdown, ada pratinjau"
+                        aria-describedby="hero-tip"
+                        style="--x: 85.4%; --y: 79.8%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Buka editor besar</span>
+                </button>
+              
             </div>
+
+            <!-- The windows of the application. They are drawn in HTML,
+                 in the language of the page, and they open on the part
+                 of the picture that belongs to them: the window of the
+                 feature, as the application draws it. -->
+            
+              <div class="hero-view" data-hero-view="prompt-builder" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-prompt-builder" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-prompt-builder">Penyusun Prompt</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Formulir-formulir proyek ada dalam satu daftar dengan pencarian: ketik satu kata dan daftarnya menyempit.">
+  <span class="visually-hidden" data-tip-title>Pencarian</span>
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Cari</span>
+      <span class="hero-app-input hero-app-input--empty">Cari formulir prompt</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Muat ulang</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Delapan formulir menyusun prompt dari jawaban Anda: acara kalender, tinjauan kode, membuat situs web, menu tambahan, alat tambahan, memasang cache basis data, agent baru, formulir prompt.">
+  <span class="visually-hidden" data-tip-title>Formulir prompt</span>
+
+  
+    <div class="hero-app-list">
+      
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item hero-app-item--picked"
+              >
+            
+            <span class="hero-app-item-text">Buat acara kalender</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Buat situs web</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Buat menu tambahan</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Buat tool tambahan</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Pasang basis data dan cache</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Buat agent baru</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Form baru untuk builder</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Tinjau kode</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-tabs" role="tablist">
+      
+        <span class="hero-app-tab hero-app-tab--on" role="tab">Formulir</span>
+      
+        <span class="hero-app-tab" role="tab">Tinjau</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Meminta agent menjadwalkan tugas baru: apa yang harus dilakukan, kapan dijalankan, dan seberapa sering kembali.</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Isi kolom formulir dan prompt tersusun untuk Anda. Ubah, lalu kirim.">
+  <span class="visually-hidden" data-tip-title>Kolom formulir</span>
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Buat acara kalender</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Judul acara</span>
+            <span class="hero-app-item-note">Rapat pagi</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Tanggal</span>
+            <span class="hero-app-item-note">24</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Jam</span>
+            <span class="hero-app-item-note">09:00</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Yang harus dilakukan agent</span>
+            <span class="hero-app-item-note">Baca laporan penjualan kemarin dan tulis ringkasan sepuluh baris di chat.</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Seberapa sering kembali</span>
+            <span class="hero-app-item-note">Mingguan</span>
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Prompt dikirim ke agent apa adanya, atau setelah Anda mengubahnya.">
+  <span class="visually-hidden" data-tip-title>Kirim ke agent</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Kirim ke agent</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Batalkan</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="roles" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-roles" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-roles">Agen dan Peran</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Peran bawaan</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item hero-app-item--picked"
+              data-tip-text="Perencana membaca tujuan dan mengawasi pekerjaan.">
+            <span class="visually-hidden" data-tip-title>Planner</span>
+            <span class="hero-app-item-text">Perencana</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="Pengembang menulis kode dan menjalankan perintah.">
+            <span class="visually-hidden" data-tip-title>Developer</span>
+            <span class="hero-app-item-text">Pengembang</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="Penguji mencoba hasilnya dan melaporkan apa yang salah.">
+            <span class="visually-hidden" data-tip-title>Tester</span>
+            <span class="hero-app-item-text">Penguji</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Manusia</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Asisten</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Pengembang Full-Stack</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Agen terdaftar</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              data-tip-text="Anda meminta agent kepada asisten di obrolan, dengan kata-kata Anda sendiri, dan asisten menuliskan perannya serta mendaftarkannya untuk Anda.">
+            <span class="visually-hidden" data-tip-title>Agent milik Anda sendiri</span>
+            <span class="hero-app-item-text">Agent milik Anda sendiri</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Perencana</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Tujuan</span>
+            <span class="hero-app-item-note">Perencana membaca tujuan dan mengawasi pekerjaan.</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Apa yang dijawabnya</span>
+            <span class="hero-app-item-note">chat</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Seberapa banyak proyek yang diketahui</span>
+            <span class="hero-app-item-note">full</span>
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Aturan diambil dari system prompt peran di dalam database, jadi aturan itulah yang benar-benar berlaku.</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Hapus Agen</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Segarkan</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Tutup</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="menus" data-kind="menu"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-menus" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-menus">Menu-menu proyek</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Setiap menu di kelompok kanan bilah itu adalah berkas proyek: berkas JSON menunya dan python untuk entrinya.">
+  <span class="visually-hidden" data-tip-title>Sebuah menu adalah berkas proyek</span>
+
+  
+    <div class="hero-app-menubar">
+      
+        <span class="hero-app-menu"
+              >
+          
+          Berkas
+          
+        </span>
+      
+        <span class="hero-app-menu hero-app-menu--on"
+              data-tip-text="Kalkulator, basis data, Redis, pengurai, audit kualitas, jaringan sosial: alat-alat proyek tinggal di sebelah menu.">
+          <span class="visually-hidden" data-tip-title>Alat-alat proyek</span>
+          Alat
+          
+            <ul class="hero-app-menu-items" role="list">
+              
+                <li class="hero-app-menu-item">Ringkas Percakapan</li>
+              
+                <li class="hero-app-menu-item">Penampil Pengetahuan...</li>
+              
+                <li class="hero-app-menu-item">Akun Sosial...</li>
+              
+                <li class="hero-app-menu-item">Kunci Rahasia...</li>
+              
+            </ul>
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Jaringan
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Tampilan
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Bantuan
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Pages
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Dev Server
+          
+        </span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Jendela membaca ulang berkas-berkas itu, jadi sebuah menu muncul tanpa restart.">
+  <span class="visually-hidden" data-tip-title>Tanpa restart</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">Tanpa restart</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="calendar" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-calendar" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-calendar">Kalender</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang.">
+  <span class="visually-hidden" data-tip-title>Bulan pekerjaannya</span>
+
+  
+    <div class="hero-app-grid">
+      <p class="hero-app-grid-title">Desember 2026</p>
+      <div class="hero-app-weekdays">
+        <span class="hero-app-weekday">Sen</span><span class="hero-app-weekday">Sel</span><span class="hero-app-weekday">Rab</span><span class="hero-app-weekday">Kam</span><span class="hero-app-weekday">Jum</span><span class="hero-app-weekday">Sab</span><span class="hero-app-weekday">Min</span>
+      </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">1</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">2</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">3</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">4</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">5</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">6</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day hero-app-day--running">
+              <span class="hero-app-day-number">7</span>
+              
+                <span class="hero-app-task" data-tip-text="Anda menetapkan waktunya sekali saja. Agent melakukan tugas itu setiap kali waktunya tiba, dan menyimpan kalender untuk Anda.">
+                  <span class="visually-hidden" data-tip-title>Tugas yang berulang</span>
+                  Rapat pagi ↻
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">8</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">9</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">10</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">11</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">12</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">13</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">14</span>
+              
+            </div>
+          
+            <div class="hero-app-day hero-app-day--done">
+              <span class="hero-app-day-number">15</span>
+              
+                <span class="hero-app-task" >
+                  
+                  Kirim laporan
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">16</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">17</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">18</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">19</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">20</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">21</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">22</span>
+              
+                <span class="hero-app-task" >
+                  
+                  Rapat pagi ↻
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">23</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">24</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">25</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">26</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">27</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day hero-app-day--failed">
+              <span class="hero-app-day-number">28</span>
+              
+                <span class="hero-app-task" >
+                  
+                  Kirim laporan
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">29</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">30</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">31</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+        </div>
+      
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Hari ini</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Tempat berkas-berkas Anda hidup. Tugas yang dijadwalkan berjalan di sana, dengan hak akses Anda, seperti tugas-tugas yang Anda minta di obrolan.">
+  <span class="visually-hidden" data-tip-title>Satu folder berisi proyek Anda</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">Satu folder berisi proyek Anda</p>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="telegram" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-telegram" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-telegram">Chat di Telegram</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Siapkan obrolan dengan asisten Anda di Telegram. Cukup satu menit, sekali saja.</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Buat bot Anda dan tempel tokennya</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Kirim /newbot ke @BotFather.</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Beri nama tampilan, misalnya &quot;My Assistant&quot;.</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Beri username yang berakhiran &quot;bot&quot;.</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">BotFather menjawab dengan token - salin seluruh barisnya, bentuknya seperti 123456789:AAE...</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Token bot adalah sebuah kunci: ia ditulis di dalam vault mesin Anda, dan tidak pernah sampai ke obrolan.">
+  <span class="visually-hidden" data-tip-title>Token bot</span>
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Token bot</span>
+      <span class="hero-app-input hero-app-input--empty hero-app-input--secret">Token bot (123456789:AAE...)</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Ponsel membaca kode bot itu dan keduanya dipasangkan: agent menjawab di ponsel Anda.">
+  <span class="visually-hidden" data-tip-title>Kode yang dibaca</span>
+
+  
+    <span class="hero-app-qr" aria-hidden="true"></span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Buka @BotFather</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Lanjutkan</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Anda bicara, Colorbox menjawab dengan suara. Di Telegram itu catatan suara sungguhan, jadi tangan Anda tetap bebas.">
+  <span class="visually-hidden" data-tip-title>Suara</span>
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Suara</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Dengarkan pesan suara saya</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Menjawab dengan pesan suara</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Bahasa jawaban</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Tutup</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="voice" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-voice" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-voice">Suara</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Bicara dengan agent - kata-kata muncul di kotak</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label"></span>
+      <span class="hero-app-input hero-app-input--empty">Ketik pesan Anda di sini... (Enter untuk kirim, Shift+Enter untuk baris baru)</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Bicara dengan agent - kata-kata muncul di kotak">
+  <span class="visually-hidden" data-tip-title>🎤 Suara</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">🎤 Suara</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Mendengarkan...</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Mengubah suara menjadi kata...</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Kata-katanya sudah di kotak.</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Tutup</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="attach" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-attach" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-attach">Gambar terlampir</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Lampirkan gambar (mendukung PNG, JPG, GIF, WebP)</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Lampirkan gambar (mendukung PNG, JPG, GIF, WebP)">
+  <span class="visually-hidden" data-tip-title>📎 Lampirkan</span>
+
+  
+    <div class="hero-app-images">
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+    </div>
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">📎 Lampirkan</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Hapus semua</button>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Tutup</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="big-editor" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-big-editor" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-big-editor">Buka editor besar</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Buka pesan di jendela besar - tulis dengan Markdown, ada pratinjau</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Buka pesan di jendela besar - tulis dengan Markdown, ada pratinjau">
+  <span class="visually-hidden" data-tip-title>Buka editor besar</span>
+
+  
+    <div class="hero-app-marks">
+      
+        <span class="hero-app-mark">B</span>
+      
+        <span class="hero-app-mark">I</span>
+      
+        <span class="hero-app-mark">H</span>
+      
+        <span class="hero-app-mark">-</span>
+      
+        <span class="hero-app-mark">1.</span>
+      
+        <span class="hero-app-mark">&gt;</span>
+      
+        <span class="hero-app-mark">&lt;/&gt;</span>
+      
+        <span class="hero-app-mark">tautan</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Pratinjau</button>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Batalkan</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Gunakan teks ini</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="settings" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-settings" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-settings">Penyedia mesin ini</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Layanan</span>
+      <span class="hero-app-input">OpenAI</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Alamat endpoint</span>
+      <span class="hero-app-input">https://api.openai.com/v1</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Kunci API</span>
+      <span class="hero-app-input hero-app-input--secret">sk-...</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Model</span>
+      <span class="hero-app-input">gpt-4o</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-check">
+      <span class="hero-app-box hero-app-box--on" aria-hidden="true">✓</span>
+      <span>Terapkan pengaturan ini ke semua agent</span>
+    </span>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Alat</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              data-tip-text="Kunci layanan-layanan AI, token jaringan-jaringan, dan kata sandi basis data: Colorbox menyimpannya jauh dari pekerjaan itu, sehingga agen tidak pernah membaca nilainya.">
+            <span class="visually-hidden" data-tip-title>Vault</span>
+            <span class="hero-app-item-text">Kunci Rahasia...</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="Tidak ada yang meninggalkan mesin.">
+            <span class="visually-hidden" data-tip-title>Model di komputer Anda sendiri</span>
+            <span class="hero-app-item-text">Kelola model lokal</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Tidak ada yang disertakan. Anda memberi penyedia, alamat, dan kunci.">
+  <span class="visually-hidden" data-tip-title>AI Anda</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Simpan</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Pengaturan lengkap</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="knowledges" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-knowledges" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-knowledges">Penampil Pengetahuan</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Tutup</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-tabs" role="tablist">
+      
+        <span class="hero-app-tab" role="tab">Disuntikkan</span>
+      
+        <span class="hero-app-tab hero-app-tab--on" role="tab">Semua Pengetahuan</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Colorbox mengumpulkan apa yang dipelajari tentang proyek dan memuatnya kembali ke konteks sendiri saat pekerjaan menyentuhnya.">
+  <span class="visually-hidden" data-tip-title>Yang dipelajari agent</span>
+
+  
+    <table class="hero-app-table">
+      <thead>
+        <tr><th scope="col">ID</th><th scope="col">Jenis</th><th scope="col">Prioritas</th><th scope="col">Ruang kerja</th></tr>
+      </thead>
+      <tbody>
+        
+          <tr><td>1</td><td>konteks</td><td>3</td><td>landing</td></tr>
+        
+          <tr><td>2</td><td>keputusan</td><td>2</td><td>landing</td></tr>
+        
+      </tbody>
+    </table>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Colorbox menemukan apa yang telah dipelajarinya, berdasarkan makna.">
+  <span class="visually-hidden" data-tip-title>Ditemukan berdasarkan makna</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">Ditemukan berdasarkan makna</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Agent mengingat apa yang ia pelajari, per proyek, dan mencarinya berdasarkan makna, bukan kata kunci.">
+  <span class="visually-hidden" data-tip-title>Satu proyek sekaligus</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">Satu proyek sekaligus</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">+ Buat</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Edit</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Hapus</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Segarkan</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Tutup</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
           </div>
 
           <figcaption>
@@ -336,307 +2024,6 @@
 
       <!-- The sentence that explains the part under the mouse. -->
       <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
-
-      <!-- The views of the application. They are drawn in HTML, in the
-           language of the page, and they open on the part of the
-           picture that belongs to them. -->
-      
-        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">Penyusun prompt</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Delapan formulir menyusun prompt dari jawaban Anda: acara kalender, tinjauan kode, membuat situs web, menu tambahan, alat tambahan, memasang cache basis data, agent baru, formulir prompt."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Formulir prompt</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Formulir-formulir proyek ada dalam satu daftar dengan pencarian: ketik satu kata dan daftarnya menyempit."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Pencarian</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Isi kolom formulir dan prompt tersusun untuk Anda. Ubah, lalu kirim."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Kolom formulir</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Prompt dikirim ke agent apa adanya, atau setelah Anda mengubahnya."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Kirim ke agent</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="menus" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-menus">Menu-menu proyek</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Setiap menu di kelompok kanan bilah itu adalah berkas proyek: berkas JSON menunya dan python untuk entrinya."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Sebuah menu adalah berkas proyek</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Jendela membaca ulang berkas-berkas itu, jadi sebuah menu muncul tanpa restart."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Tanpa restart</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Kalkulator, basis data, Redis, pengurai, audit kualitas, jaringan sosial: alat-alat proyek tinggal di sebelah menu."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Alat-alat proyek</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="roles" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-roles">Peran-peran agent</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Perencana membaca tujuan dan mengawasi pekerjaan."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Planner</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Pengembang menulis kode dan menjalankan perintah."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Developer</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Penguji mencoba hasilnya dan melaporkan apa yang salah."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Tester</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Anda meminta agent kepada asisten di obrolan, dengan kata-kata Anda sendiri, dan asisten menuliskan perannya serta mendaftarkannya untuk Anda."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Agent milik Anda sendiri</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="calendar" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-calendar">Kalender</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Minta satu tugas dari agent, buka kalendernya, dan lihat bulan pekerjaannya: tugas setiap hari, keadaan masing-masing, dan tugas yang berulang."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Bulan pekerjaannya</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Anda menetapkan waktunya sekali saja. Agent melakukan tugas itu setiap kali waktunya tiba, dan menyimpan kalender untuk Anda."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Tugas yang berulang</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Tempat berkas-berkas Anda hidup. Tugas yang dijadwalkan berjalan di sana, dengan hak akses Anda, seperti tugas-tugas yang Anda minta di obrolan."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Satu folder berisi proyek Anda</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="telegram" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Token bot adalah sebuah kunci: ia ditulis di dalam vault mesin Anda, dan tidak pernah sampai ke obrolan."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Token bot</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Ponsel membaca kode bot itu dan keduanya dipasangkan: agent menjawab di ponsel Anda."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Kode yang dibaca</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Anda bicara, Colorbox menjawab dengan suara. Di Telegram itu catatan suara sungguhan, jadi tangan Anda tetap bebas."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Suara</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="settings" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-settings">Pengaturan</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Tidak ada yang disertakan. Anda memberi penyedia, alamat, dan kunci."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>AI Anda</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Kunci layanan-layanan AI, token jaringan-jaringan, dan kata sandi basis data: Colorbox menyimpannya jauh dari pekerjaan itu, sehingga agen tidak pernah membaca nilainya."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Vault</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Tidak ada yang meninggalkan mesin."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Model di komputer Anda sendiri</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="knowledges" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-knowledges">Pengetahuan</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Tutup</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Colorbox mengumpulkan apa yang dipelajari tentang proyek dan memuatnya kembali ke konteks sendiri saat pekerjaan menyentuhnya."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Yang dipelajari agent</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Colorbox menemukan apa yang telah dipelajarinya, berdasarkan makna."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Ditemukan berdasarkan makna</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Agent mengingat apa yang ia pelajari, per proyek, dan mencarinya berdasarkan makna, bukan kata kunci."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Satu proyek sekaligus</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
     </section>
 
     <!-- ------------------------------------------------------------- -->

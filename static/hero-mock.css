@@ -186,111 +186,488 @@
 }
 
 /* ------------------------------------------------------------------ */
-/* The views the parts open.                                           */
+/* The windows the parts open.                                          */
 /* ------------------------------------------------------------------ */
 
+/* A window of the application is drawn in the picture of the
+   application: it keeps the plate, the ink and the accent of the real
+   window.  Its words are divided by the scale of the picture, so the
+   window keeps the same size on the screen while the picture grows. */
 .hero-view {
   position: absolute;
+  inset: 0;
   z-index: 25;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
   display: grid;
   place-items: center;
-  padding: var(--s4);
+  padding: 1em;
+  font-size: calc(13px / var(--hero-scale, 1));
 }
 
 .hero-view[hidden] { display: none; }
 
+/* The picture behind the window is dimmed, the way it is dimmed when a
+   window of the application opens over the other one. */
 .hero-view::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(7, 11, 22, 0.62);
+  background: rgba(7, 11, 22, 0.45);
   cursor: pointer;
 }
 
-.hero-view-card {
+.hero-app-window {
   position: relative;
-  width: min(560px, 100%);
+  display: flex;
+  flex-direction: column;
+  width: min(31em, 100%);
   max-height: 100%;
-  overflow: auto;
-  padding: var(--s4) var(--s5) var(--s5);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: linear-gradient(160deg, rgba(22, 35, 60, 0.97), rgba(8, 13, 26, 0.98));
-  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.7);
+  overflow: hidden;
+  border: 1px solid #c8c8c8;
+  border-radius: 0.35em;
+  background: #fcfcfc;
+  color: #1c1f24;
+  box-shadow: 0 1.4em 3em rgba(2, 6, 23, 0.55);
   text-align: left;
 }
 
-.hero-view-head {
+/* The bar of the window: the name of it and the button that closes it. */
+.hero-app-bar {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: var(--s4);
-  margin-bottom: var(--s3);
-  padding-bottom: var(--s3);
-  border-bottom: 1px solid var(--line);
+  gap: 0.5em;
+  padding: 0.3em 0.4em 0.3em 0.6em;
+  border-bottom: 1px solid #d8dbe0;
+  background: linear-gradient(#f7f8fa, #eceef1);
 }
 
-.hero-view-title {
+.hero-app-title {
   margin: 0;
-  font-size: 1.05rem;
-  line-height: 1.3;
+  font-size: 0.95em;
+  font-weight: 600;
 }
 
-.hero-view-close {
-  flex: 0 0 auto;
-  width: 30px;
-  height: 30px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
+.hero-app-close {
+  width: 1.5em;
+  height: 1.5em;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 0.2em;
   background: transparent;
-  color: var(--muted);
-  font-size: 1.1rem;
+  color: #6c757d;
+  font: inherit;
   line-height: 1;
   cursor: pointer;
 }
 
-.hero-view-close:hover,
-.hero-view-close:focus-visible {
-  border-color: var(--accent);
-  color: var(--text);
+.hero-app-close:hover,
+.hero-app-close:focus-visible {
+  border-color: #308cc6;
+  color: #1c1f24;
   outline: none;
 }
 
-.hero-view-parts {
-  display: grid;
-  gap: var(--s2);
+.hero-app-body {
+  display: flex;
+  gap: 0.8em;
+  padding: 0.7em;
+  overflow: auto;
+}
+
+.hero-app-column {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 0.5em;
+  min-width: 0;
+}
+
+.hero-app-body--1 > .hero-app-column { flex: 0 1 22em; }
+
+.hero-app-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4em;
+  padding: 0.5em 0.7em;
+  border-top: 1px solid #e2e5e9;
+  background: #f7f8fa;
+}
+
+/* The pieces of the window. */
+.hero-app-piece { min-width: 0; }
+
+/* A field: its name and what it holds. */
+.hero-app-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15em;
+}
+
+.hero-app-field-label {
+  color: #6c757d;
+  font-size: 0.82em;
+}
+
+.hero-app-input {
+  display: block;
+  padding: 0.25em 0.45em;
+  border: 1px solid #c8c8c8;
+  border-radius: 0.2em;
+  background: #ffffff;
+  color: #1c1f24;
+  font-size: 0.92em;
+  line-height: 1.5;
+}
+
+.hero-app-input--empty { color: #7a7a7a; }
+
+.hero-app-input--secret { letter-spacing: 0.08em; }
+
+/* A box to tick. */
+.hero-app-check {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 0.88em;
+}
+
+.hero-app-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.05em;
+  height: 1.05em;
+  border: 1px solid #b9bfc7;
+  border-radius: 0.15em;
+  background: #ffffff;
+  color: #ffffff;
+  font-size: 0.8em;
+}
+
+.hero-app-box--on {
+  border-color: #308cc6;
+  background: #308cc6;
+}
+
+/* A button. */
+.hero-app-button {
+  padding: 0.25em 0.75em;
+  border: 1px solid #c8c8c8;
+  border-radius: 0.2em;
+  background: linear-gradient(#fdfdfd, #f0f1f3);
+  color: #1c1f24;
+  font: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.hero-app-button--primary {
+  border-color: #2a7ab0;
+  background: #308cc6;
+  color: #ffffff;
+}
+
+/* A list. */
+.hero-app-list {
+  overflow: hidden;
+  border: 1px solid #d9dde2;
+  border-radius: 0.2em;
+  background: #ffffff;
+}
+
+.hero-app-list-title {
+  margin: 0;
+  padding: 0.25em 0.5em;
+  border-bottom: 1px solid #e6e9ed;
+  background: #f2f4f7;
+  color: #55606e;
+  font-size: 0.8em;
+  font-weight: 600;
+}
+
+.hero-app-items {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.hero-view-part {
+.hero-app-item {
   display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5em;
+  padding: 0.22em 0.5em;
+  border-bottom: 1px solid #f0f2f5;
+  font-size: 0.88em;
+}
+
+.hero-app-item:last-child { border-bottom: 0; }
+
+.hero-app-item--picked {
+  background: #d7ebf9;
+  color: #10344b;
+}
+
+.hero-app-item--running { box-shadow: inset 0.2em 0 0 #308cc6; }
+.hero-app-item--done { box-shadow: inset 0.2em 0 0 #3f9e5a; }
+.hero-app-item--failed { box-shadow: inset 0.2em 0 0 #c0392b; }
+
+.hero-app-item-note {
+  color: #6c757d;
+  font-size: 0.9em;
+  text-align: right;
+}
+
+.hero-app-item--picked .hero-app-item-note { color: #2b5675; }
+
+/* The tabs of a window. */
+.hero-app-tabs {
+  display: flex;
+  gap: 0.2em;
+  border-bottom: 1px solid #d9dde2;
+}
+
+.hero-app-tab {
+  padding: 0.2em 0.55em;
+  color: #6c757d;
+  font-size: 0.88em;
+}
+
+.hero-app-tab--on {
+  margin-bottom: -1px;
+  border-bottom: 2px solid #308cc6;
+  color: #1c1f24;
+  font-weight: 600;
+}
+
+/* The month of the calendar. */
+.hero-app-grid {
+  overflow: hidden;
+  border: 1px solid #d9dde2;
+  border-radius: 0.2em;
+  background: #ffffff;
+}
+
+.hero-app-grid-title {
+  margin: 0;
+  padding: 0.3em 0.5em;
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+.hero-app-weekdays,
+.hero-app-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.hero-app-weekdays {
+  border-top: 1px solid #e6e9ed;
+  border-bottom: 1px solid #e6e9ed;
+  background: #f7f8fa;
+}
+
+.hero-app-weekday {
+  padding: 0.15em 0.25em;
+  color: #6c757d;
+  font-size: 0.75em;
+  text-align: center;
+}
+
+.hero-app-day {
+  min-height: 2.4em;
+  padding: 0.15em 0.2em;
+  border-top: 1px solid #f0f2f5;
+  border-right: 1px solid #f0f2f5;
+  font-size: 0.78em;
+}
+
+.hero-app-day-number { color: #55606e; }
+
+.hero-app-day--running { background: #f2f9fd; }
+.hero-app-day--done { background: #f4fbf6; }
+.hero-app-day--failed { background: #fdf5f4; }
+
+.hero-app-task {
+  display: block;
+  margin-top: 0.15em;
+  padding: 0 0.25em;
+  border-radius: 0.15em;
+  background: #d7ebf9;
+  color: #10344b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* A table. */
+.hero-app-table {
   width: 100%;
-  gap: var(--s3);
-  align-items: flex-start;
-  padding: var(--s3);
-  border: 1px solid transparent;
-  border-radius: 10px;
-  background: transparent;
-  color: var(--text);
-  font: inherit;
+  border-collapse: collapse;
+  background: #ffffff;
+  font-size: 0.85em;
+}
+
+.hero-app-table th,
+.hero-app-table td {
+  padding: 0.22em 0.45em;
+  border: 1px solid #e6e9ed;
   text-align: left;
-  cursor: pointer;
 }
 
-.hero-view-part:hover,
-.hero-view-part:focus-visible {
-  border-color: rgba(56, 189, 248, 0.6);
-  background: rgba(56, 189, 248, 0.08);
-  outline: none;
+.hero-app-table th {
+  background: #f2f4f7;
+  color: #55606e;
+  font-weight: 600;
 }
 
-.hero-view-part-name { font-weight: 600; }
+/* A sentence of the window. */
+.hero-app-note {
+  margin: 0;
+  color: #55606e;
+  font-size: 0.82em;
+  line-height: 1.5;
+}
+
+.hero-app-note--caption {
+  align-self: flex-start;
+  padding: 0.1em 0.55em;
+  border-radius: 999px;
+  background: #eaf1f8;
+  color: #2b3a4d;
+}
+
+/* The bar of the menus and the menu that is open. */
+.hero-app-menubar {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #d9dde2;
+  border-radius: 0.2em 0.2em 0 0;
+  background: #f2f4f7;
+}
+
+.hero-app-menu {
+  position: relative;
+  padding: 0.2em 0.55em;
+  color: #3a4552;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+.hero-app-menu--on {
+  background: #ffffff;
+  color: #10344b;
+}
+
+.hero-app-menu-items {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 2;
+  min-width: 12em;
+  margin: 0;
+  padding: 0.2em 0;
+  list-style: none;
+  border: 1px solid #c8c8c8;
+  border-radius: 0.2em;
+  background: #ffffff;
+  box-shadow: 0 0.6em 1.6em rgba(2, 6, 23, 0.35);
+}
+
+.hero-app-menu-item {
+  padding: 0.25em 0.7em;
+  color: #1c1f24;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.hero-app-menu-item:hover { background: #d7ebf9; }
+
+/* The code that opens the chat of the assistant on the phone. */
+.hero-app-qr {
+  display: block;
+  width: 5.5em;
+  height: 5.5em;
+  border: 0.35em solid #ffffff;
+  outline: 1px solid #d9dde2;
+  background:
+    repeating-conic-gradient(#1c1f24 0% 25%, #ffffff 0% 50%) 0 0 / 0.45em 0.45em;
+}
+
+/* The row of the marks of the big editor. */
+.hero-app-marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3em;
+}
+
+.hero-app-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2em;
+  padding: 0.15em 0.35em;
+  border: 1px solid #c8c8c8;
+  border-radius: 0.2em;
+  background: linear-gradient(#fdfdfd, #f0f1f3);
+  color: #3a4552;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-size: 0.82em;
+}
+
+/* The images attached to a message. */
+.hero-app-images {
+  display: flex;
+  gap: 0.4em;
+}
+
+.hero-app-image {
+  display: block;
+  width: 4em;
+  height: 3em;
+  border: 1px solid #d9dde2;
+  border-radius: 0.2em;
+  background:
+    linear-gradient(135deg, #dbe7f0 0%, #eef3f8 45%, #d9e6f2 100%);
+}
+
+/* The menu opens under the bar of the window: it is not a window of
+   its own, it hangs on the bar of the application. */
+.hero-view[data-kind="menu"] {
+  place-items: start start;
+  padding: 0.8em 0 0 0.8em;
+}
+
+.hero-view[data-kind="menu"] .hero-app-window {
+  width: min(19em, 100%);
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.hero-view[data-kind="menu"] .hero-app-title { display: none; }
+
+/* The menu has no title of its own: the button that closes it stands
+   in the corner of the menu. */
+.hero-view[data-kind="menu"] .hero-app-bar {
+  position: absolute;
+  top: 0.3em;
+  right: 0.3em;
+  z-index: 3;
+  justify-content: flex-end;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.hero-view[data-kind="menu"] .hero-app-body { padding: 0; }
+
+.hero-view[data-kind="menu"] .hero-app-menubar {
+  border-radius: 0.2em 0.2em 0 0;
+  box-shadow: 0 0.4em 1.2em rgba(2, 6, 23, 0.3);
+}
 
 /* The hint that tells the reader the picture answers the mouse. */
 .hero-mock-hint {
@@ -311,4 +688,22 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hero-window { transform: none !important; }
+}
+
+/* ------------------------------------------------------------------ */
+/* A narrow screen: the window of the application is one column wide. */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 720px) {
+  .hero-view {
+    font-size: calc(12px / var(--hero-scale, 1));
+  }
+
+  .hero-app-body {
+    flex-direction: column;
+  }
+
+  .hero-app-body--1 > .hero-app-column {
+    flex: 0 1 auto;
+  }
 }

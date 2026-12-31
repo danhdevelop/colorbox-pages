@@ -320,7 +320,1695 @@
                   <span class="hero-hotspot-name" data-tip-title>A knowledge system that remembers</span>
                 </button>
               
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="voice"
+                        data-target="voice"
+                        data-tip-text="Speak to the agent - the words appear in the box"
+                        aria-describedby="hero-tip"
+                        style="--x: 90.6%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>🎤 Voice</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="attach"
+                        data-target="attach"
+                        data-tip-text="Attach image (supports PNG, JPG, GIF, WebP)"
+                        aria-describedby="hero-tip"
+                        style="--x: 95.0%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>📎 Attach</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="big-editor"
+                        data-target="big-editor"
+                        data-tip-text="Open the message in a big window - write it in Markdown, with a preview"
+                        aria-describedby="hero-tip"
+                        style="--x: 85.4%; --y: 79.8%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>Open the big editor</span>
+                </button>
+              
             </div>
+
+            <!-- The windows of the application. They are drawn in HTML,
+                 in the language of the page, and they open on the part
+                 of the picture that belongs to them: the window of the
+                 feature, as the application draws it. -->
+            
+              <div class="hero-view" data-hero-view="prompt-builder" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-prompt-builder" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-prompt-builder">Prompt Builder</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The forms of the project are in a list with a search: type a word and the list narrows.">
+  <span class="visually-hidden" data-tip-title>The search</span>
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Search</span>
+      <span class="hero-app-input hero-app-input--empty">Search a prompt form</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Reload</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Eight forms build a prompt from your answers: calendar event, code review, create a website, extra menu, extra tool, install the database cache, new agent, prompt form.">
+  <span class="visually-hidden" data-tip-title>The prompt forms</span>
+
+  
+    <div class="hero-app-list">
+      
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item hero-app-item--picked"
+              >
+            
+            <span class="hero-app-item-text">Create a calendar event</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Create a website</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Create an extra menu</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Create an extra tool</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Install database and cache</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Create a new agent</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">New form for the builder</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Code review</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-tabs" role="tablist">
+      
+        <span class="hero-app-tab hero-app-tab--on" role="tab">Form</span>
+      
+        <span class="hero-app-tab" role="tab">Review</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Asks the agent to schedule a new task: what it must do, when it must run and how often it comes back.</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Fill in the fields of a form and the prompt is built for you. Edit it, then send it.">
+  <span class="visually-hidden" data-tip-title>The fields of the form</span>
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Create a calendar event</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Title of the event</span>
+            <span class="hero-app-item-note">Morning standup</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">The day</span>
+            <span class="hero-app-item-note">24</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">The hour</span>
+            <span class="hero-app-item-note">09:00</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">What the agent must do</span>
+            <span class="hero-app-item-note">Read the report of the sales of yesterday and write a summary of ten lines in the chat.</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">How often it comes back</span>
+            <span class="hero-app-item-note">Weekly</span>
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The prompt goes to the agent as it is, or after you have changed it.">
+  <span class="visually-hidden" data-tip-title>Send it to the agent</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Send to the agent</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Cancel</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="roles" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-roles" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-roles">Agents and roles</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Built-in roles</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item hero-app-item--picked"
+              data-tip-text="The planner reads the goal and watches the work.">
+            <span class="visually-hidden" data-tip-title>The planner</span>
+            <span class="hero-app-item-text">Planner</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="The developer writes the code and runs the commands.">
+            <span class="visually-hidden" data-tip-title>The developer</span>
+            <span class="hero-app-item-text">Developer</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="The tester tries the result and reports what is wrong.">
+            <span class="visually-hidden" data-tip-title>The tester</span>
+            <span class="hero-app-item-text">Tester</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Human</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Assistant</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Full-Stack Developer</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Registered agents</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              data-tip-text="You ask the assistant in the chat, in plain words, and the assistant writes the role and registers the agent for you.">
+            <span class="visually-hidden" data-tip-title>An agent of your own</span>
+            <span class="hero-app-item-text">An agent of your own</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Planner</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Purpose</span>
+            <span class="hero-app-item-note">The planner reads the goal and watches the work.</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">What it answers with</span>
+            <span class="hero-app-item-note">chat</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">How much of the project it is told about</span>
+            <span class="hero-app-item-note">full</span>
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">The rules are read from the system prompt of the role in the database, so they are the ones that are really in force.</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Remove Agent</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Refresh</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Close</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="menus" data-kind="menu"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-menus" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-menus">The menus of the project</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Every menu of the right group of the bar is a file of the project: the JSON file of the menu and the python of its entries.">
+  <span class="visually-hidden" data-tip-title>A menu is a file of the project</span>
+
+  
+    <div class="hero-app-menubar">
+      
+        <span class="hero-app-menu"
+              >
+          
+          File
+          
+        </span>
+      
+        <span class="hero-app-menu hero-app-menu--on"
+              data-tip-text="The calculator, the database, Redis, the parser, the quality audit, the social networks: the tools of the project live beside the menus.">
+          <span class="visually-hidden" data-tip-title>The tools of the project</span>
+          Tools
+          
+            <ul class="hero-app-menu-items" role="list">
+              
+                <li class="hero-app-menu-item">Compact Conversation</li>
+              
+                <li class="hero-app-menu-item">Knowledge Viewer...</li>
+              
+                <li class="hero-app-menu-item">Social Accounts...</li>
+              
+                <li class="hero-app-menu-item">Secret Keys...</li>
+              
+            </ul>
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Network
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          View
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Help
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Pages
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Dev Server
+          
+        </span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The window reads the files again, so a menu shows up without a restart.">
+  <span class="visually-hidden" data-tip-title>No restart</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">No restart</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="calendar" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-calendar" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-calendar">Calendar</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat.">
+  <span class="visually-hidden" data-tip-title>The month of the work</span>
+
+  
+    <div class="hero-app-grid">
+      <p class="hero-app-grid-title">December 2026</p>
+      <div class="hero-app-weekdays">
+        <span class="hero-app-weekday">Mon</span><span class="hero-app-weekday">Tue</span><span class="hero-app-weekday">Wed</span><span class="hero-app-weekday">Thu</span><span class="hero-app-weekday">Fri</span><span class="hero-app-weekday">Sat</span><span class="hero-app-weekday">Sun</span>
+      </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">1</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">2</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">3</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">4</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">5</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">6</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day hero-app-day--running">
+              <span class="hero-app-day-number">7</span>
+              
+                <span class="hero-app-task" data-tip-text="You set the time once. The agent does the job every time, and keeps the calendar for you.">
+                  <span class="visually-hidden" data-tip-title>The tasks that repeat</span>
+                  Morning standup ↻
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">8</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">9</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">10</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">11</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">12</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">13</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">14</span>
+              
+            </div>
+          
+            <div class="hero-app-day hero-app-day--done">
+              <span class="hero-app-day-number">15</span>
+              
+                <span class="hero-app-task" >
+                  
+                  Send the report
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">16</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">17</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">18</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">19</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">20</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">21</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">22</span>
+              
+                <span class="hero-app-task" >
+                  
+                  Morning standup ↻
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">23</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">24</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">25</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">26</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">27</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day hero-app-day--failed">
+              <span class="hero-app-day-number">28</span>
+              
+                <span class="hero-app-task" >
+                  
+                  Send the report
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">29</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">30</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">31</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+        </div>
+      
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Today</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The place your files live. A scheduled task runs on it, with your rights, like the tasks you ask for in the chat.">
+  <span class="visually-hidden" data-tip-title>A folder with your project</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">A folder with your project</p>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="telegram" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-telegram" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-telegram">Chat on Telegram</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Set up a chat with your assistant on Telegram. It takes a minute, once.</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Create your bot and paste its token</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Send /newbot to @BotFather.</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Give it a display name, for example &quot;My Assistant&quot;.</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Give it a username that ends with &quot;bot&quot;.</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">BotFather answers with a token - copy the whole line, it looks like 123456789:AAE...</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The token is a key of the bot: it is written in the vault of your machine, and it never reaches the chat.">
+  <span class="visually-hidden" data-tip-title>The token of the bot</span>
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Bot token</span>
+      <span class="hero-app-input hero-app-input--empty hero-app-input--secret">Bot token (123456789:AAE...)</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The phone reads the code of the bot and the two are paired: the agent answers on your phone.">
+  <span class="visually-hidden" data-tip-title>The code to read</span>
+
+  
+    <span class="hero-app-qr" aria-hidden="true"></span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Open @BotFather</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Continue</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="You speak, Colorbox answers out loud. On Telegram it is a real voice note, so your hands stay free.">
+  <span class="visually-hidden" data-tip-title>The voice</span>
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">The voice</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Hear my voice notes</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">Answer with a voice note</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">The language of the answers</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Close</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="voice" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-voice" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-voice">The voice</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Speak to the agent - the words appear in the box</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label"></span>
+      <span class="hero-app-input hero-app-input--empty">Type your message here... (Enter to send, Shift+Enter for new line)</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Speak to the agent - the words appear in the box">
+  <span class="visually-hidden" data-tip-title>🎤 Voice</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">🎤 Voice</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Listening...</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Turning the voice into words...</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">The words are in the box.</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Close</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="attach" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-attach" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-attach">Attached images</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Attach image (supports PNG, JPG, GIF, WebP)</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Attach image (supports PNG, JPG, GIF, WebP)">
+  <span class="visually-hidden" data-tip-title>📎 Attach</span>
+
+  
+    <div class="hero-app-images">
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+    </div>
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">📎 Attach</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Clear all</button>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Close</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="big-editor" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-big-editor" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-big-editor">Open the big editor</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Open the message in a big window - write it in Markdown, with a preview</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Open the message in a big window - write it in Markdown, with a preview">
+  <span class="visually-hidden" data-tip-title>Open the big editor</span>
+
+  
+    <div class="hero-app-marks">
+      
+        <span class="hero-app-mark">B</span>
+      
+        <span class="hero-app-mark">I</span>
+      
+        <span class="hero-app-mark">H</span>
+      
+        <span class="hero-app-mark">-</span>
+      
+        <span class="hero-app-mark">1.</span>
+      
+        <span class="hero-app-mark">&gt;</span>
+      
+        <span class="hero-app-mark">&lt;/&gt;</span>
+      
+        <span class="hero-app-mark">link</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Preview</button>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Cancel</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Use this text</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="settings" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-settings" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-settings">Provider of this machine</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Service</span>
+      <span class="hero-app-input">OpenAI</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Endpoint URL</span>
+      <span class="hero-app-input">https://api.openai.com/v1</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">API key</span>
+      <span class="hero-app-input hero-app-input--secret">sk-...</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">Model</span>
+      <span class="hero-app-input">gpt-4o</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-check">
+      <span class="hero-app-box hero-app-box--on" aria-hidden="true">✓</span>
+      <span>Apply this setup to every agent</span>
+    </span>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">Tools</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              data-tip-text="The keys of the AI services, the tokens of the networks, the passwords of the databases: Colorbox keeps them apart from the work, so the agent never reads their value.">
+            <span class="visually-hidden" data-tip-title>The vault</span>
+            <span class="hero-app-item-text">Secret Keys...</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="Nothing leaves the machine.">
+            <span class="visually-hidden" data-tip-title>A model on your own machine</span>
+            <span class="hero-app-item-text">Manage local models</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Nothing is bundled. You give a provider, an address and a key.">
+  <span class="visually-hidden" data-tip-title>Your AI</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">Save</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Full settings</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="knowledges" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-knowledges" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-knowledges">Knowledge Viewer</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">Close</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-tabs" role="tablist">
+      
+        <span class="hero-app-tab" role="tab">Injected</span>
+      
+        <span class="hero-app-tab hero-app-tab--on" role="tab">All Knowledge</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Colorbox gathers its learnings about the project and puts them back into the context on its own when the work touches them.">
+  <span class="visually-hidden" data-tip-title>What the agent learned</span>
+
+  
+    <table class="hero-app-table">
+      <thead>
+        <tr><th scope="col">ID</th><th scope="col">Type</th><th scope="col">Priority</th><th scope="col">Workspaces</th></tr>
+      </thead>
+      <tbody>
+        
+          <tr><td>1</td><td>context</td><td>3</td><td>landing</td></tr>
+        
+          <tr><td>2</td><td>decision</td><td>2</td><td>landing</td></tr>
+        
+      </tbody>
+    </table>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Colorbox finds its own learnings, by meaning.">
+  <span class="visually-hidden" data-tip-title>Found by meaning</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">Found by meaning</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="The agent remembers what it learned, per project, and finds it by meaning, not by keywords.">
+  <span class="visually-hidden" data-tip-title>One project at a time</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">One project at a time</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">+ Create</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Edit</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Delete</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Refresh</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">Close</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
           </div>
 
           <figcaption>
@@ -336,307 +2024,6 @@
 
       <!-- The sentence that explains the part under the mouse. -->
       <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
-
-      <!-- The views of the application. They are drawn in HTML, in the
-           language of the page, and they open on the part of the
-           picture that belongs to them. -->
-      
-        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">The prompt builder</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Eight forms build a prompt from your answers: calendar event, code review, create a website, extra menu, extra tool, install the database cache, new agent, prompt form."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The prompt forms</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The forms of the project are in a list with a search: type a word and the list narrows."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The search</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Fill in the fields of a form and the prompt is built for you. Edit it, then send it."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The fields of the form</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The prompt goes to the agent as it is, or after you have changed it."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Send it to the agent</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="menus" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-menus">The menus of the project</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Every menu of the right group of the bar is a file of the project: the JSON file of the menu and the python of its entries."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>A menu is a file of the project</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The window reads the files again, so a menu shows up without a restart."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>No restart</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The calculator, the database, Redis, the parser, the quality audit, the social networks: the tools of the project live beside the menus."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The tools of the project</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="roles" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-roles">The roles of the agent</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The planner reads the goal and watches the work."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The planner</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The developer writes the code and runs the commands."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The developer</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The tester tries the result and reports what is wrong."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The tester</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="You ask the assistant in the chat, in plain words, and the assistant writes the role and registers the agent for you."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>An agent of your own</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="calendar" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-calendar">The calendar</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Ask the agent for a task, open the calendar, and see the month of the work: the tasks of every day, the state of each one, and the tasks that repeat."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The month of the work</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="You set the time once. The agent does the job every time, and keeps the calendar for you."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The tasks that repeat</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The place your files live. A scheduled task runs on it, with your rights, like the tasks you ask for in the chat."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>A folder with your project</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="telegram" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The token is a key of the bot: it is written in the vault of your machine, and it never reaches the chat."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The token of the bot</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The phone reads the code of the bot and the two are paired: the agent answers on your phone."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The code to read</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="You speak, Colorbox answers out loud. On Telegram it is a real voice note, so your hands stay free."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The voice</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="settings" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-settings">Settings</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Nothing is bundled. You give a provider, an address and a key."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Your AI</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The keys of the AI services, the tokens of the networks, the passwords of the databases: Colorbox keeps them apart from the work, so the agent never reads their value."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>The vault</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Nothing leaves the machine."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>A model on your own machine</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="knowledges" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-knowledges">Knowledges</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">Close</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Colorbox gathers its learnings about the project and puts them back into the context on its own when the work touches them."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>What the agent learned</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Colorbox finds its own learnings, by meaning."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>Found by meaning</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="The agent remembers what it learned, per project, and finds it by meaning, not by keywords."
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>One project at a time</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
     </section>
 
     <!-- ------------------------------------------------------------- -->

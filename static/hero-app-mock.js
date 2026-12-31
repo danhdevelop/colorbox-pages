@@ -143,7 +143,6 @@
     requestAnimationFrame(function () {
       waiting = false;
       grow();
-      placeViews();
     });
   }
 
@@ -211,20 +210,8 @@
   }
 
   /* ---------------------------------------------------------------- */
-  /* The views the parts open.                                         */
+  /* The windows the parts open.                                         */
   /* ---------------------------------------------------------------- */
-
-  function placeViews() {
-    if (!open || !screen) {
-      return;
-    }
-    var box = screen.getBoundingClientRect();
-    var area = section.getBoundingClientRect();
-    open.style.left = (box.left - area.left).toFixed(0) + "px";
-    open.style.top = (box.top - area.top).toFixed(0) + "px";
-    open.style.width = box.width.toFixed(0) + "px";
-    open.style.height = box.height.toFixed(0) + "px";
-  }
 
   function openView(name, from) {
     var wanted = null;
@@ -243,7 +230,6 @@
 
     open = wanted;
     opener = from || null;
-    placeViews();
     open.hidden = false;
 
     var close = open.querySelector("[data-close-view]");
@@ -291,7 +277,7 @@
   });
 
   views.forEach(function (view) {
-    view.querySelectorAll(".hero-view-part").forEach(function (part) {
+    view.querySelectorAll("[data-tip-text]").forEach(function (part) {
       wireParts(part);
     });
 
@@ -327,7 +313,6 @@
   window.addEventListener("resize", function () {
     measure();
     grow();
-    placeViews();
   });
 
   /* ---------------------------------------------------------------- */
@@ -337,7 +322,6 @@
   function start() {
     measure();
     grow();
-    placeViews();
   }
 
   if (document.readyState === "loading") {

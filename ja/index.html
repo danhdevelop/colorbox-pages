@@ -320,7 +320,1695 @@
                   <span class="hero-hotspot-name" data-tip-title>記憶する知識システム</span>
                 </button>
               
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="voice"
+                        data-target="voice"
+                        data-tip-text="エージェントに話す - 文字が入力欄に出ます"
+                        aria-describedby="hero-tip"
+                        style="--x: 90.6%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>🎤 音声</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="attach"
+                        data-target="attach"
+                        data-tip-text="画像を添付 (PNG、JPG、GIF、WebP に対応)"
+                        aria-describedby="hero-tip"
+                        style="--x: 95.0%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>📎 添付</span>
+                </button>
+              
+                <button class="hero-hotspot" type="button"
+                        data-hero-hotspot="big-editor"
+                        data-target="big-editor"
+                        data-tip-text="メッセージを大きなウィンドウで開く - Markdownで書き、プレビュー付き"
+                        aria-describedby="hero-tip"
+                        style="--x: 85.4%; --y: 79.8%; --w: 3.75%; --h: 5.6%;">
+                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
+                  <span class="hero-hotspot-name" data-tip-title>大きなエディタを開く</span>
+                </button>
+              
             </div>
+
+            <!-- The windows of the application. They are drawn in HTML,
+                 in the language of the page, and they open on the part
+                 of the picture that belongs to them: the window of the
+                 feature, as the application draws it. -->
+            
+              <div class="hero-view" data-hero-view="prompt-builder" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-prompt-builder" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-prompt-builder">プロンプトリビルダー</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="プロジェクトのフォームは検索つきのリストにあります：単語を入力すると、リストが絞り込まれます。">
+  <span class="visually-hidden" data-tip-title>検索</span>
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">検索</span>
+      <span class="hero-app-input hero-app-input--empty">プロンプトフォームを探す</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">再読み込み</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="八つのフォームがあなたの回答からプロンプトを組み立てます：カレンダーイベント、コードレビュー、Webサイトの作成、メニュー追加、ツール追加、データベースキャッシュのインストール、新しいエージェント、プロンプトフォーム。">
+  <span class="visually-hidden" data-tip-title>プロンプトのフォーム</span>
+
+  
+    <div class="hero-app-list">
+      
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item hero-app-item--picked"
+              >
+            
+            <span class="hero-app-item-text">カレンダーのイベントを作る</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">ウェブサイトを作成する</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">エクストラメニューを作る</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">エクストラツールを作る</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">データベースとキャッシュをインストール</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">新しいエージェントを作る</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">ビルダーの新しいフォーム</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">コードレビュー</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-tabs" role="tablist">
+      
+        <span class="hero-app-tab hero-app-tab--on" role="tab">フォーム</span>
+      
+        <span class="hero-app-tab" role="tab">レビュー</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">エージェントに新しいタスクをスケジュールさせます：何をするか、いつ実行するか、何の周期で繰り返すか。</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="フォームの項目を埋めれば、プロンプトが自動で組み立てられます。編集して、そのまま送れます。">
+  <span class="visually-hidden" data-tip-title>フォームの項目</span>
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">カレンダーのイベントを作る</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">イベントのタイトル</span>
+            <span class="hero-app-item-note">朝会</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">日付</span>
+            <span class="hero-app-item-note">24</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">時刻</span>
+            <span class="hero-app-item-note">09:00</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">エージェントが行うこと</span>
+            <span class="hero-app-item-note">昨日の売上レポートを読み、チャットに十行の要約を書きます。</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">繰り返しの頻度</span>
+            <span class="hero-app-item-note">毎週</span>
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="プロンプトはそのまま、あるいはあなたが編集してからエージェントへ送られます。">
+  <span class="visually-hidden" data-tip-title>エージェントに送る</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">エージェントに送る</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">キャンセル</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="roles" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-roles" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-roles">エージェントとロール</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">組み込みロール</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item hero-app-item--picked"
+              data-tip-text="プランナーが目標を読み、仕事を見張ります。">
+            <span class="visually-hidden" data-tip-title>プランナー</span>
+            <span class="hero-app-item-text">プランナー</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="デベロッパーがコードを書いて、コマンドを実行します。">
+            <span class="visually-hidden" data-tip-title>デベロッパー</span>
+            <span class="hero-app-item-text">デベロッパー</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="テスターが結果を試し、誤りを報告します。">
+            <span class="visually-hidden" data-tip-title>テスター</span>
+            <span class="hero-app-item-text">テスター</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">人間</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">アシスタント</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">フルスタックデベロッパー</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">登録されたエージェント</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              data-tip-text="チャットで、いつもの言葉でアシスタントにエージェントを頼むだけです。アシスタントが役割を書いて登録します。">
+            <span class="visually-hidden" data-tip-title>あなた自身のエージェント</span>
+            <span class="hero-app-item-text">あなた自身のエージェント</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">プランナー</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">目的</span>
+            <span class="hero-app-item-note">プランナーが目標を読み、仕事を見張ります。</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">何で答えるか</span>
+            <span class="hero-app-item-note">chat</span>
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">プロジェクトについてどこまで知らせるか</span>
+            <span class="hero-app-item-note">full</span>
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">ルールはデータベースにあるそのロールのシステムプロンプトから読み込まれるため、実際に効いているルールです。</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">エージェントを削除</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">更新</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">閉じる</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="menus" data-kind="menu"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-menus" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-menus">プロジェクトのメニュー</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="バー右側のグループにあるメニューはすべてプロジェクトのファイルです：メニューの JSON ファイルと、その項目の python コード。">
+  <span class="visually-hidden" data-tip-title>メニューはプロジェクトのあるファイルです</span>
+
+  
+    <div class="hero-app-menubar">
+      
+        <span class="hero-app-menu"
+              >
+          
+          ファイル
+          
+        </span>
+      
+        <span class="hero-app-menu hero-app-menu--on"
+              data-tip-text="計算機、データベース、Redis、パーサ、品質監査、ソーシャルネットワーク：プロジェクトのツールはメニューの隣にあります。">
+          <span class="visually-hidden" data-tip-title>プロジェクトのツール</span>
+          ツール
+          
+            <ul class="hero-app-menu-items" role="list">
+              
+                <li class="hero-app-menu-item">会話を圧縮</li>
+              
+                <li class="hero-app-menu-item">ナレッジビューアー...</li>
+              
+                <li class="hero-app-menu-item">ソーシャルアカウント...</li>
+              
+                <li class="hero-app-menu-item">シークレットキー...</li>
+              
+            </ul>
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          ネットワーク
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          表示
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          ヘルプ
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Pages
+          
+        </span>
+      
+        <span class="hero-app-menu"
+              >
+          
+          Dev Server
+          
+        </span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="ウィンドウはこれらのファイルを読み直すので、メニューは再起動なしで現れます。">
+  <span class="visually-hidden" data-tip-title>再起動なし</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">再起動なし</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="calendar" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-calendar" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-calendar">カレンダー</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。">
+  <span class="visually-hidden" data-tip-title>その月の仕事</span>
+
+  
+    <div class="hero-app-grid">
+      <p class="hero-app-grid-title">2026年12月</p>
+      <div class="hero-app-weekdays">
+        <span class="hero-app-weekday">月</span><span class="hero-app-weekday">火</span><span class="hero-app-weekday">水</span><span class="hero-app-weekday">木</span><span class="hero-app-weekday">金</span><span class="hero-app-weekday">土</span><span class="hero-app-weekday">日</span>
+      </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">1</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">2</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">3</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">4</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">5</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">6</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day hero-app-day--running">
+              <span class="hero-app-day-number">7</span>
+              
+                <span class="hero-app-task" data-tip-text="時間は一度決めればよいです。エージェントは毎回その仕事を行い、カレンダーも管理します。">
+                  <span class="visually-hidden" data-tip-title>繰り返されるタスク</span>
+                  朝会 ↻
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">8</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">9</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">10</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">11</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">12</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">13</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">14</span>
+              
+            </div>
+          
+            <div class="hero-app-day hero-app-day--done">
+              <span class="hero-app-day-number">15</span>
+              
+                <span class="hero-app-task" >
+                  
+                  レポートを送る
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">16</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">17</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">18</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">19</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">20</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">21</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">22</span>
+              
+                <span class="hero-app-task" >
+                  
+                  朝会 ↻
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">23</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">24</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">25</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">26</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">27</span>
+              
+            </div>
+          
+        </div>
+      
+        <div class="hero-app-week">
+          
+            <div class="hero-app-day hero-app-day--failed">
+              <span class="hero-app-day-number">28</span>
+              
+                <span class="hero-app-task" >
+                  
+                  レポートを送る
+                </span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">29</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">30</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number">31</span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+            <div class="hero-app-day">
+              <span class="hero-app-day-number"></span>
+              
+            </div>
+          
+        </div>
+      
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">今日</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="あなたのファイルのある場所。予約されたタスクは、チャットで頼むものと同じように、あなたの権限でそこで動きます。">
+  <span class="visually-hidden" data-tip-title>プロジェクトのあるフォルダ</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">プロジェクトのあるフォルダ</p>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="telegram" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-telegram" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-telegram">Telegram でチャット</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">Telegram 上でアシスタントとのチャットを設定します。一度だけ、1 分で終わります。</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">ボットを作成してトークンを貼り付け</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">@BotFather に /newbot を送ります。</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">表示名を決めます（例: &quot;My Assistant&quot;）。</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">&quot;bot&quot; で終わるユーザー名を決めます。</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">BotFather がトークンを返します。123456789:AAE... のような行全体をコピーしてください。</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="ボットのトークンは鍵です：それはあなたの機械の保管庫に書かれ、チャットに届くことはありません。">
+  <span class="visually-hidden" data-tip-title>ボットのトークン</span>
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">ボットのトークン</span>
+      <span class="hero-app-input hero-app-input--empty hero-app-input--secret">ボットトークン（123456789:AAE...）</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="スマホがボットのコードを読み、両者が結び付かれます：エージェントはあなたのスマホで答えます。">
+  <span class="visually-hidden" data-tip-title>読むコード</span>
+
+  
+    <span class="hero-app-qr" aria-hidden="true"></span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">@BotFather を開く</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">次へ</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="あなたが話すと、Colorbox が声で答えます。Telegram では本物の音声メッセージになるので、手はそのまま空いています。">
+  <span class="visually-hidden" data-tip-title>声</span>
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">声</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">音声メッセージを聞く</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">音声メッセージで答える</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              >
+            
+            <span class="hero-app-item-text">回答の言語</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">閉じる</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="voice" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-voice" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-voice">声</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">エージェントに話す - 文字が入力欄に出ます</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label"></span>
+      <span class="hero-app-input hero-app-input--empty">メッセージを入力...（Enter で送信、Shift+Enter で改行）</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="エージェントに話す - 文字が入力欄に出ます">
+  <span class="visually-hidden" data-tip-title>🎤 音声</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">🎤 音声</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">聞いています...</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">音声を文字に変換しています...</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">文字を入力欄に入れました。</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">閉じる</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="attach" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-attach" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-attach">添付画像</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">画像を添付 (PNG、JPG、GIF、WebP に対応)</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="画像を添付 (PNG、JPG、GIF、WebP に対応)">
+  <span class="visually-hidden" data-tip-title>📎 添付</span>
+
+  
+    <div class="hero-app-images">
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+        <span class="hero-app-image" aria-hidden="true"></span>
+      
+    </div>
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">📎 添付</button>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">すべて消去</button>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">閉じる</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="big-editor" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-big-editor" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-big-editor">大きなエディタを開く</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <p class="hero-app-note">メッセージを大きなウィンドウで開く - Markdownで書き、プレビュー付き</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="メッセージを大きなウィンドウで開く - Markdownで書き、プレビュー付き">
+  <span class="visually-hidden" data-tip-title>大きなエディタを開く</span>
+
+  
+    <div class="hero-app-marks">
+      
+        <span class="hero-app-mark">B</span>
+      
+        <span class="hero-app-mark">I</span>
+      
+        <span class="hero-app-mark">H</span>
+      
+        <span class="hero-app-mark">-</span>
+      
+        <span class="hero-app-mark">1.</span>
+      
+        <span class="hero-app-mark">&gt;</span>
+      
+        <span class="hero-app-mark">&lt;/&gt;</span>
+      
+        <span class="hero-app-mark">リンク</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">プレビュー</button>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">キャンセル</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">このテキストを使う</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="settings" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-settings" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-settings">このマシンのプロバイダー</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--2">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">サービス</span>
+      <span class="hero-app-input">OpenAI</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">エンドポイント URL</span>
+      <span class="hero-app-input">https://api.openai.com/v1</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">API キー</span>
+      <span class="hero-app-input hero-app-input--secret">sk-...</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-field">
+      <span class="hero-app-field-label">モデル</span>
+      <span class="hero-app-input">gpt-4o</span>
+    </span>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <span class="hero-app-check">
+      <span class="hero-app-box hero-app-box--on" aria-hidden="true">✓</span>
+      <span>この設定をすべてのエージェントに適用する</span>
+    </span>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-list">
+      <p class="hero-app-list-title">ツール</p>
+      <ul class="hero-app-items" role="list">
+        
+          <li class="hero-app-item"
+              data-tip-text="AI サービスの鍵、ソーシャルネットワークのトークン、データベースのパスワード。Colorbox はそれらを仕事から遠ざけて保管するので、エージェントがその値を読むことはありません。">
+            <span class="visually-hidden" data-tip-title>保管庫</span>
+            <span class="hero-app-item-text">シークレットキー...</span>
+            
+          </li>
+        
+          <li class="hero-app-item"
+              data-tip-text="外に何も出ません。">
+            <span class="visually-hidden" data-tip-title>自分のPCで動かすモデル</span>
+            <span class="hero-app-item-text">ローカルモデルの管理</span>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="同梱されているものはありません。サービス、アドレス、キーを渡します。">
+  <span class="visually-hidden" data-tip-title>あなたのAI</span>
+
+  
+    <button class="hero-app-button hero-app-button--primary" type="button">保存</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">詳細設定</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
+              <div class="hero-view" data-hero-view="knowledges" data-kind="dialog"
+                   role="dialog" aria-modal="true"
+                   aria-labelledby="hero-view-title-knowledges" hidden>
+                <div class="hero-app-window">
+                  <header class="hero-app-bar">
+                    <h3 class="hero-app-title" id="hero-view-title-knowledges">ナレッジビューア</h3>
+                    <button class="hero-app-close" type="button" data-close-view>
+                      <span aria-hidden="true">&times;</span>
+                      <span class="visually-hidden">閉じる</span>
+                    </button>
+                  </header>
+
+                  <div class="hero-app-body hero-app-body--1">
+                    
+                      <div class="hero-app-column">
+                        
+                          
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <div class="hero-app-tabs" role="tablist">
+      
+        <span class="hero-app-tab" role="tab">注入済み</span>
+      
+        <span class="hero-app-tab hero-app-tab--on" role="tab">すべてのナレッジ</span>
+      
+    </div>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Colorbox はプロジェクトで学んだことをまとめ、仕事が触れたときに自分でコンテキストへ戻します。">
+  <span class="visually-hidden" data-tip-title>エージェントが学んだこと</span>
+
+  
+    <table class="hero-app-table">
+      <thead>
+        <tr><th scope="col">ID</th><th scope="col">種類</th><th scope="col">優先度</th><th scope="col">ワークスペース</th></tr>
+      </thead>
+      <tbody>
+        
+          <tr><td>1</td><td>コンテキスト</td><td>3</td><td>landing</td></tr>
+        
+          <tr><td>2</td><td>決定</td><td>2</td><td>landing</td></tr>
+        
+      </tbody>
+    </table>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="Colorbox は学んだことを、意味から探し出します。">
+  <span class="visually-hidden" data-tip-title>意味から見つかる</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">意味から見つかる</p>
+
+  
+</div>
+
+                        
+                          
+<div class="hero-app-piece hero-app-piece--tip"
+     data-tip-text="エージェントは学んだことをプロジェクトごとに記憶し、キーワードではなく意味から見つけ直します。">
+  <span class="visually-hidden" data-tip-title>一つずつプロジェクト</span>
+
+  
+    <p class="hero-app-note hero-app-note--caption">一つずつプロジェクト</p>
+
+  
+</div>
+
+                        
+                      </div>
+                    
+                  </div>
+
+                  
+                    <div class="hero-app-foot">
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">+ 新規作成</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">編集</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">削除</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">更新</button>
+
+  
+</div>
+
+                      
+                        
+<div class="hero-app-piece"
+     >
+  
+
+  
+    <button class="hero-app-button" type="button">閉じる</button>
+
+  
+</div>
+
+                      
+                    </div>
+                  
+                </div>
+              </div>
+            
           </div>
 
           <figcaption>
@@ -336,307 +2024,6 @@
 
       <!-- The sentence that explains the part under the mouse. -->
       <div class="hero-tip" id="hero-tip" role="tooltip" data-hero-tip hidden></div>
-
-      <!-- The views of the application. They are drawn in HTML, in the
-           language of the page, and they open on the part of the
-           picture that belongs to them. -->
-      
-        <div class="hero-view" data-hero-view="prompt-builder" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-prompt-builder" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-prompt-builder">プロンプトビルダー</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="八つのフォームがあなたの回答からプロンプトを組み立てます：カレンダーイベント、コードレビュー、Webサイトの作成、メニュー追加、ツール追加、データベースキャッシュのインストール、新しいエージェント、プロンプトフォーム。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>プロンプトのフォーム</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="プロジェクトのフォームは検索つきのリストにあります：単語を入力すると、リストが絞り込まれます。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>検索</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="フォームの項目を埋めれば、プロンプトが自動で組み立てられます。編集して、そのまま送れます。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>フォームの項目</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="プロンプトはそのまま、あるいはあなたが編集してからエージェントへ送られます。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>エージェントに送る</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="menus" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-menus" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-menus">プロジェクトのメニュー</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="バー右側のグループにあるメニューはすべてプロジェクトのファイルです：メニューの JSON ファイルと、その項目の python コード。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>メニューはプロジェクトのあるファイルです</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="ウィンドウはこれらのファイルを読み直すので、メニューは再起動なしで現れます。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>再起動なし</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="計算機、データベース、Redis、パーサ、品質監査、ソーシャルネットワーク：プロジェクトのツールはメニューの隣にあります。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>プロジェクトのツール</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="roles" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-roles" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-roles">エージェントの役割</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="プランナーが目標を読み、仕事を見張ります。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>プランナー</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="デベロッパーがコードを書いて、コマンドを実行します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>デベロッパー</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="テスターが結果を試し、誤りを報告します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>テスター</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="チャットで、いつもの言葉でアシスタントにエージェントを頼むだけです。アシスタントが役割を書いて登録します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>あなた自身のエージェント</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="calendar" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-calendar" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-calendar">カレンダー</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="エージェントにタスクを頼み、カレンダーを開いて、その月の仕事を眺めます：毎日のタスク、それぞれの状態、そして繰り返されるタスク。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>その月の仕事</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="時間は一度決めればよいです。エージェントは毎回その仕事を行い、カレンダーも管理します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>繰り返されるタスク</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="あなたのファイルのある場所。予約されたタスクは、チャットで頼むものと同じように、あなたの権限でそこで動きます。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>プロジェクトのあるフォルダ</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="telegram" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-telegram" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-telegram">Telegram</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="ボットのトークンは鍵です：それはあなたの機械の保管庫に書かれ、チャットに届くことはありません。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>ボットのトークン</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="スマホがボットのコードを読み、両者が結び付かれます：エージェントはあなたのスマホで答えます。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>読むコード</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="あなたが話すと、Colorbox が声で答えます。Telegram では本物の音声メッセージになるので、手はそのまま空いています。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>声</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="settings" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-settings" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-settings">設定</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="同梱されているものはありません。サービス、アドレス、キーを渡します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>あなたのAI</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="AI サービスの鍵、ソーシャルネットワークのトークン、データベースのパスワード。Colorbox はそれらを仕事から遠ざけて保管するので、エージェントがその値を読むことはありません。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>保管庫</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="外に何も出ません。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>自分のPCで動かすモデル</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
-        <div class="hero-view" data-hero-view="knowledges" role="dialog"
-             aria-modal="true" aria-labelledby="hero-view-title-knowledges" hidden>
-          <div class="hero-view-card">
-            <header class="hero-view-head">
-              <h3 class="hero-view-title" id="hero-view-title-knowledges">知識</h3>
-              <button class="hero-view-close" type="button" data-close-view>
-                <span aria-hidden="true">&times;</span>
-                <span class="visually-hidden">閉じる</span>
-              </button>
-            </header>
-            <ul class="hero-view-parts" role="list">
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Colorbox はプロジェクトで学んだことをまとめ、仕事が触れたときに自分でコンテキストへ戻します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>エージェントが学んだこと</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="Colorbox は学んだことを、意味から探し出します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>意味から見つかる</span>
-                  </button>
-                </li>
-              
-                <li>
-                  <button class="hero-view-part" type="button"
-                          data-tip-text="エージェントは学んだことをプロジェクトごとに記憶し、キーワードではなく意味から見つけ直します。"
-                          aria-describedby="hero-tip">
-                    <span class="hero-view-part-name" data-tip-title>一つずつプロジェクト</span>
-                  </button>
-                </li>
-              
-            </ul>
-          </div>
-        </div>
-      
     </section>
 
     <!-- ------------------------------------------------------------- -->
