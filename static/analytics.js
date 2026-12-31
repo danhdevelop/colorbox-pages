@@ -6,6 +6,11 @@
  * every click on a file is sent as an event, with the name of the file,
  * the platform it runs on and the way the reader came to it.
  *
+ * The page counts the donations too: the click on a button of the
+ * page of the donation is sent as one event, with the tier, the
+ * amount and the way of paying. The address of the payment is never
+ * sent: it is the business of the reader.
+ *
  * The page is only counted when the deployment gives it the identifier
  * of a measurement. Without one there is no gtag and no data layer on
  * the page, and this script finds nothing to send to: it returns at
@@ -119,6 +124,48 @@
     return "picker";
   }
 
+  /**
+   * Return the element of the click that carries a donation.
+   *
+   * The buttons of the page of the donation are marked with the tier
+   * they give, so the reader's click is found by walking up from the
+   * element that was clicked.
+   *
+   * @param {Event} event The click of the reader.
+   * @returns {Element|null} The button of the donation, or null.
+   */
+  function linkOfDonation(event) {
+    var element = event.target;
+    while (element && element !== document) {
+      if (
+        element.tagName === "A" &&
+        element.hasAttribute("data-donation-tier")
+      ) {
+        return element;
+      }
+      element = element.parentNode;
+    }
+    return null;
+  }
+
+  /**
+   * Return the amount of the donation as a number.
+   *
+   * The amount is a number and not a word: the measurement has to be
+   * able to add up the donations and to cut them by tier.
+   *
+   * @param {Element} link The button of the donation.
+   * @returns {number|null} The amount, or null when it is not a number.
+   */
+  function amountOfLink(link) {
+    var raw = link.getAttribute("data-donation-amount");
+    if (raw === null || raw === "") {
+      return null;
+    }
+    var amount = Number(raw);
+    return isFinite(amount) ? amount : null;
+  }
+
   var sender = senderOfPage();
   if (!sender) {
     return;
@@ -140,6 +187,29 @@
       download_file: fileOfLink(link),
       download_method: methodOfLink(link),
       link_url: link.getAttribute("href") || "",
+    });
+  });
+
+  document.addEventListener("click", function (event) {
+    var link = linkOfDonation(event);
+    if (!link) {
+      return;
+    }
+    var amount = amountOfLink(link);
+    if (amount === null) {
+      // A button that says no amount: the measurement cannot add it
+      // up, so it is not counted.
+      return;
+    }
+    // The event of a donation never carries the address of the
+    // payment. The address of the crypto payment is a hosted invoice,
+    // and it can carry a token of the invoice: the payment is the
+    // reader's business, not the measurement's.
+    sender("event", "donation_click", {
+      donation_tier: link.getAttribute("data-donation-tier") || "",
+      donation_amount: amount,
+      donation_currency: link.getAttribute("data-donation-currency") || "",
+      donation_method: link.getAttribute("data-donation-method") || "",
     });
   });
 })();
