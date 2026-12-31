@@ -80,13 +80,13 @@
   <!-- What the page IS, for a search engine that asks. -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/provider-key/#webpage", "url": "https://colorbox.dev/id/guides/provider-key/", "name": "Ambil kunci layanan Anda, langkah demi langkah - Panduan Colorbox", "description": "Setiap layanan menyembunyikan kuncinya di konsolnya sendiri: buka bagian layanan Anda, buat kuncinya di sana, lalu tempel ke jendela agent.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
 
-  <link rel="stylesheet" href="/static/landing.css">
-  <link rel="stylesheet" href="/static/landing-motion.css">
-  <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
-  <link rel="apple-touch-icon" href="/static/og-image.png">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
   
-  <link rel="stylesheet" href="/static/blog.css">
-  <link rel="stylesheet" href="/static/guides.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
 
 
   
@@ -120,16 +120,16 @@
   <div class="grid-bg" aria-hidden="true"></div>
 
   <header class="landing-nav">
-    <a class="landing-brand" href="/id/">
-      <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    <a class="landing-brand" href="/colorbox-pages/id/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
     </a>
 
     <nav class="landing-links" aria-label="Utama">
-      <a href="/id/">Beranda</a>
-      <a href="/id/organizations/">Organisasi</a>
-      <a href="/id/telegram/">Telegram</a>
-      <a href="/id/guides/">Panduan</a>
-      <a href="/id/blog/">Blog</a>
+      <a href="/colorbox-pages/id/">Beranda</a>
+      <a href="/colorbox-pages/id/organizations/">Organisasi</a>
+      <a href="/colorbox-pages/id/telegram/">Telegram</a>
+      <a href="/colorbox-pages/id/guides/">Panduan</a>
+      <a href="/colorbox-pages/id/blog/">Blog</a>
     </nav>
 
     <div class="landing-actions">
@@ -169,22 +169,22 @@
         <noscript>
           <ul class="language-links" role="list">
             
-            <li><a href="/en/guides/provider-key/" hreflang="en">English</a></li>
+            <li><a href="/colorbox-pages/en/guides/provider-key/" hreflang="en">English</a></li>
             
-            <li><a href="/fr/guides/provider-key/" hreflang="fr">Français</a></li>
+            <li><a href="/colorbox-pages/fr/guides/provider-key/" hreflang="fr">Français</a></li>
             
-            <li><a href="/id/guides/provider-key/" hreflang="id">Bahasa Indonesia</a></li>
+            <li><a href="/colorbox-pages/id/guides/provider-key/" hreflang="id">Bahasa Indonesia</a></li>
             
-            <li><a href="/vi/guides/provider-key/" hreflang="vi">Tiếng Việt</a></li>
+            <li><a href="/colorbox-pages/vi/guides/provider-key/" hreflang="vi">Tiếng Việt</a></li>
             
-            <li><a href="/zh-hans/guides/provider-key/" hreflang="zh-hans">简体中文</a></li>
+            <li><a href="/colorbox-pages/zh-hans/guides/provider-key/" hreflang="zh-hans">简体中文</a></li>
             
-            <li><a href="/ja/guides/provider-key/" hreflang="ja">日本語</a></li>
+            <li><a href="/colorbox-pages/ja/guides/provider-key/" hreflang="ja">日本語</a></li>
             
           </ul>
         </noscript>
       </div>
-      <a class="btn btn-primary" href="/id/install/">Mulai</a>
+      <a class="btn btn-primary" href="/colorbox-pages/id/install/">Mulai</a>
     </div>
   </header>
 
@@ -195,7 +195,7 @@
 
     <header class="blog-head blog-head-post">
       <p class="blog-kicker">
-        <a href="/id/guides/">Panduan</a>
+        <a href="/colorbox-pages/id/guides/">Panduan</a>
       </p>
       <h1>Ambil kunci layanan Anda, langkah demi langkah</h1>
       <p class="blog-intro">Setiap layanan menyembunyikan kuncinya di konsolnya sendiri: buka bagian layanan Anda, buat kuncinya di sana, lalu tempel ke jendela agent.</p>
@@ -276,12 +276,13 @@
             </p>
             <h3 class="guide-step-title">Buka halaman layanan Anda</h3>
             
-            <p>Setiap layanan punya bagiannya sendiri di bawah. Buka bagian layanan yang Anda pakai: isinya berisi menu konsolnya, tombol yang harus ditekan, dan halaman tempat kuncinya dibuat.</p>
+            <p>Setiap layanan yang meminta kunci punya halaman sendiri. Buka halaman layanan yang Anda pakai: di sana ada akun yang dimintanya, menu konsolnya, tombol yang harus ditekan, dan halaman tempat kuncinya dibuat.</p>
+            
             
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/provider-guide.png" alt="Tautan panduan kunci, di panel penyedia: ia membuka halaman layanan itu di peramban Anda." loading="lazy">
+              <img src="/colorbox-pages/static/guides/provider-guide.png" alt="Tautan panduan kunci, di panel penyedia: ia membuka halaman layanan itu di peramban Anda." loading="lazy">
               
               <figcaption>Tautan panduan kunci, di panel penyedia: ia membuka halaman layanan itu di peramban Anda.</figcaption>
               
@@ -290,7 +291,7 @@
             
             <p class="guide-step-expect">
               <span class="guide-step-label">Yang akan Anda lihat</span>
-              Bagian layanan Anda terbuka, dengan menu konsolnya dan tautan ke halaman tempat kuncinya dibuat.
+              Halaman layanan Anda terbuka, lengkap dengan menu konsolnya dan tautan ke halaman tempat kunci dibuat.
             </p>
             
             
@@ -307,6 +308,7 @@
             
             
             
+            
             <p class="guide-step-expect">
               <span class="guide-step-label">Yang akan Anda lihat</span>
               Anda sudah masuk ke konsol layanan. Di situlah kunci dibuat.
@@ -314,7 +316,7 @@
             
             
             <p class="guide-step-note">
-              <span class="guide-step-label">Kalau tidak berhasil</span>
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
               Layanan meminta cara pembayaran sebelum memberi kunci: tambahkan sekarang ke akun, atau kuncinya tidak akan berfungsi.
             </p>
             
@@ -326,7 +328,8 @@
             </p>
             <h3 class="guide-step-title">Ikuti langkah-langkah layanan</h3>
             
-            <p>Ikuti langkah-langkah di bagian layanan Anda: langkah itu menyebut menu konsol layanan tersebut, sesuai urutan kliknya.</p>
+            <p>Ikuti langkah-langkah di halaman layanan Anda: langkah itu menyebut menu konsol layanan tersebut, sesuai urutan kliknya.</p>
+            
             
             
             
@@ -338,7 +341,7 @@
             
             
             <p class="guide-step-note">
-              <span class="guide-step-label">Kalau tidak berhasil</span>
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
               Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.
             </p>
             
@@ -351,6 +354,7 @@
             <h3 class="guide-step-title">Salin kuncinya</h3>
             
             <p>Salin kunci yang ditunjukkan konsol. Kunci adalah sandi akun Anda: ia tetap di mesin Anda, dan tidak pernah ikut terbawa bersama kode agen.</p>
+            
             
             
             
@@ -373,8 +377,9 @@
             
             
             
+            
             <figure class="guide-figure">
-              <img src="/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
+              <img src="/colorbox-pages/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
               
               <figcaption>Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model.</figcaption>
               
@@ -388,7 +393,7 @@
             
             
             <p class="guide-step-note">
-              <span class="guide-step-label">Kalau tidak berhasil</span>
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
               Formulir meminta empat hal: layanan, alamat, kunci, dan model. Pilih layanan di baris pertama - alamatnya ikut - lalu tempelkan kuncinya.
             </p>
             
@@ -405,6 +410,7 @@
             
             
             
+            
             <p class="guide-step-expect">
               <span class="guide-step-label">Yang akan Anda lihat</span>
               Agen jendela memanggil layanan itu mulai sekarang, dan setiap agen menampilkan layanan yang sama.
@@ -412,7 +418,7 @@
             
             
             <p class="guide-step-note">
-              <span class="guide-step-label">Kalau tidak berhasil</span>
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
               Tidak ada yang berubah untuk agent lain: kotak semua agent tidak dicentang, atau panelnya harus dibuka lagi untuk membaca berkas.
             </p>
             
@@ -429,6 +435,7 @@
             
             
             
+            
             <p class="guide-step-expect">
               <span class="guide-step-label">Yang akan Anda lihat</span>
               Jawabannya kembali tanpa kesalahan dari layanan, dan perkakas yang dipanggil agen tertulis di atasnya.
@@ -436,7 +443,7 @@
             
             
             <p class="guide-step-note">
-              <span class="guide-step-label">Kalau tidak berhasil</span>
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
               Layanan menjawab dengan kesalahan tentang akun: kuncinya butuh metode pembayaran, isi ulang, atau pemeriksaan yang belum Anda penuhi.
             </p>
             
@@ -456,12 +463,12 @@
           <ul role="list">
             
             <li>
-              <a href="/id/guides/ai-provider/">Beri agen model pilihan Anda</a>
+              <a href="/colorbox-pages/id/guides/ai-provider/">Beri agen model pilihan Anda</a>
               <span class="guide-related-summary">Buka pengaturan agen, pilih layanan dan model untuk sebuah peran, tempelkan kunci Anda, dan lihat agen menjawab dengan model itu.</span>
             </li>
             
             <li>
-              <a href="/id/guides/gui-mode/">Buka agen di mesin Anda dan kirim permintaan pertama</a>
+              <a href="/colorbox-pages/id/guides/gui-mode/">Buka agen di mesin Anda dan kirim permintaan pertama</a>
               <span class="guide-related-summary">Buka agen di komputer Anda, tanyakan hal pertama Anda kepadanya, dan kenali jendela ini: obrolan di kiri, menu di atas, panel di kanan.</span>
             </li>
             
@@ -481,7 +488,7 @@
 
 <p>Kunci adalah kata sandi akun Anda di layanan itu. Agent mengirimnya pada setiap panggilan, dan layanan hanya menjawab kalau kuncinya benar.</p>
 
-<p>Anda butuh tiga hal: akun di layanan tersebut, kunci yang dibuat di akun itu, dan kunci yang ditempel di jendela agent. Setiap layanan punya bagiannya sendiri di sini, dan setiap bagian menjelaskan ketiganya.</p>
+<p>Anda butuh tiga hal: akun di layanan tersebut, kunci yang dibuat di akun itu, dan kunci yang ditempel di jendela agent. Setiap layanan punya halaman sendiri di sini, dan setiap halaman membahas ketiganya.</p>
 
 
 <ul role="list">
@@ -506,468 +513,32 @@
             
 
 
-<p>Buka bagian layanan yang Anda pakai: isinya berisi langkah-langkah layanan itu, aturan akunnya, dan halaman tempat kuncinya dibuat.</p>
+<p>Buka halaman layanan yang Anda pakai: di sana ada langkah-langkahnya, aturan akunnya, dan halaman tempat kuncinya dibuat.</p>
 
 
 
 
 <ul class="guide-links" role="list">
   
-  <li><a href="#chatgpt-openai" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-chatgpt-openai/" rel="noopener" target="_blank">ChatGPT (OpenAI) - tidak ada paket gratis</a></li>
   
-  <li><a href="#claude-anthropic" rel="noopener" target="_blank">Claude (Anthropic) - kredit gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-claude-anthropic/" rel="noopener" target="_blank">Claude (Anthropic) - kredit gratis</a></li>
   
-  <li><a href="#gemini-google" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-gemini-google/" rel="noopener" target="_blank">Gemini (Google) - paket gratis</a></li>
   
-  <li><a href="#deepseek" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-deepseek/" rel="noopener" target="_blank">DeepSeek - kredit gratis</a></li>
   
-  <li><a href="#minimax" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-minimax/" rel="noopener" target="_blank">MiniMax - kredit gratis</a></li>
   
-  <li><a href="#qwen-alibaba" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-qwen-alibaba/" rel="noopener" target="_blank">Qwen (Alibaba) - kredit gratis</a></li>
   
-  <li><a href="#kimi-moonshot" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-kimi-moonshot/" rel="noopener" target="_blank">Kimi (Moonshot) - tidak ada paket gratis</a></li>
   
-  <li><a href="#mistral" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-mistral/" rel="noopener" target="_blank">Mistral - paket gratis</a></li>
   
-  <li><a href="#stepfun" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-stepfun/" rel="noopener" target="_blank">StepFun - kredit gratis</a></li>
   
-  <li><a href="#groq" rel="noopener" target="_blank">Groq - paket gratis</a></li>
-  
-  <li><a href="#llama-cpp-this-machine" rel="noopener" target="_blank">llama.cpp (this machine) - berjalan di mesin Anda</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="chatgpt-openai" class="blog-section">
-            <h3>ChatGPT (OpenAI)</h3>
-            
-
-
-<p>Layanan ini tidak punya paket gratis: kuncinya butuh metode pembayaran sebelum bisa dipakai.</p>
-
-<p>Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.</p>
-
-<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka Settings &gt; API keys.</li>
-  
-  <li>Klik Create new secret key.</li>
-  
-  <li>Tambahkan metode pembayaran ke akun: tanpanya, kunci tidak akan berfungsi.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://platform.openai.com/api-keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://developers.openai.com/api/docs" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://platform.openai.com/api/docs/pricing" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="claude-anthropic" class="blog-section">
-            <h3>Claude (Anthropic)</h3>
-            
-
-
-<p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
-
-<p>Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.</p>
-
-<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API keys.</li>
-  
-  <li>Klik Create key.</li>
-  
-  <li>Isi ulang saldo akun: panggilan dibayar dari saldo itu.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://platform.claude.com/keys/api-keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://platform.claude.com/docs/en/home" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="gemini-google" class="blog-section">
-            <h3>Gemini (Google)</h3>
-            
-
-
-<p>Layanan ini memberi paket gratis yang tetap berjalan: kuncinya tidak memakan biaya, dan batas gratis yang kecil cukup untuk mencoba agent.</p>
-
-<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka Dashboard &gt; Projects.</li>
-  
-  <li>Klik Get API key.</li>
-  
-  <li>Klik Create API key.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://aistudio.google.com/apikey" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://ai.google.dev/gemini-api/docs" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="deepseek" class="blog-section">
-            <h3>DeepSeek</h3>
-            
-
-
-<p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API keys.</li>
-  
-  <li>Klik Create new API key.</li>
-  
-  <li>Isi ulang saldo akun: panggilan dibayar dari saldo itu.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://platform.deepseek.com/api_keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://api-docs.deepseek.com/" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://api-docs.deepseek.com/quick_start/pricing/" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="minimax" class="blog-section">
-            <h3>MiniMax</h3>
-            
-
-
-<p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
-
-<p>Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.</p>
-
-<p>Kunci milik wilayah akun Anda: kunci dari satu wilayah tidak berlaku di wilayah lain.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API Keys.</li>
-  
-  <li>Klik Create new API key.</li>
-  
-  <li>Isi ulang saldo akun: panggilan dibayar dari saldo itu.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://platform.minimax.io/console/keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://platform.minimax.io/docs/guides/text-generation" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://platform.minimax.io/docs/pricing/overview" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="qwen-alibaba" class="blog-section">
-            <h3>Qwen (Alibaba)</h3>
-            
-
-
-<p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
-
-<p>Kunci milik wilayah akun Anda: kunci dari satu wilayah tidak berlaku di wilayah lain.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API Key management.</li>
-  
-  <li>Klik Create API Key.</li>
-  
-  <li>Tambahkan metode pembayaran ke akun: tanpanya, kunci tidak akan berfungsi.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://modelstudio.console.alibabacloud.com/ap-southeast-1/settings/api-key" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://www.alibabacloud.com/help/en/model-studio/get-api-key" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="kimi-moonshot" class="blog-section">
-            <h3>Kimi (Moonshot)</h3>
-            
-
-
-<p>Layanan ini tidak punya paket gratis: kuncinya butuh metode pembayaran sebelum bisa dipakai.</p>
-
-<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API Keys.</li>
-  
-  <li>Klik Create API Key.</li>
-  
-  <li>Isi ulang saldo akun: panggilan dibayar dari saldo itu.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://platform.kimi.ai/console/api-keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://platform.kimi.ai/docs/api/overview" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://platform.kimi.ai/docs/pricing/chat" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="mistral" class="blog-section">
-            <h3>Mistral</h3>
-            
-
-
-<p>Layanan ini memberi paket gratis yang tetap berjalan: kuncinya tidak memakan biaya, dan batas gratis yang kecil cukup untuk mencoba agent.</p>
-
-<p>Kunci hanya ditampilkan satu kali: segera salin, atau buat yang lain.</p>
-
-<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API Keys.</li>
-  
-  <li>Klik New key.</li>
-  
-  <li>Tambahkan metode pembayaran ke akun: tanpanya, kunci tidak akan berfungsi.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://console.mistral.ai/api-keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://mistral.ai/pricing/" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="stepfun" class="blog-section">
-            <h3>StepFun</h3>
-            
-
-
-<p>Layanan ini memberi kredit sekali, saat akun dibuat. Setelah kredit habis, akun harus diisi ulang.</p>
-
-<p>Kunci milik wilayah akun Anda: kunci dari satu wilayah tidak berlaku di wilayah lain.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka Interface Keys.</li>
-  
-  <li>Klik Create API Key.</li>
-  
-  <li>Isi ulang saldo akun: panggilan dibayar dari saldo itu.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://platform.stepfun.ai/interface-key" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://platform.stepfun.ai/docs/en/quickstart/overview" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://platform.stepfun.ai/docs/en/guides/pricing/intro" rel="noopener" target="_blank">Paket dan harganya</a></li>
-  
-</ul>
-
-
-
-
-          </section>
-          
-          <section id="groq" class="blog-section">
-            <h3>Groq</h3>
-            
-
-
-<p>Layanan ini memberi paket gratis yang tetap berjalan: kuncinya tidak memakan biaya, dan batas gratis yang kecil cukup untuk mencoba agent.</p>
-
-<p>Kunci milik sebuah proyek, bukan milik Anda: simpan nama proyeknya bersama kunci.</p>
-
-
-
-<ol class="guide-steps" role="list">
-  
-  <li>Buka halaman layanan di bawah, buat akun Anda, lalu masuk.</li>
-  
-  <li>Di konsol, buka API Keys.</li>
-  
-  <li>Klik Create API key.</li>
-  
-  <li>Salin kuncinya dan tempel di formulir singkat pengaturan, di kolom kunci.</li>
-  
-  <li>Tulis nama modelnya, tekan Simpan, dan agen memanggil layanan itu mulai sekarang.</li>
-  
-</ol>
-
-
-<ul class="guide-links" role="list">
-  
-  <li><a href="https://console.groq.com/keys" rel="noopener" target="_blank">Halaman tempat kunci dibuat</a></li>
-  
-  <li><a href="https://console.groq.com/docs/quickstart" rel="noopener" target="_blank">Dokumentasi API</a></li>
-  
-  <li><a href="https://console.groq.com/docs/models" rel="noopener" target="_blank">Paket dan harganya</a></li>
+  <li><a href="/colorbox-pages/id/guides/provider-key-groq/" rel="noopener" target="_blank">Groq - paket gratis</a></li>
   
 </ul>
 
@@ -995,6 +566,12 @@
   
 </ol>
 
+
+<ul class="guide-links" role="list">
+  
+  <li><a href="/colorbox-pages/id/guides/the-models-on-your-machine/" rel="noopener" target="_blank">Halaman model di komputer Anda sendiri</a></li>
+  
+</ul>
 
 
 
@@ -1032,7 +609,7 @@
 
 
 <figure class="guide-figure">
-  <img src="/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
+  <img src="/colorbox-pages/static/guides/provider-setup.png" alt="Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model." loading="lazy">
   
   <figcaption>Formulir singkat pengaturan penyedia AI: layanan, alamat, kunci, dan model.</figcaption>
   
@@ -1068,7 +645,7 @@
 
 
 <figure class="guide-figure">
-  <img src="/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
+  <img src="/colorbox-pages/static/guides/provider-every-agent.png" alt="Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa." loading="lazy">
   
   <figcaption>Kotak di paling atas panel penyedia: ia memberi tahu pengaturan yang sedang dilihat untuk siapa.</figcaption>
   
@@ -1113,7 +690,7 @@
     
 
     <p class="blog-back">
-      <a href="/id/guides/">&larr; Kembali ke daftar panduan</a>
+      <a href="/colorbox-pages/id/guides/">&larr; Kembali ke daftar panduan</a>
     </p>
 
   </div>
@@ -1127,8 +704,8 @@
   <footer class="landing-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="landing-brand" href="/id/">
-          <img class="brand-letter" src="/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        <a class="landing-brand" href="/colorbox-pages/id/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
         </a>
         <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
         
@@ -1139,26 +716,26 @@
       <nav class="footer-col" aria-label="Produk">
         <h3>Produk</h3>
         <ul role="list">
-          <li><a href="/id/#features">Fitur</a></li>
-          <li><a href="/id/organizations/">Organisasi</a></li>
-          <li><a href="/id/#apps">Yang ia kerjakan</a></li>
-          <li><a href="/id/#providers">AI Anda</a></li>
-          <li><a href="/id/#faq">Tanya jawab</a></li>
-          <li><a href="/id/guides/">Panduan</a></li>
-          <li><a href="/id/blog/">Blog</a></li>
-          <li><a href="/id/install/">Instalasi</a></li>
-          <li><a href="/id/download/">Unduh</a></li>
-          <li><a href="/id/donate/">Donasi</a></li>
+          <li><a href="/colorbox-pages/id/#features">Fitur</a></li>
+          <li><a href="/colorbox-pages/id/organizations/">Organisasi</a></li>
+          <li><a href="/colorbox-pages/id/#apps">Yang Colorbox kerjakan</a></li>
+          <li><a href="/colorbox-pages/id/#providers">AI Anda</a></li>
+          <li><a href="/colorbox-pages/id/#faq">Tanya jawab</a></li>
+          <li><a href="/colorbox-pages/id/guides/">Panduan</a></li>
+          <li><a href="/colorbox-pages/id/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/id/install/">Instalasi</a></li>
+          <li><a href="/colorbox-pages/id/download/">Unduh</a></li>
+          <li><a href="/colorbox-pages/id/donate/">Donasi</a></li>
         </ul>
       </nav>
 
       <nav class="footer-col" aria-label="Legal">
         <h3>Legal</h3>
         <ul role="list">
-          <li><a href="/id/privacy/">Kebijakan privasi</a></li>
-          <li><a href="/id/terms/">Ketentuan layanan</a></li>
-          <li><a href="/id/privacy/#security">Keamanan</a></li>
-          <li><a href="/id/privacy/#cookies">Cookie</a></li>
+          <li><a href="/colorbox-pages/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/colorbox-pages/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#cookies">Cookie</a></li>
         </ul>
       </nav>
     </div>
@@ -1168,9 +745,9 @@
     </div>
   </footer>
 
-  <script src="/static/landing-motion.js" defer></script>
-  <script src="/static/download.js" defer></script>
-  <script src="/static/analytics.js" defer></script>
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
 
 </body>
 </html>

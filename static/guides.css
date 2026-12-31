@@ -290,6 +290,18 @@
   line-height: 1.75;
 }
 
+/* The addresses a step opens: the console of a service, the page of
+   the key. */
+.guide-step-links {
+  margin: var(--s3) 0;
+  padding-left: var(--s5);
+}
+
+.guide-step-links li {
+  margin-bottom: var(--s1);
+  line-height: 1.7;
+}
+
 /* What the reader will see: the sentence that says the step worked. */
 .guide-step-expect {
   margin: var(--s4) 0 0;
