@@ -9,6 +9,12 @@
  *     the width of the page. The movement is a transform (nothing in
  *     the page is measured again on every frame) and a reader who
  *     asked for less motion gets the page without it.
+ *   - it takes the room it needs. The picture is out of the flow of
+ *     the page while this file lives, and the page gives it the room
+ *     it needs while the reader scrolls - step by step, and no more
+ *     than the room the picture takes. The page never shows an empty
+ *     place where the picture will be, and the picture is never drawn
+ *     over the words of the page.
  *   - it answers. The parts of the picture that answer the mouse are
  *     transparent buttons written by the template; hovering one shows
  *     the sentence that explains the feature, clicking it opens the
@@ -25,12 +31,13 @@
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   var section = document.querySelector("[data-hero]");
-  var frame = document.querySelector("[data-hero-window]");
-  if (!section || !frame) {
+  var stage = section ? section.querySelector("[data-hero-stage]") : null;
+  if (!section || !stage) {
     return;
   }
 
-  var screen = document.querySelector("[data-hero-screen]");
+  var shot = section.querySelector(".hero-shot");
+  var screen = section.querySelector("[data-hero-screen]");
   var copy = section.querySelector(".hero-copy");
   var tip = section.querySelector("[data-hero-tip]");
   var views = section.querySelectorAll("[data-hero-view]");
@@ -40,27 +47,78 @@
   var opener = null;
   var plan = null;
   var waiting = false;
+  var basePadding = 0;
+  var room = -1;
 
   /* ---------------------------------------------------------------- */
   /* The growth of the picture.                                        */
   /* ---------------------------------------------------------------- */
+
+  /* The room the page gives to the picture under the copy. The room is
+     handed out while the reader scrolls and it is never more than the
+     room the picture takes: the picture is drawn over it, so the page
+     never shows an empty place where the picture will be. */
+  function paddingOfThePage() {
+    var previous = section.style.paddingBottom;
+    section.style.paddingBottom = "";
+    var value = parseFloat(getComputedStyle(section).paddingBottom) || 0;
+    section.style.paddingBottom = previous;
+    return value;
+  }
+
+  function giveRoom(value) {
+    var wanted = value > 0 ? value : 0;
+    if (room >= 0 && Math.abs(wanted - room) < 0.5) {
+      return;
+    }
+    room = wanted;
+    section.style.paddingBottom = (basePadding + wanted).toFixed(1) + "px";
+  }
 
   /* The two places of the picture: the small one beside the copy, and
      the one that fills the width of the page. They are measured once
      (and again when the window of the reader changes), never on every
      frame of the scroll. */
   function measure() {
-    if (!screen || !copy) {
+    if (!copy || !shot || !screen) {
       return;
     }
 
     /* The truth is the place of the picture before it is moved. */
-    frame.style.transform = "";
+    stage.style.transform = "";
 
-    var final = screen.getBoundingClientRect();
     var words = copy.getBoundingClientRect();
     var area = section.getBoundingClientRect();
-    if (!final.width || !area.width) {
+    if (!area.width) {
+      return;
+    }
+
+    basePadding = paddingOfThePage();
+    room = -1;
+
+    /* The place the picture ends in: the width of the page, under the
+       copy. The picture is out of the flow of the page, so the script
+       puts it there. The place is not measured, because the picture
+       arrives with a small movement and a measured place would be the
+       place of the movement. */
+    var gap = 32;
+    var finalLeft = words.left;
+    var finalTop = words.bottom + gap;
+    shot.style.top = (finalTop - area.top).toFixed(1) + "px";
+
+    /* The size of the picture is measured. The scale of the picture
+       does not change the size of the drawing itself, but the words of
+       the caption and of the sentence under the picture keep their size
+       on the screen - so the height of the picture is the height of the
+       drawing times the scale, plus the words, which are always the
+       same size. */
+    stage.style.setProperty("--hero-scale", "1");
+    var final = stage.getBoundingClientRect();
+    var finalWidth = final.width;
+    var finalHeight = final.height;
+    var screenHeight = screen.getBoundingClientRect().height;
+    var constant = finalHeight - screenHeight;
+    if (!finalWidth) {
       return;
     }
 
@@ -68,9 +126,8 @@
        It stands beside the copy when there is room for it there, and
        under the copy when there is not: a picture that stands on the
        words of the page is a picture that hides them. */
-    var gap = 32;
-    var room = area.right - gap - words.right;
-    var beside = room >= 320;
+    var free = area.right - gap - words.right;
+    var beside = free >= 320;
     var width;
     var height;
     var left;
@@ -78,26 +135,37 @@
 
     if (beside) {
       /* The room beside the copy is the width of the picture. */
-      width = Math.min(room, 560);
-      height = width * (final.height / final.width);
+      width = Math.min(free, 560);
+      height = screenHeight * (width / finalWidth) + constant;
       left = words.right + gap;
       top = words.top + (words.height - height) / 2;
     } else {
       /* The page is too narrow for two columns: the picture keeps the
          place it has in the page, under the copy, and it grows from
          there to the width of the page. */
-      width = final.width * 0.72;
-      height = width * (final.height / final.width);
-      left = area.left + (area.width - width) / 2;
-      top = final.top + (final.height - height) / 2;
+      width = finalWidth * 0.72;
+      height = screenHeight * (width / finalWidth) + constant;
+      left = finalLeft + (finalWidth - width) / 2;
+      top = finalTop;
     }
 
     plan = {
-      scale: width / final.width,
-      dx: left - final.left,
-      dy: top - final.top,
-      range: Math.max(240, words.height + 48)
+      scale: width / finalWidth,
+      dx: left - finalLeft,
+      dy: top - finalTop,
+      range: Math.max(240, words.height + 48),
+      finalTop: finalTop,
+      screenHeight: screenHeight,
+      constant: constant,
+      copyBottom: words.bottom
     };
+
+    /* A reader who asked for less motion gets the picture as it is:
+       the page gives it the room it needs, once and for good. */
+    if (calm.matches) {
+      stage.style.setProperty("--hero-scale", "1");
+      giveRoom(plan.finalTop + plan.screenHeight + plan.constant - plan.copyBottom);
+    }
   }
 
   function paint() {
@@ -110,20 +178,25 @@
     var passed = raw < 0 ? 0 : raw > 1 ? 1 : raw;
     var eased = passed * passed * (3 - 2 * passed);
 
-    if (passed >= 0.999) {
-      /* The picture is in its place: the transform is removed, so the
-         picture is drawn as it is and not as a picture of a picture. */
-      frame.style.transform = "";
-      frame.style.setProperty("--hero-scale", "1");
-      return;
-    }
-
     var scale = plan.scale + (1 - plan.scale) * eased;
     var dx = plan.dx * (1 - eased);
     var dy = plan.dy * (1 - eased);
 
-    frame.style.setProperty("--hero-scale", scale.toFixed(4));
-    frame.style.transform =
+    /* The room the picture takes under the copy, and no more. */
+    giveRoom(
+      plan.finalTop + dy + plan.screenHeight * scale + plan.constant - plan.copyBottom
+    );
+
+    if (passed >= 0.999) {
+      /* The picture is in its place: the transform is removed, so the
+         picture is drawn as it is and not as a picture of a picture. */
+      stage.style.transform = "";
+      stage.style.setProperty("--hero-scale", "1");
+      return;
+    }
+
+    stage.style.setProperty("--hero-scale", scale.toFixed(4));
+    stage.style.transform =
       "translate(" + dx.toFixed(1) + "px, " + dy.toFixed(1) + "px) " +
       "scale(" + scale.toFixed(4) + ")";
   }
@@ -320,6 +393,9 @@
   /* ---------------------------------------------------------------- */
 
   function start() {
+    /* The picture leaves the flow of the page: the page gives it the
+       room it needs while the reader scrolls. */
+    section.classList.add("hero-live");
     measure();
     grow();
   }

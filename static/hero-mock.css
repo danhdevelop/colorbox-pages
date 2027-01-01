@@ -43,6 +43,23 @@
   overflow: visible;
 }
 
+/* The stage: the window of the application and the sentence under it
+   travel together. The picture is taken out of the flow of the page
+   while the script of the page lives: the room it needs is given to
+   it while the reader scrolls, so the page never shows an empty place
+   where the picture will be. The script puts the picture in its place
+   and gives the page the room of the picture, step by step. */
+.hero-stage {
+  transform-origin: 0 0;
+}
+
+.hero-live .hero-shot {
+  position: absolute;
+  left: var(--s5);
+  right: var(--s5);
+  top: 0;
+}
+
 /* The part that grows: the picture, the parts of the mock and the
    caption travel together. */
 .hero-window {
@@ -66,6 +83,12 @@
   height: auto;
 }
 
+/* The window of the application, drawn in the page: it fills the
+   screen of the window, and the drawing keeps its own shape. */
+.hero-mock .app-frame {
+  display: block;
+}
+
 /* The caption keeps its size on the screen: the window grows, the
    words of the caption do not. */
 .hero-mock .hero-window figcaption {
@@ -77,81 +100,6 @@
 
 .hero-mock .hero-window figcaption strong {
   font-size: calc(0.9rem / var(--hero-scale, 1));
-}
-
-/* ------------------------------------------------------------------ */
-/* The parts of the picture that answer the mouse.                     */
-/* ------------------------------------------------------------------ */
-
-.hero-hotspots {
-  position: absolute;
-  inset: 0;
-}
-
-.hero-hotspot {
-  position: absolute;
-  left: var(--x);
-  top: var(--y);
-  width: var(--w);
-  height: var(--h);
-  margin: 0;
-  padding: 0;
-  border: 0;
-  border-radius: 10px;
-  background: transparent;
-  color: var(--text);
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-  transition:
-    background-color 0.2s ease,
-    box-shadow 0.2s ease;
-}
-
-.hero-hotspot:hover,
-.hero-hotspot:focus-visible {
-  background: rgba(56, 189, 248, 0.14);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.65);
-  outline: none;
-}
-
-/* The mark that says "here is something to click". */
-.hero-hotspot-dot {
-  position: absolute;
-  top: calc(6px / var(--hero-scale, 1));
-  right: calc(6px / var(--hero-scale, 1));
-  width: calc(11px / var(--hero-scale, 1));
-  height: calc(11px / var(--hero-scale, 1));
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 calc(3px / var(--hero-scale, 1)) rgba(7, 11, 22, 0.55);
-  pointer-events: none;
-}
-
-/* The name of the feature, on the part itself. */
-.hero-hotspot-name {
-  position: absolute;
-  left: calc(6px / var(--hero-scale, 1));
-  bottom: calc(6px / var(--hero-scale, 1));
-  max-width: calc(100% - 12px / var(--hero-scale, 1));
-  padding: calc(2px / var(--hero-scale, 1)) calc(8px / var(--hero-scale, 1));
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: rgba(7, 11, 22, 0.86);
-  color: var(--text);
-  font-size: calc(11px / var(--hero-scale, 1));
-  line-height: 1.6;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.18s ease;
-}
-
-.hero-hotspot:hover .hero-hotspot-name,
-.hero-hotspot:focus-visible .hero-hotspot-name {
-  opacity: 1;
 }
 
 /* ------------------------------------------------------------------ */
@@ -671,23 +619,23 @@
 
 /* The hint that tells the reader the picture answers the mouse. */
 .hero-mock-hint {
-  margin: var(--s3) 0 0;
+  margin: calc(var(--s3) / var(--hero-scale, 1)) 0 0;
   color: var(--muted);
-  font-size: 0.8rem;
+  font-size: calc(0.8rem / var(--hero-scale, 1));
 }
 
 .no-js .hero-mock-hint { display: none; }
 
 /* Without JavaScript there is nothing to click: the picture is a
    picture. */
-.no-js .hero-hotspots { display: none; }
+.no-js .app-hotspot { pointer-events: none; }
 
 /* ------------------------------------------------------------------ */
 /* A reader who asked for less motion gets the page as it is.          */
 /* ------------------------------------------------------------------ */
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-window { transform: none !important; }
+  .hero-stage { transform: none !important; }
 }
 
 /* ------------------------------------------------------------------ */

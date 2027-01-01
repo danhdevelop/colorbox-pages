@@ -90,6 +90,7 @@
   <!-- the parts of the picture answer the mouse.                        -->
   <!-- ---------------------------------------------------------------- -->
   <link rel="stylesheet" href="/static/hero-mock.css">
+  <link rel="stylesheet" href="/static/hero-window.css">
   <script src="/static/hero-app-mock.js" defer></script>
 
 
@@ -234,146 +235,328 @@
 
       </div>
 
-      <!-- The real window of the application, doing one job. The page
-           shows the product instead of describing it. The picture is
-           the picture of the window: the mock only puts a layer of
-           transparent parts on top of it, so that the parts of the
-           window answer the mouse. -->
+      <!-- The window of the application, doing one job. The page
+           shows the product instead of describing it. The window is
+           drawn in the page, with the colours and the measures of the
+           real one, so it speaks the language of the reader. The parts
+           of the window answer the mouse: each of them opens the
+           window of the feature it belongs to. -->
       <figure class="hero-shot hero-mock">
-        <div class="hero-window" data-hero-window>
-          <div class="hero-screen" data-hero-screen>
-            <img src="/static/hero-app.png" width="960" height="640"
-                 alt="Ứng dụng, trên máy của người đọc">
+        <!-- The stage: the window of the application and the sentence
+             under it travel together, so the sentence never stays
+             behind in the place the window has left. -->
+        <div class="hero-stage" data-hero-stage>
+          <div class="hero-window" data-hero-window>
+            <div class="hero-screen" data-hero-screen>
+              
 
-            <!-- The parts of the picture that answer the mouse. Their
-                 place is a percentage of the picture, so they follow
-                 it when it grows. -->
-            <div class="hero-hotspots">
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="prompt-builder"
-                        data-target="prompt-builder"
-                        data-tip-text="Điền vào các ô của form và prompt được dựng sẵn cho bạn. Sửa lại rồi gửi."
-                        aria-describedby="hero-tip"
-                        style="--x: 1.0%; --y: 6.6%; --w: 16.2%; --h: 5.6%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Trình dựng prompt với sẵn các form mẫu</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="roles"
-                        data-target="roles"
-                        data-tip-text="Nói rõ việc cần làm và lĩnh vực của nó, và Colorbox đăng ký một agent riêng, với chỉ dẫn riêng."
-                        aria-describedby="hero-tip"
-                        style="--x: 22.8%; --y: 6.9%; --w: 12.5%; --h: 5.0%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Colorbox tự tạo vai trò agent đúng với công việc</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="menus"
-                        data-target="menus"
-                        data-tip-text="Bảo Colorbox một menu, và menu đó xuất hiện trên thanh của cửa sổ, với các mục của bạn, sẵn sàng để bấm."
-                        aria-describedby="hero-tip"
-                        style="--x: 35.4%; --y: 0.5%; --w: 5.6%; --h: 4.5%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Colorbox tự thêm menu của riêng mình vào thanh công cụ</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="calendar"
-                        data-target="calendar"
-                        data-tip-text="Bạn đặt giờ một lần. Agent làm việc đó mỗi lần đến giờ, và giữ lịch giúp bạn."
-                        aria-describedby="hero-tip"
-                        style="--x: 76.2%; --y: 7.8%; --w: 3.2%; --h: 2.9%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Lịch chạy việc ngay, không cần bạn nhắc</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="telegram"
-                        data-target="telegram"
-                        data-tip-text="Tin nhắn, tệp, ảnh và giọng nói: cùng một agent, trong túi bạn, ở bất cứ đâu."
-                        aria-describedby="hero-tip"
-                        style="--x: 80.8%; --y: 7.8%; --w: 2.6%; --h: 2.9%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Một trợ lý riêng trên Telegram</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="settings"
-                        data-target="settings"
-                        data-tip-text="Không có gì đi kèm sẵn. Bạn đưa nhà cung cấp, địa chỉ và khóa."
-                        aria-describedby="hero-tip"
-                        style="--x: 0.6%; --y: 1.0%; --w: 3.9%; --h: 3.0%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Mang AI của riêng bạn đến</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="knowledges"
-                        data-target="knowledges"
-                        data-tip-text="Colorbox tìm lại những gì nó đã học, theo ý nghĩa."
-                        aria-describedby="hero-tip"
-                        style="--x: 36.1%; --y: 7.3%; --w: 11.3%; --h: 4.1%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Hệ thống tri thức ghi nhớ</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="voice"
-                        data-target="voice"
-                        data-tip-text="Nói với agent - câu sẽ hiện trong ô nhập"
-                        aria-describedby="hero-tip"
-                        style="--x: 90.6%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>🎤 Giọng nói</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="attach"
-                        data-target="attach"
-                        data-tip-text="Đính kèm ảnh (hỗ trợ PNG, JPG, GIF, WebP)"
-                        aria-describedby="hero-tip"
-                        style="--x: 95.0%; --y: 87.7%; --w: 3.75%; --h: 5.6%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>📎 Đính kèm</span>
-                </button>
-              
-                <button class="hero-hotspot" type="button"
-                        data-hero-hotspot="big-editor"
-                        data-target="big-editor"
-                        data-tip-text="Mở tin nhắn trong một cửa sổ lớn - viết bằng Markdown, có xem trước"
-                        aria-describedby="hero-tip"
-                        style="--x: 85.4%; --y: 79.8%; --w: 3.75%; --h: 5.6%;">
-                  <span class="hero-hotspot-dot" aria-hidden="true"></span>
-                  <span class="hero-hotspot-name" data-tip-title>Mở trình soạn thảo lớn</span>
-                </button>
-              
-            </div>
 
-            <!-- The windows of the application. They are drawn in HTML,
-                 in the language of the page, and they open on the part
-                 of the picture that belongs to them: the window of the
-                 feature, as the application draws it. -->
-            
-              <div class="hero-view" data-hero-view="prompt-builder" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-prompt-builder" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-prompt-builder">Trình tạo prompt</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
+<div class="app-frame">
+ <div class="app-canvas" data-hero-window-canvas>
 
-                  <div class="hero-app-body hero-app-body--2">
-                    
-                      <div class="hero-app-column">
-                        
+  <!-- The bar of the menus of the application. -->
+  <div class="app-menubar" style="--x: 0; --y: 0; --w: 960; --h: 32;">
+    
+      
+        <button type="button" class="app-menu app-menu--menu"
+                >
+          <span class="app-menu-label">Tệp</span>
+          
+        </button>
+      
+    
+      
+        <button type="button" class="app-menu app-menu--menu"
+                >
+          <span class="app-menu-label">Công cụ</span>
+          
+        </button>
+      
+    
+      
+        <button type="button" class="app-menu app-menu--menu"
+                >
+          <span class="app-menu-label">Hiển thị</span>
+          
+        </button>
+      
+    
+      
+        <button type="button" class="app-menu app-menu--menu"
+                >
+          <span class="app-menu-label">Trợ giúp</span>
+          
+        </button>
+      
+    
+      
+        <span class="app-menubar-divider" aria-hidden="true"></span>
+      
+    
+      
+        <button type="button" class="app-menu app-menu--menu"
+                >
+          <span class="app-menu-label">Trang</span>
+          
+        </button>
+      
+    
+      
+        <button type="button" class="app-menu app-menu--menu app-hotspot"
+                
+                data-hero-hotspot="project-menus"
+                data-target="menus"
+                data-tip-text="Pages và Dev Server là các menu của dự án: chúng nằm bên cạnh các menu của ứng dụng, và dấu cộng ở cuối thanh mở một menu mới."
+                >
+          <span class="app-menu-label">Máy chủ dev</span>
+          <span class="app-hotspot-label" data-tip-title>Các menu của dự án</span>
+        </button>
+      
+    
+      
+        <button type="button" class="app-menu app-menu--button app-hotspot"
+                
+                data-hero-hotspot="add-menu"
+                data-target="menus"
+                data-tip-text="Bảo Colorbox một menu, và menu đó xuất hiện trên thanh của cửa sổ, với các mục của bạn, sẵn sàng để bấm."
+                >
+          <span class="app-menu-label">+</span>
+          <span class="app-hotspot-label" data-tip-title>Hỏi Colorbox một menu</span>
+        </button>
+      
+    
+  </div>
+
+  <!-- The toolbar that stands above the chat. -->
+  
+    
+      <button type="button" class="app-tool app-tool--button app-hotspot"
+              style="--x: 10; --y: 42; --w: 155; --h: 36;"
+              data-hero-hotspot="prompt-builder"
+              data-target="prompt-builder"
+              data-tip-text="Điền vào các ô của form và prompt được dựng sẵn cho bạn. Sửa lại rồi gửi.">
+        <span class="app-tool-label">Trình tạo prompt</span>
+        <span class="app-hotspot-label" data-tip-title>Trình dựng prompt với sẵn các form mẫu</span>
+      </button>
+    
+  
+    
+      <span class="app-tool app-tool--label"
+            style="--x: 173; --y: 42; --w: 38; --h: 36;">Tác nhân:</span>
+    
+  
+    
+      <button type="button" class="app-tool app-tool--combo app-hotspot"
+              style="--x: 219; --y: 44; --w: 120; --h: 32;"
+              data-hero-hotspot="roles"
+              data-target="roles"
+              data-tip-text="Nói rõ việc cần làm và lĩnh vực của nó, và Colorbox đăng ký một agent riêng, với chỉ dẫn riêng.">
+        <span class="app-combo-value">developer</span>
+        <span class="app-combo-arrow" aria-hidden="true"></span>
+        <span class="app-hotspot-label" data-tip-title>Colorbox tự tạo vai trò agent đúng với công việc</span>
+      </button>
+    
+  
+    
+      <button type="button" class="app-tool app-tool--badge app-hotspot"
+              style="--x: 347; --y: 47; --w: 108; --h: 26;"
+              data-hero-hotspot="knowledges"
+              data-target="knowledges"
+              data-tip-text="Colorbox tìm lại những gì nó đã học, theo ý nghĩa.">
+        <span class="app-tool-label">Kiến thức:</span><span class="app-badge-count">0</span>
+        <span class="app-hotspot-label" data-tip-title>Hệ thống tri thức ghi nhớ</span>
+      </button>
+    
+  
+    
+      <button type="button" class="app-tool app-tool--icon app-tool--calendar app-hotspot"
+              style="--x: 732; --y: 45; --w: 30; --h: 30;"
+              
+              data-hero-hotspot="calendar"
+              data-target="calendar"
+              data-tip-text="Bạn đặt giờ một lần. Agent làm việc đó mỗi lần đến giờ, và giữ lịch giúp bạn."
+              >
+        
+
+<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M7 14h2M11 14h2M15 14h2M7 17.5h2M11 17.5h2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+
+
+        <span class="app-hotspot-label" data-tip-title>Lịch chạy việc ngay, không cần bạn nhắc</span>
+      </button>
+    
+  
+    
+      <button type="button" class="app-tool app-tool--icon app-tool--telegram app-hotspot"
+              style="--x: 770; --y: 45; --w: 30; --h: 30;"
+              
+              data-hero-hotspot="telegram"
+              data-target="telegram"
+              data-tip-text="Tin nhắn, tệp, ảnh và giọng nói: cùng một agent, trong túi bạn, ở bất cứ đâu."
+              >
+        
+
+<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M21.2 4.3 2.9 11.1c-.8.3-.8.8-.1 1l4.6 1.4 1.8 5.4c.2.6.4.6.7.4l2.4-1.8 4.6 3.4c.8.5 1.4.2 1.6-.8l2.9-13.6c.3-1.1-.4-1.6-1.2-1.2z" fill="currentColor"/>
+  <path d="M7.4 13.5 19 8.2l-8.8 8.1-.2 3.6z" fill="#ffffff" opacity="0.9"/>
+</svg>
+
+
+        <span class="app-hotspot-label" data-tip-title>Một trợ lý riêng trên Telegram</span>
+      </button>
+    
+  
+    
+      <button type="button" class="app-tool app-tool--icon app-tool--heart"
+              style="--x: 816; --y: 45; --w: 30; --h: 30;"
+              
+              aria-label="Support the development of the agent"
+              >
+        
+
+<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 20.3s-7.4-4.6-7.4-9.6A4.3 4.3 0 0 1 12 8.1a4.3 4.3 0 0 1 7.4 2.6c0 5-7.4 9.6-7.4 9.6z" fill="currentColor"/>
+</svg>
+
+
+        
+      </button>
+    
+  
+    
+      <span class="app-tool app-tool--checkbox"
+            style="--x: 854; --y: 42; --w: 96; --h: 36;">
+        <span class="app-checkbox" aria-hidden="true"></span>
+        <span class="app-tool-label">Tự cuộn</span>
+      </span>
+    
+  
+
+  <!-- The chat of the window: one sentence in, one finished job out. -->
+  <div class="app-chat" style="--x: 10; --y: 84; --w: 940; --h: 415;">
+    
+      <p class="app-line app-line--user">
+        <span class="app-line-label">[Người dùng]</span>
+        <span class="app-line-text">Gộp mọi biên nhận trong Downloads vào một bảng.</span>
+      </p>
+    
+      <p class="app-line app-line--ai">
+        <span class="app-line-label">[AI]</span>
+        <span class="app-line-text">Đang xem các tệp của bạn.</span>
+      </p>
+    
+      <p class="app-line app-line--tool_result">
+        <span class="app-line-label">[Kết quả công cụ]</span>
+        <span class="app-line-text">Downloads - tìm thấy 48 biên nhận</span>
+      </p>
+    
+      <p class="app-line app-line--tool_result">
+        <span class="app-line-label">[Kết quả công cụ]</span>
+        <span class="app-line-text">receipts.xlsx - một bảng, sắp theo ngày</span>
+      </p>
+    
+      <p class="app-line app-line--ai">
+        <span class="app-line-label">[AI]</span>
+        <span class="app-line-text">Xong. Tháng sau nó sẽ làm lại như vậy.</span>
+      </p>
+    
+  </div>
+
+  <!-- The box of the message. -->
+  <div class="app-input-box" style="--x: 10; --y: 505; --w: 852; --h: 100;">
+    <span class="app-input-placeholder">Nhập tin nhắn của bạn... (Enter để gửi, Shift+Enter để xuống dòng)</span>
+  </div>
+
+  <button type="button" class="app-send" style="--x: 870; --y: 512; --w: 80; --h: 36;">Gửi</button>
+
+  
+    <button type="button" class="app-mark app-mark--expand app-hotspot"
+            style="--x: 820; --y: 511; --w: 36; --h: 36;"
+            data-hero-hotspot="big-editor"
+            data-target="big-editor"
+            data-tip-text="Mở tin nhắn trong một cửa sổ lớn - viết bằng Markdown, có xem trước">
+      
+
+<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M8 9.5 12 5.5l4 4M8 14.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+
+      <span class="app-hotspot-label" data-tip-title>Mở trình soạn thảo lớn</span>
+    </button>
+  
+    <button type="button" class="app-mark app-mark--mic app-hotspot"
+            style="--x: 870; --y: 561; --w: 36; --h: 36;"
+            data-hero-hotspot="voice"
+            data-target="voice"
+            data-tip-text="Nói với agent - câu sẽ hiện trong ô nhập">
+      
+
+<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <rect x="9" y="2.5" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+
+
+      <span class="app-hotspot-label" data-tip-title>🎤 Giọng nói</span>
+    </button>
+  
+    <button type="button" class="app-mark app-mark--clip app-hotspot"
+            style="--x: 912; --y: 561; --w: 36; --h: 36;"
+            data-hero-hotspot="attach"
+            data-target="attach"
+            data-tip-text="Đính kèm ảnh (hỗ trợ PNG, JPG, GIF, WebP)">
+      
+
+<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M20 11.5 12.4 19a5 5 0 0 1-7.1-7L12.9 4.4a3.5 3.5 0 1 1 5 5l-7.2 7.1a2 2 0 0 1-2.9-2.8l6.8-6.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+
+
+      <span class="app-hotspot-label" data-tip-title>📎 Đính kèm</span>
+    </button>
+  
+
+  <!-- The bar of the bottom: the model that runs the agent. -->
+  <div class="app-status" style="--x: 0; --y: 615; --w: 960; --h: 25;">
+    <button type="button" class="app-status-text app-hotspot"
+            data-hero-hotspot="settings"
+            data-target="settings"
+            data-tip-text="Không có gì đi kèm sẵn. Bạn đưa nhà cung cấp, địa chỉ và khóa.">
+      Mô hình: gpt-4o
+      <span class="app-hotspot-label" data-tip-title>Mang AI của riêng bạn đến</span>
+    </button>
+  </div>
+
+ </div>
+</div>
+
+
+              <!-- The windows of the application. They are drawn in HTML,
+                   in the language of the page, and they open on the part
+                   of the window that belongs to them: the window of the
+                   feature, as the application draws it. -->
+              
+                <div class="hero-view" data-hero-view="prompt-builder" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-prompt-builder" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-prompt-builder">Trình tạo prompt</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--2">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Các form của dự án nằm trong một danh sách có ô tìm kiếm: gõ một từ và danh sách thu lại.">
   <span class="visually-hidden" data-tip-title>Tìm kiếm</span>
@@ -387,8 +570,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -399,8 +582,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Tám form dựng prompt từ câu trả lời của bạn: sự kiện lịch, rà soát mã, tạo website, menu thêm, công cụ thêm, cài cache cơ sở dữ liệu, agent mới, form prompt.">
   <span class="visually-hidden" data-tip-title>Các form prompt</span>
@@ -472,12 +655,12 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                      <div class="hero-app-column">
-                        
                           
+                        </div>
+                      
+                        <div class="hero-app-column">
+                          
+                            
 <div class="hero-app-piece"
      >
   
@@ -494,8 +677,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -506,8 +689,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Điền vào các ô của form và prompt được dựng sẵn cho bạn. Sửa lại rồi gửi.">
   <span class="visually-hidden" data-tip-title>Các ô của form</span>
@@ -558,15 +741,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Prompt đi tới agent nguyên vẹn, hoặc sau khi bạn đã sửa nó.">
   <span class="visually-hidden" data-tip-title>Gửi cho agent</span>
@@ -577,8 +760,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -589,29 +772,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="roles" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-roles" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-roles">Tác nhân và vai trò</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--2">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="roles" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-roles" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-roles">Tác nhân và vai trò</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--2">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -669,8 +852,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -693,12 +876,12 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                      <div class="hero-app-column">
-                        
                           
+                        </div>
+                      
+                        <div class="hero-app-column">
+                          
+                            
 <div class="hero-app-piece"
      >
   
@@ -735,8 +918,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -747,15 +930,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -766,8 +949,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -778,8 +961,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -790,29 +973,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="menus" data-kind="menu"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-menus" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-menus">Các menu của dự án</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="menus" data-kind="menu"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-menus" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-menus">Các menu của dự án</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Mọi menu ở nhóm bên phải của thanh công cụ đều là tệp của dự án: tệp JSON của menu và phần python cho các mục của nó.">
   <span class="visually-hidden" data-tip-title>Một menu là một tệp của dự án</span>
@@ -870,14 +1053,14 @@
         <span class="hero-app-menu"
               >
           
-          Pages
+          Trang
           
         </span>
       
         <span class="hero-app-menu"
               >
           
-          Dev Server
+          Máy chủ dev
           
         </span>
       
@@ -886,8 +1069,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Cửa sổ đọc lại các tệp, nên một menu hiện ra mà không cần khởi động lại.">
   <span class="visually-hidden" data-tip-title>Không cần khởi động lại</span>
@@ -898,32 +1081,32 @@
   
 </div>
 
-                        
-                      </div>
+                          
+                        </div>
+                      
+                    </div>
+
                     
                   </div>
-
-                  
                 </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="calendar" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-calendar" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-calendar">Lịch</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
+              
+                <div class="hero-view" data-hero-view="calendar" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-calendar" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-calendar">Lịch</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
 
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
-                        
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Hỏi agent một việc, mở lịch, và nhìn tháng công việc: các việc của từng ngày, trạng thái của mỗi việc, và những việc lặp lại.">
   <span class="visually-hidden" data-tip-title>Tháng công việc</span>
@@ -1155,15 +1338,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1174,8 +1357,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Nơi các tệp của bạn nằm. Một việc được hẹn chạy ở đó, với quyền của bạn, giống những việc bạn nhờ trong hộp thoại.">
   <span class="visually-hidden" data-tip-title>Một thư mục chứa dự án của bạn</span>
@@ -1186,29 +1369,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="telegram" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-telegram" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-telegram">Chat trên Telegram</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="telegram" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-telegram" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-telegram">Chat trên Telegram</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1219,8 +1402,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1264,8 +1447,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Token của bot là một khóa: nó được ghi vào kho khóa của máy bạn, và không bao giờ tới cuộc trò chuyện.">
   <span class="visually-hidden" data-tip-title>Token của bot</span>
@@ -1279,8 +1462,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Điện thoại đọc mã của bot và hai bên được ghép cặp: agent trả lời trên điện thoại của bạn.">
   <span class="visually-hidden" data-tip-title>Mã cần đọc</span>
@@ -1291,8 +1474,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1303,8 +1486,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1315,8 +1498,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Bạn nói, Colorbox đáp bằng giọng nói. Trên Telegram đó là một tin giọng nói thật, nên bạn không cần dùng tay.">
   <span class="visually-hidden" data-tip-title>Giọng nói</span>
@@ -1353,15 +1536,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1372,29 +1555,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="voice" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-voice" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-voice">Giọng nói</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="voice" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-voice" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-voice">Giọng nói</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1405,8 +1588,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1420,8 +1603,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Nói với agent - câu sẽ hiện trong ô nhập">
   <span class="visually-hidden" data-tip-title>🎤 Giọng nói</span>
@@ -1432,8 +1615,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1444,8 +1627,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1456,8 +1639,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1468,15 +1651,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1487,29 +1670,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="attach" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-attach" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-attach">Ảnh đã đính kèm</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="attach" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-attach" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-attach">Ảnh đã đính kèm</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1520,8 +1703,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Đính kèm ảnh (hỗ trợ PNG, JPG, GIF, WebP)">
   <span class="visually-hidden" data-tip-title>📎 Đính kèm</span>
@@ -1539,8 +1722,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1551,8 +1734,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1563,15 +1746,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1582,29 +1765,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="big-editor" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-big-editor" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-big-editor">Mở trình soạn thảo lớn</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="big-editor" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-big-editor" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-big-editor">Mở trình soạn thảo lớn</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1615,8 +1798,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Mở tin nhắn trong một cửa sổ lớn - viết bằng Markdown, có xem trước">
   <span class="visually-hidden" data-tip-title>Mở trình soạn thảo lớn</span>
@@ -1645,8 +1828,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1657,15 +1840,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1676,8 +1859,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1688,29 +1871,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="settings" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-settings" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-settings">Nhà cung cấp của máy này</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--2">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="settings" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-settings" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-settings">Nhà cung cấp của máy này</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--2">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1724,8 +1907,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1739,8 +1922,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1754,8 +1937,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1769,8 +1952,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1784,12 +1967,12 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                      <div class="hero-app-column">
-                        
                           
+                        </div>
+                      
+                        <div class="hero-app-column">
+                          
+                            
 <div class="hero-app-piece"
      >
   
@@ -1819,15 +2002,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Không có gì đi kèm sẵn. Bạn đưa nhà cung cấp, địa chỉ và khóa.">
   <span class="visually-hidden" data-tip-title>AI của bạn</span>
@@ -1838,8 +2021,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1850,29 +2033,29 @@
   
 </div>
 
-                      
-                    </div>
-                  
-                </div>
-              </div>
-            
-              <div class="hero-view" data-hero-view="knowledges" data-kind="dialog"
-                   role="dialog" aria-modal="true"
-                   aria-labelledby="hero-view-title-knowledges" hidden>
-                <div class="hero-app-window">
-                  <header class="hero-app-bar">
-                    <h3 class="hero-app-title" id="hero-view-title-knowledges">Trình xem tri thức</h3>
-                    <button class="hero-app-close" type="button" data-close-view>
-                      <span aria-hidden="true">&times;</span>
-                      <span class="visually-hidden">Đóng</span>
-                    </button>
-                  </header>
-
-                  <div class="hero-app-body hero-app-body--1">
-                    
-                      <div class="hero-app-column">
                         
+                      </div>
+                    
+                  </div>
+                </div>
+              
+                <div class="hero-view" data-hero-view="knowledges" data-kind="dialog"
+                     role="dialog" aria-modal="true"
+                     aria-labelledby="hero-view-title-knowledges" hidden>
+                  <div class="hero-app-window">
+                    <header class="hero-app-bar">
+                      <h3 class="hero-app-title" id="hero-view-title-knowledges">Trình xem tri thức</h3>
+                      <button class="hero-app-close" type="button" data-close-view>
+                        <span aria-hidden="true">&times;</span>
+                        <span class="visually-hidden">Đóng</span>
+                      </button>
+                    </header>
+
+                    <div class="hero-app-body hero-app-body--1">
+                      
+                        <div class="hero-app-column">
                           
+                            
 <div class="hero-app-piece"
      >
   
@@ -1889,8 +2072,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Colorbox gom những gì nó học về dự án, và tự đưa lại vào ngữ cảnh khi công việc có liên quan.">
   <span class="visually-hidden" data-tip-title>Những gì agent đã học</span>
@@ -1912,8 +2095,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Colorbox tìm lại những gì nó đã học, theo ý nghĩa.">
   <span class="visually-hidden" data-tip-title>Tìm thấy theo ý nghĩa</span>
@@ -1924,8 +2107,8 @@
   
 </div>
 
-                        
                           
+                            
 <div class="hero-app-piece hero-app-piece--tip"
      data-tip-text="Agent nhớ những gì nó đã học, theo từng dự án, và tìm chúng theo ý nghĩa, không theo từ khóa.">
   <span class="visually-hidden" data-tip-title>Một dự án mỗi lần</span>
@@ -1936,15 +2119,15 @@
   
 </div>
 
-                        
-                      </div>
-                    
-                  </div>
-
-                  
-                    <div class="hero-app-foot">
+                          
+                        </div>
                       
+                    </div>
+
+                    
+                      <div class="hero-app-foot">
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1955,8 +2138,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1967,8 +2150,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1979,8 +2162,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -1991,8 +2174,8 @@
   
 </div>
 
-                      
                         
+                          
 <div class="hero-app-piece"
      >
   
@@ -2003,23 +2186,24 @@
   
 </div>
 
-                      
-                    </div>
-                  
+                        
+                      </div>
+                    
+                  </div>
                 </div>
-              </div>
-            
+              
+            </div>
+
+            <figcaption>
+              <strong>Một câu, một việc hoàn thành</strong>
+              <span>Mọi bước diễn ra ngay trên màn hình của bạn.</span>
+            </figcaption>
           </div>
 
-          <figcaption>
-            <strong>Một câu, một việc hoàn thành</strong>
-            <span>Mọi bước diễn ra ngay trên màn hình của bạn.</span>
-          </figcaption>
+          <p class="hero-mock-hint">
+            Đưa chuột vào một phần của hình rồi bấm vào: cửa sổ của tính năng mở ra.
+          </p>
         </div>
-
-        <p class="hero-mock-hint">
-          Đưa chuột vào một phần của hình rồi bấm vào: cửa sổ của tính năng mở ra.
-        </p>
       </figure>
 
       <!-- The sentence that explains the part under the mouse. -->

@@ -1,0 +1,376 @@
+/* The window of the application, drawn in the page.
+   ------------------------------------------------------------------
+   The picture of the hero used to be a photograph of the real window.
+   Now the window is drawn: the bar of the menus, the toolbar above the
+   chat, the chat, the box of the message and the marks around it.
+
+   Every measure of the drawing is the measure of the real window
+   (960x640 pixels).  The unit of the drawing is one pixel of that
+   window (--px), and the container unit of the browser (cqw) makes
+   that pixel shrink with the picture: the drawing keeps its shape at
+   every width, and it never blurs.
+
+   The colours are the colours of the real window: the plate #fcfcfc,
+   the bar of the menus #f5f5f5, the chat #f8f9fa, the box of the
+   message #f5f5f5, the accent #0d6efd, the blue of the button
+   #007bff, the border #c8c8c8. */
+
+/* The frame is the container: the unit of the drawing (--px) is
+   one pixel of the real window, and it is read from the width of the
+   frame, so the drawing keeps its shape at every width. */
+.app-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 960 / 640;
+  container-type: inline-size;
+}
+
+.app-canvas {
+  position: absolute;
+  inset: 0;
+  --px: calc(100cqw / 960);
+  --ink: #1c1f24;
+  --muted: #6c757d;
+  --accent: #0d6efd;
+  overflow: hidden;
+  background: #fcfcfc;
+  color: var(--ink);
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: calc(13 * var(--px));
+  line-height: 1.25;
+  user-select: none;
+}
+
+/* Every piece of the window stands where it stands in the real one. */
+.app-canvas > * {
+  position: absolute;
+  left: calc(var(--x, 0) * var(--px));
+  top: calc(var(--y, 0) * var(--px));
+  width: calc(var(--w, 0) * var(--px));
+  height: calc(var(--h, 0) * var(--px));
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* The bar of the menus.                                               */
+/* ------------------------------------------------------------------ */
+
+.app-menubar {
+  /* The bar of the menus lays itself out: the width of a menu follows
+     the words of the language of the reader, and the space between two
+     titles is the same in every language. */
+  display: flex;
+  align-items: center;
+  /* Two menus of the real window stand seven pixels apart. */
+  gap: calc(7 * var(--px));
+  padding-left: calc(6 * var(--px));
+  background: #f5f5f5;
+}
+
+.app-menu {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(32 * var(--px));
+  /* The width of a menu follows its words and nothing else: in the real
+     window a menu is its title plus eight pixels of air on each side.
+     The width of the English window is NOT a floor: a title of another
+     language is not padded to the width of the English one, so the
+     space between two titles is the same in every language. */
+  padding: 0 calc(8 * var(--px)) calc(3 * var(--px));
+  border: 0;
+  background: none;
+  /* The titles of the menus of the real window are grey: the blue of
+     the window belongs to the button that adds a menu. */
+  color: #555555;
+  font: inherit;
+  font-size: calc(13 * var(--px));
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* The line that stands between the menus of the application and the
+   menus of the project. */
+.app-menubar-divider {
+  flex: none;
+  width: calc(1 * var(--px));
+  height: calc(12 * var(--px));
+  margin-left: calc(16 * var(--px));
+  margin-right: calc(15 * var(--px));
+  background: #adadad;
+}
+
+.app-menu--button {
+  /* The button that adds a menu is a blue cross in the real window,
+     and it is bigger than the titles of the menus.  The cross stands
+     a little higher than the middle of the bar. */
+  color: #3b89fb;
+  font-size: calc(26 * var(--px));
+  padding: 0 calc(3 * var(--px)) calc(2 * var(--px));
+  margin-left: calc(-3 * var(--px));
+}
+
+/* ------------------------------------------------------------------ */
+/* The toolbar that stands above the chat.                            */
+/* ------------------------------------------------------------------ */
+
+.app-tool {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: calc(13 * var(--px));
+  white-space: nowrap;
+}
+
+.app-tool--button {
+  justify-content: center;
+  border: calc(1 * var(--px)) solid var(--accent);
+  border-radius: calc(4 * var(--px));
+  background: #e8f1ff;
+  color: var(--accent);
+}
+
+.app-tool--label {
+  color: #343a40;
+}
+
+.app-tool--combo {
+  justify-content: space-between;
+  padding: 0 calc(6 * var(--px));
+  border: calc(1 * var(--px)) solid #b3b3b3;
+  border-radius: calc(4 * var(--px));
+  background: #f7f7f7;
+  color: #343a40;
+  cursor: pointer;
+}
+
+.app-combo-arrow {
+  width: 0;
+  height: 0;
+  margin-right: calc(2 * var(--px));
+  border-left: calc(4 * var(--px)) solid transparent;
+  border-right: calc(4 * var(--px)) solid transparent;
+  border-top: calc(5 * var(--px)) solid #6c757d;
+}
+
+.app-tool--badge {
+  justify-content: center;
+  padding: 0 calc(8 * var(--px));
+  border-radius: calc(4 * var(--px));
+  background: rgba(13, 110, 253, 0.1);
+  color: #343a40;
+  cursor: pointer;
+}
+
+.app-badge-count {
+  margin-left: calc(3 * var(--px));
+  color: var(--accent);
+  font-size: calc(14.5 * var(--px));
+  font-weight: 700;
+}
+
+.app-tool--icon {
+  justify-content: center;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.app-tool--telegram { color: #1b7fb5; }
+.app-tool--heart { color: #dc3545; }
+
+.app-icon {
+  width: calc(22 * var(--px));
+  height: calc(22 * var(--px));
+  display: block;
+}
+
+.app-tool--checkbox {
+  gap: calc(9 * var(--px));
+  padding-left: calc(9 * var(--px));
+  color: #343a40;
+}
+
+.app-checkbox {
+  width: calc(20 * var(--px));
+  height: calc(20 * var(--px));
+  border: calc(2 * var(--px)) solid #2979ff;
+  border-radius: calc(3 * var(--px));
+  background: #ffffff;
+}
+
+/* ------------------------------------------------------------------ */
+/* The chat.                                                           */
+/* ------------------------------------------------------------------ */
+
+.app-chat {
+  padding: calc(4 * var(--px));
+  border: calc(1 * var(--px)) solid #dee2e6;
+  border-radius: calc(4 * var(--px));
+  background: #f8f9fa;
+  font-family: "SF Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  font-size: calc(13 * var(--px));
+  line-height: calc(17 * var(--px));
+  overflow: hidden;
+}
+
+.app-line {
+  margin: 0 0 calc(12 * var(--px));
+}
+
+.app-line-label {
+  display: block;
+  color: var(--ink);
+}
+
+.app-line-text {
+  display: block;
+}
+
+.app-line--user .app-line-label,
+.app-line--user .app-line-text {
+  color: #194ccc;
+}
+
+.app-line--ai .app-line-label {
+  color: #166534;
+}
+
+.app-line--ai .app-line-text {
+  color: #1c1f24;
+}
+
+.app-line--tool_result {
+  font-size: calc(12 * var(--px));
+  font-style: italic;
+}
+
+.app-line--tool_result .app-line-label,
+.app-line--tool_result .app-line-text {
+  color: #3399cc;
+}
+
+/* ------------------------------------------------------------------ */
+/* The box of the message.                                             */
+/* ------------------------------------------------------------------ */
+
+.app-input-box {
+  padding: calc(6 * var(--px));
+  border: calc(1 * var(--px)) solid #ced4da;
+  border-radius: calc(4 * var(--px));
+  background: #f5f5f5;
+  font-family: "SF Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  font-size: calc(13 * var(--px));
+  color: #7a7a7a;
+}
+
+.app-input-placeholder {
+  display: block;
+  color: #7a7a7a;
+}
+
+.app-send {
+  border: 0;
+  border-radius: calc(4 * var(--px));
+  background: #007bff;
+  color: #ffffff;
+  font: inherit;
+  font-size: calc(13 * var(--px));
+  cursor: pointer;
+}
+
+.app-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.app-mark--expand {
+  color: #6c757d;
+}
+
+/* ------------------------------------------------------------------ */
+/* The bar of the bottom.                                              */
+/* ------------------------------------------------------------------ */
+
+.app-status {
+  display: flex;
+  align-items: center;
+  padding-left: calc(5 * var(--px));
+  background: #f8f8f8;
+  border-top: calc(1 * var(--px)) solid #e9ecef;
+}
+
+.app-status-text {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: calc(12 * var(--px));
+  text-align: left;
+  cursor: pointer;
+}
+
+/* ------------------------------------------------------------------ */
+/* The parts that answer the mouse.                                    */
+/* ------------------------------------------------------------------ */
+
+.app-hotspot {
+  transition: box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.app-hotspot:hover,
+.app-hotspot:focus-visible {
+  box-shadow: 0 0 0 calc(2 * var(--px)) rgba(41, 121, 255, 0.75);
+  outline: none;
+}
+
+.app-hotspot:focus-visible {
+  box-shadow: 0 0 0 calc(3 * var(--px)) rgba(41, 121, 255, 0.95);
+}
+
+/* The name of the part, on the part itself. */
+.app-hotspot-label {
+  position: absolute;
+  left: 50%;
+  bottom: calc(-22 * var(--px));
+  z-index: 20;
+  max-width: calc(220 * var(--px));
+  padding: calc(2 * var(--px)) calc(8 * var(--px));
+  border: calc(1 * var(--px)) solid var(--line, #c8c8c8);
+  border-radius: calc(10 * var(--px));
+  background: rgba(7, 11, 22, 0.88);
+  color: #ffffff;
+  font-size: calc(11 * var(--px));
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transform: translateX(-50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.app-hotspot:hover .app-hotspot-label,
+.app-hotspot:focus-visible .app-hotspot-label {
+  opacity: 1;
+}
+
+/* The marks of the box of the message are at the bottom of the
+   picture: their name stands above them, not below. */
+.app-mark .app-hotspot-label {
+  bottom: auto;
+  top: calc(-22 * var(--px));
+}
