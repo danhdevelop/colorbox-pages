@@ -309,7 +309,10 @@
                 data-tip-text="Pages dan Dev Server adalah menu proyek: mereka berdiri di sebelah menu aplikasi, dan salib di ujung bar membuka menu yang baru."
                 >
           <span class="app-menu-label">Server dev</span>
-          <span class="app-hotspot-label" data-tip-title>Menu-menu proyek</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>Menu-menu proyek</span>
+          
         </button>
       
     
@@ -321,7 +324,10 @@
                 data-tip-text="Minta Colorbox sebuah menu, dan menu itu muncul di bilah jendela, dengan entri Anda, siap diklik."
                 >
           <span class="app-menu-label">+</span>
-          <span class="app-hotspot-label" data-tip-title>Minta menu ke Colorbox</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>Minta menu ke Colorbox</span>
+          
         </button>
       
     
@@ -336,6 +342,7 @@
               data-target="prompt-builder"
               data-tip-text="Isi kolom formulir dan prompt tersusun untuk Anda. Ubah, lalu kirim.">
         <span class="app-tool-label">Penyusun Prompt</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Penyusun prompt dengan formulir siap pakai</span>
       </button>
     
@@ -353,6 +360,7 @@
               data-tip-text="Sebutkan pekerjaannya dan bidangnya, dan Colorbox mendaftarkan agent sendiri dengan instruksinya sendiri.">
         <span class="app-combo-value">developer</span>
         <span class="app-combo-arrow" aria-hidden="true"></span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Colorbox membuat peran agent yang sesuai dengan pekerjaan</span>
       </button>
     
@@ -364,6 +372,7 @@
               data-target="knowledges"
               data-tip-text="Colorbox menemukan apa yang telah dipelajarinya, berdasarkan makna.">
         <span class="app-tool-label">Pengetahuan:</span><span class="app-badge-count">0</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Sistem pengetahuan yang mengingat</span>
       </button>
     
@@ -385,7 +394,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>Kalender yang menjalankan tugasnya sendiri</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>Kalender yang menjalankan tugasnya sendiri</span>
+        
       </button>
     
   
@@ -405,7 +417,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>Asisten pribadi di Telegram</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>Asisten pribadi di Telegram</span>
+        
       </button>
     
   
@@ -485,6 +500,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>Buka editor besar</span>
     </button>
   
@@ -501,6 +517,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>🎤 Suara</span>
     </button>
   
@@ -516,6 +533,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>📎 Lampirkan</span>
     </button>
   
@@ -527,6 +545,7 @@
             data-target="settings"
             data-tip-text="Tidak ada yang disertakan. Anda memberi penyedia, alamat, dan kunci.">
       Model: gpt-4o
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>Bawa AI Anda sendiri</span>
     </button>
   </div>
@@ -2200,8 +2219,11 @@
             </figcaption>
           </div>
 
-          <p class="hero-mock-hint">
+          <p class="hero-mock-hint hero-mock-hint--hover">
             Arahkan mouse ke sebuah bagian dari gambar lalu klik: jendela fitur itu terbuka.
+          </p>
+          <p class="hero-mock-hint hero-mock-hint--touch">
+            Sentuh sebuah bagian dari gambar untuk melihat apa itu, sentuh lagi untuk membuka jendela fiturnya.
           </p>
         </div>
       </figure>

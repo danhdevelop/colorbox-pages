@@ -309,7 +309,10 @@
                 data-tip-text="Pages と Dev Server はプロジェクトのメニューです。アプリケーションのメニューの隣に並び、バー末尾の十字は新しいメニューを開きます。"
                 >
           <span class="app-menu-label">開発サーバー</span>
-          <span class="app-hotspot-label" data-tip-title>プロジェクトのメニュー</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>プロジェクトのメニュー</span>
+          
         </button>
       
     
@@ -321,7 +324,10 @@
                 data-tip-text="Colorbox にメニューを頼むと、ウィンドウのツールバーにあなたの項目とともに現れ、すぐ押せます。"
                 >
           <span class="app-menu-label">+</span>
-          <span class="app-hotspot-label" data-tip-title>Colorbox にメニュー頼む</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>Colorbox にメニュー頼む</span>
+          
         </button>
       
     
@@ -336,6 +342,7 @@
               data-target="prompt-builder"
               data-tip-text="フォームの項目を埋めれば、プロンプトが自動で組み立てられます。編集して、そのまま送れます。">
         <span class="app-tool-label">プロンプトリビルダー</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>すぐ使えるフォーム付きのプロンプトビルダー</span>
       </button>
     
@@ -353,6 +360,7 @@
               data-tip-text="仕事の内容と分野を話すだけで、Colorbox が自分だけのエージェントを指示つきで登録します。">
         <span class="app-combo-value">developer</span>
         <span class="app-combo-arrow" aria-hidden="true"></span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Colorbox が仕事に合うエージェントの役割を作る</span>
       </button>
     
@@ -364,6 +372,7 @@
               data-target="knowledges"
               data-tip-text="Colorbox は学んだことを、意味から探し出します。">
         <span class="app-tool-label">ナレッジ:</span><span class="app-badge-count">0</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>記憶する知識システム</span>
       </button>
     
@@ -385,7 +394,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>自分で動くカレンダー</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>自分で動くカレンダー</span>
+        
       </button>
     
   
@@ -405,7 +417,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>Telegram の個人アシスタント</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>Telegram の個人アシスタント</span>
+        
       </button>
     
   
@@ -485,6 +500,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>大きなエディタを開く</span>
     </button>
   
@@ -501,6 +517,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>🎤 音声</span>
     </button>
   
@@ -516,6 +533,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>📎 添付</span>
     </button>
   
@@ -527,6 +545,7 @@
             data-target="settings"
             data-tip-text="同梱されているものはありません。サービス、アドレス、キーを渡します。">
       モデル: gpt-4o
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>自分のAIを持ち込む</span>
     </button>
   </div>
@@ -2200,8 +2219,11 @@
             </figcaption>
           </div>
 
-          <p class="hero-mock-hint">
+          <p class="hero-mock-hint hero-mock-hint--hover">
             画面の部分にカーソを乗せてクリックすると、その機能のウィンドウが開きます。
+          </p>
+          <p class="hero-mock-hint hero-mock-hint--touch">
+            画面の部分にタッチすると何があるかが見え、もう一度タッチすると機能のウィンドウが開きます。
           </p>
         </div>
       </figure>

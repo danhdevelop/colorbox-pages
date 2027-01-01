@@ -18,7 +18,9 @@
  *   - it answers. The parts of the picture that answer the mouse are
  *     transparent buttons written by the template; hovering one shows
  *     the sentence that explains the feature, clicking it opens the
- *     view of the application the feature belongs to.
+ *     view of the application the feature belongs to. A reader
+ *     without a mouse touches the part: the first touch shows the
+ *     sentence, the second one opens the view.
  *
  * The page must work without this file: the picture is the picture,
  * the parts are hidden and nothing is opened. Nothing here writes a
@@ -29,6 +31,13 @@
 
   var root = document.documentElement;
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  /* A reader without a mouse.  The browser says it with the media
+     query of the pointer: the parts of the picture then answer the
+     finger and not the mouse, the sentence that explains a part
+     appears on the first touch, and the window of the feature opens
+     on the second one. */
+  var coarse = window.matchMedia("(hover: none), (pointer: coarse)");
 
   var section = document.querySelector("[data-hero]");
   var stage = section ? section.querySelector("[data-hero-stage]") : null;
@@ -45,6 +54,9 @@
 
   var open = null;
   var opener = null;
+  /* The part the finger has touched once: the next touch on it opens
+     the window of the feature it belongs to. */
+  var armed = null;
   var plan = null;
   var waiting = false;
   var basePadding = 0;
@@ -223,6 +235,14 @@
   /* The sentence that explains a part.                                */
   /* ---------------------------------------------------------------- */
 
+  /* A reader without a mouse.  The class on the root of the page is
+     set by the browser's answer about the pointer, and it is read
+     again here, so the parts of the picture change their behaviour
+     when the reader touches them. */
+  function touchMode() {
+    return coarse.matches || root.classList.contains("hero-touch");
+  }
+
   function showTip(element) {
     if (!tip) {
       return;
@@ -240,6 +260,9 @@
     body.textContent = text;
 
     tip.replaceChildren(heading, body);
+    /* The card of a reader without a mouse is bigger: the picture is
+       small on a phone, the words are not. */
+    tip.classList.toggle("hero-tip--touch", touchMode());
     tip.hidden = false;
     placeTip(element);
   }
@@ -247,6 +270,17 @@
   function hideTip() {
     if (tip) {
       tip.hidden = true;
+    }
+  }
+
+  /* The part forgets that it was touched, and the ring around it
+     goes away.  The mark of a part that was touched stays until
+     another part is touched: the reader must be able to find it
+     again. */
+  function disarm() {
+    if (armed) {
+      armed.classList.remove("app-hotspot--armed");
+      armed = null;
     }
   }
 
@@ -330,13 +364,30 @@
 
   function wireParts(element) {
     element.addEventListener("mouseenter", function () {
+      /* A finger has no hover: the mouse events a touch leaves behind
+         must not open a card the reader did not ask for. */
+      if (touchMode()) {
+        return;
+      }
       showTip(element);
     });
-    element.addEventListener("mouseleave", hideTip);
+    element.addEventListener("mouseleave", function () {
+      if (touchMode()) {
+        return;
+      }
+      hideTip();
+    });
     element.addEventListener("focus", function () {
       showTip(element);
     });
     element.addEventListener("blur", hideTip);
+    /* The parts inside a window of the application: the first touch on
+       one of them explains it. */
+    element.addEventListener("click", function () {
+      if (touchMode() && !element.hasAttribute("data-hero-hotspot")) {
+        showTip(element);
+      }
+    });
   }
 
   hotspots.forEach(function (hotspot) {
@@ -344,6 +395,17 @@
 
     hotspot.addEventListener("click", function (event) {
       event.stopPropagation();
+      if (touchMode() && armed !== hotspot) {
+        /* The first touch on a part explains it; the second one opens
+           the window of the feature it belongs to.  The mark of the
+           part that was touched stays: the reader must be able to
+           find it again. */
+        disarm();
+        armed = hotspot;
+        armed.classList.add("app-hotspot--armed");
+        showTip(hotspot);
+        return;
+      }
       hideTip();
       openView(hotspot.getAttribute("data-target"), hotspot);
     });
@@ -380,6 +442,12 @@
     if (open && !open.contains(event.target)) {
       closeView();
     }
+    /* A touch outside the part that was touched takes the card away.
+       The mark of the part stays: the reader must be able to find it
+       again. */
+    if (armed && !armed.contains(event.target)) {
+      hideTip();
+    }
   });
 
   window.addEventListener("scroll", onScroll, { passive: true });
@@ -393,6 +461,11 @@
   /* ---------------------------------------------------------------- */
 
   function start() {
+    /* The page knows the reader has no mouse: from now on the parts
+       of the picture answer the finger. */
+    if (coarse.matches) {
+      root.classList.add("hero-touch");
+    }
     /* The picture leaves the flow of the page: the page gives it the
        room it needs while the reader scrolls. */
     section.classList.add("hero-live");

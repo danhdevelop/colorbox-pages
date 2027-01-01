@@ -309,7 +309,10 @@
                 data-tip-text="Pages and Dev Server are menus of the project: they stand beside the menus of the application, and the cross at the end of the bar opens a new one."
                 >
           <span class="app-menu-label">Dev Server</span>
-          <span class="app-hotspot-label" data-tip-title>The menus of the project</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>The menus of the project</span>
+          
         </button>
       
     
@@ -321,7 +324,10 @@
                 data-tip-text="Ask Colorbox for a menu and it appears in the bar of the window, with your entries, ready to click."
                 >
           <span class="app-menu-label">+</span>
-          <span class="app-hotspot-label" data-tip-title>Ask Colorbox for a menu</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>Ask Colorbox for a menu</span>
+          
         </button>
       
     
@@ -336,6 +342,7 @@
               data-target="prompt-builder"
               data-tip-text="Fill in the fields of a form and the prompt is built for you. Edit it, then send it.">
         <span class="app-tool-label">Prompt Builder</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>A prompt builder with ready-made forms</span>
       </button>
     
@@ -353,6 +360,7 @@
               data-tip-text="Say the work and the field, and Colorbox registers an agent of its own, with its own instructions.">
         <span class="app-combo-value">developer</span>
         <span class="app-combo-arrow" aria-hidden="true"></span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Colorbox creates the agent role the job needs</span>
       </button>
     
@@ -364,6 +372,7 @@
               data-target="knowledges"
               data-tip-text="Colorbox finds its own learnings, by meaning.">
         <span class="app-tool-label">Knowledges:</span><span class="app-badge-count">0</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>A knowledge system that remembers</span>
       </button>
     
@@ -385,7 +394,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>A calendar that runs the job by itself</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>A calendar that runs the job by itself</span>
+        
       </button>
     
   
@@ -405,7 +417,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>A private assistant on Telegram</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>A private assistant on Telegram</span>
+        
       </button>
     
   
@@ -485,6 +500,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>Open the big editor</span>
     </button>
   
@@ -501,6 +517,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>🎤 Voice</span>
     </button>
   
@@ -516,6 +533,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>📎 Attach</span>
     </button>
   
@@ -527,6 +545,7 @@
             data-target="settings"
             data-tip-text="Nothing is bundled. You give a provider, an address and a key.">
       Model: gpt-4o
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>Bring your own AI</span>
     </button>
   </div>
@@ -2200,8 +2219,11 @@
             </figcaption>
           </div>
 
-          <p class="hero-mock-hint">
+          <p class="hero-mock-hint hero-mock-hint--hover">
             Hover a part of the picture and click it: the window of the feature opens.
+          </p>
+          <p class="hero-mock-hint hero-mock-hint--touch">
+            Touch a part of the picture to see what it is, touch it again to open the window of the feature.
           </p>
         </div>
       </figure>

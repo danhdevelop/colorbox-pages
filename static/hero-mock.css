@@ -126,6 +126,21 @@
 
 .hero-tip[hidden] { display: none; }
 
+/* The card of a reader without a mouse.  The picture of the hero is
+   small on a phone, so the words of the card are big enough to be read
+   without a mouse under them. */
+.hero-tip--touch {
+  max-width: min(340px, calc(100vw - 2 * var(--s5)));
+  padding: var(--s4);
+  border-radius: 14px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.hero-tip--touch .hero-tip-title {
+  font-size: 1rem;
+}
+
 .hero-tip-title {
   display: block;
   margin-bottom: 0.15rem;
@@ -625,6 +640,21 @@
 }
 
 .no-js .hero-mock-hint { display: none; }
+
+/* The reader with a mouse and the reader without one are told the
+   same thing, in the words of their own device: a mouse hovers, a
+   finger touches. */
+.hero-mock-hint--touch { display: none; }
+
+@media (hover: none), (pointer: coarse) {
+  .hero-mock-hint--hover { display: none; }
+  .hero-mock-hint--touch { display: block; }
+}
+
+/* The script says the same thing with a class on the root of the
+   page: the style and the script must agree on the reader they serve. */
+html.hero-touch .hero-mock-hint--hover { display: none; }
+html.hero-touch .hero-mock-hint--touch { display: block; }
 
 /* Without JavaScript there is nothing to click: the picture is a
    picture. */

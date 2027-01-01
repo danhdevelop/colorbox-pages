@@ -309,7 +309,10 @@
                 data-tip-text="Pages et Dev Server sont des menus du projet : ils se tiennent à côté des menus de l&#x27;application, et la croix au bout de la barre en ouvre un nouveau."
                 >
           <span class="app-menu-label">Serveur de dev</span>
-          <span class="app-hotspot-label" data-tip-title>Les menus du projet</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>Les menus du projet</span>
+          
         </button>
       
     
@@ -321,7 +324,10 @@
                 data-tip-text="Demandez à Colorbox un menu : il apparaît dans la barre de la fenêtre, avec vos entrées, prêtes à un clic."
                 >
           <span class="app-menu-label">+</span>
-          <span class="app-hotspot-label" data-tip-title>Demandez un menu à Colorbox</span>
+          
+            <span class="app-hotspot-dot" aria-hidden="true"></span>
+            <span class="app-hotspot-label" data-tip-title>Demandez un menu à Colorbox</span>
+          
         </button>
       
     
@@ -336,6 +342,7 @@
               data-target="prompt-builder"
               data-tip-text="Remplissez les champs d&#x27;un formulaire et le prompt se construit tout seul. Modifiez-le, puis envoyez-le.">
         <span class="app-tool-label">Générateur de prompt</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Un générateur de prompts avec des formulaires prêts à remplir</span>
       </button>
     
@@ -353,6 +360,7 @@
               data-tip-text="Dites à Colorbox le travail et le domaine : Colorbox enregistre un agent à lui, avec ses propres instructions.">
         <span class="app-combo-value">developer</span>
         <span class="app-combo-arrow" aria-hidden="true"></span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Colorbox crée le rôle d&#x27;agent dont le travail a besoin</span>
       </button>
     
@@ -364,6 +372,7 @@
               data-target="knowledges"
               data-tip-text="Colorbox retrouve ce qu&#x27;il a appris, par le sens.">
         <span class="app-tool-label">Savoirs :</span><span class="app-badge-count">0</span>
+        <span class="app-hotspot-dot" aria-hidden="true"></span>
         <span class="app-hotspot-label" data-tip-title>Un système de connaissances qui se souvient</span>
       </button>
     
@@ -385,7 +394,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>Un calendrier qui lance la tâche tout seul</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>Un calendrier qui lance la tâche tout seul</span>
+        
       </button>
     
   
@@ -405,7 +417,10 @@
 </svg>
 
 
-        <span class="app-hotspot-label" data-tip-title>Un assistant privé sur Telegram</span>
+        
+          <span class="app-hotspot-dot" aria-hidden="true"></span>
+          <span class="app-hotspot-label" data-tip-title>Un assistant privé sur Telegram</span>
+        
       </button>
     
   
@@ -485,6 +500,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>Ouvrir le grand éditeur</span>
     </button>
   
@@ -501,6 +517,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>🎤 Voix</span>
     </button>
   
@@ -516,6 +533,7 @@
 </svg>
 
 
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>📎 Joindre</span>
     </button>
   
@@ -527,6 +545,7 @@
             data-target="settings"
             data-tip-text="Rien n&#x27;est fourni d&#x27;avance. Vous donnez un fournisseur, une adresse et une clé.">
       Modèle: gpt-4o
+      <span class="app-hotspot-dot" aria-hidden="true"></span>
       <span class="app-hotspot-label" data-tip-title>Apportez votre IA</span>
     </button>
   </div>
@@ -2200,8 +2219,11 @@
             </figcaption>
           </div>
 
-          <p class="hero-mock-hint">
+          <p class="hero-mock-hint hero-mock-hint--hover">
             Survolez une partie de la picture et cliquez dessus : la fenêtre de la fonctionnalité s'ouvre.
+          </p>
+          <p class="hero-mock-hint hero-mock-hint--touch">
+            Touchez une partie de l'image pour voir ce qu'elle est, touchez-la encore pour ouvrir la fenêtre de la fonctionnalité.
           </p>
         </div>
       </figure>
