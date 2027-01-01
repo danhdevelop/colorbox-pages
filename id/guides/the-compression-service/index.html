@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>Jalankan layanan kompresi di mesin Anda - Panduan Colorbox</title>
+  <meta name="description" content="Biarkan layanan kompresi mulai di samping agen, tanyakan keadaannya, dan lihat apa yang dilakukan agen pada percakapan yang tidak lagi muat.">
+  <meta name="keywords" content="Agen AI, panduan, jendela agen, Telegram, AI lokal">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/id/guides/the-compression-service/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="Jalankan layanan kompresi di mesin Anda - Panduan Colorbox">
+  <meta property="og:description" content="Biarkan layanan kompresi mulai di samping agen, tanyakan keadaannya, dan lihat apa yang dilakukan agen pada percakapan yang tidak lagi muat.">
+  <meta property="og:url" content="https://colorbox.dev/id/guides/the-compression-service/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+  <meta property="og:locale" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jalankan layanan kompresi di mesin Anda - Panduan Colorbox">
+  <meta name="twitter:description" content="Biarkan layanan kompresi mulai di samping agen, tanyakan keadaannya, dan lihat apa yang dilakukan agen pada percakapan yang tidak lagi muat.">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Panduan Colorbox - cara menyiapkan agent">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "id", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/id/guides/the-compression-service/#webpage", "url": "https://colorbox.dev/id/guides/the-compression-service/", "name": "Jalankan layanan kompresi di mesin Anda - Panduan Colorbox", "description": "Biarkan layanan kompresi mulai di samping agen, tanyakan keadaannya, dan lihat apa yang dilakukan agen pada percakapan yang tidak lagi muat.", "inLanguage": "id", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W96KB42EV3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-W96KB42EV3');
+  </script>
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/id/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="Utama">
+      <a href="/colorbox-pages/id/">Beranda</a>
+      <a href="/colorbox-pages/id/organizations/">Organisasi</a>
+      <a href="/colorbox-pages/id/telegram/">Telegram</a>
+      <a href="/colorbox-pages/id/guides/">Panduan</a>
+      <a href="/colorbox-pages/id/blog/">Blog</a>
+      <a href="/colorbox-pages/id/donate/">Donasi</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">Bahasa</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-compression-service/">English</option>
+          
+            <option value="/fr/guides/the-compression-service/">Français</option>
+          
+            <option value="/id/guides/the-compression-service/" selected>Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-compression-service/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-compression-service/">简体中文</option>
+          
+            <option value="/ja/guides/the-compression-service/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="Bahasa" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-compression-service/">EN</option>
+          
+            <option value="/fr/guides/the-compression-service/">FR</option>
+          
+            <option value="/id/guides/the-compression-service/" selected>ID</option>
+          
+            <option value="/vi/guides/the-compression-service/">VI</option>
+          
+            <option value="/zh-hans/guides/the-compression-service/">中文</option>
+          
+            <option value="/ja/guides/the-compression-service/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/the-compression-service/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/the-compression-service/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/the-compression-service/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/the-compression-service/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/the-compression-service/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/the-compression-service/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/id/guides/">Panduan</a>
+      </p>
+      <h1>Jalankan layanan kompresi di mesin Anda</h1>
+      <p class="blog-intro">Biarkan layanan kompresi mulai di samping agen, tanyakan keadaannya, dan lihat apa yang dilakukan agen pada percakapan yang tidak lagi muat.</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">Setup</span>
+        <span class="blog-reading">
+          
+            sekitar 10 menit untuk selesai
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="Langkah-langkahnya">
+        
+          <h2>Langkah-langkahnya</h2>
+          <ol role="list">
+            
+              <li><a href="#guide-step-1">Buka agen dan biarkan layanannya mulai</a></li>
+            
+              <li><a href="#guide-step-2">Tanyakan keadaannya kepada layanan</a></li>
+            
+              <li><a href="#guide-step-3">Pendekkan sebuah teks dengan layanan itu</a></li>
+            
+              <li><a href="#guide-step-4">Lihat agen membawa percakapan panjang</a></li>
+            
+              <li><a href="#guide-step-5">Lanjutkan benangnya dalam sesi baru</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section class="guide-outcome">
+          <h2>Apa yang akan Anda lakukan</h2>
+          <p>Layanan kompresi berjalan di mesin Anda dan Anda tahu cara menanyakan keadaannya. Anda tahu apa yang dilakukan agen pada percakapan yang tidak lagi muat.</p>
+        </section>
+        
+
+        
+        <section class="guide-requirements">
+          <h2>Sebelum mulai</h2>
+          <ul role="list">
+            
+            <li>
+              <strong>Colorbox, sudah terpasang</strong>
+              <span>Aplikasi yang Anda unduh, berjalan di mesin Anda sendiri. Tidak ada akun yang dibuat dan tidak ada yang perlu dibayar.</span>
+            </li>
+            
+            <li>
+              <strong>Sebuah terminal</strong>
+              <span>Tempat mengetik satu baris. Perintah-perintah di panduan ini diketik di sana.</span>
+            </li>
+            
+            <li>
+              <strong>Sebuah proyek untuk dikerjakan</strong>
+              <span>Sebuah folder berisi berkas Anda. Agen bekerja di sana, dengan hak Anda.</span>
+            </li>
+            
+          </ul>
+        </section>
+        
+
+        <section class="guide-path">
+          
+          
+          <article class="guide-step" id="guide-step-1">
+            <p class="guide-step-number">
+              Langkah 1 dari 5
+            </p>
+            <h3 class="guide-step-title">Buka agen dan biarkan layanannya mulai</h3>
+            
+            <p>Jalankan Colorbox seperti Anda menjalankan program lain di komputer Anda. Jendela terbuka lebih dulu, dan layanan kompresi mulai setelahnya: bilah status di bawah jendela memberi tahu tahap mana yang sedang berjalan - memeriksa, mengunduh, memulai, memuat, menunggu, siap. Pada pemakaian pertama di sebuah mesin, model kompresor diunduh, jadi bilah itu berhenti di tahap itu selama beberapa saat.</p>
+            
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Bilah status mengatakan layanan kompresi sudah siap. Jendela tetap bisa dipakai selama menunggu: agen bekerja tanpanya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
+              Unduhan itu bergantung pada kecepatan koneksi Anda, dan ukurannya tertulis di halaman pemasangan. Kalau layanannya tidak datang, agen tetap bekerja, dan bilah status mengatakan apa yang terjadi.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-2">
+            <p class="guide-step-number">
+              Langkah 2 dari 5
+            </p>
+            <h3 class="guide-step-title">Tanyakan keadaannya kepada layanan</h3>
+            
+            <p>Layanan itu mendengarkan pada satu porta mesin. Tanya dari terminal, di mana keadaannya. Jawabannya memuat nama layanan, jadi Anda tahu itu yang milik Colorbox, bukan program lain yang merebut porta itu.</p>
+            
+            
+            
+            <pre class="guide-commands"><code>curl -s http://localhost:7800/health
+</code></pre>
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jawabannya memuat nama, keadaan, dan perangkat tempat model itu berjalan. Keadaannya healthy ketika model sudah dimuat, initializing selama model masih dimuat atau diunduh, dan failed ketika model gagal dimuat - jawabannya menyebut sebabnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
+              Program lain mungkin duduk di porta itu. Nama dalam jawaban membedakan keduanya, karena klien yang menganggap jawaban orang asing sebagai jawaban layanan itu keliru, dan kesalahannya tanpa suara.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-3">
+            <p class="guide-step-number">
+              Langkah 3 dari 5
+            </p>
+            <h3 class="guide-step-title">Pendekkan sebuah teks dengan layanan itu</h3>
+            
+            <p>Layanan itu memendekkan sepotong teks dan memberi tahu Anda apa biayanya. Kirimkan sepotong prosa dan rasio yang Anda mau: rasio setengah meminta teks berukuran sekitar separuh.</p>
+            
+            
+            
+            <pre class="guide-commands"><code>curl -s -X POST http://localhost:7800/compress -H &quot;Content-Type: application/json&quot; -d &#x27;{&quot;text&quot;: &quot;the text to shorten&quot;, &quot;ratio&quot;: 0.5}&#x27;
+</code></pre>
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Jawabannya memuat teks yang sudah dipendekkan, panjangnya sebelum dan sesudah, rasio, dan waktu yang dibutuhkan.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
+              Selama model masih dimuat, pintu itu menjawab bahwa model masih dimuat, bukan teks yang akan salah. Klien tidak pernah menerima kompresi yang buruk: ia menerima penolakan yang bisa dijawabnya.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-4">
+            <p class="guide-step-number">
+              Langkah 4 dari 5
+            </p>
+            <h3 class="guide-step-title">Lihat agen membawa percakapan panjang</h3>
+            
+            <p>Minta sesuatu yang panjang dari agen - membaca banyak berkas, menjalankan banyak perintah - dan biarkan percakapan itu tumbuh. Ketika sebuah permintaan tidak lagi muat, agen menyusutkannya, dan setiap tahap penyusutan hanya dipertahankan kalau ia benar-benar membuat permintaan itu lebih kecil.</p>
+            
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Percakapan itu terus berjalan. Panggilan yang kembali dilipat menjadi satu catatan, jawaban lama dipendekkan, dan awal percakapan itu ditulis sebagai ringkasan terstruktur: apa yang diminta, apa yang dikerjakan, berkas mana yang disentuh, apa yang gagal.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
+              Bacaan terbaru dan tulisan terbaru setiap berkas tetap utuh: sebuah hasil hanya digantikan hasil yang lebih baru dan sejenis pada berkas yang sama. Ketika tidak ada lagi yang bisa dipendekkan, agen mengatakannya, bukan mencoba lagi.
+            </p>
+            
+          </article>
+          
+          <article class="guide-step" id="guide-step-5">
+            <p class="guide-step-number">
+              Langkah 5 dari 5
+            </p>
+            <h3 class="guide-step-title">Lanjutkan benangnya dalam sesi baru</h3>
+            
+            <p>Ketika permintaan itu tidak bisa dibuat cukup kecil, agen melanjutkan dalam sesi baru dengan konteks yang telah dipendekkan. Sesi baru itu diberi nama dari sesi yang diteruskannya, jadi Anda melihat benang berlanjut, bukan orang asing yang muncul.</p>
+            
+            
+            
+            
+            
+            <p class="guide-step-expect">
+              <span class="guide-step-label">Yang akan Anda lihat</span>
+              Sesi baru itu terbuka dengan ringkasan dari sesi lama: permintaan, tindakan, berkas, dan galat dari percakapan sebelumnya.
+            </p>
+            
+            
+            <p class="guide-step-note">
+              <span class="guide-step-label">Kalau Colorbox tidak berhasil</span>
+              Tidak ada yang hilang di jalan: fakta bahwa sebuah pesan telah dipendekkan ikut terbawa bersamanya, jadi saat dimulai ulang tidak pernah mengirim jawaban yang sudah dipendekkan kepada layanan untuk kedua kalinya.
+            </p>
+            
+          </article>
+          
+          
+        </section>
+
+        
+        <section class="guide-done">
+          <h2>Selesai</h2>
+          
+          <p>Layanan kompresi berjalan di samping agen di mesin Anda, dan percakapan panjang agen membawa dirinya sendiri.</p>
+          
+          
+          <p class="guide-done-next">Ke mana selanjutnya</p>
+          <ul role="list">
+            
+            <li>
+              <a href="/colorbox-pages/id/guides/gui-mode/">Buka agen di mesin Anda dan kirim permintaan pertama</a>
+              <span class="guide-related-summary">Buka agen di komputer Anda, tanyakan hal pertama Anda kepadanya, dan kenali jendela ini: obrolan di kiri, menu di atas, panel di kanan.</span>
+            </li>
+            
+            <li>
+              <a href="/colorbox-pages/id/guides/the-conversation-that-does-not-end/">Percakapan yang tidak berakhir</a>
+              <span class="guide-related-summary">Cara agen menjaga percakapan panjang tetap berjalan: ia memendekkan sejarahnya sendiri, ia mencatat apa yang jadi perbincangan awal, dan ia membawa benang ke giliran berikutnya.</span>
+            </li>
+            
+          </ul>
+          
+        </section>
+        
+
+        
+        <section class="guide-further">
+          <h2>Untuk melangkah lebih jauh</h2>
+          
+          <section id="how-the-size-is-counted" class="blog-section">
+            <h3>Bagaimana ukuran sebuah permintaan dihitung</h3>
+            
+
+
+<p>Tidak ada yang dipendekkan sebelum ukuran permintaan diketahui, dan ukurannya dihitung dengan hati-hati. Penyedia menghitung token yang sebenarnya, sementara perkiraan kasar menghitung karakter - dan JSON serta kode membawa lebih banyak per karakter daripada satu kata prosa.</p>
+
+<p>Perkiraan yang menghitungnya terlalu rendah membuat pemeriksaan lokal mengatakan permintaan itu baik sementara penyedia menolaknya, lalu agen memendekkan, mencoba lagi, dan gagal dengan cara yang sama. Karena itu penghitungan memakai margin, dan skema-skema perkakas - yang ikut dalam setiap permintaan - dikeluarkan dari ruang yang tersisa.</p>
+
+
+
+
+
+
+
+          </section>
+          
+          <section id="the-ladder" class="blog-section">
+            <h3>Tangga yang menyusutkan sebuah permintaan</h3>
+            
+
+
+<p>Ketika penyedia menolak sebuah permintaan karena ukurannya, agen menaiki tangga anak tangga, dan setiap anak tangga hanya dipertahankan kalau ia benar-benar membuat permintaan itu lebih kecil. Tangga itu berhenti dengan sendirinya.</p>
+
+
+<ul role="list">
+  
+  <li>Anak tangga pertama memendekkan sejarah lagi, dengan satu pesan terbaru yang lebih sedikit dilindungi di setiap tahap, sehingga ekor yang terlalu besar pun ikut dipendekkan.</li>
+  
+  <li>Anak tangga kedua membuang pesan-pesan tertua.</li>
+  
+  <li>Anak tangga ketiga melanjutkan dalam sesi baru dengan konteks yang dipendekkan, dan anak tangga keempat memotong isi yang terlalu besar.</li>
+  
+</ul>
+
+
+
+
+
+
+          </section>
+          
+        </section>
+        
+
+      
+    </div>
+
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/id/guides/">&larr; Kembali ke daftar panduan</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/id/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">Aplikasi desktop gratis yang memberi agen AI komputer sungguhan untuk bekerja.</p>
+        
+        <p class="footer-contact">Kontak: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="Produk">
+        <h3>Produk</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/#features">Fitur</a></li>
+          <li><a href="/colorbox-pages/id/organizations/">Organisasi</a></li>
+          <li><a href="/colorbox-pages/id/#apps">Yang Colorbox kerjakan</a></li>
+          <li><a href="/colorbox-pages/id/#providers">AI Anda</a></li>
+          <li><a href="/colorbox-pages/id/#faq">Tanya jawab</a></li>
+          <li><a href="/colorbox-pages/id/guides/">Panduan</a></li>
+          <li><a href="/colorbox-pages/id/blog/">Blog</a></li>
+          <li><a href="/colorbox-pages/id/install/">Instalasi</a></li>
+          <li><a href="/colorbox-pages/id/download/">Unduh</a></li>
+          <li><a href="/colorbox-pages/id/donate/">Donasi</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Legal">
+        <h3>Legal</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/id/privacy/">Kebijakan privasi</a></li>
+          <li><a href="/colorbox-pages/id/terms/">Ketentuan layanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#security">Keamanan</a></li>
+          <li><a href="/colorbox-pages/id/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. Hak cipta dilindungi.</span>
+      <span>Dibangun dengan Colorbox dan MiniMax M3.1 Flash.</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/donation.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
+
+</body>
+</html>

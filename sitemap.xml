@@ -3603,6 +3603,126 @@
   </url>
 
   <url>
+    <loc>https://colorbox.dev/en/guides/the-compression-service/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-compression-service/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-compression-service/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-compression-service/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-compression-service/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-compression-service/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-compression-service/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-compression-service/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://colorbox.dev/en/guides/extra-menus-and-tools/</loc>
 
     <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/extra-menus-and-tools/"/>
@@ -4918,6 +5038,126 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-social-networks/"/>
 
     <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-social-networks/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/en/guides/the-conversation-that-does-not-end/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/id/guides/the-conversation-that-does-not-end/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/</loc>
+
+    <xhtml:link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/"/>
+
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/"/>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

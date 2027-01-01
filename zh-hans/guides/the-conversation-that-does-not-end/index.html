@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-hans" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The page shows the guide of the platform of the reader only, and -->
+  <!-- it needs the browser to do it. Without JavaScript every platform  -->
+  <!-- stays in the page: nothing is ever lost.                          -->
+  <!-- ---------------------------------------------------------------- -->
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- What the page says about itself. Every text here is translated,    -->
+  <!-- and the addresses are absolute, because the page is read by        -->
+  <!-- machines that are far away.                                        -->
+  <!-- ---------------------------------------------------------------- -->
+  <title>一场不会结束的对话 - Colorbox 指南</title>
+  <meta name="description" content="智能体如何让一场长对话继续下去：它缩短自己的历史，写下开头讲的是什么，并把线索带到下一轮。">
+  <meta name="keywords" content="AI 智能体、指南、智能体的窗口、Telegram、本地 AI">
+  <meta name="author" content="Colorbox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#070b16">
+  <link rel="canonical" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/">
+
+  <!-- The same page in the other languages. -->
+  
+  <link rel="alternate" hreflang="en" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/">
+  
+  <link rel="alternate" hreflang="fr" href="https://colorbox.dev/fr/guides/the-conversation-that-does-not-end/">
+  
+  <link rel="alternate" hreflang="id" href="https://colorbox.dev/id/guides/the-conversation-that-does-not-end/">
+  
+  <link rel="alternate" hreflang="vi" href="https://colorbox.dev/vi/guides/the-conversation-that-does-not-end/">
+  
+  <link rel="alternate" hreflang="zh-hans" href="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/">
+  
+  <link rel="alternate" hreflang="ja" href="https://colorbox.dev/ja/guides/the-conversation-that-does-not-end/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://colorbox.dev/en/guides/the-conversation-that-does-not-end/">
+
+  <!-- Open Graph: what Facebook, LinkedIn and the others show. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Colorbox">
+  <meta property="og:title" content="一场不会结束的对话 - Colorbox 指南">
+  <meta property="og:description" content="智能体如何让一场长对话继续下去：它缩短自己的历史，写下开头讲的是什么，并把线索带到下一轮。">
+  <meta property="og:url" content="https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/">
+  <meta property="og:image" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:secure_url" content="https://colorbox.dev/static/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta property="og:locale:alternate" content="en_US">
+  
+  <meta property="og:locale:alternate" content="fr_FR">
+  
+  <meta property="og:locale:alternate" content="id_ID">
+  
+  <meta property="og:locale:alternate" content="vi_VN">
+  
+  <meta property="og:locale:alternate" content="ja_JP">
+  
+
+  <!-- The pages that are articles say so: the day they were published
+       and the subject they belong to. -->
+  
+  
+
+  <!-- Twitter and the other card readers. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="一场不会结束的对话 - Colorbox 指南">
+  <meta name="twitter:description" content="智能体如何让一场长对话继续下去：它缩短自己的历史，写下开头讲的是什么，并把线索带到下一轮。">
+  <meta name="twitter:image" content="https://colorbox.dev/static/og-image.png">
+  <meta name="twitter:image:alt" content="Colorbox 指南 - 怎样配置智能体">
+
+  <!-- What the page IS, for a search engine that asks. -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://colorbox.dev/#organization", "name": "Colorbox", "url": "https://colorbox.dev/", "logo": {"@type": "ImageObject", "url": "https://colorbox.dev/static/og-image.png", "width": 1200, "height": 630}, "email": "support@colorbox.dev"}, {"@type": "WebSite", "@id": "https://colorbox.dev/#website", "name": "Colorbox", "url": "https://colorbox.dev/", "inLanguage": "zh-hans", "publisher": {"@id": "https://colorbox.dev/#organization"}}, {"@type": "WebPage", "@id": "https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/#webpage", "url": "https://colorbox.dev/zh-hans/guides/the-conversation-that-does-not-end/", "name": "一场不会结束的对话 - Colorbox 指南", "description": "智能体如何让一场长对话继续下去：它缩短自己的历史，写下开头讲的是什么，并把线索带到下一轮。", "inLanguage": "zh-hans", "isPartOf": {"@id": "https://colorbox.dev/#website"}, "about": {"@id": "https://colorbox.dev/#organization"}}]}</script>
+
+  <link rel="stylesheet" href="/colorbox-pages/static/landing.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/landing-motion.css">
+  <link rel="icon" type="image/svg+xml" href="/colorbox-pages/static/logo.svg">
+  <link rel="apple-touch-icon" href="/colorbox-pages/static/og-image.png">
+  
+  <link rel="stylesheet" href="/colorbox-pages/static/blog.css">
+  <link rel="stylesheet" href="/colorbox-pages/static/guides.css">
+
+
+  
+  <!-- ---------------------------------------------------------------- -->
+  <!-- The measurement of the visits.                                     -->
+  <!--                                                                     -->
+  <!-- The page is only counted when the deployment gives it the         -->
+  <!-- identifier of a measurement. Without one, the page carries no     -->
+  <!-- script of the analytics and no visit is counted.                   -->
+  <!--                                                                     -->
+  <!-- Two kinds of identifier, and the page is written for both:         -->
+  <!--                                                                     -->
+  <!--   G-XXXXXXXXXX   the measurement of Google Analytics, read here    -->
+  <!--   GTM-XXXXXXX    the container of Google Tag Manager, which       -->
+  <!--                  passes the clicks on                             -->
+  <!-- ---------------------------------------------------------------- -->
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W96KB42EV3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-W96KB42EV3');
+  </script>
+  
+  
+</head>
+<body class="landing">
+
+  <div class="progress-bar" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="landing-nav">
+    <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+      <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+    </a>
+
+    <nav class="landing-links" aria-label="主导航">
+      <a href="/colorbox-pages/zh-hans/">首页</a>
+      <a href="/colorbox-pages/zh-hans/organizations/">组织</a>
+      <a href="/colorbox-pages/zh-hans/telegram/">Telegram</a>
+      <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      <a href="/colorbox-pages/zh-hans/blog/">博客</a>
+      <a href="/colorbox-pages/zh-hans/donate/">捐赠</a>
+    </nav>
+
+    <div class="landing-actions">
+      <div class="language-form">
+        <label class="visually-hidden" for="id_landing_language">语言</label>
+        <select id="id_landing_language" class="language-select language-select-wide" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-conversation-that-does-not-end/">English</option>
+          
+            <option value="/fr/guides/the-conversation-that-does-not-end/">Français</option>
+          
+            <option value="/id/guides/the-conversation-that-does-not-end/">Bahasa Indonesia</option>
+          
+            <option value="/vi/guides/the-conversation-that-does-not-end/">Tiếng Việt</option>
+          
+            <option value="/zh-hans/guides/the-conversation-that-does-not-end/" selected>简体中文</option>
+          
+            <option value="/ja/guides/the-conversation-that-does-not-end/">日本語</option>
+          
+        </select>
+        <!-- The picker of a phone: a code fits where a name does not. -->
+        <select id="id_landing_language_code" class="language-select language-select-narrow" aria-label="语言" onchange="window.location.href = this.value;">
+          
+            <option value="/en/guides/the-conversation-that-does-not-end/">EN</option>
+          
+            <option value="/fr/guides/the-conversation-that-does-not-end/">FR</option>
+          
+            <option value="/id/guides/the-conversation-that-does-not-end/">ID</option>
+          
+            <option value="/vi/guides/the-conversation-that-does-not-end/">VI</option>
+          
+            <option value="/zh-hans/guides/the-conversation-that-does-not-end/" selected>中文</option>
+          
+            <option value="/ja/guides/the-conversation-that-does-not-end/">日本語</option>
+          
+        </select>
+        <noscript>
+          <ul class="language-links" role="list">
+            
+            <li><a href="/colorbox-pages/en/guides/the-conversation-that-does-not-end/" hreflang="en">English</a></li>
+            
+            <li><a href="/colorbox-pages/fr/guides/the-conversation-that-does-not-end/" hreflang="fr">Français</a></li>
+            
+            <li><a href="/colorbox-pages/id/guides/the-conversation-that-does-not-end/" hreflang="id">Bahasa Indonesia</a></li>
+            
+            <li><a href="/colorbox-pages/vi/guides/the-conversation-that-does-not-end/" hreflang="vi">Tiếng Việt</a></li>
+            
+            <li><a href="/colorbox-pages/zh-hans/guides/the-conversation-that-does-not-end/" hreflang="zh-hans">简体中文</a></li>
+            
+            <li><a href="/colorbox-pages/ja/guides/the-conversation-that-does-not-end/" hreflang="ja">日本語</a></li>
+            
+          </ul>
+        </noscript>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="blog blog-post">
+  <div class="blog-inner">
+
+    <header class="blog-head blog-head-post">
+      <p class="blog-kicker">
+        <a href="/colorbox-pages/zh-hans/guides/">指南</a>
+      </p>
+      <h1>一场不会结束的对话</h1>
+      <p class="blog-intro">智能体如何让一场长对话继续下去：它缩短自己的历史，写下开头讲的是什么，并把线索带到下一轮。</p>
+
+      <div class="blog-card-meta">
+        <span class="blog-category">读懂智能体</span>
+        <span class="blog-reading">
+          
+            阅读需 6 分钟
+          
+        </span>
+      </div>
+
+      <nav class="blog-toc" aria-label="本页内容">
+        
+          <h2>本页内容</h2>
+          <ol role="list">
+            
+              <li><a href="#the-question">它回答的是哪个问题</a></li>
+            
+              <li><a href="#how-it-is-built">它是怎么做的</a></li>
+            
+              <li><a href="#what-it-gives-you">它能给你什么</a></li>
+            
+              <li><a href="#where-it-helps">它在实际生活里哪里有用</a></li>
+            
+              <li><a href="#without-the-service">没有这个服务会怎样</a></li>
+            
+          </ol>
+        
+      </nav>
+    </header>
+
+    <div class="blog-body">
+      
+
+        
+        <section id="the-question" class="blog-section">
+          <h2>它回答的是哪个问题</h2>
+          
+
+
+<p>每一次请求都带着到目前为止的整场对话：系统提示、工具，以及说过和做过的所有事。模型每一轮都重新读一遍这个信封，并忘掉信封以外的一切。</p>
+
+<p>超出这个信封的对话会被拒绝。服务方回答 token 太多，工作就停在那里。</p>
+
+
+<ul role="list">
+  
+  <li>停下重开：你失去了线索，智能体也失去了文件的状态。</li>
+  
+  <li>丢掉最早的消息：智能体忘了被要求的事，也忘了那些解释文件的结果。</li>
+  
+  <li>带着历史走：请求保住意思，同时变小。这是 Colorbox 走的路。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="how-it-is-built" class="blog-section">
+          <h2>它是怎么做的</h2>
+          
+
+
+<p>两样东西一起工作。机器上一个小的服务，用它自己的小语言模型缩短一段散文：你写的任何东西都不会离开这台电脑，也不需要任何密钥。</p>
+
+<p>还有一个引擎决定什么值得缩短。它在动手之前先量请求，而且量得很仔细：JSON 和代码比散文里的一个词更占地方，估算一旦把它们算少了，智能体就会拿同一个请求一遍遍重试。</p>
+
+
+<ul role="list">
+  
+  <li>工具带来的大量内容被折成一条记录：一个读了两次的文件只留下最后一次读取的记录，每个文件最新的状态原样保留。</li>
+  
+  <li>旧的回答由服务缩短，旧的工具结果和旧的思考被裁到只剩要紧的部分，旧的请求被汇成一份带编号的摘要。</li>
+  
+  <li>代码块由智能体自己来总结：让模型去总结代码，它会丢掉文件的名字，而那些名字就是工作本身。</li>
+  
+  <li>连这也不够的时候，对话的开头会被写下来，成为一份摘要：问了什么，做了什么，动了哪些文件，什么失败了。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="what-it-gives-you" class="blog-section">
+          <h2>它能给你什么</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>一场继续下去的对话：历史是被带走的，不是被扔掉的。</li>
+  
+  <li>你的文件：每个文件最新的一次读取和最新的一次写入，都原样挺过这一程。</li>
+  
+  <li>线索：摘要写明了问过什么、失败过什么，于是工作接着做，而不是从头再来。</li>
+  
+  <li>你的机器：缩短就发生在那里，而且不花一分钱。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="where-it-helps" class="blog-section">
+          <h2>它在实际生活里哪里有用</h2>
+          
+
+
+
+<ul role="list">
+  
+  <li>长活儿：一个下午都在读文件、跑命令、修错误，同样的文件一再回来。</li>
+  
+  <li>广读：一个要看过很多文件才能回答的问题。</li>
+  
+  <li>干上好几天的智能体：被带走的对话留着它动过哪些文件的清单。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+        <section id="without-the-service" class="blog-section">
+          <h2>没有这个服务会怎样</h2>
+          
+
+
+<p>这个服务是加速器，不是依赖。它不在的时候——没装、没起来、模型坏了——智能体照样工作：文字靠裁剪变短，记录和摘要在机器上算出来。</p>
+
+<p>窗口把话说得很直白：状态栏显示这次失败，对话说明原因。少一个帮手，从来不会把活儿撂下。</p>
+
+
+<ul role="list">
+  
+  <li>服务在窗口打开之后才启动，状态栏显示它的进度：检查、下载、启动、加载、等待、就绪。</li>
+  
+  <li>一个服务服侍整台机器：再开一个窗口，它用的就是已经在那里的那个。</li>
+  
+</ul>
+
+
+
+
+
+
+        </section>
+        
+
+      
+    </div>
+
+    
+    <aside class="guide-related">
+      <h2>同一主题的其他指南</h2>
+      <ul role="list">
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/the-tools/">工具：缺了它就自己写一个</a>
+          <span class="guide-related-summary">智能体怎么用手上的工具，没有工具时它怎么把需要的工具写出来，以及这对你交给它的活意味着什么。</span>
+        </li>
+        
+        <li>
+          <a href="/colorbox-pages/zh-hans/guides/the-knowledge-system/">知识系统：智能体记住的东西</a>
+          <span class="guide-related-summary">智能体怎么把学到的东西记下来，怎么按意思而不是按关键词把它找回来，以及这会怎样改变它和你一起做事的方式。</span>
+        </li>
+        
+      </ul>
+    </aside>
+    
+
+    <p class="blog-back">
+      <a href="/colorbox-pages/zh-hans/guides/">&larr; 回到指南列表</a>
+    </p>
+
+  </div>
+</section>
+
+  </main>
+
+  <!-- ----------------------------------------------------------------- -->
+  <!-- The footer: the legal and the practical, side by side.            -->
+  <!-- ----------------------------------------------------------------- -->
+  <footer class="landing-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="landing-brand" href="/colorbox-pages/zh-hans/">
+          <img class="brand-letter" src="/colorbox-pages/static/logo-letter.svg" alt="" height="22"><span aria-label="Colorbox">olorbox</span>
+        </a>
+        <p class="muted">一个免费的桌面应用，让 AI 智能体真正有一台电脑可以工作。</p>
+        
+        <p class="footer-contact">联系方式: <a href="mailto:support@colorbox.dev">support@colorbox.dev</a></p>
+        
+      </div>
+
+      <nav class="footer-col" aria-label="产品">
+        <h3>产品</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/#features">功能</a></li>
+          <li><a href="/colorbox-pages/zh-hans/organizations/">组织</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#apps">Colorbox 能做什么</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#providers">Your AI</a></li>
+          <li><a href="/colorbox-pages/zh-hans/#faq">常见问题</a></li>
+          <li><a href="/colorbox-pages/zh-hans/guides/">指南</a></li>
+          <li><a href="/colorbox-pages/zh-hans/blog/">博客</a></li>
+          <li><a href="/colorbox-pages/zh-hans/install/">安装</a></li>
+          <li><a href="/colorbox-pages/zh-hans/download/">下载</a></li>
+          <li><a href="/colorbox-pages/zh-hans/donate/">捐赠</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="法律">
+        <h3>法律</h3>
+        <ul role="list">
+          <li><a href="/colorbox-pages/zh-hans/privacy/">隐私政策</a></li>
+          <li><a href="/colorbox-pages/zh-hans/terms/">服务条款</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#security">安全</a></li>
+          <li><a href="/colorbox-pages/zh-hans/privacy/#cookies">Cookie</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Colorbox. 版权所有。</span>
+      <span>由 Colorbox 与 MiniMax M3.1 Flash 构建。</span>
+    </div>
+  </footer>
+
+  <script src="/colorbox-pages/static/landing-motion.js" defer></script>
+  <script src="/colorbox-pages/static/download.js" defer></script>
+  <script src="/colorbox-pages/static/donation.js" defer></script>
+  <script src="/colorbox-pages/static/analytics.js" defer></script>
+
+</body>
+</html>
