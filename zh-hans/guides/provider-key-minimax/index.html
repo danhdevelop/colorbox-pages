@@ -293,6 +293,13 @@
             
             
             
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-signup.png" alt="MiniMax 创建账号的页面：它会询问读者的邮箱地址。" loading="lazy">
+              
+              <figcaption>MiniMax 创建账号的页面：它会询问读者的邮箱地址。</figcaption>
+              
+            </figure>
+            
             
             <p class="guide-step-expect">
               <span class="guide-step-label">你会看到</span>
@@ -308,16 +315,23 @@
             </p>
             <h3 class="guide-step-title">选择你要付费的内容</h3>
             
-            <p>新账号会带少量额度。用完之后必须先充值，调用才会有回应。MiniMax 有两个控制台——全球版和中国大陆版：请选择与你账号所在地区相符的那个。</p>
+            <p>MiniMax 有两种付费方式。M Plan 是订阅：调用从套餐额度和账号积分中扣除，各档套餐在价格页面上。另一种是按量付费：调用从账号余额中扣除，需要先充值才能得到回复。MiniMax 有两个控制台——全球版和中国大陆版：请选与账号地区相符的那个。</p>
             
             
             <ul class="guide-step-links" role="list">
               
-              <li><a href="https://platform.minimax.io/docs/pricing/overview" rel="noopener">套餐与价格</a></li>
+              <li><a href="https://www.minimax.io/pricing" rel="noopener">套餐与价格</a></li>
               
             </ul>
             
             
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-pricing-plans.png" alt="M Plan 的各档套餐及其每月价格。" loading="lazy">
+              
+              <figcaption>M Plan 的各档套餐及其每月价格。</figcaption>
+              
+            </figure>
             
             
             <p class="guide-step-expect">
@@ -325,11 +339,6 @@
               MiniMax 的账号会显示你选择的套餐、额度或余额。
             </p>
             
-            
-            <p class="guide-step-note">
-              <span class="guide-step-label">如果 Colorbox 不顺利</span>
-              给账户充值：调用费用从余额里扣除。
-            </p>
             
           </article>
           
@@ -339,16 +348,23 @@
             </p>
             <h3 class="guide-step-title">打开创建密钥的控制台</h3>
             
-            <p>在控制台中，进入 API Keys。</p>
+            <p>在控制台中，进入 M Plan &gt; Plan details。</p>
             
             
             <ul class="guide-step-links" role="list">
               
-              <li><a href="https://platform.minimax.io/console/keys" rel="noopener">创建密钥的页面</a></li>
+              <li><a href="https://platform.minimax.io/console/plan" rel="noopener">创建密钥的页面</a></li>
               
             </ul>
             
             
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-console-menu.png" alt="控制台的菜单：订阅密钥在 M Plan 下面，余额密钥在 API keys 下面。" loading="lazy">
+              
+              <figcaption>控制台的菜单：订阅密钥在 M Plan 下面，余额密钥在 API keys 下面。</figcaption>
+              
+            </figure>
             
             
             <p class="guide-step-expect">
@@ -365,10 +381,17 @@
             </p>
             <h3 class="guide-step-title">创建密钥</h3>
             
-            <p>点击 Create new API key。 给密钥起个名字，然后点击 Create new API key。密钥只显示一次，并且属于创建它的那个账号所在的地区。</p>
+            <p>点击 Create plan key。 给密钥起个名字，然后点击 Create plan key。密钥只显示一次，并且属于创建它的账号所在地区。套餐密钥与在 API keys 下用 Create new secret key 创建的按量付费密钥并不是同一个密钥：前者消耗订阅额度，后者消耗账号余额。</p>
             
             
             
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-create-plan-key.png" alt="创建套餐密钥的表单：填一个你自己的名字，然后点击 Create plan key。" loading="lazy">
+              
+              <figcaption>创建套餐密钥的表单：填一个你自己的名字，然后点击 Create plan key。</figcaption>
+              
+            </figure>
             
             
             <p class="guide-step-expect">
@@ -395,6 +418,13 @@
             
             
             
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-plan-key-created.png" alt="新的密钥，以及控制台的提示：它只显示一次。" loading="lazy">
+              
+              <figcaption>新的密钥，以及控制台的提示：它只显示一次。</figcaption>
+              
+            </figure>
+            
             
             <p class="guide-step-expect">
               <span class="guide-step-label">你会看到</span>
@@ -416,7 +446,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
+              <img src="/static/guides/minimax-provider-setup.png" alt="AI 服务商设置简表：服务、地址、密钥和模型。" loading="lazy">
               
               <figcaption>AI 服务商设置简表：服务、地址、密钥和模型。</figcaption>
               
@@ -553,15 +583,22 @@
   
   <li><a href="https://platform.minimax.io/" rel="noopener" target="_blank">创建账号的页面</a></li>
   
-  <li><a href="https://platform.minimax.io/console/keys" rel="noopener" target="_blank">创建密钥的页面</a></li>
+  <li><a href="https://platform.minimax.io/console/plan" rel="noopener" target="_blank">创建密钥的页面</a></li>
   
   <li><a href="https://platform.minimax.io/docs/guides/text-generation" rel="noopener" target="_blank">API 文档</a></li>
   
-  <li><a href="https://platform.minimax.io/docs/pricing/overview" rel="noopener" target="_blank">套餐与价格</a></li>
+  <li><a href="https://www.minimax.io/pricing" rel="noopener" target="_blank">套餐与价格</a></li>
   
 </ul>
 
 
+
+<figure class="guide-figure">
+  <img src="/static/guides/minimax-prerequisites.png" alt="MiniMax 的文档：三个步骤——注册、获取密钥、添加资源——以及两种付费方式。" loading="lazy">
+  
+  <figcaption>MiniMax 的文档：三个步骤——注册、获取密钥、添加资源——以及两种付费方式。</figcaption>
+  
+</figure>
 
 
           </section>

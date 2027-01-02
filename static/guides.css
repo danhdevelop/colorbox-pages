@@ -40,6 +40,24 @@
   padding-left: var(--s5);
 }
 
+/* The pages a step opens: the console of a service, the page of the
+   key. They keep the underline of the browser - a link inside a text
+   must look like a link - but they take the sky blue of the accent
+   instead of the blue of the browser, which is made for a white page
+   and sinks into the dark ground of this site. Under the mouse they
+   turn white: the lightest thing on the page, and a sign that the
+   reader is about to leave. */
+.guide-links a,
+.guide-step-links a {
+  color: var(--accent);
+  transition: color 0.2s ease;
+}
+
+.guide-links a:hover,
+.guide-step-links a:hover {
+  color: var(--text);
+}
+
 .guide-links li {
   margin-bottom: var(--s1);
   line-height: 1.7;

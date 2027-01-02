@@ -54,6 +54,28 @@ body.landing {
 }
 
 /* ------------------------------------------------------------------ */
+/* The links.                                                          */
+/* ------------------------------------------------------------------ */
+
+/* The colour of a link.
+
+   The blue that the browser gives to a link is made for a white page:
+   on the dark ground of this site it sinks into the background and the
+   reader cannot tell a link from the words around it. A link takes the
+   sky blue of the accent instead - it is the colour the site already
+   uses for the things one can click, and it stands out on the dark
+   background.
+
+   The rule is weak on purpose: the menus, the buttons, the titles of
+   the cards and the footer all have a colour of their own, and their
+   rules are stronger than this one, so nothing that already looks like
+   something moves. Only a link that had no colour of its own - the
+   links a writer puts inside a text - takes this one. */
+a {
+  color: var(--accent);
+}
+
+/* ------------------------------------------------------------------ */
 /* The background: two glows and a grid, so the page has depth.       */
 /* ------------------------------------------------------------------ */
 

@@ -293,6 +293,13 @@
             
             
             
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-signup.png" alt="アカウントを作る MiniMax のページです。读者的のメールアドレスを尋ねます。" loading="lazy">
+              
+              <figcaption>アカウントを作る MiniMax のページです。读者的のメールアドレスを尋ねます。</figcaption>
+              
+            </figure>
+            
             
             <p class="guide-step-expect">
               <span class="guide-step-label">こう見えます</span>
@@ -308,16 +315,23 @@
             </p>
             <h3 class="guide-step-title">何に料金を払うかを選ぶ</h3>
             
-            <p>新しいアカウントには少しのクレジットが付きます。使い切ったら、呼び出しに答えられるよう残高を補充してください。MiniMax にはコンソールが二つあります。グローバルなものと、中国大陸のものです。アカウントの地域に合うほうを選んでください。</p>
+            <p>MiniMax には支払い方が二つあります。M Plan はサブスクリプションです: 呼び出しはプランの割り当てとアカウントのクレジットから支払われ、その階層は価格のページにあります。もう一方は従量課金です: 呼び出しはアカウントの残高から支払われ、応答される前に残高を補充しておく必要があります。MiniMax にはコンソールが二つあります。グローバルなものと、中国大陸のものです。アカウントの地域に合うほうを選んでください。</p>
             
             
             <ul class="guide-step-links" role="list">
               
-              <li><a href="https://platform.minimax.io/docs/pricing/overview" rel="noopener">プランと価格</a></li>
+              <li><a href="https://www.minimax.io/pricing" rel="noopener">プランと価格</a></li>
               
             </ul>
             
             
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-pricing-plans.png" alt="M Plan の階層と毎月いくらかかるか。" loading="lazy">
+              
+              <figcaption>M Plan の階層と毎月いくらかかるか。</figcaption>
+              
+            </figure>
             
             
             <p class="guide-step-expect">
@@ -325,11 +339,6 @@
               MiniMax のアカウントには、選んだプラン、クレジット、残高が表示されます。
             </p>
             
-            
-            <p class="guide-step-note">
-              <span class="guide-step-label">Colorbox がうまくいかないときは</span>
-              アカウントの残高を補充してください。API の呼び出しはその残高から支払われます。
-            </p>
             
           </article>
           
@@ -339,16 +348,23 @@
             </p>
             <h3 class="guide-step-title">キーを作成するコンソールを開く</h3>
             
-            <p>コンソールで、API Keys を開きます。</p>
+            <p>コンソールで、M Plan &gt; Plan details を開きます。</p>
             
             
             <ul class="guide-step-links" role="list">
               
-              <li><a href="https://platform.minimax.io/console/keys" rel="noopener">キーを作るときのページ</a></li>
+              <li><a href="https://platform.minimax.io/console/plan" rel="noopener">キーを作るときのページ</a></li>
               
             </ul>
             
             
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-console-menu.png" alt="コンソールのメニュー: サブスクリプションのキーは M Plan の下、残高のキーは API keys の下にあります。" loading="lazy">
+              
+              <figcaption>コンソールのメニュー: サブスクリプションのキーは M Plan の下、残高のキーは API keys の下にあります。</figcaption>
+              
+            </figure>
             
             
             <p class="guide-step-expect">
@@ -365,10 +381,17 @@
             </p>
             <h3 class="guide-step-title">キーを作成する</h3>
             
-            <p>Create new API key をクリックします。 キーに名前を付けて Create new API key を押してください。キーは一度しか表示されず、それを作ったアカウントの地域に属します。</p>
+            <p>Create plan key をクリックします。 キーに名前を付けて Create plan key を押してください。キーは一度しか表示されず、それを作ったアカウントの地域に属します。プランのキーと、API keys の下で Create new secret key で作られる従量課金のキーは同じ物ではありません: 前者はサブスクリプションの割り当てを使い、後者はアカウントの残高を使います。</p>
             
             
             
+            
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-create-plan-key.png" alt="プランのキーを作るフォーム: 好きな名前を入れて、Create plan key を押します。" loading="lazy">
+              
+              <figcaption>プランのキーを作るフォーム: 好きな名前を入れて、Create plan key を押します。</figcaption>
+              
+            </figure>
             
             
             <p class="guide-step-expect">
@@ -395,6 +418,13 @@
             
             
             
+            <figure class="guide-figure">
+              <img src="/static/guides/minimax-plan-key-created.png" alt="新しいキーと、コンソールの警告: 一度しか表示されません。" loading="lazy">
+              
+              <figcaption>新しいキーと、コンソールの警告: 一度しか表示されません。</figcaption>
+              
+            </figure>
+            
             
             <p class="guide-step-expect">
               <span class="guide-step-label">こう見えます</span>
@@ -416,7 +446,7 @@
             
             
             <figure class="guide-figure">
-              <img src="/static/guides/provider-setup.png" alt="AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。" loading="lazy">
+              <img src="/static/guides/minimax-provider-setup.png" alt="AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。" loading="lazy">
               
               <figcaption>AI プロバイダーの簡易セットアップフォーム：サービス、アドレス、キー、モデル。</figcaption>
               
@@ -553,15 +583,22 @@
   
   <li><a href="https://platform.minimax.io/" rel="noopener" target="_blank">アカウントを作成するページ</a></li>
   
-  <li><a href="https://platform.minimax.io/console/keys" rel="noopener" target="_blank">キーを作るときのページ</a></li>
+  <li><a href="https://platform.minimax.io/console/plan" rel="noopener" target="_blank">キーを作るときのページ</a></li>
   
   <li><a href="https://platform.minimax.io/docs/guides/text-generation" rel="noopener" target="_blank">API のドキュメント</a></li>
   
-  <li><a href="https://platform.minimax.io/docs/pricing/overview" rel="noopener" target="_blank">プランと価格</a></li>
+  <li><a href="https://www.minimax.io/pricing" rel="noopener" target="_blank">プランと価格</a></li>
   
 </ul>
 
 
+
+<figure class="guide-figure">
+  <img src="/static/guides/minimax-prerequisites.png" alt="MiniMax のドキュメント: 三つのステップ - 登録、キーの取得、リソースの追加 - と二つの支払い方。" loading="lazy">
+  
+  <figcaption>MiniMax のドキュメント: 三つのステップ - 登録、キーの取得、リソースの追加 - と二つの支払い方。</figcaption>
+  
+</figure>
 
 
           </section>
