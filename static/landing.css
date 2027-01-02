@@ -1977,6 +1977,47 @@ a {
   max-width: 100%;
 }
 
+/* The failure of the installation: the box the reader comes to
+   when the installer could not finish. It stays hidden until the
+   browser finds the name of a failure in the address of the page. */
+.install-failure {
+  position: relative;
+  z-index: 1;
+  padding: var(--s6) 0;
+  border-bottom: 1px solid var(--line);
+  background: rgba(167, 139, 250, 0.07);
+}
+
+.install-failure h2 {
+  margin: 0 0 var(--s3);
+  font-size: 1.6rem;
+}
+
+.install-failure p {
+  margin: 0 0 var(--s3);
+  color: var(--muted);
+  max-width: 70ch;
+}
+
+.install-failure-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s4);
+  font-size: 0.94rem;
+}
+
+.install-failure-item code {
+  color: var(--text);
+  background: rgba(10, 16, 30, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 2px 8px;
+}
+
+.install-failure .btn {
+  margin-top: var(--s2);
+}
+
 /* The wheel: the other way in, for the reader who already has a
    Python on his machine. */
 .wheel-box {

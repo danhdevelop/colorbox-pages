@@ -213,6 +213,45 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
+    <!-- The failure of the installation. The block stays hidden until   -->
+    <!-- the browser finds the name of a failure in the address of the   -->
+    <!-- page: the installer opens this page by itself when the          -->
+    <!-- installation fails, and the reader has to see that we know.     -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="install-failure" data-install-failure hidden>
+      <div class="section-inner">
+        <h2>Pemasangan tidak selesai</h2>
+
+        <p>Pemasang memberi tahu kami apa yang salah. Kegagalan ini dihitung dalam statistik kami, dan inilah namanya:</p>
+
+        <p class="install-failure-detail">
+          <span class="install-failure-item">
+            <span data-install-failure-label="code">Kegagalan</span>:
+            <code data-install-failure-code></code>
+          </span>
+          <span class="install-failure-item">
+            <span data-install-failure-label="version">Versi</span>:
+            <code data-install-failure-version></code>
+          </span>
+        </p>
+
+        <p>Jika Anda ingin memberi tahu kami lebih banyak, tekan tombol di bawah ini: aplikasi email Anda membuka pesan ke support@colorbox.dev, dengan kegagalan yang tertulis di dalamnya. Anda dapat membacanya dan mengubahnya sebelum mengirim.</p>
+
+        <!-- The address of the mail. The browser writes the failure in
+             the message before the reader sends it: the page sends
+             nothing by itself. -->
+        <a class="btn btn-primary" href="mailto:support@colorbox.dev"
+           data-install-failure-report
+           data-install-failure-mail="support@colorbox.dev"
+           data-install-failure-subject="Pemasangan gagal di mesin saya"
+           data-install-failure-body="Pemasangan Colorbox gagal di mesin saya.">
+          Laporkan ini
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
     <!-- The guide: the platform of the reader, and four steps.          -->
     <!-- ------------------------------------------------------------- -->
     <section id="install" class="section alt install">
@@ -1791,6 +1830,10 @@
   <script src="/static/download.js" defer></script>
   <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
+
+  
+<script src="/static/install-failure.js" defer></script>
+
 
 </body>
 </html>

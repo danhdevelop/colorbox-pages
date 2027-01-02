@@ -213,6 +213,45 @@
     </section>
 
     <!-- ------------------------------------------------------------- -->
+    <!-- The failure of the installation. The block stays hidden until   -->
+    <!-- the browser finds the name of a failure in the address of the   -->
+    <!-- page: the installer opens this page by itself when the          -->
+    <!-- installation fails, and the reader has to see that we know.     -->
+    <!-- ------------------------------------------------------------- -->
+    <section class="install-failure" data-install-failure hidden>
+      <div class="section-inner">
+        <h2>インストールは完了しませんでした</h2>
+
+        <p>インストーラーは何が問題だったか私たちに伝えました。この失敗は私たちの統計に数えられており、その名前は次のとおりです:</p>
+
+        <p class="install-failure-detail">
+          <span class="install-failure-item">
+            <span data-install-failure-label="code">失敗</span>:
+            <code data-install-failure-code></code>
+          </span>
+          <span class="install-failure-item">
+            <span data-install-failure-label="version">バージョン</span>:
+            <code data-install-failure-version></code>
+          </span>
+        </p>
+
+        <p>もっと詳しく知りたい場合は、下のボタンを押してください。メールアプリが support@colorbox.dev 宛のメッセージを開き、その中には失敗の内容が書き込まれています。送信する前に読むことも、書き換えることもできます。</p>
+
+        <!-- The address of the mail. The browser writes the failure in
+             the message before the reader sends it: the page sends
+             nothing by itself. -->
+        <a class="btn btn-primary" href="mailto:support@colorbox.dev"
+           data-install-failure-report
+           data-install-failure-mail="support@colorbox.dev"
+           data-install-failure-subject="自分のマシンでのインストールが失敗しました"
+           data-install-failure-body="自分のマシンで Colorbox のインストールが失敗しました。">
+          これを報告する
+          <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- -->
     <!-- The guide: the platform of the reader, and four steps.          -->
     <!-- ------------------------------------------------------------- -->
     <section id="install" class="section alt install">
@@ -1791,6 +1830,10 @@
   <script src="/static/download.js" defer></script>
   <script src="/static/donation.js" defer></script>
   <script src="/static/analytics.js" defer></script>
+
+  
+<script src="/static/install-failure.js" defer></script>
+
 
 </body>
 </html>
